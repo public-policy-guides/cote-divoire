@@ -4,7 +4,7 @@
 # Vérification du 2026-12-03 sur le corpus de textes gratuits (sources/textes-officiels.yml,
 # sources/citations-jo.yml) : pages = pages du PDF publié par l'institution émettrice.
 # 2026-12-09 : barèmes 1978-1997 d'après les archives du FMI et la Banque mondiale
-# (relevé : ../sources-afrique-ouest/docs/notes/civ-imposition-salaires-1980-1997.md).
+# (relevé : ../../sources-afrique-ouest/docs/notes/civ-imposition-salaires-1980-1997.md).
 
 id: impot-revenu
 titre: Impôt sur les traitements, salaires, pensions et rentes viagères (ITS)

@@ -221,7 +221,7 @@ Fait :
 - `sources/citations-jo.yml` : champ `cherche` (phrase de l'objet, p. 1) sur les circulaires 1883
   (« CEDEAO basé sur la version 2017 du Système Harmonisé ») et 2258 (« … version 2022 … ») : les deux
   numéros sont illisibles à l'OCR (tampons « N° _* © 8 3 7SEPMBPE », « N° _? 2 5 8 #8PE »). `verifier`
-  (socle local, `uv run --with-editable ../socle-socio-fiscal`, mode constat) : les deux `retrouve`,
+  (socle local, `uv run --with-editable ../../socle-socio-fiscal`, mode constat) : les deux `retrouve`,
   p. 1, correspondance `cherche`. Constat dans `sources/citations-jo.constat.yml` (fichier engendré,
   nouveau ; `--appliquer` non utilisé).
 - `cidouanes2017tec` : URL = PDF archivé au corpus (`base_documentaire/3786.pdf`, cf. `provenance.csv`)
@@ -301,7 +301,7 @@ Reports (bibliographe / dépôt) :
   repris tels quels dans la « Base législative » engendrée ; la base liste aussi la transcription
   notariale non officielle de l'ord. 2014-163. À corriger par le documentaliste.
 - `uv run pytest` prend un pytest hors environnement (ModuleNotFoundError) ; la commande qui passe :
-  `uv run --extra site --with-editable ../socle-socio-fiscal --with pytest python -m pytest` (5 tests).
+  `uv run --extra site --with-editable ../../socle-socio-fiscal --with pytest python -m pytest` (5 tests).
 
 Besoins socle (à remonter, non modifié ici) :
 - `socle.dispositif` : un champ `portee` (rupture / étape de… / ajustement) par étape, et un rendu
@@ -317,7 +317,7 @@ Besoins socle (à remonter, non modifié ici) :
   n'est lu par aucune formule ; `variables/impots_directs.py` lit encore l'ancien barème (IGR, non
   sourcé). À brancher (agent `modeliste`). Constat par lecture du code, non testé par simulation.
 - [ ] `README.md` (§ « Modèle OpenFisca ») et § « Modèle OpenFisca » ci-dessus disent qu'aucun modèle
-  n'existe (cherché sous `openfisca-cote-divoire`) : il existe, `../openfisca-cote-d-ivoire`
+  n'existe (cherché sous `openfisca-cote-divoire`) : il existe, `../../openfisca-cote-d-ivoire`
   (`OpenFisca-Core >=34.2.6,<36.0`, cf. § du 2026-11-30). À corriger.
 
 ## Valeurs de la TVA et des droits de douane saisies dans les dispositifs (2026-12-05, `socle.repere`)
@@ -393,7 +393,7 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
 
 ## Historique de la sécurité sociale avant 2000 (NATLEX, 2026-12-08)
 
-- Liste : `../sources-afrique-ouest/docs/notes/natlex-securite-sociale-avant-2000.csv` (colonne
+- Liste : `../../sources-afrique-ouest/docs/notes/natlex-securite-sociale-avant-2000.csv` (colonne
   `pays` = `cote_ivoire`) : 39 textes 1968-1999 (dont 11 accords internationaux), texte intégral
   pour 3 seulement (`corpus/cote_ivoire/natlex/`). Repères : modifications du code de prévoyance
   sociale (lois 71-332, 88-1115, 94-436), plafond de cotisation retraite (décret 85-320 du
@@ -468,7 +468,7 @@ ITS 2024 compris) ; valeurs datées 1950 avec `attestee_le: 1997-12-31`. Reste :
 
 ## Imposition des salaires 1979-1997 (dépouillement du 09/12/2026)
 
-Note : `../sources-afrique-ouest/docs/notes/civ-imposition-salaires-1980-1997.md` ; 13 PDF (FMI 1981-1996, BM 3113)
+Note : `../../sources-afrique-ouest/docs/notes/civ-imposition-salaires-1980-1997.md` ; 13 PDF (FMI 1981-1996, BM 3113)
 dans `corpus/cote_ivoire/historique/` (non versionné). Barème IGR de la loi de finances 1979, attesté de déc. 1980
 à janv. 1986 (seuils sur revenu net d'IGR : 300 000 / 525 000 / 900 000 / 1 350 000 / 2 250 000 / 3 750 000 /
 7 500 000), équivalent exact au barème 1992-2022 (réécrit sur le revenu avant IGR) ; 1987-1988 : « only minor
@@ -493,7 +493,7 @@ changes » en impôts directs (SM/89/230). Reste :
   inchangés, SM/89/230), `cedulaires-1992-2023` (ex-`cedulaires-1997-2023`, + SM/92/224 et SM/95/301).
   Paramètres `taux_is`, `bareme_cn`, `bareme_igr` datés 1978 et 1979 ; seuils IGR de 1978 convertis sur le
   revenu avant IGR (*interprété*). Page `_impot_revenu.qmd` : paragraphe et encadré mis à jour.
-  Relevé : `../sources-afrique-ouest/docs/notes/civ-imposition-salaires-1980-1997.md`.
+  Relevé : `../../sources-afrique-ouest/docs/notes/civ-imposition-salaires-1980-1997.md`.
 - Complément (09/12, non commité), pages relues sur l'image (`pdftoppm`) :
   - `cedulaires-1979` : + SM/83/93 (p. 25, « as at January 1983 », barèmes identiques, OCR confirmé) et
     SM/84/81 (p. 69 pivotée ; la date coupée se lit « as at January 1984 »).
@@ -511,7 +511,7 @@ changes » en impôts directs (SM/89/230). Reste :
     1,20 % salarié, sans plafond.
   - Golden recapturé (cotisations privé 18 → 21 cellules ; `_impot_revenu.html` 66 → 102, ce dernier dû
     surtout à la table de rendement de la section suivante, non commitée). Rendu fait avec
-    `--with-editable ../socle-socio-fiscal` : avec le verrou actuel, `plan-macro.yml` (liste) échoue.
+    `--with-editable ../../socle-socio-fiscal` : avec le verrou actuel, `plan-macro.yml` (liste) échoue.
 
 ### Reste / lacunes
 - **Contribution à la charge des employeurs** (taxe patronale) : aucun dispositif. Lu sur l'image, janv. 1986
@@ -563,11 +563,11 @@ changes » en impôts directs (SM/89/230). Reste :
   salariale de 1978 non sourcée (6,3 % dans le modèle, 1,2 % selon le FMI en janvier 1986 : à porter).
 
 ## Grandeurs pivots (2026-12-09, chantier veille/pivots de sources-afrique-ouest)
-`pivots.lock.yml` (nouveau) épingle quatre pivots BCEAO du dépôt régional `../sources-afrique-ouest`
+`pivots.lock.yml` (nouveau) épingle quatre pivots BCEAO du dépôt régional `../../sources-afrique-ouest`
 (fiche `docs/chaines/pivots.md` § Côte d'Ivoire) : `depenses-tofe-bceao-ci` (`ci-tofe-depenses`) et
 `ihpc-bceao-ci` (`ci-ipc`) au 2025-03-19, `recettes-tofe-bceao-ci` (`ci-tofe-recettes`) et
 `recettes-fiscales-tofe-bceao-ci` (`ci-recettes-fiscales`) au 2026-11-27 (export EDEN direct, partiel
-2018-2022, que le cache reprend). Contrôle : `uv run --project ../socle-socio-fiscal socle-pivots --etat`.
+2018-2022, que le cache reprend). Contrôle : `uv run --project ../../socle-socio-fiscal socle-pivots --etat`.
 - [ ] `depenses-tofe-bceao-ci` « en retard » sur l'export du 2026-11-27 : 2022 = 9 666,3 contre 9 666,4
   (arrondi) ; rester au 2025-03-19 (épingler le partiel retirerait 1960-2017 et 2023-2024 du contrôle).
 - [ ] `ci-tofe-recettes` et `ci-recettes-fiscales` s'arrêtent en 2022 ; le miroir 2025-03-19 va à 2024
