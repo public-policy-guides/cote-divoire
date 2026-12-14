@@ -1,4 +1,4 @@
-# Côte d’Ivoire — tax and benefit guide
+# Public Policy Guide — Côte d’Ivoire
 
 **Site: <https://public-policy-guides.github.io/cote-divoire/>** · part of [Public Policy Guides](https://public-policy-guides.github.io/)
 
@@ -22,7 +22,7 @@ Licence : code sous AGPL v3 ou ultérieure, contenu sous CC BY-SA 4.0.
 
 ## For maintainers (notes in French)
 
-Repères socio-fiscaux de la **Côte d'Ivoire** : registre des sources, fiscalité (impôt sur le
+Guide des politiques publiques — dépôt de la **Côte d'Ivoire** : registre des sources, fiscalité (impôt sur le
 revenu), Journal officiel. Bâti sur le cœur réutilisable
 `socle-socio-fiscal` (shared core, private) — ce dépôt ne contient que le
 spécifique ivoirien.
