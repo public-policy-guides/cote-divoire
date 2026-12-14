@@ -98,7 +98,7 @@ La [pression fiscale](_glossaire.html#g-pression-fiscale) rapporte les recettes 
 Les catégories *recette fiscale* et *cotisation* forment les
 [**prélèvements obligatoires**](_glossaire.html#g-prelevements-obligatoires) ; à ce stade, seules
 des recettes fiscales (impôt sur les traitements et salaires, TVA, droits de douane) sont
-documentées dans ces repères — le rendement de chaque dispositif est présenté dans son chapitre.
+documentées dans ce guide — le rendement de chaque dispositif est présenté dans son chapitre.
 On présente ici deux lectures, pour les seules années où **les deux séries existent** : (i) la
 **pression fiscale stricto sensu**, recettes fiscales sur **PIB nominal**
 ; (ii) la ligne **« Recettes totales et dons »**  sur le

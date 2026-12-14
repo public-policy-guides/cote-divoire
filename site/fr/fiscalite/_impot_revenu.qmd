@@ -313,7 +313,7 @@ disp = dispositif.charger(racine() / "dispositifs" / "impot-revenu.yml")
 Markdown(dispositif.chronologie_md(disp))
 ```
 
-::: {.callout-important title="Portée de ces repères"}
+::: {.callout-important title="Portée de ce guide"}
 Cette page documente l'**impôt sur les salaires**. Les revenus non salariaux (bénéfices
 industriels et commerciaux, revenus fonciers, etc.) relèvent d'autres chapitres du Code général des
 impôts, non traités ici. Les barèmes antérieurs à 2024 restent **à reconstituer à partir des

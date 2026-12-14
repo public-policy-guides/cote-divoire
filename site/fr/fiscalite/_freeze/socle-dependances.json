@@ -1,9 +1,9 @@
 {
  "#resultats": {
-  "_annexe_comptes_nation.qmd": "023cffdb66e4cedb0040bbb3a0528c05870e4f1f",
+  "_annexe_comptes_nation.qmd": "1865d1fd1d5032c214da2195a2ff8e54bf69e8b7",
   "_droits_enregistrement.qmd": "3d8bfad8e0306d8a71a024b6add206bc112aa6ec",
-  "_impot_revenu.qmd": "5ee3ce203a6dd09d6fab23d9923df38095725eb1",
-  "_impots_indirects.qmd": "a47662bc4ffe3f5c7c93881ea357cf5f6798f6b9"
+  "_impot_revenu.qmd": "77e435313a106d39c1bd2f27b0b452bc8e34029e",
+  "_impots_indirects.qmd": "4c614f95505565596e9ed6acbad773de532e8531"
  },
  "_annexe_comptes_nation.qmd": {
   "catalog.yml": "ee24035d6e70f987d76cf352a7126ce198df5204",
@@ -25,7 +25,7 @@
   "catalog.yml": "ee24035d6e70f987d76cf352a7126ce198df5204",
   "data/instantanes.yml": "4ca1dc61602afc44a047bfca44b61c1445896d68",
   "data/seriescache/ci-ipc.csv": "07689c780cb4486d857a375f212dd81d7032d839",
-  "dispositifs/impot-revenu.yml": "ba94cf0a3eeb7f4e7202d4f1f609d24373d57d0e",
+  "dispositifs/impot-revenu.yml": "2efdfca24726790af016741ef2c95d619194ca6c",
   "plan-macro.yml": "8c441d51282eef7a8f013fd2745c3f3cc73c28b6",
   "site/fr/fiscalite/figdata/ir-bareme.csv": "3991d0bf5c1fe7a8f32c81700bb8f0beb7b1ef11",
   "site/fr/fiscalite/figdata/ir-bareme.csv.yml": "efebcebe88487da5a16b9b2220aa1a42dd0c27e4",

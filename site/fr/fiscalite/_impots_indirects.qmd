@@ -204,7 +204,7 @@ print(socle_plan.rendement_onglets(
     generated="{{< meta date >}}"))
 ```
 
-::: {.callout-important title="Portée de ces repères"}
+::: {.callout-important title="Portée de ce guide"}
 Cette page documente les **taux en vigueur** de la TVA et des droits de douane. Les droits d'accises
 (tabac, alcools, produits pétroliers), les taxes spécifiques et les régimes dérogatoires
 (exonérations d'investissement, zones franches) relèvent d'autres chapitres, non traités ici. Les
