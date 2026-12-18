@@ -251,14 +251,14 @@ Avant 2012, l'opération supporte trois impositions : un droit de mutation de 10
 
 :::: {.chronologie-repliable titre="Crédit-bail immobilier : taux des droits par étape de l'opération, textes date par date, 2012-2026"}
 
-: Crédit-bail immobilier : textes et taux, 2012-2026 {#tbl-enr-credit-bail}
-
 | Date | Texte et article | Portée | Crédit-bailleur (acquisition) | Preneur (loyers) | Preneur (levée d'option) |
 |---|---|---|---|---|---|
 | avant 2012 | Code général des impôts [@ci2011af2012, p. 10-11] | état antérieur | 10 % | 2,5 % | 10 % |
 | []{#r-enr-credit-bail-2012}1^er^ janvier 2012 | annexe fiscale 2012, art. 21 (art. 713 et 760-3°) [@ci2011af2012, art. 21, p. 77] | rupture | 5 % | 1,5 % | 1 % |
 | 2015 | ordonnance n° 2015-771 (art. 760) [@cicgi2026, art. 760] | étape de la rupture de 2013 | moitié du droit commun, 2 % | 1,5 % | 1 % |
 | 2025-2026 | brochure de la Direction générale des impôts ; code de 2026 [@dgi2024impotstaxes, p. 73 et 75-76 ; @cicgi2026, art. 713 et 760] | constat | 2 % | 1,5 % | 1 % |
+
+: Crédit-bail immobilier : textes et taux, 2012-2026 {#tbl-enr-credit-bail .controle-source}
 
 ::::
 
