@@ -31,6 +31,6 @@ sections:
       - {type: chronologie, id: douane-chronologie, dispositif: dispositifs/droits-douane.yml}
       # Rendement : ligne « Impôts sur le commerce extérieur » du TOFE (rattachement
       # `droits-douane` de plan-macro.yml), en part des recettes fiscales, des recettes et du PIB.
-      - {type: rendement, id: douane-rendement, ref: droits-douane, label: tbl-rendement-douane,
-         legende: "Rendement des droits de douane, part dans les recettes et le PIB"}
+      - {type: rendement, id: douane-rendement, ref: droits-douane, label: fig-rendement-douane, riche: true,
+         legende: "Impôts sur le commerce extérieur de la Côte d'Ivoire : en % du PIB (base 2015), des recettes fiscales et des recettes totales et dons du TOFE"}
 base_legislative: [dispositifs/tva.yml, dispositifs/droits-douane.yml]
