@@ -1,7 +1,7 @@
 # Dépouillement CNPS / CGRAE / SMIG — 2026-12-03
 
 Méthode : `socle-socio-fiscal/docs/conventions/du-corpus-au-repere.md`. Corpus de textes gratuits
-(`~/projets/jo-cote-ivoire`, manifeste `sources/textes-officiels.yml`). Livrables :
+(`${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire`, manifeste `sources/textes-officiels.yml`). Livrables :
 `dispositifs/cotisations-sociales.yml`, `dispositifs/smig.yml`, `data/smig.csv`, 14 nouvelles
 citations dans `sources/citations-jo.yml` (toutes `verifie`, page du PDF).
 

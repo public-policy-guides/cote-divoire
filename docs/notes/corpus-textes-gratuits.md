@@ -10,7 +10,7 @@ décrets, annexes fiscales, circulaires, notes DGI, documents CNPS) publiés gra
   date, annee, url_pdf, url_page, source).
 - Connecteur : `src/reperes_cote_ivoire/jo_corpus.py` (lit le manifeste, aucune requête réseau ;
   numéro = rang du texte dans son année). Manifeste moteur : `corpus.yml`.
-- Destination : `~/projets/jo-cote-ivoire` (hors git) — 49 PDF, 92 Mio, `corpus_cache.db`,
+- Destination : `${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire` (hors git) — 49 PDF, 92 Mio, `corpus_cache.db`,
   `provenance.csv`, `ocr/`.
 - Politesse : ~60 requêtes au total (repérage + HEAD + GET), 3 s entre requêtes, User-Agent du
   socle. Pas d'aspiration : seuls les textes fiscaux et sociaux utiles.

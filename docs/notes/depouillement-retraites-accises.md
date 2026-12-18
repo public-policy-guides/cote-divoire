@@ -1,7 +1,7 @@
 # Dépouillement retraites (CNPS / CGRAE) et droits d'accises — 2026-12-03
 
 Méthode : `socle-socio-fiscal/docs/conventions/du-corpus-au-repere.md` et
-`sources-citations-datation.md`. Corpus de textes gratuits (`~/projets/jo-cote-ivoire`, manifeste
+`sources-citations-datation.md`. Corpus de textes gratuits (`${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire`, manifeste
 `sources/textes-officiels.yml`). Livrables : `dispositifs/retraites.yml` (7 étapes),
 `dispositifs/droits-accises.yml` (21 étapes), 17 citations nouvelles dans `sources/citations-jo.yml`
 (toutes `verifie`, page du PDF) et un bloc de commentaire listant les sources HTML.

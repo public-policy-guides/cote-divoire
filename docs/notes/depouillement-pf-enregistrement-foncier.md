@@ -1,7 +1,7 @@
 # Dépouillement prestations familiales / droits d'enregistrement / impôt foncier — 2026-12-03
 
 Méthode : `socle-socio-fiscal/docs/conventions/du-corpus-au-repere.md` et
-`sources-citations-datation.md`. Corpus de textes gratuits (`~/projets/jo-cote-ivoire`, manifeste
+`sources-citations-datation.md`. Corpus de textes gratuits (`${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire`, manifeste
 `sources/textes-officiels.yml`). Livrables : `dispositifs/prestations-familiales.yml` (5 étapes),
 `dispositifs/droits-enregistrement.yml` (8 étapes), `dispositifs/taxe-fonciere.yml` (5 étapes),
 24 nouvelles citations dans `sources/citations-jo.yml` (toutes `verifie`, page du PDF), 7 textes

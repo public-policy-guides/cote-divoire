@@ -103,7 +103,7 @@ partir de copies ministérielles (finances.gouv.ci, famille.gouv.ci…), ce qui 
 `socle.corpus` un mode « liste d'URL explicites ».
 
 ## Corpus de textes gratuits et vérification des dispositifs (2026-12-03)
-Détail : `docs/notes/corpus-textes-gratuits.md`. Corpus `~/projets/jo-cote-ivoire` (35 textes
+Détail : `docs/notes/corpus-textes-gratuits.md`. Corpus `${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire` (35 textes
 officiels gratuits : DGBF, budget.gouv.ci, Trésor, DGI, Douanes, CNPS, SGG), connecteur
 `reperes_cote_ivoire.jo_corpus`, manifeste `corpus.yml`. Dispositifs ITS, TVA, douane revus
 (citations dans `sources/citations-jo.yml`). Reports :
@@ -393,7 +393,7 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
 
 ## Historique de la sécurité sociale avant 2000 (NATLEX, 2026-12-08)
 
-- Liste : `../../sources-afrique-ouest/docs/notes/natlex-securite-sociale-avant-2000.csv` (colonne
+- Liste : `${POLICY_GUIDES_SOURCES}/west-africa/docs/notes/natlex-securite-sociale-avant-2000.csv` (colonne
   `pays` = `cote_ivoire`) : 39 textes 1968-1999 (dont 11 accords internationaux), texte intégral
   pour 3 seulement (`corpus/cote_ivoire/natlex/`). Repères : modifications du code de prévoyance
   sociale (lois 71-332, 88-1115, 94-436), plafond de cotisation retraite (décret 85-320 du
@@ -445,7 +445,7 @@ pages du PDF.
 - **Page `site/fr/fiscalite/_impot_revenu.qmd`** (encadré l. 38-42 et l. 158) dit encore les
   barèmes 1960-2023 introuvables : à réécrire (1997-2023 désormais chiffrés). Golden
   (`golden/contenu.json`) et `_gen/` non régénérés : à recapturer après relecture.
-- Édition **2025** du même guide dans `~/projets/jo-cote-ivoire/2025/` (129 p.), non touchée.
+- Édition **2025** du même guide dans `${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2025/` (129 p.), non touchée.
 - Modèle OpenFisca : écarts signalés dans `openfisca-cote-d-ivoire` (branche à créer
   `sources-dgi-2022`) — base de l'IGR sans déduction IS+CN ni facteur 85 %, IS et CN non modélisés
   avant 2024, taux de l'IGR arrondis (0,09 au lieu de 10/110…).
@@ -468,7 +468,7 @@ ITS 2024 compris) ; valeurs datées 1950 avec `attestee_le: 1997-12-31`. Reste :
 
 ## Imposition des salaires 1979-1997 (dépouillement du 09/12/2026)
 
-Note : `../../sources-afrique-ouest/docs/notes/civ-imposition-salaires-1980-1997.md` ; 13 PDF (FMI 1981-1996, BM 3113)
+Note : `${POLICY_GUIDES_SOURCES}/west-africa/docs/notes/civ-imposition-salaires-1980-1997.md` ; 13 PDF (FMI 1981-1996, BM 3113)
 dans `corpus/cote_ivoire/historique/` (non versionné). Barème IGR de la loi de finances 1979, attesté de déc. 1980
 à janv. 1986 (seuils sur revenu net d'IGR : 300 000 / 525 000 / 900 000 / 1 350 000 / 2 250 000 / 3 750 000 /
 7 500 000), équivalent exact au barème 1992-2022 (réécrit sur le revenu avant IGR) ; 1987-1988 : « only minor
@@ -493,7 +493,7 @@ changes » en impôts directs (SM/89/230). Reste :
   inchangés, SM/89/230), `cedulaires-1992-2023` (ex-`cedulaires-1997-2023`, + SM/92/224 et SM/95/301).
   Paramètres `taux_is`, `bareme_cn`, `bareme_igr` datés 1978 et 1979 ; seuils IGR de 1978 convertis sur le
   revenu avant IGR (*interprété*). Page `_impot_revenu.qmd` : paragraphe et encadré mis à jour.
-  Relevé : `../../sources-afrique-ouest/docs/notes/civ-imposition-salaires-1980-1997.md`.
+  Relevé : `${POLICY_GUIDES_SOURCES}/west-africa/docs/notes/civ-imposition-salaires-1980-1997.md`.
 - Complément (09/12, non commité), pages relues sur l'image (`pdftoppm`) :
   - `cedulaires-1979` : + SM/83/93 (p. 25, « as at January 1983 », barèmes identiques, OCR confirmé) et
     SM/84/81 (p. 69 pivotée ; la date coupée se lit « as at January 1984 »).
@@ -563,7 +563,7 @@ changes » en impôts directs (SM/89/230). Reste :
   salariale de 1978 non sourcée (6,3 % dans le modèle, 1,2 % selon le FMI en janvier 1986 : à porter).
 
 ## Grandeurs pivots (2026-12-09, chantier veille/pivots de sources-afrique-ouest)
-`pivots.lock.yml` (nouveau) épingle quatre pivots BCEAO du dépôt régional `../../sources-afrique-ouest`
+`pivots.lock.yml` (nouveau) épingle quatre pivots BCEAO du dépôt régional `${POLICY_GUIDES_SOURCES}/west-africa`
 (fiche `docs/chaines/pivots.md` § Côte d'Ivoire) : `depenses-tofe-bceao-ci` (`ci-tofe-depenses`) et
 `ihpc-bceao-ci` (`ci-ipc`) au 2025-03-19, `recettes-tofe-bceao-ci` (`ci-tofe-recettes`) et
 `recettes-fiscales-tofe-bceao-ci` (`ci-recettes-fiscales`) au 2026-11-27 (export EDEN direct, partiel
