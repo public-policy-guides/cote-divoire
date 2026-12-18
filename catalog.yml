@@ -174,7 +174,7 @@
       url: https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/96460.PDF
       consulte_le: 2026-12-09
   caveats:
-    - 'Relevé documentaire : data/releves/ci-ir-personnes-1981-1985.yml (socle-releves), cache data/seriescache/ci-ir-personnes-1981-1985.csv. Valeurs lues sur l''image de la page (2026-12-09), tableau en millions de FCFA converti en milliards ; 1985 provisoire.'
+    - 'Relevé documentaire : data/releves/ci-ir-personnes-1981-1985.yml (ppg-manual-series), cache data/seriescache/ci-ir-personnes-1981-1985.csv. Valeurs lues sur l''image de la page (2026-12-09), tableau en millions de FCFA converti en milliards ; 1985 provisoire.'
     - 'Périmètre distinct de ci.its_cns_igr_1987_1991 (« Personal income (ITS/CNS/IGR) ») : deux séries, non raccordées ; 1986 manque (trou laissé tel).'
 
 - id: ci.its_cns_igr_1987_1991
@@ -190,5 +190,5 @@
       url: https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/84241.PDF
       consulte_le: 2026-12-09
   caveats:
-    - 'Relevé documentaire : data/releves/ci-its-cns-igr-1987-1991.yml (socle-releves), cache data/seriescache/ci-its-cns-igr-1987-1991.csv. Valeurs lues sur l''image de la page (2026-12-09), couche texte concordante.'
+    - 'Relevé documentaire : data/releves/ci-its-cns-igr-1987-1991.yml (ppg-manual-series), cache data/seriescache/ci-its-cns-igr-1987-1991.csv. Valeurs lues sur l''image de la page (2026-12-09), couche texte concordante.'
     - 'Périmètre distinct de ci.ir_personnes_1981_1985 ; le plan (plan-macro.yml) les met bout à bout avec une rupture marquée en 1987.'

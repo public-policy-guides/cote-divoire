@@ -47,7 +47,7 @@ uv sync            # tire le cœur socle-socio-fiscal (dépôt privé, via git S
 ### Build du site
 
 ```bash
-uv run socle-rendre --racine . --site site
+uv run ppg-render --root . --site site
 ```
 
 ### Modèle OpenFisca

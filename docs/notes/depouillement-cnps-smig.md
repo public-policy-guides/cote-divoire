@@ -11,7 +11,7 @@ citations dans `sources/citations-jo.yml` (toutes `verifie`, page du PDF).
   fascicule, donc peu discriminant ; complété par `pdftotext -f N -l N | grep` page par page sur
   tous les PDF et par grep sur `ocr/*.txt` (motifs : SMIG, salaire minimum, taux, %, plafond,
   retenue, contribution).
-- OCR complet ciblé (`socle-corpus ocr --liste`, 8 min 30) des quatre textes qui n'avaient que
+- OCR complet ciblé (`ppg-corpus ocr --list`, 8 min 30) des quatre textes qui n'avaient que
   leur sommaire : loi 99-477 (1999-01), ordonnance 2012-303 (2012-02), décret 2012-365 (2012-03),
   ordonnance 2019-636 (2019-02) → statut `indexe_ocr`. Aucun PDF modifié.
 - Lus : loi 99-477 p. 2-4, 6, 9 ; décret 2020-308 p. 1 ; fiche Recouvrement p. 1-2 ; guide

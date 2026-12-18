@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
 - [Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012), note de présentation (« Réduction du taux de l'impôt foncier »), p. 14-15 (pages imprimées VIII-IX)](https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf)

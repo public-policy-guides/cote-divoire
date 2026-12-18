@@ -1,5 +1,5 @@
 # Relevé documentaire (socle.releves) : valeurs lues à la main dans un rapport du FMI.
-# Cache : `socle-releves rafraichir` écrit data/seriescache/ci-its-cns-igr-1987-1991.csv.
+# Cache : `ppg-manual-series refresh` écrit data/seriescache/ci-its-cns-igr-1987-1991.csv.
 # Origine du relevé : sources-afrique-ouest/docs/notes/civ-imposition-salaires-1980-1997.md, § 2.2.
 # PDF : sources-afrique-ouest/corpus/cote_ivoire/historique/fmi-sm-92-224-red-1992.pdf et
 # fmi-ebs-91-133-staff-report-1991.pdf (capture.txt).

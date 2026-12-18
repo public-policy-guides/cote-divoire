@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le cache des séries : ne pas éditer.
+Engendré par ppg-generate depuis le cache des séries : ne pas éditer.
 ```
 
 | Année | Impôts sur le commerce extérieur, prix courants (Md FCFA) | En % des recettes fiscales | En % des recettes totales et dons | En % des dépenses totales et prêts nets | En % du PIB |

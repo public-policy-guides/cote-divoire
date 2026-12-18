@@ -40,7 +40,7 @@ Méthode : `socle-socio-fiscal/docs/conventions/du-corpus-au-repere.md` et
 | `cgrae.ci` | pages pension | **bloqué** (HTTP 503 pare-feu ; chaîne TLS incomplète) |
 | `budget.gouv.ci/doc/loi/ANNEXE FISCALE 2015/2016/2021.pdf` | annexes manquantes | 404 ; absentes aussi de la page DGBF |
 
-Commandes : `socle-corpus sonder --de 2012 --a 2012` puis `--de 2022 --a 2022`, `telecharger --liste`
+Commandes : `ppg-corpus probe --from 2012 --to 2012` puis `--de 2022 --a 2022`, `telecharger --liste`
 (`2012 6`, `2022 5`), `indexer`, `ocr --liste` (`2012 6`). Aucun PDF modifié. Les sites de presse
 (AIP, KOACI, linfodrome…) et les blogs (africapaierh, loidici) ont servi au seul repérage.
 

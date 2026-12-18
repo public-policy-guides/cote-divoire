@@ -1,4 +1,4 @@
-# Manifeste du corpus Côte d'Ivoire pour `socle-corpus` (socle.corpus).
+# Manifeste du corpus Côte d'Ivoire pour `ppg-corpus` (socle.corpus).
 # Le JO ivoirien n'est pas en libre accès (cf. docs/notes/corpus-jo-sgg.md) : ce corpus rassemble
 # des TEXTES officiels gratuits (lois, ordonnances, décrets, annexes fiscales, circulaires des
 # Douanes, notes DGI, documents CNPS) listés à la main dans sources/textes-officiels.yml ; le

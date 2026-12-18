@@ -1,7 +1,7 @@
 # Corpus JO depuis le SGG — sondage du 2026-12-03
 
 Objectif : constituer un corpus de Journaux officiels de la République de Côte d'Ivoire (JORCI)
-pour `socle-corpus` à partir du Secrétariat général du gouvernement (SGG).
+pour `ppg-corpus` à partir du Secrétariat général du gouvernement (SGG).
 **Conclusion : infaisable depuis le SGG.** Aucun `corpus.yml` ni connecteur n'a été écrit : il n'y
 a rien à inventorier.
 

@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
 - [Banque mondiale, DRD-227, R. Heian et T. Monson, The Value-Added Tax in the Côte d'Ivoire (février 1987), p. 10 (introduction à l'indépendance), p. 13 (taxes antérieures, 1950-1959), p. 18-19 (champ et exonérations en 1984, trois taux, taux TTC), p. 27 (tableau 6, taux normal par année), p. 42 (note 3, conversion TTC/HT), p. 44 (note 12, taux majoré de 26 %)](https://documents1.worldbank.org/curated/en/632961468770351612/pdf/multi-page.pdf)

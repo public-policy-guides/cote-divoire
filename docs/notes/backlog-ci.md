@@ -7,7 +7,7 @@
 ## Fait
 
 - Squelette du dépôt (pyproject dépendant du socle en git SSH, .gitignore, README, package pays).
-- Volume Quarto scaffoldé via `socle-volume`.
+- Volume Quarto scaffoldé via `ppg-volume`.
 - Une page : l'impôt sur le revenu des salaires (ITS), barème 2024 à six tranches.
 - `dispositifs/impot-revenu.yml`, `glossaire.yml`, `references.json`, accueil, « comment constitué ».
 
@@ -199,8 +199,8 @@ revérifié sur les PDF du corpus (OCR tesseract + image) :
   1 `indexe_sommaire`) dans `sources/textes-officiels.yml`, `corpus-textes-gratuits.md`, `corpus-jo.md`.
 - Erreur DGI « Système fiscal ivoirien » 2024 p. 60 : déjà signalée (NB) dans
   `dispositifs/droits-enregistrement.yml`, rendue dans le chapitre droits d'enregistrement.
-- Build : `socle-structurer`, `socle-assembler --optimiser`, golden recapturé (inchangé : il ne
-  suit pas le texte courant), `socle-recette` OK, `socle-deployer verifier --rendu` OK, pytest 5/5.
+- Build : `ppg-structure`, `ppg-assemble --optimize`, golden recapturé (inchangé : il ne
+  suit pas le texte courant), `ppg-acceptance` OK, `ppg-deploy verify --render` OK, pytest 5/5.
 
 Reports :
 - Texte (et date) qui a fait passer le PCS de 1 % à 0,8 % + PUA 0,2 % : non trouvé dans le corpus
@@ -210,7 +210,7 @@ Reports :
 - `deloitte2024ci` reste dans `references.json` : conservé (2026-12-04), car encore référencé par
   `glossaire.yml` (entrées `its` et `ricf`, champ `references`) ; à remplacer là par une source
   primaire (note DGI 00026) avant de le retirer des quatre `references.json`.
-- `socle-recette` échoue (tiers unpkg, site_libs dupliqués) si l'on assemble sans `--optimiser` :
+- `ppg-acceptance` échoue (tiers unpkg, site_libs dupliqués) si l'on assemble sans `--optimiser` :
   toujours suivre la commande du workflow.
 - Le golden ne détecte pas une correction de texte courant (contenu identique après réécriture) :
   limite à noter côté socle.
@@ -308,7 +308,7 @@ Besoins socle (à remonter, non modifié ici) :
   « registre replié » (texte, article, page, portée) qui remplace la table manuelle ; `chronologie_md`
   n'a ni colonne Portée ni classement.
 - `base_legislative_md` : normaliser « p. N du PDF » → « p. N » ou le signaler en recette.
-- `socle-recette` : contrôle des TODO/RECHERCHE oubliés visibles et des clés de glossaire `#g-` sans
+- `ppg-acceptance` : contrôle des TODO/RECHERCHE oubliés visibles et des clés de glossaire `#g-` sans
   entrée.
 
 ## Modèle (constat du 2026-12-07, session « agents »)
@@ -326,7 +326,7 @@ Besoins socle (à remonter, non modifié ici) :
   lit les taux par `repere.en_vigueur` (plus de constantes en dur) et rend l'historique replié par
   `repere.section_md(valeurs=False)` ; socle verrouillé à `d33f84c`, golden format 2 recapturé.
   Détail : `socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md` § Étape 3.
-- `chemin` déclaré, instantané non capturé : la capture (`socle-instantanes --depuis-dispositifs`)
+- `chemin` déclaré, instantané non capturé : la capture (`ppg-snapshots --from-measures`)
   se fait dans l'environnement du modèle ; elle permettrait `repere.ecarts` (loi ≠ modèle).
 - Prélèvements communautaires saisis au seul état 2018 (circulaires 2017 et 2023) ; **lacune** : date
   et texte du passage du PCS de 1 % à 0,8 % (l'état 2015 reste en prose). Taux d'origine de 20 %
@@ -373,10 +373,10 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
   inclut `_gen/indirects-*.md` : historique et continuités de la TVA, prélèvements communautaires
   (valeurs, sans glossaire), continuités de la douane, base législative. Les taux de TVA et les
   bandes du TEC restent dans les figures à onglets (`repere.en_vigueur`). Socle verrouillé à
-  `1ee3ce0` ; `socle-verifier-tout` vert.
+  `1ee3ce0` ; `ppg-verify-all` vert.
 - ~~Suite : pages minimales en blocs de plan~~ : fait (2026-12-07) — accises, taxe foncière : un plan par page
   (`docs/notes/fiscalite-<dispositif>-plan.yml`, blocs valeurs, historique, continuités, base
-  législative dans `_gen/`) ; socle verrouillé à `11728ea` ; `socle-verifier-tout` vert.
+  législative dans `_gen/`) ; socle verrouillé à `11728ea` ; `ppg-verify-all` vert.
 
 ## Rendement par bloc de plan (socle `rendement`, 2026-12-07)
 
@@ -387,7 +387,7 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
   `tbl-rendement-douane` (aucun renvoi).
 - 2026-12-07 : en-tête de colonne « Impôts sur le commerce extérieur » (`libelles` du
   rattachement, socle `Rattachement.libelles`) au lieu de « Rendement » ; golden re-capturé.
-- Verrou relevé (socle a7d9ac0) ; `socle-verifier-tout --tout` OK.
+- Verrou relevé (socle a7d9ac0) ; `ppg-verify-all --all` OK.
 - Reste : TVA sans série propre (ligne non isolée dans EDEN) ; séries 2018-2022 seulement
   (prolonger par le TOFE DGE/DPPSE 2018-2023 du catalogue).
 
@@ -537,14 +537,14 @@ changes » en impôts directs (SM/89/230). Reste :
   « Individual », millions convertis en milliards) et `ci-its-cns-igr-1987-1991.yml` (SM/92/224, tabl. 20,
   p. 77, ligne « Personal income (ITS/CNS/IGR) » ; 1988-1990 recoupés dans EBS/91/133, tabl. 7, p. 22).
   Les dix valeurs relues sur l'image de la page (`lecture: image`). Caches écrits par
-  `socle-releves rafraichir` ; entrées `ci.ir_personnes_1981_1985`, `ci.its_cns_igr_1987_1991` du catalogue.
+  `ppg-manual-series refresh` ; entrées `ci.ir_personnes_1981_1985`, `ci.its_cns_igr_1987_1991` du catalogue.
 - `plan-macro.yml` : `impot-revenu` → `serie_rendement: [ci-ir-personnes-1981-1985, ci-its-cns-igr-1987-1991]`
   (segments, rupture marquée d'office en 1987). `_impot_revenu.qmd` : table `rendement_md` + encadré
   « Rendement récent à reconstituer ».
 
 ### Reste / lacunes
 - **Déploiement : exige un nouveau verrou socle** (`uv lock --upgrade-package socle`) une fois le socle
-  relu et commité (`socle-releves`, `serie_rendement` en liste). Avec le verrou actuel, `plan-macro.yml`
+  relu et commité (`ppg-manual-series`, `serie_rendement` en liste). Avec le verrou actuel, `plan-macro.yml`
   ne se valide plus (liste refusée) : ne pas pousser ces changements avant le verrou.
 - Golden à recapturer (`_impot_revenu.html` : cellules 66 → 102) après relecture.
 - Ratio au PIB 1990-1991 calculé sur le PIB base 2015 (rétropolé, +38 % sur l'ancienne base) alors que les
@@ -567,7 +567,7 @@ changes » en impôts directs (SM/89/230). Reste :
 (fiche `docs/chaines/pivots.md` § Côte d'Ivoire) : `depenses-tofe-bceao-ci` (`ci-tofe-depenses`) et
 `ihpc-bceao-ci` (`ci-ipc`) au 2025-03-19, `recettes-tofe-bceao-ci` (`ci-tofe-recettes`) et
 `recettes-fiscales-tofe-bceao-ci` (`ci-recettes-fiscales`) au 2026-11-27 (export EDEN direct, partiel
-2018-2022, que le cache reprend). Contrôle : `uv run --project ../../socle-socio-fiscal socle-pivots --etat`.
+2018-2022, que le cache reprend). Contrôle : `uv run --project ../../socle-socio-fiscal ppg-pivots --status`.
 - [ ] `depenses-tofe-bceao-ci` « en retard » sur l'export du 2026-11-27 : 2022 = 9 666,3 contre 9 666,4
   (arrondi) ; rester au 2025-03-19 (épingler le partiel retirerait 1960-2017 et 2023-2024 du contrôle).
 - [ ] `ci-tofe-recettes` et `ci-recettes-fiscales` s'arrêtent en 2022 ; le miroir 2025-03-19 va à 2024
@@ -583,7 +583,7 @@ changes » en impôts directs (SM/89/230). Reste :
   Données exportables, Sources détaillées tirées de `catalog.yml` par `figtools_riche.charger_catalogue`) :
   rendement (`plan.rendement_onglets`), annexes PIB/comptes, salaire minimum (`figure_escalier_csv`,
   FCFA courants et constants, IHPC BCEAO). Include `_gen/*-rendement.md` retiré (même table dans
-  l'onglet Données). `_freeze` régénéré, golden recapturé, `socle-verifier-tout` vert (`figures_riches : 0`).
+  l'onglet Données). `_freeze` régénéré, golden recapturé, `ppg-verify-all` vert (`figures_riches : 0`).
 - [x] Commit APRÈS poussée du socle et de socle-uemoa, avec `uv lock --upgrade-package socle-socio-fiscal
   --upgrade-package socle-uemoa` (les pages appellent les nouvelles fonctions). `.venv` local : socle en
   éditable, `uv sync --extra site` le rétablit.

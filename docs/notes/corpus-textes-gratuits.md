@@ -56,7 +56,7 @@ Premier repérage, 35 textes : 23 `indexe` (couche texte native), 7 `indexe_ocr`
 
 1. Trois annexes fiscales (2012, 2017, 2018) avaient une couche texte en **polices non
    décodables** (indexées mais illisibles) : statut forcé à `scan_sans_texte` puis
-   `socle-corpus ocr --liste` (OCR complet, 13 min). La LF 2021 (budget seul, sans annexe
+   `ppg-corpus ocr --list` (OCR complet, 13 min). La LF 2021 (budget seul, sans annexe
    fiscale) est dans le même cas et n'a pas été OCRisée.
 2. Deux documents DGI non datés, d'abord rangés en 2012 et 2021, se sont révélés être des
    éditions 2025 et 2024 : déplacés en `cote_ivoire-2025-02` et `cote_ivoire-2024-04` (fichier,
@@ -65,7 +65,7 @@ Premier repérage, 35 textes : 23 `indexe` (couche texte native), 7 `indexe_ocr`
 4. `fne.dgi.gouv.ci` a une chaîne de certificats incomplète : sondage et téléchargement 2026 faits
    via l'API Python avec `Config(verify_tls=False)` (la CLI n'expose pas l'option).
 
-`socle-corpus verifier` sur une copie de `sources/citations-jo.yml` : 7/11 citations retrouvées
+`ppg-corpus verify` sur une copie de `sources/citations-jo.yml` : 7/11 citations retrouvées
 mécaniquement ; les 4 autres (3 circulaires des Douanes, dépliant DGI) n'ont pas de numéro au
 format « n° AAAA-N » que le moteur sait chercher : vérifiées à la main (pages + images).
 

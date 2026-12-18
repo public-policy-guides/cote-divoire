@@ -1,5 +1,5 @@
 # Relevé documentaire (socle.releves) : valeurs lues à la main dans un rapport scanné du FMI.
-# Cache : `socle-releves rafraichir` écrit data/seriescache/ci-ir-personnes-1981-1985.csv.
+# Cache : `ppg-manual-series refresh` écrit data/seriescache/ci-ir-personnes-1981-1985.csv.
 # Origine du relevé : sources-afrique-ouest/docs/notes/civ-imposition-salaires-1980-1997.md, § 2.2.
 # PDF : sources-afrique-ouest/corpus/cote_ivoire/historique/fmi-sm-86-128-red-1986.pdf (capture.txt).
 serie: ci-ir-personnes-1981-1985
