@@ -26,3 +26,8 @@ site/figures/
 # configuration pi générée par socle-agents (propre à la machine)
 .pi/settings.json
 .pi/ghost-autocomplete/
+
+# Sorties de rendu (réécrites par ppg-assemble ; les _freeze/ restent versionnés)
+site/fr/**/_site/
+site/fr/*.html
+site/fr/*_files/
