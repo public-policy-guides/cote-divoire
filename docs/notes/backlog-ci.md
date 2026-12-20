@@ -593,3 +593,31 @@ changes » en impôts directs (SM/89/230). Reste :
 - [x] Rendu et golden des dispositifs alignés : faits avec le commit « figures riches » (même pages _impots_indirects) ; déploiement à la prochaine poussée.
 - [ ] Taux AT minimal/maximal avant 1999 : texte non retrouvé (FMI 1986 donne 2,5 % unique).
 - [ ] Autres paramètres droits_accises du modèle (cartouches, eau, marbres_vehicules, cosmetiques, tabacs_base_*, tabacs_solidarite, tabacs_sport) : dates non vérifiées.
+
+## Reversé du backlog du socle (D20, 20/12/2026 ; source : socle-socio-fiscal/docs/notes/a-reverser-aux-guides-2026-12-20.md)
+
+#### 6. Figure `None` si la série est vide (socle L. 1316) — cible `docs/notes/backlog-ci.md`
+
+
+- [ ] À reverser. A4 : « à vérifier » (demande un rendu ; fichier
+  `site/fr/fiscalite/_annexe_comptes_nation.qmd`, l. 144 au 20/12).
+
+Texte complet (socle, inchangé) :
+
+> - [ ] CI : `_annexe_comptes_nation.qmd` l. 141 et 185, figure `None` si la série est vide → ne
+>       lève plus (tableau seul) ; vérifier que c'est le rendu voulu.
+
+#### 7. CSL sans suffixe d'année (part CI de L. 1324) — cible `docs/notes/backlog-ci.md`
+
+
+- [ ] À reverser : « 1 CSL suivi dans le dépôt (sans `disambiguate-add-year-suffix`) : le recopier depuis le socle
+  ou le supprimer si le volume rend via `csl_pour_langue` » (texte d'origine : § 3 ci-dessus).
+
+#### 8. Libellés FCFA `rr_*` (reste de L. 909, à vérifier) — cible `docs/notes/backlog-ci.md`
+
+
+- [ ] À vérifier puis reverser : A4 note « reste 1 qmd CI » qui recopie les libellés `rr_*` ; le socle offre
+  désormais la clé `libelles` du bloc `bareme_reel` (3354bd3). Entrée socle retirée (périmée) :
+
+> - [x] (périmée, nuit 20/12, A4) Libellés FCFA `rr_*` recopiés dans les trois chapitres : candidats à `socle-uemoa` (couche
+>   régionale) si un deuxième usage apparaît.
