@@ -31,3 +31,7 @@ pays = ["cote_ivoire", "uemoa", "bceao"]
 # dès que ppg-contribute --references compte zéro écart restant.
 [parametres]
 source = "reconcilie"
+
+[publication]
+optimiser = true
+manifestes = ["structure-fr.yml"]   # assembly order (command-line order since socle 813a166); root redirect follows langue_defaut
