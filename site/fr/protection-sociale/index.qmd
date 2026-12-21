@@ -1,0 +1,20 @@
+# La protection sociale {.unnumbered}
+
+::: {.callout-tip appearance="simple"}
+Ce guide rassemble, pour chaque dispositif, son **histoire**, les **textes** qui le régissent —
+chacun rattaché à sa source au *Journal officiel* —, et les **chiffres** quand des séries existent.
+:::
+
+## Ce que couvre ce guide
+
+- [Les filets sociaux productifs](_filets_sociaux.html#sec-ps-filets-sociaux) : le transfert trimestriel aux ménages pauvres, ses cohortes et son forfait de sortie.
+- [Le soutien d'urgence COVID-19](_soutien_covid.html#sec-ps-soutien-covid) : les transferts du Fonds spécial de solidarité aux ménages vulnérables en 2020 et 2021.
+- [Les travaux à haute intensité de main-d'œuvre](_travaux_himo.html#sec-ps-thimo) : les emplois temporaires rémunérés des jeunes.
+
+## Périmètre {.unnumbered}
+
+Ce volume traite des **transferts monétaires et des emplois temporaires** financés par l'État ou ses partenaires et destinés aux ménages : filets sociaux productifs, soutien d'urgence COVID-19, travaux à haute intensité de main-d'œuvre. Les prestations des caisses de sécurité sociale (prestations familiales, retraites) relèvent des volumes « cotisations sociales » et « retraites » ; la couverture maladie et la gratuité des soins, du volume « santé ».
+
+## En savoir plus {.unnumbered}
+
+- [Comment ce guide est constitué](comment-constitue.html)

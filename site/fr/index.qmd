@@ -42,4 +42,22 @@ Ce que l'État et les caisses prélèvent et servent : impôt sur les traitement
 
   Âge de départ, durée requise, calcul de la pension et pension minimale, pour les salariés et les agents publics.
 
+### III. Transferts sociaux : santé, éducation, protection sociale {#partie-3}
+
+[Transferts sociaux en nature et prestations en espèces]{.etiquette-compte}
+
+Les dispositifs financés par l'État et destinés aux ménages : couverture maladie, gratuité ciblée des soins, moustiquaires ; gratuité de l'école, kits scolaires, cantines et bourses ; transferts monétaires et emplois temporaires.
+
+- [La santé](./sante/)
+
+  La couverture maladie universelle (cotisation, taux de prise en charge), la gratuité ciblée des soins pour les femmes enceintes et les enfants de moins de 5 ans, et les campagnes de moustiquaires imprégnées.
+
+- [L'éducation](./education/)
+
+  L'école obligatoire et gratuite, la suppression des frais COGES, les kits scolaires, les cantines et les bourses du secondaire.
+
+- [La protection sociale](./protection-sociale/)
+
+  Les filets sociaux productifs, le soutien d'urgence COVID-19 aux ménages vulnérables et les travaux à haute intensité de main-d'œuvre.
+
 :::

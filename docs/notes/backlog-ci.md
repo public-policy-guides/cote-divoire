@@ -621,3 +621,118 @@ Texte complet (socle, inchangé) :
 
 > - [x] (périmée, nuit 20/12, A4) Libellés FCFA `rr_*` recopiés dans les trois chapitres : candidats à `socle-uemoa` (couche
 >   régionale) si un deuxième usage apparaît.
+
+## Santé et éducation : pilote dispositifs (2026-12-15)
+
+Première alimentation des sections SANTÉ et ÉDUCATION (absentes jusqu'ici), demandée pour nourrir une
+microsimulation d'incidence (méthode CEQ) des 11 programmes de transferts publics recensés par le module
+s15 de l'EHCVM 2021 (qui ne donne que des occurrences, pas de montants). Détail, limites et tableau
+programme par programme : `docs/notes/sante-education-sources.md`. Branche `benjello/sante-education`,
+commitée le 2026-12-21 (avec la suite ci-dessous).
+
+Fait :
+- 2 nouveaux volumes Quarto scaffoldés (`ppg-volume --minimal`) : `site/fr/sante/` (4 chapitres : CMU,
+  gratuité ciblée, moustiquaires, filets sociaux productifs) et `site/fr/education/` (2 chapitres :
+  gratuité de l'école/kits/cantines, bourses scolaires). Les deux rendent sans erreur
+  (`quarto render .`, `QUARTO_PYTHON` pointé sur le venv `uv` du dépôt).
+- 6 dispositifs validés par `socle.dispositif.charger` : `couverture-maladie-universelle`,
+  `gratuite-ciblee-soins`, `moustiquaires-milda`, `filets-sociaux-productifs`,
+  `gratuite-education-primaire`, `bourses-scolaires`.
+- `ppg-check-jargon` passé sur les 6 pages : aucun jargon de dépouillement.
+- Page d'accueil (`site/fr/index.qmd`) : partie III ajoutée, renvoyant aux deux nouveaux volumes.
+
+Lacunes (recherche web ouverte, aucun corpus JO local pour ce thème, budget de 75 min) — état revu le
+2026-12-21 après la section suivante :
+- [x] (repris le 2026-12-21 : 10 textes au corpus ; restes dans « Textes non trouvés » ci-dessous) **Aucun texte réglementaire ouvert sur pièce** : les décrets de la CMU (2014, 2017), de la gratuité
+  ciblée (2019) et la loi de 2015 sur l'école obligatoire sont repérés par numéro/date via des sources
+  secondaires (Wikipédia, presse), jamais lus directement → statut `annonce`, pas `verifie`. À reprendre
+  via `docs/notes/corpus-jo-sgg.md` (déjà identifié comme obstacle : SGG réservé aux abonnés) ou via les
+  PDF propres de la CNAM (ipscnam.ci), du ministère de la Santé (sante.gouv.ci) et du MENA
+  (education.gouv.ci).
+- [ ] **Aucun coût unitaire de soin public sourcé en dispositif** : un ordre de grandeur existe (enquête HHFA
+  2023 OMS/Afrique : 792 FCFA adultes/510 FCFA enfants en ESPC, jusqu'à 5 750 FCFA en CHU) mais n'a pas
+  été intégré faute de temps — à vérifier et sourcer avant tout usage en microsimulation. (Toujours absent de
+  la note CEQ au 2026-12-21, qui retient un calage sur la dépense.)
+- [x] (repris le 2026-12-21 : HIMO et COVID-19 en dispositifs ; céréales et nourriture contre travail : barème
+  PAM prévu, rang 3, dans la note CEQ ; reste le supplément nutritionnel, ci-dessous) **5 des 11 programmes s15 n'ont reçu aucune recherche** : dons de céréales, nourriture contre travail,
+  supplément nutritionnel, HIMO, soutien COVID-19. Indécidable en l'état (pas de recherche, pas
+  d'absence du dispositif constatée) — chaque programme mériterait sa propre requête ciblée.
+- [x] (fait le 2026-12-21 : déplacé dans `site/fr/protection-sociale/`) **Programme des filets sociaux productifs placé provisoirement dans le volume santé**, faute de
+  volume « protection sociale / filets sociaux » dans ce dépôt : à déplacer si un tel volume est créé.
+- [ ] (en partie : RAP 2021 donne 3,16 Mds Trésor, 18 jours sur 120 ; coût par repas et effectif toujours
+  non publiés) **Cantines scolaires** : volet cité par le PSGouv sans effectif ni coût par repas publiés à la page
+  consultée ; à rechercher spécifiquement (rapports PAM/UNICEF, budget MENA détaillé).
+- [ ] (effectif du secondaire absent du RAP 2021, voir ci-dessous) **Bourses** : effectifs de boursiers par niveau non recherchés ; seuils d'éligibilité (points, moyenne
+  d'orientation) non traduits en règle simulable.
+- [x] (fait le 2026-12-21, `--no-render`, 3 volumes) `ppg-verify-all` non exécuté sur ces deux volumes (scaffoldés en mode `--minimal`, hors chaîne
+  architecte/plan/rédacteur standard) : à faire si ces chapitres sont repris dans cette chaîne.
+
+Réutilisable Sénégal/Mali : canevas de requêtes (CMU, gratuité ciblée mère-enfant, cantines, kits,
+bourses, filets sociaux), schéma dispositif inchangé, commande `ppg-volume --minimal`, et le tableau
+« barème trouvé / manquant » par programme s15 comme gabarit de diagnostic avant toute imputation.
+
+## Santé, éducation, transferts : barèmes 2021 sur pièce (2026-12-21)
+
+Suite du pilote ci-dessus, pour imputer les 11 programmes s15 de l'EHCVM 2021. Synthèse (note pour CEQ, hors guide) :
+`docs/notes/ceq-baremes-2021-s15.md` ; détail : `docs/notes/recherche-2021/{sante,education,transferts}.md`.
+Branche `benjello/sante-education`, commitée le 2026-12-21.
+
+Fait :
+- Étapes 2020-2021 sourcées sur pièce dans 6 dispositifs ; 2 dispositifs créés (`soutien-covid-19`,
+  `travaux-himo`) ; paramètres chiffrés (`parametres`) pour PFSP, bourses, FSS COVID-19, THIMO.
+- 10 textes ivoiriens ajoutés en fin de `sources/textes-officiels.yml` (60 textes) ; pièces (dont
+  documents de bailleurs) dans `~/projets/jo-cote-ivoire/_a_verser/{sante,education,transferts}/`.
+
+Reste :
+- [x] Ranger les pièces de `_a_verser/` (2026-12-21) : les 10 textes de `textes-officiels.yml` (+ le texte
+      ccge 2022 resté absent) rapatriés par `ppg-corpus download` (clés cote_ivoire-2014-03, 2015-02, 2019-03,
+      2020-06, 2021-04 à 07, 2022-06 à 08), indexés, OCR des deux scans (2014-03, 2015-02) ; copies `_a_verser`
+      identiques (sha256) supprimées. 24 pièces hors manifeste versées dans
+      `west-africa/corpus/cote_ivoire/<producteur>/` (banque-mondiale, pam, fonds-mondial, gcnf, mena, solidarite,
+      sante, pejedec, gouv, data-gouv-ci, faolex, dgbf, droitci, ccesp ; `capture.txt`). Chemins `lecture` des
+      dispositifs et notes mis à jour. `_a_verser/` retiré.
+- [x] Chapitres `site/fr/sante/` et `site/fr/education/` : reprendre le texte d'après les étapes 2021 ;
+      ajouter des chapitres COVID-19 et THIMO (volume « protection sociale ») ; `quarto render` puis
+      `ppg-verify-all` (fait le 2026-12-21, voir ci-dessous).
+- [x] RAP 2021 (2026-12-21) : volume consolidé de la DGBF (dgbf.ci/rap, 1 702 p.) et RGP 2021 ajoutés à
+      `textes-officiels.yml` et au corpus (clés cote_ivoire-2022-09 et 2022-10). Versé au guide (chapitres +
+      dispositifs, attribué « RAP 2021 ») : PFSP 192 000 ménages payés (4 × 36 000), 32,79 Mds exécutés ;
+      gratuité ciblée (kits distribués, 734 580 accouchements, 0,82 Md sur l'activité FAS) ; cantines
+      (3,16 Mds Trésor, 18 jours sur 120, vivres) ; kits 5 162 730 / 5 612 730. Note CEQ mise à jour (points 2, 6).
+      La « SITUATION D'EXECUTION 2021 - RAP » de budget.gouv.ci ne couvre que le ministère du Budget (4 p.).
+- [ ] RAP 2021, restes : nombre total d'actes de gratuité ciblée et effectif des boursiers du secondaire
+      absents du RAP ; THIMO de l'Agence Emploi Jeunes (5 977 jeunes, 572 701 939 FCFA, p. 1283 imprimée)
+      distinct du THIMO PEJEDEC : à décider s'il entre dans `travaux-himo` ; bourses MESRS (36,6 Mds,
+      p. 632) non versées (enseignement supérieur hors périmètre actuel du chapitre).
+- [ ] Textes non trouvés en libre accès : décrets CMU 2017-46, 2017-47, 2017-123 ; décret 2019-498 ;
+      arrêtés 003 et 253 de 2019 ; arrêté 0048/MEN/DOB de 2012 ; ordonnance 2020-382 ; décret 2020-997
+      à relire sur le scan (extraits pris sur une transcription).
+- [ ] Supplément nutritionnel : nature et valeur unitaire 2021 non trouvées. PAM 2021 (rations,
+      vivres contre travail) : rapport annuel téléchargé, non exploité pour ces deux programmes.
+- [x] Décisions de méthode côté microsimulation (valeur des kits, calage de la gratuité ciblée, taux
+      USD/FCFA 2021, double classement PFSP/COVID) : énoncées dans `ceq-baremes-2021-s15.md`.
+- [ ] Taux USD/FCFA moyen 2021 à fixer et sourcer (note CEQ, point 4) au moment de l'imputation.
+
+### Décisions de l'utilisateur (2026-12-21) et suite
+
+- Le guide ne porte que les dispositifs et les chiffres publiés ; **aucun calcul par tête** sauf méthode
+  énoncée. Fait : calculs retirés des 8 dispositifs (kits, cantines, effectifs PFSP, annualisations).
+- Volume **« protection sociale »** créé (`site/fr/protection-sociale`, `ppg-volume --minimal`) pour
+  filets sociaux, COVID-19, THIMO.
+- Méthode d'imputation et calculs : dans une **note CEQ** (hors guide).
+- Commit accordé une fois la reprise faite.
+
+- [x] Déplacer `site/fr/sante/_filets_sociaux.qmd` vers `protection-sociale/` ; créer `_soutien_covid.qmd`
+      et `_travaux_himo.qmd` ; renseigner `_quarto.yml` et `index.qmd` des volumes santé et protection sociale.
+- [x] Chapitres santé/éducation : remplacer les sections « … pour une microsimulation » par « Chiffres
+      publiés » (chiffres attribués à leur source, sans quotient) ; périmètre des `index.qmd` sans renvoi CEQ.
+- [x] `site/fr/index.qmd` partie III : ajouter le volume protection sociale.
+- [x] Renommer `docs/notes/baremes-2021-s15.md` en note CEQ (`ceq-baremes-2021-s15.md`) : valeurs, calculs
+      et méthode (kits valeur basse ; calage sur la dépense pour gratuité ciblée, cantines, MILDA ; taux
+      USD/FCFA 2021 ; double classement PFSP/COVID) ; mettre à jour les renvois.
+- [x] `quarto render` des 3 volumes, `ppg-check-jargon`, `uv run pytest`, puis `/commit` par l'utilisateur.
+      Fait le 2026-12-21 : chapitres `site/fr/protection-sociale/{_filets_sociaux,_soutien_covid,_travaux_himo}.qmd`
+      (ancres `sec-ps-*`) ; sections « Chiffres publiés » ; étiquette de la partie III élargie aux
+      prestations en espèces ; 3 volumes rendus, `ppg-check-jargon` propre, `ppg-verify-all --no-render` OK
+      (6 tests). Commité par l'utilisateur le 2026-12-21.
+- [x] Pousser `benjello/sante-education` et ouvrir la PR (accordé le 2026-12-21).

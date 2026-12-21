@@ -1,0 +1,89 @@
+# Note pour CEQ — barèmes 2021 des programmes du module s15 de l'EHCVM 2021 (Côte d'Ivoire)
+
+> **Note de travail pour la microsimulation d'incidence (méthode CEQ), hors guide.** Elle contient des
+> calculs (quotients, annualisations, effectifs dérivés) que le guide ne publie pas : le guide ne porte
+> que les dispositifs et les chiffres publiés, attribués à leur source (décision du 2026-12-21). Chaque
+> calcul ci-dessous énonce sa méthode.
+
+Synthèse du 2026-12-21. L'EHCVM 2021 dit quels ménages ont reçu chaque programme, pas le montant : voici
+la valeur à imputer, sa source et son degré de preuve.
+Détail, extraits et pages : `docs/notes/recherche-2021/{sante,education,transferts}.md`. Dispositifs :
+`dispositifs/*.yml` (étapes 2020-2021 ajoutées le 2026-12-21). Pièces téléchargées : textes de
+`sources/textes-officiels.yml` au corpus JO (`${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/<année>/`,
+`provenance.csv`) ; autres pièces dans `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/<producteur>/`
+(`capture.txt`).
+
+Rangs de source : 1 texte juridique ; 2 document budgétaire ou administratif ivoirien ; 3 document de
+bailleur ; 4 presse. « Lu » = chiffre lu dans la pièce. « Calculé » = quotient de deux chiffres lus.
+
+## Valeurs à imputer
+
+| # | Programme s15 | Valeur 2021 proposée | Unité | Preuve | Dispositif |
+|---|---|---|---|---|---|
+| 1 | Dons de céréales / nourriture | PAM : 0,54 USD/personne/jour × 90 jours (prévu) ; urgence 2020 : 90 USD/ménage | personne ou ménage | rang 3, barème prévu, application 2021 non établie | — (note transferts § d) |
+| 2 | Nourriture à l'école (cantines) | ≈ 3 500 FCFA/élève/an (part du Trésor : 3 166 500 000 / 899 401) ; PAM ≈ 39,5 USD/élève/an | élève bénéficiaire | rang 2-3, **calculé** (crédit programmé, pas exécuté) | `gratuite-education-primaire` |
+| 3 | Nourriture contre travail | PAM : 0,54 USD/personne/jour × 66 jours (prévu) ; activité sans doute inactive en 2021 | personne | rang 3, prévu | — |
+| 4 | Supplément nutritionnel | **non trouvé** (crédit 2021 du projet nutrition : 9,5 Mds FCFA, tout le projet) | — | — | — |
+| 5 | HIMO | 2 500 FCFA/jour, ≈ 55 000 FCFA/mois, 6 mois (≈ 330 000 FCFA par participant) | participant | rang 2-3 lu jusqu'à fin 2020 et en 2023 ; **2021 non lu** | `travaux-himo` |
+| 6 | Transferts en cash du gouvernement/ONG | 36 000 FCFA/trimestre, 144 000 FCFA/an (+ 72 000 FCFA de sortie en fin de cycle) | ménage | rang 2-3, lu | `filets-sociaux-productifs` |
+| 7 | Prise en charge des femmes enceintes | **pas de valeur unitaire sur pièce** ; enveloppe 2021 : 18 Mds FCFA (crédit voté, paludisme + accouchement + césarienne) | — | rang 2, lu (enveloppe) | `gratuite-ciblee-soins` |
+| 8 | Soins des moins de 5 ans | idem (même enveloppe) ; tarifs CMU des consultations comme valeur de référence : 100 à 5 000 FCFA selon l'établissement | consultation | rang 2, lu (tarifs 2019) | `gratuite-ciblee-soins`, `couverture-maladie-universelle` |
+| 9 | Soutien COVID-19 | 75 000 FCFA par ménage, versés en une fois en 2021 | ménage | rang 2, lu (75 000 à chaque liste ; 10 260 750 000 / 136 810) | `soutien-covid-19` |
+| 10 | Moustiquaires | prix de référence 1,89 à 2,69 USD par moustiquaire (achat, hors distribution) ; 18,5 M distribuées en 2021 | moustiquaire | rang 3, lu ; coût ivoirien effectif non trouvé | `moustiquaires-milda` |
+| — | Kits scolaires (hors s15) | 1 kit/élève du primaire public ; ≈ 2 000 à 4 700 FCFA selon la méthode | élève | rang 2, calculé | `gratuite-education-primaire` |
+| — | Bourses (hors s15) | 36 000 FCFA (entière), 18 000 FCFA (demi) par an | boursier | rang 2, lu (data.gouv.ci, juillet 2021) | `bourses-scolaires` |
+| — | Suppression des frais COGES (hors s15) | 1 527 741 260 FCFA exécutés en 2021 pour 3 488 COGES ; barème par élève (3 000 / 5 000 FCFA) seulement à partir de 2022 | COGES | rang 2, lu | `gratuite-education-primaire` |
+
+Bilan : **2 programmes s15 ont un montant 2021 lu sur pièce** (6 filets sociaux, 9 COVID-19) ; **1 a
+un barème lu avant et après 2021, identique** (5 HIMO) ; **4 ont une valeur calculée ou de référence** (2 cantines, 7-8 gratuité ciblée,
+10 moustiquaires) ; **3 n'ont qu'un barème prévu par le PAM** (1, 3) ou rien (4).
+
+## Méthode d'imputation retenue (côté microsimulation)
+
+1. **Kits scolaires** : valeur basse ≈ 2 000 FCFA par kit (10,5 Mds / 5 319 679 kits, discours
+   ministériel 2022-2023 ; 2024-2025 : 8 Mds / 4 116 957 ≈ 1 943) ou haute ≈ 4 700 FCFA (dépense
+   exécutée 2021, 15 499 161 159 FCFA / 3 277 823 kits 2020-2021, l'exercice pouvant couvrir deux
+   rentrées). Retenu : la basse, qui correspond à une rentrée ; la haute en variante.
+2. **Gratuité ciblée** : imputer un coût par acte suppose le nombre d'actes 2021 (non publié). Options :
+   (a) tarifs CMU × actes déclarés dans l'EHCVM ; (b) enveloppe de 18 Mds répartie au prorata des
+   bénéficiaires déclarés (calage). Retenu : (b), le calage sur l'enveloppe au prorata des bénéficiaires
+   déclarés, pratique CEQ pour les transferts en nature. Le RAP 2021 de la santé (DGBF, *Rapports annuels
+   de performance 2021*, p. 713 imprimée) ne donne pas le nombre d'actes mais des volumes : 352 210 kits
+   d'accouchement, 32 809 de césarienne, 734 580 accouchements dans le public, 1 176 109 produits
+   antipaludiques ; dépense exécutée sur l'activité « gratuité ciblée » du Fonds d'action sanitaire :
+   0,82 Md (p. 709) — l'essentiel des 18 Mds passe donc par d'autres lignes (médicaments, NPSP), non isolées.
+3. **Cantines et moustiquaires** : même calage sur la dépense publique au prorata des bénéficiaires déclarés (cantines : 3,17 Mds Trésor,
+   plus le financement extérieur si l'on impute la part bailleurs).
+4. **Conversion USD → FCFA** (PAM, Fonds mondial) : taux moyen 2021 à fixer (non sourcé ici ; le FCFA
+   étant arrimé à l'euro à 655,957, prendre le taux euro/dollar moyen 2021 de la BCE ou de la BCEAO).
+5. **Double classement** filets sociaux / COVID-19 : la cohorte 4 du PFSP (100 000 ménages financés par
+   l'État au titre de la riposte) peut déclarer « soutien COVID-19 » ; imputer selon la déclaration,
+   sans cumuler.
+6. **Effectif PFSP payé en 2021 = 192 000 ménages**, désormais **publié** : RAP 2021 du ministère de
+   la Solidarité (DGBF, *Rapports annuels de performance 2021*, p. 1509-1515 imprimées : « 192 000 ménages
+   ont reçu les transferts monétaires des quatre (04) trimestres de l'année 2021 sur les 227 000 ménages
+   prévus » ; dépense exécutée 32,79 Mds). Le calcul qui suit, fait avant de trouver le RAP, aboutit au
+   même nombre : cycle de trois ans à compter
+   de l'enrôlement ; cohortes encore en cycle pendant 2021 = décembre 2018 (15 000, fin de cycle en
+   décembre 2021) + décembre 2019 (77 000) + décembre 2020 (100 000). Les cohortes 2016-2017 (35 000)
+   sont sorties en 2019-2020 ; le forfait de sortie de la cohorte de décembre 2017 a pu être versé début
+   2021. Sert au calage des ménages déclarant un transfert en cash ; à confronter aux 127 000 ménages
+   « financement Banque mondiale » de l'ISR d'octobre 2021 (hors cohorte État).
+7. **Annualisation PFSP** : 4 × 36 000 = 144 000 FCFA par ménage et par an en cycle ; le forfait de
+   sortie (72 000 FCFA) seulement l'année de sortie.
+8. **Tarifs CMU comme valeur de référence** de la gratuité ciblée (option a du point 2) : consultations
+   de 100 FCFA (ESPC rural) à 5 000 FCFA (CHU), arrêté n° 003 du 4 janvier 2019 présenté par la CNAM ;
+   les tarifs de l'arrêté interministériel n° 253 du 4 avril 2019 n'ont pas été trouvés.
+
+## Pistes qui trancheraient les lacunes
+
+- ~~RAP 2021~~ : fait le 2026-12-21. Le volume consolidé (DGBF, 1 702 p., corpus JO cote_ivoire-2022-09)
+  donne l'effectif PFSP payé, l'exécution des cantines, les kits distribués, des volumes de gratuité
+  ciblée et THIMO (5 977 jeunes, 572 701 939 FCFA, p. 1283 imprimée) ; il ne donne pas le nombre total
+  d'actes gratuits ni l'effectif des boursiers du secondaire. La « SITUATION D'EXECUTION 2021 - RAP » de
+  budget.gouv.ci (4 p.) ne porte que sur le ministère du Budget.
+- Rapport annuel pays 2021 du PAM (téléchargé pour les cantines ; à relire pour les rations et le
+  « vivres contre travail »).
+- Textes non trouvés en libre accès (JO réservé aux abonnés) : décrets CMU 2017-46, 2017-47, 2017-123 ;
+  décret 2019-498 (gratuité ciblée) ; arrêtés n° 003 et 253 de 2019 (tarifs) ; arrêté 0048/MEN/DOB de
+  2012 (bourses) ; ordonnance 2020-382 (FSS).

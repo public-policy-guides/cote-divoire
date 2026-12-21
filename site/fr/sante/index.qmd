@@ -1,0 +1,20 @@
+# La santé {.unnumbered}
+
+::: {.callout-tip appearance="simple"}
+Ce guide rassemble, pour chaque dispositif, son **histoire**, les **textes** qui le régissent —
+chacun rattaché à sa source au *Journal officiel* —, et les **chiffres** quand des séries existent.
+:::
+
+## Ce que couvre ce guide
+
+- [La couverture maladie universelle](_couverture_maladie.html#sec-sante-cmu) : le régime général de base et le régime d'assistance médicale de la CMU, leur cotisation et leur taux de prise en charge.
+- [La gratuité ciblée des soins](_gratuite_ciblee.html#sec-sante-gratuite-ciblee) : les actes pris en charge pour les femmes enceintes et les enfants de moins de 5 ans.
+- [Les moustiquaires imprégnées](_moustiquaires.html#sec-sante-moustiquaires) : les campagnes nationales de distribution gratuite de MILDA.
+
+## Périmètre {.unnumbered}
+
+Ce volume rassemble les **dispositifs publics de santé destinés aux ménages** : couverture maladie, gratuité ciblée des soins, distribution gratuite de moustiquaires. Il ne traite ni l'organisation hospitalière, ni la médecine de ville, ni les comptes de la CNAM par poste (chapitres à constituer). Les transferts monétaires aux ménages (filets sociaux productifs, soutien d'urgence COVID-19) relèvent du volume « protection sociale ».
+
+## En savoir plus {.unnumbered}
+
+- [Comment ce guide est constitué](comment-constitue.html)
