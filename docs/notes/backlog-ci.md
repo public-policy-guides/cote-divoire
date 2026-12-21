@@ -701,14 +701,20 @@ Reste :
       (3,16 Mds Trésor, 18 jours sur 120, vivres) ; kits 5 162 730 / 5 612 730. Note CEQ mise à jour (points 2, 6).
       La « SITUATION D'EXECUTION 2021 - RAP » de budget.gouv.ci ne couvre que le ministère du Budget (4 p.).
 - [ ] RAP 2021, restes : nombre total d'actes de gratuité ciblée et effectif des boursiers du secondaire
-      absents du RAP ; THIMO de l'Agence Emploi Jeunes (5 977 jeunes, 572 701 939 FCFA, p. 1283 imprimée)
-      distinct du THIMO PEJEDEC : à décider s'il entre dans `travaux-himo` ; bourses MESRS (36,6 Mds,
+      absents du RAP ; (fait le 2026-12-21 : étape 2021 de `travaux-himo` et chapitre THIMO) THIMO de l'Agence
+      Emploi Jeunes (5 977 jeunes, 572 701 939 FCFA, p. 1283 imprimée) ; bourses MESRS (36,6 Mds,
       p. 632) non versées (enseignement supérieur hors périmètre actuel du chapitre).
 - [ ] Textes non trouvés en libre accès : décrets CMU 2017-46, 2017-47, 2017-123 ; décret 2019-498 ;
       arrêtés 003 et 253 de 2019 ; arrêté 0048/MEN/DOB de 2012 ; ordonnance 2020-382 ; décret 2020-997
       à relire sur le scan (extraits pris sur une transcription).
-- [ ] Supplément nutritionnel : nature et valeur unitaire 2021 non trouvées. PAM 2021 (rations,
-      vivres contre travail) : rapport annuel téléchargé, non exploité pour ces deux programmes.
+- [x] Supplément nutritionnel et PAM 2021 (2026-12-21, note CEQ lignes 1, 3, 4) : vivres contre travail
+      inactif en 2021 (rapport annuel PAM) ; assistance générale PAM 2021 = 29 758 pers., 502 525 USD +
+      654 t, sans ration par personne ; supplément nutritionnel **indécidable** (7 t de LNS sans
+      bénéficiaires ; vitamine A et malnutrition aiguë sévère : effectifs RAP 2021, sans valeur).
+- [ ] Supplément nutritionnel, pistes non suivies : UNICEF Côte d'Ivoire 2021 (ATPE), PNN/sante.gouv.ci,
+      Banque mondiale projet nutrition (P161770) ; intitulé exact de l'item s15 dans le questionnaire
+      EHCVM ; PAM : annexe des bénéficiaires par activité et section repas scolaires (119 300 enfants,
+      à recouper avec les cantines) non lues.
 - [x] Décisions de méthode côté microsimulation (valeur des kits, calage de la gratuité ciblée, taux
       USD/FCFA 2021, double classement PFSP/COVID) : énoncées dans `ceq-baremes-2021-s15.md`.
 - [x] Taux USD/FCFA moyen 2021 (2026-12-21) : 1 USD ≈ 554,6 FCFA = 655,957 ÷ 1,18274 (BCE, série

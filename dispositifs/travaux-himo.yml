@@ -1,7 +1,8 @@
 # Dispositif « Travaux à haute intensité de main-d'œuvre » (THIMO), Côte d'Ivoire — emplois temporaires
 # rémunérés (PEJEDEC, Agence Emploi Jeunes). Validé par socle.dispositif. Recherche du 2026-12-21
 # (docs/notes/recherche-2021/transferts.md). Recoupe le programme s15 de l'EHCVM 2021 « HIMO ».
-# Aucune pièce datée de 2021 : barème lu jusqu'à fin 2020 (PEJEDEC) et en 2023 (ministère), identique.
+# Barème lu jusqu'à fin 2020 (PEJEDEC) et en 2023 (ministère), identique ; 2021 : effectif et montant
+# exécuté de l'Agence Emploi Jeunes (RAP 2021), sans barème.
 
 id: travaux-himo
 titre: Travaux à haute intensité de main-d'œuvre (THIMO) — emplois temporaires rémunérés
@@ -25,11 +26,25 @@ etapes:
         url: http://www.pejedec.org/content/download/policy_note_thimo_pejedec_pdf.pdf
         lecture: "copie : ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/pejedec/pejedec_policy_note_thimo.pdf"
 
+  - periode: THIMO de l'Agence Emploi Jeunes, exécution 2021
+    nature: >
+      Programme THIMO de l'Agence Emploi Jeunes (ministère de la Promotion de la jeunesse, de l'Insertion
+      professionnelle et du Service civique, programme 3 « Emploi des jeunes ») : 5 977 jeunes mis en
+      activités en 2021 pour un montant global de 572 701 939 FCFA. Programme distinct du THIMO du PEJEDEC,
+      clos fin 2020. Le rapport ne donne pas le barème de rémunération.
+    date_effet: "2021-01-01"
+    statut: verifie
+    textes:
+      - titre: "DGBF, Rapports annuels de performance 2021, ministère de la Promotion de la jeunesse, programme 3 (« Programme Travaux à Haute Intensité de Main d'œuvre (THIMO) : 5 977 jeunes ont été mis en activités pour un montant global de 572 701 939 FCFA »)"
+        article: "p. 1283 (bilan des activités, II.3)"
+        url: https://www.dgbf.ci/wp-content/uploads/2024/04/Rapport-Annuel-de-Performance-2021.pdf
+        lecture: "copie : corpus JO cote_ivoire-2022-09 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2022/Rapport-Annuel-de-Performance-2021.pdf) ; pagination imprimée = page PDF − 4"
+
   - periode: THIMO de l'Agence Emploi Jeunes (programme social du Gouvernement), constaté en 2023
     nature: >
       Rémunération de 55 000 FCFA par mois, dont 20 000 FCFA épargnés et remis en fin de contrat de six
       mois. Barème identique à celui du PEJEDEC ; aucune pièce datée de 2021 ne le confirme pour l'année
-      de l'EHCVM.
+      de l'EHCVM (le RAP 2021 donne l'effectif et le montant, pas le barème).
     date_effet: "2023-04-17"
     statut: annonce
     textes:

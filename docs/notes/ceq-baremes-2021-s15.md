@@ -20,11 +20,11 @@ bailleur ; 4 presse. « Lu » = chiffre lu dans la pièce. « Calculé » = quot
 
 | # | Programme s15 | Valeur 2021 proposée | Unité | Preuve | Dispositif |
 |---|---|---|---|---|---|
-| 1 | Dons de céréales / nourriture | PAM : 0,54 USD/personne/jour × 90 jours (prévu) ; urgence 2020 : 90 USD/ménage | personne ou ménage | rang 3, barème prévu, application 2021 non établie | — (note transferts § d) |
+| 1 | Dons de céréales / nourriture | PAM : 0,54 USD/personne/jour × 90 jours (prévu) ; urgence 2020 : 90 USD/ménage | personne ou ménage | rang 3, barème prévu, application 2021 non établie ; **exécuté 2021** (PAM, *2021 Annual Country Report*, « assisted a total of 29,758 beneficiaries with USD 502,525 through cash-based transfers, and 654 mt of food ») : déplacés de 2020, inondés, COVID-19 (5 016 pers., 97 778 USD), personnes vivant avec le VIH (46 493 USD) ; vivres (riz, haricots, huile) de janvier à mars ; aucune ration ni valeur par personne publiée | — (note transferts § d) |
 | 2 | Nourriture à l'école (cantines) | ≈ 3 500 FCFA/élève/an (part du Trésor : 3 166 500 000 / 899 401) ; PAM ≈ 39,5 USD/élève/an | élève bénéficiaire | rang 2-3, **calculé** (crédit programmé, pas exécuté) | `gratuite-education-primaire` |
-| 3 | Nourriture contre travail | PAM : 0,54 USD/personne/jour × 66 jours (prévu) ; activité sans doute inactive en 2021 | personne | rang 3, prévu | — |
-| 4 | Supplément nutritionnel | **non trouvé** (crédit 2021 du projet nutrition : 9,5 Mds FCFA, tout le projet) | — | — | — |
-| 5 | HIMO | 2 500 FCFA/jour, ≈ 55 000 FCFA/mois, 6 mois (≈ 330 000 FCFA par participant) | participant | rang 2-3 lu jusqu'à fin 2020 et en 2023 ; **2021 non lu** | `travaux-himo` |
+| 3 | Nourriture contre travail | **0 en 2021** : activité inactive (PAM, *2021 Annual Country Report* : « did not allow WFP to implement Food Assistance for Assets (FFA) activities and thus no cash nor food was distributed ») ; barème prévu 0,54 USD/personne/jour × 66 jours non appliqué | personne | rang 3, lu | — |
+| 4 | Supplément nutritionnel | **indécidable** : aucun barème ni valeur unitaire publiés (crédit 2021 du projet nutrition : 9,5 Mds FCFA, tout le projet). PAM 2021 : 7 t de « LNS » distribuées, aliment supplémentaire prêt à l'emploi 0 sur 29 t prévues, sans bénéficiaires rattachés (tableau des denrées). Services publics gratuits sans valeur unitaire (RAP 2021, santé) : vitamine A et déparasitage, 5 759 827 puis 5 793 633 enfants de 6-59 mois (p. 731) ; malnutrition aiguë sévère, 40 080 enfants (p. 714 ; 40 800 p. 736, incohérence interne) | — | rang 2-3, lu (effectifs) ; valeur non publiée | — |
+| 5 | HIMO | 2 500 FCFA/jour, ≈ 55 000 FCFA/mois, 6 mois (≈ 330 000 FCFA par participant) | participant | rang 2-3 lu jusqu'à fin 2020 et en 2023 ; **barème 2021 non lu** ; 2021 : 5 977 jeunes, 572 701 939 FCFA (AEJ, RAP 2021 p. 1283), soit ≈ 95 800 FCFA par jeune (**calculé** ; contrats à cheval sur deux années possibles) | `travaux-himo` |
 | 6 | Transferts en cash du gouvernement/ONG | 36 000 FCFA/trimestre, 144 000 FCFA/an (+ 72 000 FCFA de sortie en fin de cycle) | ménage | rang 2-3, lu | `filets-sociaux-productifs` |
 | 7 | Prise en charge des femmes enceintes | **pas de valeur unitaire sur pièce** ; enveloppe 2021 : 18 Mds FCFA (crédit voté, paludisme + accouchement + césarienne) | — | rang 2, lu (enveloppe) | `gratuite-ciblee-soins` |
 | 8 | Soins des moins de 5 ans | idem (même enveloppe) ; tarifs CMU des consultations comme valeur de référence : 100 à 5 000 FCFA selon l'établissement | consultation | rang 2, lu (tarifs 2019) | `gratuite-ciblee-soins`, `couverture-maladie-universelle` |
@@ -36,7 +36,8 @@ bailleur ; 4 presse. « Lu » = chiffre lu dans la pièce. « Calculé » = quot
 
 Bilan : **2 programmes s15 ont un montant 2021 lu sur pièce** (6 filets sociaux, 9 COVID-19) ; **1 a
 un barème lu avant et après 2021, identique** (5 HIMO) ; **4 ont une valeur calculée ou de référence** (2 cantines, 7-8 gratuité ciblée,
-10 moustiquaires) ; **3 n'ont qu'un barème prévu par le PAM** (1, 3) ou rien (4).
+10 moustiquaires) ; **3 n'ont qu'un barème prévu par le PAM** (1 ; 3, inactif en 2021, donc nul) ou rien (4, indécidable :
+imputer zéro avec signalement, ou laisser hors incidence).
 
 ## Méthode d'imputation retenue (côté microsimulation)
 
