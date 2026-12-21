@@ -711,7 +711,8 @@ Reste :
       vivres contre travail) : rapport annuel téléchargé, non exploité pour ces deux programmes.
 - [x] Décisions de méthode côté microsimulation (valeur des kits, calage de la gratuité ciblée, taux
       USD/FCFA 2021, double classement PFSP/COVID) : énoncées dans `ceq-baremes-2021-s15.md`.
-- [ ] Taux USD/FCFA moyen 2021 à fixer et sourcer (note CEQ, point 4) au moment de l'imputation.
+- [x] Taux USD/FCFA moyen 2021 (2026-12-21) : 1 USD ≈ 554,6 FCFA = 655,957 ÷ 1,18274 (BCE, série
+      EXR.A.USD.EUR.SP00.A, moyenne annuelle 2021) ; versé dans la note CEQ, point 4.
 
 ### Décisions de l'utilisateur (2026-12-21) et suite
 

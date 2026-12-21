@@ -54,8 +54,12 @@ un barème lu avant et après 2021, identique** (5 HIMO) ; **4 ont une valeur ca
    0,82 Md (p. 709) — l'essentiel des 18 Mds passe donc par d'autres lignes (médicaments, NPSP), non isolées.
 3. **Cantines et moustiquaires** : même calage sur la dépense publique au prorata des bénéficiaires déclarés (cantines : 3,17 Mds Trésor,
    plus le financement extérieur si l'on impute la part bailleurs).
-4. **Conversion USD → FCFA** (PAM, Fonds mondial) : taux moyen 2021 à fixer (non sourcé ici ; le FCFA
-   étant arrimé à l'euro à 655,957, prendre le taux euro/dollar moyen 2021 de la BCE ou de la BCEAO).
+4. **Conversion USD → FCFA** (PAM, Fonds mondial) : **1 USD ≈ 554,6 FCFA** (moyenne 2021). Calcul :
+   parité fixe 1 EUR = 655,957 FCFA ÷ cours de référence moyen annuel 2021 de la BCE, 1 EUR =
+   1,18274 USD (série `EXR.A.USD.EUR.SP00.A`, lue le 2026-12-21 sur data-api.ecb.europa.eu, statut A)
+   = 554,63. Moyenne annuelle des cours quotidiens : pour un barème versé à une date connue, le cours
+   du jour s'en écarte de − 4 % à + 6 % (extrêmes des 258 cotations quotidiennes 2021, série
+   `EXR.D.USD.EUR.SP00.A` : 1,2338 et 1,1206 USD par euro, soit 531,7 et 585,4 FCFA par dollar).
 5. **Double classement** filets sociaux / COVID-19 : la cohorte 4 du PFSP (100 000 ménages financés par
    l'État au titre de la riposte) peut déclarer « soutien COVID-19 » ; imputer selon la déclaration,
    sans cumuler.
