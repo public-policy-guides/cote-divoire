@@ -1,0 +1,19 @@
+# L'éducation {.unnumbered}
+
+::: {.callout-tip appearance="simple"}
+Ce guide rassemble, pour chaque dispositif, son **histoire**, les **textes** qui le régissent —
+chacun rattaché à sa source au *Journal officiel* —, et les **chiffres** quand des séries existent.
+:::
+
+## Ce que couvre ce guide
+
+- [La gratuité de l'école et les transferts en nature](_gratuite_ecole.html#sec-education-gratuite) : l'école obligatoire et gratuite, la suppression des frais COGES, les kits scolaires et les cantines.
+- [Les bourses scolaires](_bourses_scolaires.html#sec-education-bourses) : le barème de la bourse du secondaire général.
+
+## Périmètre {.unnumbered}
+
+Ce volume rassemble les **dispositifs de gratuité et de transfert en nature ou en espèces de l'éducation publique** destinés aux élèves et à leurs familles. Il ne traite ni l'enseignement supérieur, ni la formation professionnelle, ni le détail du budget du MENA par niveau (chapitres à constituer).
+
+## En savoir plus {.unnumbered}
+
+- [Comment ce guide est constitué](comment-constitue.html)

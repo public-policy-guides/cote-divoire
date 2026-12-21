@@ -1,0 +1,36 @@
+project:
+  type: book
+  output-dir: _site
+
+book:
+  title: "La protection sociale"
+  chapters:
+    - index.qmd
+    - _filets_sociaux.qmd
+    - _soutien_covid.qmd
+    - _travaux_himo.qmd
+  appendices:
+    - comment-constitue.qmd
+
+bibliography: references.json
+csl: _socle_guide.csl
+filters: [_socle_insecables.lua]
+
+format:
+  html:
+    theme: [cosmo, _socle_theme.scss]
+    include-after-body: [_socle_infobulles.html]
+    toc: true
+    toc-depth: 3
+    fig-cap-location: top
+    tbl-cap-location: top
+
+lang: fr
+
+crossref:
+  fig-title: "Figure"
+  tbl-title: "Tableau"
+
+execute:
+  echo: false
+  warning: false

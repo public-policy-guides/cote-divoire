@@ -1,0 +1,97 @@
+# Dispositif « Programme/Projet des filets sociaux productifs » (PFSP), Côte d'Ivoire — transfert
+# monétaire ciblé. Validé par socle.dispositif. Recherche du 2026-12-15 (web ouvert). Recoupe le
+# programme s15 de l'EHCVM 2021 « transferts en cash du gouvernement/ONG » (le PFSP est la principale
+# composante gouvernementale de cash transfer non conditionnel ciblé pauvreté en Côte d'Ivoire ; d'autres
+# ONG peuvent en verser d'autres, non couverts ici). Chapitre : site/fr/protection-sociale/_filets_sociaux.qmd.
+
+id: filets-sociaux-productifs
+titre: Programme des filets sociaux productifs (PFSP) — transferts monétaires aux ménages pauvres
+etapes:
+  - periode: à partir de 2015
+    nature: >
+      Le Gouvernement de Côte d'Ivoire initie en 2015 le Projet de filets sociaux productifs (PFSP), avec
+      l'appui technique et financier de la Banque mondiale, dans le cadre de sa Stratégie nationale de
+      protection sociale (SNPS 2014-2015). Le projet met en place les bases d'un système de filets
+      sociaux au bénéfice des ménages les plus pauvres. Texte juridique de création (décret portant
+      création de l'Unité de gestion du projet, UGP-PFSP) non identifié dans le temps imparti ; repéré
+      seulement par des documents de projet de la Banque mondiale, qui ne citent pas le décret.
+    date_effet: "2015-01-01"
+    rupture: true
+    statut: a_reconstituer
+    textes:
+      - titre: "Banque mondiale, document de sauvegarde environnementale et sociale (PGES), « ... le Gouvernement a mis en place les bases d'un système de filets sociaux en initiant le Projet de Filets Sociaux Productifs (PFSP) depuis 2015 »"
+        article: ""
+        url: https://documents1.worldbank.org/curated/en/099255002162232876/pdf/Draft0Environm0ngthening000P175594.pdf
+      - titre: "Ministère de la Cohésion nationale, de la Solidarité..., PGES Filets sociaux, IPF Banque mondiale (« le Gouvernement de Côte d'Ivoire a bénéficié en 2015 d'un appui technique et financier de la Banque [mondiale] »)"
+        article: ""
+        url: https://filetsociaux-ci.org/wp-content/uploads/2024/03/PGES_Filets-Sociaux_IPF_BM-revu-tr.pdf
+
+  - periode: barème du projet de décembre 2016 à 2023 (cohortes 1 à 4), donc en vigueur en 2021
+    nature: >
+      Transfert monétaire de 36 000 FCFA par trimestre et par ménage bénéficiaire, pendant trois ans à compter de l'enrôlement. Un forfait de sortie de 72 000 FCFA (l'équivalent de
+      deux trimestres) est versé en une fois aux ménages en fin de cycle, pour l'inclusion économique.
+      Cohortes enrôlées : 35 000 ménages (déc. 2016 et déc. 2017), 15 000 (déc. 2018), 77 000 (déc.
+      2019), puis 100 000 financés par l'État en décembre 2020 au titre de la riposte au COVID-19 ;
+      127 000 ménages (766 253 personnes) soutenus par le financement de la Banque mondiale au 21 octobre
+      2021. Le barème est fixé par les documents du projet, pas par un décret : le décret n° 2018-102 du
+      24 janvier 2018 (traitement des données des ménages) définit le transfert monétaire sans en fixer
+      le montant. En 2021, 192 000 ménages ont reçu les quatre versements trimestriels de 36 000 FCFA, pour
+      une cible de 227 000 (contrepartie de l'État pas entièrement mobilisée) ; dépense exécutée du projet :
+      32 788 970 112 FCFA (RAP 2021 du ministère de la Solidarité).
+    date_effet: "2016-12-01"
+    statut: verifie
+    textes:
+      - titre: "Banque mondiale, Implementation Completion and Results Report, Côte d'Ivoire Productive Social Safety Net Project (P143332), 25 juin 2024 (« The transfer was set as a quarterly amount of F CFA 36,000 […] for three years » ; forfait de sortie « F CFA 72,000 »)"
+        article: "§ 15 (i), p. 9 ; § 23, p. 10 ; tableau 2 (cohortes)"
+        url: https://documents.worldbank.org/curated/en/099070324080526823/pdf/BOSIB-b370c194-1f21-4147-ac7d-07dcbd2e5ace.pdf
+        lecture: "PDF p. 13, 16, 18 ; copie : ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/banque-mondiale/bm_P143332_ICR_2024.pdf"
+      - titre: "Gouvernement de Côte d'Ivoire, Bilan 2011-2020, fiche Solidarité (« 36 000 FCFA d'allocation trimestrielle par ménage » ; 127 000 ménages bénéficiaires)"
+        article: "p. 4"
+        url: https://bilan2011-2020.gouv.ci/fichier/theme/1602507980Fiche-SOLIDARITE.pdf
+        lecture: "copie : corpus JO cote_ivoire-2020-06 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2020/1602507980Fiche-SOLIDARITE.pdf)"
+      - titre: "Banque mondiale, ISR n° 13 du projet P143332, 19 novembre 2021 (« 127,000 beneficiary households (representing 766,253 individuals) »)"
+        article: "p. 1 et 3"
+        url: http://documents.worldbank.org/curated/en/500291637342520066/pdf/Disclosable-Version-of-the-ISR-CI-Productive-Social-Safety-Net-P143332-Sequence-No-13.pdf
+        lecture: "copie : ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/banque-mondiale/bm_P143332_ISR13_2021-11.pdf"
+      - titre: "Décret n° 2018-102 du 24 janvier 2018 autorisant le traitement de données à caractère personnel pour la mise en œuvre du Projet Filets sociaux productifs"
+        article: "art. 1 (définition du transfert monétaire ; aucun montant)"
+        jo: "JORCI du 12 avril 2018, p. 362"
+        url: https://faolex.fao.org/docs/pdf/IVC187382.pdf
+        lecture: "copie FAOLEX du JO ; ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/faolex/faolex_IVC187382_UGP-filets-sociaux.pdf"
+      - titre: "DGBF, Rapports annuels de performance 2021, ministère de la Solidarité, programme 3 (« 192 000 ménages ont reçu les transferts monétaires des quatre (04) trimestres de l'année 2021 sur les 227 000 ménages prévus » ; « quatre versements trimestriels de 36 000 FCFA »)"
+        article: "p. 1508-1515 (tableau 15 ; indicateur IP2)"
+        url: https://www.dgbf.ci/wp-content/uploads/2024/04/Rapport-Annuel-de-Performance-2021.pdf
+        lecture: "copie : corpus JO cote_ivoire-2022-09 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2022/Rapport-Annuel-de-Performance-2021.pdf) ; pagination imprimée = page PDF − 4"
+
+  - periode: barème constaté en 2026 (phase d'extension, 100 000 nouveaux ménages)
+    nature: >
+      Transfert monétaire trimestriel de 36 000 FCFA par ménage bénéficiaire, versé via mobile money,
+      pendant trois ans. Une extension de 100 000 nouveaux ménages porte le nombre cumulé de bénéficiaires
+      à 627 000 ménages (annonce gouvernementale rapportée fin novembre 2026). Montant et durée constatés
+      par plusieurs articles de presse convergents, mais aucun ne cite le décret ou l'arrêté fixant ce
+      barème ; le texte réglementaire (s'il existe) n'a pas été identifié dans le temps imparti. Les
+      montants antérieurs (avant la phase relevée fin 2026) n'ont pas été reconstitués ici — ils peuvent
+      différer, les filets sociaux productifs ayant eu plusieurs phases et bailleurs depuis 2015.
+    date_effet: "2026-11-01"
+    statut: annonce
+    textes:
+      - titre: "L'Infodrome, « Côte d'Ivoire : 100 000 nouveaux ménages bénéficieront de 36 000 FCFA par trimestre pendant 3 ans via mobile money »"
+        article: ""
+        url: https://www.linfodrome.com/societe/128096-cote-d-ivoire-100-000-nouveaux-menages-beneficieront-de-36-000-fcfa-par-trimestre-pendant-3-ans-via-mobile-money
+      - titre: "AIP, « Cent mille nouveaux ménages bénéficient des transferts monétaires des Filets sociaux productifs » (« allocation trimestrielle de 36 000 FCFA »)"
+        article: ""
+        url: https://www.aip.ci/cote-divoire-aip-cent-mille-nouveaux-menages-beneficient-des-transferts-monetaires-des-filets-sociaux-productifs/
+      - titre: "KOACI, « Côte d'Ivoire : Filets Sociaux Productifs, 100 000 nouveaux ménages enrôlés, le programme franchit le cap des 627 000 bénéficiaires », 26 novembre 2026"
+        article: ""
+        url: https://www.koaci.com/article/2026/11/26/cote-divoire/societe/cote-divoire-filets-sociaux-productifs-100-000-nouveaux-menages-enroles-le-programme-franchit-le-cap-des-627-000-beneficiaires_203086.html
+parametres:
+  - id: transfert_trimestriel
+    libelle: Transfert monétaire trimestriel par ménage bénéficiaire
+    champ: pendant trois ans à compter de l'enrôlement
+    unite: FCFA
+    valeurs: {"2016-12-01": 36000}
+  - id: forfait_sortie
+    libelle: Forfait de sortie (inclusion économique), versé une fois en fin de cycle
+    champ: ménages en fin de cycle ; date de première application non relevée (première vague avant octobre 2020)
+    unite: FCFA
+    valeurs: {"2020-01-01": 72000}

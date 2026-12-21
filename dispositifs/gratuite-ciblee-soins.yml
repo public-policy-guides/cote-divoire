@@ -1,0 +1,96 @@
+# Dispositif « Gratuité ciblée des soins » (Côte d'Ivoire) — femmes enceintes et enfants de moins de 5 ans.
+# Validé par socle.dispositif. Recherche du 2026-12-15 (web ouvert). Recoupe deux programmes recensés en
+# s15 de l'EHCVM 2021 : « prise en charge des femmes enceintes » et « soins des moins de 5 ans ».
+
+id: gratuite-ciblee-soins
+titre: Gratuité ciblée des soins — femmes enceintes et enfants de moins de 5 ans
+etapes:
+  - periode: à partir de 2012 (post-crise post-électorale)
+    nature: >
+      À la sortie de la crise post-électorale de 2011, le gouvernement lance un programme de gratuité
+      ciblée, présenté par le ministère de la Santé comme couvrant certains actes au bénéfice des femmes
+      enceintes et des enfants. Texte fondateur précis (décret ou arrêté de lancement en 2011-2012) non
+      identifié dans le temps imparti ; seule une synthèse de politique nationale (Politique nationale de
+      la santé sexuelle, reproductive et infantile, 2020) situe le lancement « à la sortie de la crise
+      post-électorale ».
+    statut: a_reconstituer
+    textes:
+      - titre: "Ministère de la Santé et de l'Hygiène publique, Politique nationale de la santé sexuelle, reproductive et infantile (2020), section « I.3. Gratuité ciblée des soins »"
+        article: section I.3
+        url: https://scorecard.prb.org/wp-content/uploads/2022/03/Politique-nationale-de-la-sante%CC%81-sexuelle-reproductive-et-infantile-2020.-.pdf
+
+  - periode: à partir du 12 juin 2019
+    nature: >
+      Le décret n° 2019-498 du 12 juin 2019 précise ce qui est gratuit dans les établissements sanitaires
+      à base communautaire (ESCOM) et les formations sanitaires urbaines à base communautaire, et institue
+      des comités de lutte contre le racket pour en garantir l'application. Texte non ouvert par cet
+      agent (rapporté par un article de presse citant le décret) ; numéro et date vérifiés par une seule
+      source secondaire.
+    date_effet: "2019-06-12"
+    rupture: true
+    statut: annonce
+    textes:
+      - titre: Décret n° 2019-498 du 12 juin 2019 (gratuité ciblée dans les ESCOM et FSU-COM ; texte non ouvert ici)
+        article: ""
+      - titre: "KOACI, « Côte d'Ivoire : Gratuité ciblée dans les établissements sanitaires à base communautaires... », 12 avril 2023 (cite le décret n° 2019-498 du 12 juin 2019)"
+        article: ""
+        url: https://www.koaci.com/article/2023/04/12/cote-divoire/societe/cote-divoire-gratuite-ciblee-dans-les-etablissements-sanitaires-a-base-communautaires-et-les-formations-sanitaires-urbaines-a-base-communautaires-creation-de-comites-de-lutte-contre-le-racket_168627.html
+
+  - periode: crédits de l'année 2021 et tarifs de 2019
+    nature: >
+      La loi de finances 2021 prévoit 18 milliards FCFA de crédits pour la gratuité ciblée des soins de
+      paludisme, d'accouchement et de césarienne (crédit voté ; l'exécution 2021 n'est pas relevée). La
+      grille des actes de la CMU (CNAM, 2019) classe les accouchements normaux (avec kit gratuit) et
+      pathologiques en « gratuité ciblée ». Le RAP 2021 de la santé compte 352 210 kits d'accouchement,
+      32 809 kits de césarienne et 25 727 kits d'épisiotomie distribués (plus des kits d'anesthésie), pour
+      734 580 accouchements, et 819 997 942 FCFA exécutés sur l'activité « Appui au Fonds d'action
+      sanitaire/gratuité ciblée ». Le nombre total d'actes gratuits de 2021 et un montant par acte ne sont
+      pas publiés dans les pièces trouvées.
+    date_effet: "2021-01-01"
+    statut: verifie
+    textes:
+      - titre: "Ministère du Budget, Budget citoyen 2021 (« 18 milliards concernant la gratuité ciblée des soins de paludisme, d'accouchement et de césarienne aux populations »)"
+        article: "p. 40"
+        url: https://budget.gouv.ci/doc/Budget_Citoyen_2021_VERSIONF.pdf
+        lecture: "copie : corpus JO cote_ivoire-2021-04 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2021/Budget_Citoyen_2021_VERSIONF.pdf)"
+      - titre: "CNAM, Actes et tarification de la Couverture maladie universelle, 13 juin 2019 (« Accouchement normal avec kit gratuit — Gratuité ciblée »)"
+        article: "p. 11-12"
+        url: https://dap.ci/wp-content/uploads/2021/06/CMU_Actes-et-tarification_13-Juin-2019.pdf
+        lecture: "copie : corpus JO cote_ivoire-2019-03 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2019/CMU_Actes-et-tarification_13-Juin-2019.pdf)"
+      - titre: "DGBF, Rapports annuels de performance 2021, ministère de la Santé, programme 2 (« Au titre de la gratuité ciblée […] trois cent cinquante-deux mille deux cent dix (352 210) kits d'accouchement » ; activité 78074000695 « Appui au Fonds d'action sanitaire/gratuité ciblée », mandaté 819 997 942)"
+        article: "p. 709 et 713"
+        url: https://www.dgbf.ci/wp-content/uploads/2024/04/Rapport-Annuel-de-Performance-2021.pdf
+        lecture: "copie : corpus JO cote_ivoire-2022-09 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2022/Rapport-Annuel-de-Performance-2021.pdf) ; pagination imprimée = page PDF − 4"
+
+  - periode: contenu constaté 2022-2024 (Programme social du gouvernement, PS-Gouv 2022-2024)
+    nature: >
+      Le programme de gratuité ciblée couvre, à titre gracieux : pour les femmes enceintes, les
+      consultations prénatales et postnatales (CPN/CPON), les accouchements et leurs complications, les
+      césariennes, la prise en charge du paludisme grave ; pour les enfants de 0 à 5 ans, l'anémie, les
+      infections respiratoires aiguës (IRA), les maladies diarrhéiques et le paludisme grave ; pour les
+      nouveau-nés (0-28 jours, sous-ensemble des moins de 5 ans), une exemption spécifique sur la
+      prématurité, la détresse respiratoire, la souffrance cérébrale et les infections bactériennes.
+      Le portail du gouvernement (PSGouv) publie un comptage annuel des actes pris en charge (pas de
+      montant en FCFA par acte ni de coût unitaire moyen) : total 2022-2024 de 16 734 360 actes, dont
+      8 788 237 CPN/CPON, 1 588 658 accouchements/césariennes, 2 383 477 cas d'anémie chez les moins de
+      5 ans, 2 416 875 cas d'IRA chez les moins de 5 ans, 14 271 cas de paludisme grave chez la femme
+      enceinte et 201 940 chez l'enfant. Aucun montant de prise en charge par acte n'est publié par cette
+      source.
+    date_effet: "2022-01-01"
+    statut: verifie
+    textes:
+      - titre: "Portail officiel du Programme social du gouvernement (PSGouv), page « Gratuité ciblée des soins » : description du programme et tableau « Gratuité ciblée des soins, activités par année » 2022-2024 (source : MSHPCMU)"
+        article: ""
+        url: https://psgouv.ci/v2/welcome/details_sous_menu/gratuit-cible-des-soins297
+
+  - periode: communication officielle 2025
+    nature: >
+      En avril 2025, le gouvernement réaffirme la gratuité ciblée des soins pour les femmes enceintes et
+      les enfants de 0 à 5 ans comme l'un des piliers de la politique de santé maternelle et néonatale ;
+      la liste des pathologies couvertes (paludisme, anémie, IRA, maladies diarrhéiques) est reprise à
+      l'identique. Pas de texte réglementaire nouveau identifié ; source de presse uniquement.
+    statut: annonce
+    textes:
+      - titre: "Connectionivoirienne, « Santé maternelle et néonatale : la Côte d'Ivoire réaffirme son engagement... », 21 avril 2025"
+        article: ""
+        url: https://connectionivoirienne.net/2025/04/21/sante-maternelle-et-neonatale-la-cote-divoire-reaffirme-son-engagement-pour-le-bien-etre-du-couple-mere-enfants/

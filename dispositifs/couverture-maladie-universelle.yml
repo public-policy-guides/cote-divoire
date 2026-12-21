@@ -1,0 +1,127 @@
+# Dispositif « Couverture maladie universelle » (CMU) de la Côte d'Ivoire — étapes datées et textes.
+# Validé par socle.dispositif. Dates = périodes d'application. statut : verifie | annonce | a_reconstituer.
+# Recherche du 2026-12-15 (web ouvert, pas de corpus JO local pour ce thème) : les textes réglementaires
+# (décrets de 2014 et 2017) ne sont identifiés ici que par leur numéro et leur objet, rapportés par une
+# synthèse secondaire (Wikipédia, sourcée elle-même sur gouv.ci et ipscnam.ci) ; le texte intégral n'a
+# pas été ouvert, qui n'a pas eu accès aux PDF cités par la synthèse dans le temps imparti.
+# Statut donc « annonce » pour les décrets non lus directement ; seul le repérage (numéro, date, objet)
+# est repris. Dispositif utile à l'imputation des transferts non monétaires de santé (programme s15
+# « soins des moins de 5 ans » recoupe la gratuité ciblée, dispositif séparé ; la CMU fournit le taux de
+# prise en charge 70/30 et la cotisation forfaitaire, utiles pour tout ménage affilié au régime général).
+
+id: couverture-maladie-universelle
+titre: Couverture maladie universelle (CMU) — régime général de base et régime d'assistance médicale
+etapes:
+  - periode: 1960-2011
+    nature: >
+      Avant la CMU, la Côte d'Ivoire passe d'une gratuité générale des soins (1960-1980) à une prise en
+      charge partielle, puis à l'adoption en 1994 de l'initiative de Bamako (recouvrement des coûts). Une
+      loi de 2001 (loi n° 2001-636 du 9 octobre 2001) institue une « Assurance maladie universelle » qui
+      n'est jamais mise en œuvre (rébellion de 2002). Texte non ouvert ; repérage sur
+      synthèse secondaire seulement.
+    statut: a_reconstituer
+    textes:
+      - titre: Loi n° 2001-636 du 9 octobre 2001 portant institution, organisation et fonctionnement de l'Assurance maladie universelle (texte non ouvert ici)
+        article: ""
+      - titre: "Wikipédia, « Couverture maladie universelle (Côte d'Ivoire) », section « Assurance maladie en Côte d'Ivoire de 1960 à 2011 » (synthèse secondaire, sourcée sur Besancenot 1988 et Kra 2024)"
+        article: ""
+        url: https://fr.wikipedia.org/wiki/Couverture_maladie_universelle_(C%C3%B4te_d'Ivoire)
+
+  - periode: à partir du 24 mars 2014
+    nature: >
+      La loi n° 2014-131 du 24 mars 2014 institue la Couverture maladie universelle (CMU), définie comme
+      « un système obligatoire du risque maladie au profit des populations résidant en Côte d'Ivoire ».
+      Deux régimes : le régime général de base, contributif (cotisations des assurés), et le régime
+      d'assistance médicale, non contributif, pour les ménages à faibles revenus (cotisation prise en
+      charge par l'État, couverture totale). La Caisse nationale d'assurance maladie (CNAM), institution
+      de prévoyance sociale gestionnaire du dispositif, est créée par décret le 25 juin 2014.
+      L'enrôlement des assurés est lancé le 30 décembre 2014. Loi lue sur le PDF de la CNAM : art. 3 (deux
+      régimes ; l'assistance médicale vise « les personnes économiquement faibles ou démunies, telles que
+      définies par décret »), art. 11 (prise en charge partielle, « l'autre partie restant à la charge de
+      l'assuré, sauf dispositions contraires précisées par décret »), art. 40 (taux et assiettes des
+      cotisations précisés par décret). La loi ne fixe ni la cotisation ni le taux de prise en charge.
+    date_effet: "2014-03-24"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi n° 2014-131 du 24 mars 2014 instituant la Couverture maladie universelle
+        article: "art. 3, 11, 40"
+        url: https://ipscnam.ci/wp-content/uploads/2023/09/Loi-N%C2%B02014-131-dinstituant-la-Couverture-Maladie-Universelle.pdf
+        lecture: "scan de 15 p., OCR tesseract ; copie : corpus JO cote_ivoire-2014-03 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2014/Loi-N%C2%B02014-131-dinstituant-la-Couverture-Maladie-Universelle.pdf)"
+      - titre: "Wikipédia, « Couverture maladie universelle (Côte d'Ivoire) », sections « 2014-2017 : naissance et structuration » et « Cotisation »"
+        article: ""
+        url: https://fr.wikipedia.org/wiki/Couverture_maladie_universelle_(C%C3%B4te_d'Ivoire)
+      - titre: "CNAM (ipscnam.ci), page « La CNAM » : présentation de la CMU et de la cotisation forfaitaire"
+        article: ""
+        url: https://ipscnam.ci/la-cnam/
+
+  - periode: à partir du 25 janvier 2017 (textes d'application) puis du 22 février 2017 (cotisation)
+    nature: >
+      Deux décrets du 25 janvier 2017 fixent les conditions et modalités d'assujettissement,
+      d'affiliation et d'immatriculation au régime général de base, et les modalités d'accès aux
+      prestations de soins (décret n° 2017-47 du 25 janvier 2017). Un décret du 22 février 2017 (décret
+      n° 2017-123) fixe le montant et les modalités de recouvrement des cotisations dues au titre du
+      régime général de base et du régime d'assistance médicale : c'est ce texte qui institue la
+      cotisation mensuelle forfaitaire. Textes non ouverts (non trouvés en libre accès dans
+      le temps imparti) ; numéros et objets rapportés par Wikipédia et par la CNAM.
+    date_effet: "2017-01-25"
+    rupture: true
+    statut: annonce
+    textes:
+      - titre: Décret n° 2017-47 du 25 janvier 2017 fixant les modalités d'accès aux prestations de soins de santé de la CMU (texte non ouvert ici)
+        article: ""
+      - titre: Décret n° 2017-123 du 22 février 2017 fixant le montant et les modalités de recouvrement des cotisations dues au titre du régime général de base et du régime d'assistance médicale (texte non ouvert ici)
+        article: ""
+      - titre: "Wikipédia, « Couverture maladie universelle (Côte d'Ivoire) », section « Textes »"
+        article: ""
+        url: https://fr.wikipedia.org/wiki/Couverture_maladie_universelle_(C%C3%B4te_d'Ivoire)
+
+  - periode: tarifs des actes de la CMU à partir de 2019 (en vigueur en 2021, sauf preuve contraire)
+    nature: >
+      L'arrêté interministériel n° 003/MSHP/MEPS du 4 janvier 2019 fixe les tarifs des actes applicables aux
+      assurés de la CMU (texte non trouvé ; contenu présenté par la CNAM). Consultations : 100 FCFA en
+      établissement sanitaire de premier contact rural, 500 FCFA en centre de santé urbain, 1 000 / 2 000
+      FCFA (généraliste / spécialiste) en hôpital général, 1 500 / 2 500 FCFA en centre hospitalier
+      régional, 5 000 FCFA (spécialiste) en CHU. Taux de couverture de 70 %, ticket modérateur de 30 % du
+      tarif (« fixé par la loi » selon la CNAM ; la loi n° 2014-131 renvoie en fait à un décret, non
+      trouvé). Les accouchements relèvent de la gratuité ciblée (dispositif séparé).
+    date_effet: "2019-01-04"
+    statut: verifie
+    textes:
+      - titre: "CNAM, Actes et tarification de la Couverture maladie universelle (CMU), 13 juin 2019 (« Le taux de couverture de la CMU fixé par la loi est de 70% »)"
+        article: "p. 3, 10-14"
+        url: https://dap.ci/wp-content/uploads/2021/06/CMU_Actes-et-tarification_13-Juin-2019.pdf
+        lecture: "copie : corpus JO cote_ivoire-2019-03 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2019/CMU_Actes-et-tarification_13-Juin-2019.pdf)"
+
+  - periode: cotisation et prise en charge constatées depuis 2017 (barème en vigueur)
+    nature: >
+      Cotisation forfaitaire de 1 000 FCFA par mois et par personne assurée au régime général de base.
+      L'assuré du régime général de base paie un ticket modérateur de 30 % du
+      coût des actes médicaux et des médicaments ; la CNAM prend en charge les 70 % restants. Au régime
+      d'assistance médicale (ménages à faibles revenus), la cotisation est financée par l'État et la
+      couverture est totale (0 % à charge du bénéficiaire). La CNAM publie elle-même le taux de prise en
+      charge « jusqu'à 70 % » sans détailler la liste des soins exclus de ce taux. Montant de la
+      cotisation vérifié par deux sources convergentes (Wikipédia, revue académique RDCTSS) mais le texte
+      réglementaire source (décret n° 2017-123) n'a pas été ouvert : statut « annonce »
+      maintenu tant que le décret n'est pas lu sur pièce.
+      Phase active (début effectif des cotisations) lancée le 1er octobre 2024. Enrôlement rendu
+      obligatoire pour l'accès à certains services publics (concours, inscriptions universitaires) par
+      décret du 28 septembre 2022 (texte non ouvert ici).
+    date_effet: "2017-02-22"
+    statut: annonce
+    textes:
+      - titre: "Wikipédia, « Couverture maladie universelle (Côte d'Ivoire) », section « Cotisation » (cotisation 1 000 FCFA/mois, prise en charge 70/30, régime d'assistance médicale)"
+        article: ""
+        url: https://fr.wikipedia.org/wiki/Couverture_maladie_universelle_(C%C3%B4te_d'Ivoire)
+      - titre: "Bi Neatien Urbain Victorien Seri, « Analyse critique de la mise en œuvre de la couverture maladie universelle (CMU) en Côte d'Ivoire », Revue de droit comparé du travail et de la sécurité sociale, n° 1, 1er avril 2023, p. 172-175 (cotisation individuelle mensuelle de 1 000 FCFA)"
+        article: p. 172-175
+        url: https://journals.openedition.org/rdctss/5484
+      - titre: "CNAM (ipscnam.ci), page d'accueil : « bénéficiez de jusqu'à 70 % de réduction à l'hôpital et en pharmacie »"
+        article: ""
+        url: https://ipscnam.ci/
+      - titre: "Service public de Côte d'Ivoire (servicepublic.gouv.ci), fiche CMU : « ticket modérateur de 30 % du coût des actes médicaux et des médicaments, les 70 % restants à la charge de la CNAM »"
+        article: ""
+        url: https://servicepublic.gouv.ci/accueil/detaildemarcheparticulier/3/190/14
+      - titre: "p4h.world, « Point sur la CMU en Côte d'Ivoire », mai 2020 (note institutionnelle, enrôlement et montants de cotisation au régime général, ~59 Md FCFA de cotisations en août 2022 selon Wikipédia)"
+        article: ""
+        url: https://p4h.world/app/uploads/2023/02/Point20sur20la20CMU20en20CC3B4te20d27Ivoire20fin202019.pdf

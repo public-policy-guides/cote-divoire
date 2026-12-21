@@ -1,0 +1,35 @@
+# La couverture maladie universelle {#sec-sante-cmu}
+
+```{python}
+#| echo: false
+from socle import dispositif
+from socle.quarto import racine
+from IPython.display import Markdown
+disp = dispositif.charger(racine() / "dispositifs" / "couverture-maladie-universelle.yml")
+```
+
+La **Couverture maladie universelle** (CMU) est le régime obligatoire d'assurance maladie instituée par la loi n° 2014-131 du 24 mars 2014. Elle comprend un **régime général de base**, contributif (cotisations des assurés), et un **régime d'assistance médicale**, non contributif, destiné aux ménages à faibles revenus et financé par l'État. Les deux régimes sont gérés par la Caisse nationale d'assurance maladie (CNAM).
+
+## Continuités et ruptures
+
+Les étapes sont datées et rattachées à leur texte quand il a pu être identifié ; plusieurs décrets d'application n'ont pas été ouverts directement dans la recherche qui a produit ce chapitre (voir la note de méthode).
+
+```{python}
+#| output: asis
+Markdown(dispositif.chronologie_md(disp))
+```
+
+## Chiffres publiés
+
+- **Cotisation** : 1 000 FCFA par mois et par personne assurée au régime général de base (décret n° 2017-123 du 22 février 2017, rapporté par Wikipédia et par la *Revue de droit comparé du travail et de la sécurité sociale*, 2023 ; le texte du décret n'a pas été trouvé en libre accès). Au régime d'assistance médicale, la cotisation est prise en charge par l'État.
+- **Prise en charge** : 70 % du tarif des actes et des médicaments par la CNAM, ticket modérateur de 30 % à la charge de l'assuré du régime général de base (CNAM, *Actes et tarification de la CMU*, 2019 ; Service public de Côte d'Ivoire). Au régime d'assistance médicale, la couverture est totale.
+- **Tarifs des consultations** (arrêté interministériel du 4 janvier 2019, présenté par la CNAM) : 100 FCFA en établissement sanitaire de premier contact rural, 500 FCFA en centre de santé urbain, 1 000 ou 2 000 FCFA (généraliste ou spécialiste) en hôpital général, 1 500 ou 2 500 FCFA en centre hospitalier régional, 5 000 FCFA (spécialiste) en centre hospitalier universitaire.
+
+Les cotisations ne sont effectivement recouvrées qu'à partir de la phase active lancée le 1er octobre 2024.
+
+## Base législative {.unnumbered}
+
+```{python}
+#| output: asis
+Markdown(dispositif.base_legislative_md(disp))
+```

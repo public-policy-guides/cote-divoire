@@ -1,0 +1,32 @@
+# Les moustiquaires imprégnées {#sec-sante-moustiquaires}
+
+```{python}
+#| echo: false
+from socle import dispositif
+from socle.quarto import racine
+from IPython.display import Markdown
+disp = dispositif.charger(racine() / "dispositifs" / "moustiquaires-milda.yml")
+```
+
+Le **Programme national de lutte contre le paludisme** (PNLP) organise des campagnes nationales périodiques de distribution gratuite de moustiquaires imprégnées d'insecticide à longue durée d'action (MILDA), complétées par des distributions ciblées vers des populations vulnérables.
+
+## Continuités et ruptures
+
+```{python}
+#| output: asis
+Markdown(dispositif.chronologie_md(disp))
+```
+
+## Chiffres publiés
+
+- **Campagne d'avril 2021** : 19 millions de moustiquaires prévues pour un peu plus de 26 millions d'habitants (Programme national de lutte contre le paludisme) ; 18,5 millions distribuées en 2021, contre 15,9 millions en 2018 (Fonds mondial, rapport d'audit GF-OIG-23-018, 2023).
+- **Prix d'achat de référence** du Fonds mondial au deuxième trimestre 2021, hors transport et distribution : 1,89 à 2,69 dollars par moustiquaire standard, 2,65 à 3,37 dollars par moustiquaire avec synergiste, selon la dimension.
+
+La moustiquaire est remise gratuitement au ménage : c'est une prestation en nature. Le coût effectif de la campagne ivoirienne n'est pas publié dans les pièces trouvées.
+
+## Base législative {.unnumbered}
+
+```{python}
+#| output: asis
+Markdown(dispositif.base_legislative_md(disp))
+```

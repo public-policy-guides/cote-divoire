@@ -1,0 +1,60 @@
+# Dispositif « Fonds spécial de solidarité COVID-19 » (FSS), Côte d'Ivoire — transferts monétaires
+# d'urgence aux ménages vulnérables (2020-2021). Validé par socle.dispositif. Recherche du 2026-12-21
+# (docs/notes/recherche-2021/transferts.md). Recoupe le programme s15 de l'EHCVM 2021 « soutien COVID-19 ».
+# Risque de double classement : la cohorte 4 des filets sociaux productifs (100 000 ménages financés par
+# l'État en décembre 2020 au titre de la riposte) peut être déclarée « soutien COVID-19 ».
+
+id: soutien-covid-19
+titre: Fonds spécial de solidarité COVID-19 — transferts monétaires aux ménages vulnérables
+etapes:
+  - periode: à partir du 15 avril 2020 (création du fonds)
+    nature: >
+      L'ordonnance n° 2020-382 du 15 avril 2020 crée le Fonds spécial de solidarité et de soutien
+      d'urgence humanitaire (« Fonds spécial de solidarité COVID-19 »). Son comité de gestion détermine
+      la nature, la composition et le montant de l'assistance : le montant n'est donc pas fixé par
+      l'ordonnance. Texte de l'ordonnance non lu (serveur de la copie en ligne injoignable).
+    date_effet: "2020-04-15"
+    rupture: true
+    statut: annonce
+    textes:
+      - titre: "Ordonnance n° 2020-382 du 15 avril 2020 portant création, attributions, organisation et fonctionnement du Fonds spécial de solidarité et de soutien d'urgence humanitaire (texte non lu)"
+        article: ""
+        url: http://www.droit-afrique.com/uploads/RCI-Ordonnance-2020-382-fonds-special-solidarite-pandemie.pdf
+
+  - periode: 2020, premiers versements
+    nature: >
+      Transferts monétaires mensuels de 25 000 FCFA par ménage vulnérable pendant trois mois (« soit un
+      montant cumulé de 75 000 F CFA », selon l'annonce) ; les bénéficiaires des filets sociaux productifs sont exclus. Les premières listes
+      du Grand Abidjan sont payées 50 000 FCFA puis complétées de 25 000 FCFA.
+    date_effet: "2020-05-01"
+    statut: verifie
+    textes:
+      - titre: "UGP Filets sociaux (ministère de la Solidarité), « Lutte contre le Coronavirus : le Gouvernement accorde des transferts monétaires de 25 000 F CFA à des ménages vulnérables », 4 mai 2020 (« soit un montant cumulé de 75 000 F CFA »)"
+        article: ""
+        url: https://filetsociaux-ci.org/lutte-contre-le-coronavirus-le-gouvernement-accorde-des-transferts-monetaires-de-25-000-f-cfa-a-des-menages-vulnerables/
+
+  - periode: 2021, versements en une fois
+    nature: >
+      En 2021, 136 810 ménages vulnérables (14 352 dans le Grand Abidjan, 122 458 à l'intérieur) sont pris
+      en charge pour 10 260 750 000 FCFA ; le tableau des listes de bénéficiaires porte 75 000 FCFA par
+      ménage, versés en une fois. Cumul 2020-2021 :
+      331 055 ménages pour 24 737 775 000 FCFA. Le fonds a aussi pris en charge des travailleurs en
+      chômage technique (1 899 en 2021, montant variable) et des factures d'électricité et d'eau au tarif
+      social (subventions, pas des transferts aux ménages).
+    date_effet: "2021-01-01"
+    statut: verifie
+    textes:
+      - titre: "Ministère de la Solidarité et de la Lutte contre la pauvreté, Rapport d'activités du Fonds spécial de solidarité et de soutien (FSS COVID-19), décembre 2021 (« Au total, 136 810 ménages vulnérables au plan national ont été pris en charge en 2021 […] Cette prise en charge correspond au montant de 10 260 750 000 FCFA »)"
+        article: "p. 6 ; annexe p. 10-11"
+        url: https://solidarite.gouv.ci/uploads/doc/Rapport_dactivit%C3%A9s_du_Fonds_Sp%C3%A9cial_de_Solidarit%C3%A9_et_de_Soutien_(FSS_COVID-19)_DECEMBRE_2021.pdf
+        lecture: "copie : corpus JO cote_ivoire-2021-07 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2021/Rapport_dactivit%C3%A9s_du_Fonds_Sp%C3%A9cial_de_Solidarit%C3%A9_et_de_Soutien_(FSS_COVID-19)_DECEMBRE_2021.pdf)"
+      - titre: "Même ministère, Rapport à publier du FSS au 30 juin 2021"
+        article: ""
+        url: https://solidarite.gouv.ci/uploads/doc/RAPPORT_A_PUBLIER_DU_FSS_AU_30_JUIN_2021.pdf
+        lecture: "copie : ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/solidarite/msolidarite_FSS-COVID19_rapport_2021-06-30.pdf"
+parametres:
+  - id: transfert_menage
+    libelle: Transfert d'urgence par ménage vulnérable (montant total)
+    champ: 3 × 25 000 FCFA en 2020 ; versé en une fois en 2021
+    unite: FCFA
+    valeurs: {"2020-05-01": 75000}

@@ -1,0 +1,37 @@
+# Les filets sociaux productifs {#sec-ps-filets-sociaux}
+
+```{python}
+#| echo: false
+from socle import dispositif
+from socle.quarto import racine
+from IPython.display import Markdown
+disp = dispositif.charger(racine() / "dispositifs" / "filets-sociaux-productifs.yml")
+```
+
+Le **Programme des filets sociaux productifs** (PFSP) est le principal programme gouvernemental de transfert monétaire non conditionnel destiné aux ménages pauvres en Côte d'Ivoire. Lancé en 2015 avec l'appui de la Banque mondiale, il verse aux ménages enrôlés une allocation trimestrielle pendant trois ans.
+
+## Continuités et ruptures
+
+Les étapes sont datées et rattachées à leur source ; celles qui n'ont pas pu être établies sur le
+texte même sont signalées comme restant à reconstituer.
+
+```{python}
+#| output: asis
+Markdown(dispositif.chronologie_md(disp))
+```
+
+## Chiffres publiés
+
+- **Montant du transfert** : 36 000 FCFA par trimestre et par ménage bénéficiaire, pendant trois ans à compter de l'enrôlement, selon le rapport d'achèvement de la Banque mondiale (2024) et la fiche Solidarité du bilan gouvernemental 2011-2020. Le montant est fixé par les documents du projet ; le décret n° 2018-102 du 24 janvier 2018 définit le transfert sans en fixer le montant.
+- **Forfait de sortie** : 72 000 FCFA versés une fois aux ménages en fin de cycle (même rapport de la Banque mondiale).
+- **Ménages enrôlés, par cohorte** : 35 000 (décembre 2016 et décembre 2017), 15 000 (décembre 2018), 77 000 (décembre 2019), puis 100 000 financés par l'État en décembre 2020 au titre de la riposte au COVID-19 (rapport d'achèvement de la Banque mondiale, tableau 2).
+- **Bénéficiaires au 21 octobre 2021** : 127 000 ménages, soit 766 253 personnes, au titre du financement de la Banque mondiale (rapport de suivi n° 13 de la Banque mondiale, novembre 2021).
+
+- **Ménages payés en 2021** : 192 000 ménages ont reçu les quatre versements trimestriels de 36 000 FCFA de l'année, pour une cible de 227 000 ; le rapport attribue l'écart à la contrepartie de l'État, qui n'a pas été mobilisée en entier. Le projet a exécuté 32 788 970 112 FCFA en 2021, sur 32 908 585 190 FCFA de crédits (ministère de la Solidarité, dans les *Rapports annuels de performance 2021* de la direction générale du Budget, p. 1509-1515).
+
+## Base législative {.unnumbered}
+
+```{python}
+#| output: asis
+Markdown(dispositif.base_legislative_md(disp))
+```

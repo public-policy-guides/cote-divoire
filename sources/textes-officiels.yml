@@ -465,3 +465,111 @@ textes:
       salaires avant la réforme de 2024 (IS p. 18-19, CN p. 20, IGR p. 20-22), TVA p. 47-48 ; ajouté
       en fin de fichier le 2026-12-09 (rang 6 de 2022, clés existantes inchangées). Copie au corpus :
       sources-afrique-ouest/corpus/cote_ivoire/dgi/dgi-2022-impots-et-taxes-synoptique.pdf.
+
+  # --- Ajouts du 2026-12-21 (santé, éducation, transferts : docs/notes/ceq-baremes-2021-s15.md ; pièces
+  # rapatriées au corpus par `ppg-corpus download` le 2026-12-21 ; pièces hors manifeste (bailleurs, etc.) dans
+  # ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/<producteur>/)
+  - id: loi-2014-131-cmu
+    titre: Loi n° 2014-131 du 24 mars 2014 instituant la Couverture maladie universelle
+    nature: loi
+    date: "2014-03-24"
+    annee: 2014
+    url_pdf: https://ipscnam.ci/wp-content/uploads/2023/09/Loi-N%C2%B02014-131-dinstituant-la-Couverture-Maladie-Universelle.pdf
+    url_page: https://ipscnam.ci/
+    source: CNAM
+    note: scan de 15 p. (OCR nécessaire) ; art. 3, 11, 40 lus.
+  - id: loi-2015-635
+    titre: Loi n° 2015-635 du 17 septembre 2015 portant modification de la loi n° 95-696 du 7 septembre 1995 relative à l'enseignement (scolarisation obligatoire de 6 à 16 ans)
+    nature: loi
+    date: "2015-09-17"
+    annee: 2015
+    url_pdf: https://web.archive.org/web/20240408032556id_/https://www.enseignement.gouv.ci/files/Loi2015enseignementobligatoire.pdf
+    url_page: https://www.enseignement.gouv.ci/
+    source: Ministère de l'Éducation nationale (extrait du JORCI n° 15 du 25 septembre 2015, p. 153-154 ; copie web.archive.org)
+  - id: cnam-tarification-cmu-2019
+    titre: CNAM — Actes et tarification de la Couverture maladie universelle (présentation du 13 juin 2019)
+    nature: document administratif
+    date: "2019-06-13"
+    annee: 2019
+    url_pdf: https://dap.ci/wp-content/uploads/2021/06/CMU_Actes-et-tarification_13-Juin-2019.pdf
+    url_page: https://dap.ci/
+    source: CNAM (copie hébergée par dap.ci)
+  - id: gouv-bilan-2011-2020-solidarite
+    titre: Gouvernement de Côte d'Ivoire — Bilan 2011-2020, fiche Solidarité et lutte contre la pauvreté
+    nature: document administratif
+    date: "2020-10"
+    annee: 2020
+    url_pdf: https://bilan2011-2020.gouv.ci/fichier/theme/1602507980Fiche-SOLIDARITE.pdf
+    url_page: https://bilan2011-2020.gouv.ci/
+    source: Gouvernement (gouv.ci)
+  - id: budget-citoyen-2021
+    titre: Ministère du Budget — Budget citoyen 2021
+    nature: document budgétaire
+    date: "2021"
+    annee: 2021
+    url_pdf: https://budget.gouv.ci/doc/Budget_Citoyen_2021_VERSIONF.pdf
+    url_page: https://budget.gouv.ci/
+    source: Ministère du Budget
+  - id: dppd-pap-2021-2023-annexe4
+    titre: DGBF — DPPD-PAP 2021-2023, annexe 4 (activités par programme)
+    nature: document budgétaire
+    date: "2021"
+    annee: 2021
+    url_pdf: https://www.dgbf.ci/wp-content/uploads/2024/04/annexe-4_DPPD-PAP-2021-2023.pdf
+    url_page: https://www.dgbf.ci/
+    source: DGBF
+    note: 1017 p. ; kits p. 371, cantines p. 371 et 376, bourses p. 405.
+  - id: mena-dsps-analyse-2020-2021
+    titre: MENA, DSPS — Rapport d'analyse statistique du système éducatif 2020-2021
+    nature: document administratif
+    date: "2021"
+    annee: 2021
+    url_pdf: https://mena-desps.org/static/docs/statistics/rapport/rap_ana_20202021.pdf
+    url_page: https://mena-desps.org/
+    source: Ministère de l'Éducation nationale (DSPS)
+  - id: fss-covid19-rapport-2021-12
+    titre: Ministère de la Solidarité — Rapport d'activités du Fonds spécial de solidarité et de soutien (FSS COVID-19), décembre 2021
+    nature: document administratif
+    date: "2021-12"
+    annee: 2021
+    url_pdf: https://solidarite.gouv.ci/uploads/doc/Rapport_dactivit%C3%A9s_du_Fonds_Sp%C3%A9cial_de_Solidarit%C3%A9_et_de_Soutien_(FSS_COVID-19)_DECEMBRE_2021.pdf
+    url_page: https://solidarite.gouv.ci/beneficiaire/fss
+    source: Ministère de la Solidarité et de la Lutte contre la pauvreté
+  - id: lf-2022-annexe14-coges
+    titre: DGBF — Loi de finances 2022, annexe 14 « Subventions aux COGES »
+    nature: document budgétaire
+    date: "2022"
+    annee: 2022
+    url_pdf: https://www.dgbf.ci/wp-content/uploads/2022/03/10-ANNEXE-14-COGES.pdf
+    url_page: https://www.dgbf.ci/loi-de-finances-initiale/
+    source: DGBF
+  - id: rapport-loi-reglement-2021
+    titre: DGBF — Projet de rapport de présentation du projet de loi de règlement pour l'année 2021
+    nature: document budgétaire
+    date: "2022-11"
+    annee: 2022
+    url_pdf: https://www.dgbf.ci/wp-content/uploads/2022/11/PROJET-DE-RAPPORT-DE-PRESENTATION-DU-PROJET-DE-LOIS-DE-REGLEMENT-POUR-LANNEE-2021.pdf
+    url_page: https://www.dgbf.ci/
+    source: DGBF
+  - id: rap-2021-consolides
+    titre: DGBF — Rapports annuels de performance 2021 (RAP consolidés de tous les ministères)
+    nature: document budgétaire
+    date: "2022-10"
+    annee: 2022
+    url_pdf: https://www.dgbf.ci/wp-content/uploads/2024/04/Rapport-Annuel-de-Performance-2021.pdf
+    url_page: https://www.dgbf.ci/rap/
+    source: DGBF
+    note: >-
+      1702 p. (pagination imprimée = page PDF − 4). Gratuité ciblée (kits distribués) PDF p. 717 et activité
+      d'investissement p. 713 ; cantines (PIPCS/PAM, 3 997 t de vivres, 18 jours sur 120) p. 570-572 ; kits
+      scolaires p. 572 ; COGES p. 564 et 567 ; bourses MESRS p. 636 ; filets sociaux (192 000 ménages, 4 versements
+      de 36 000 FCFA) p. 1512-1519 ; THIMO p. 1287. Ajouté le 2026-12-21.
+  - id: rgp-2021
+    titre: DGBF — Rapport général sur la performance 2021 (synthèse des RAP)
+    nature: document budgétaire
+    date: "2022-10-17"
+    annee: 2022
+    url_pdf: https://www.dgbf.ci/wp-content/uploads/2022/11/RGP_MA-2021-Final-du-17-10-2022.pdf
+    url_page: https://www.dgbf.ci/rap/
+    source: DGBF
+    note: 94 p. ; ajouté le 2026-12-21.

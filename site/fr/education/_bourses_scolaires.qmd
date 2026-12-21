@@ -1,0 +1,32 @@
+# Les bourses scolaires {#sec-education-bourses}
+
+```{python}
+#| echo: false
+from socle import dispositif
+from socle.quarto import racine
+from IPython.display import Markdown
+disp = dispositif.charger(racine() / "dispositifs" / "bourses-scolaires.yml")
+```
+
+La **bourse scolaire** du secondaire général est instituée en 1964 et effectivement mise en œuvre à partir de 1970. Elle est attribuée selon des seuils (points au concours d'entrée en 6e, moyenne d'orientation en seconde) fixés par le ministère de l'Éducation nationale et de l'Alphabétisation (MENA).
+
+## Continuités et ruptures
+
+```{python}
+#| output: asis
+Markdown(dispositif.chronologie_md(disp))
+```
+
+## Chiffres publiés
+
+- **Montants en 2021** : bourse entière de 36 000 FCFA par an, pour une moyenne annuelle d'au moins 12 au premier cycle ou d'au moins 11 au second cycle ; demi-bourse de 18 000 FCFA par an, pour une moyenne de 11 à 11,99 au premier cycle ou de 10 à 10,99 au second cycle (ministère de l'Éducation nationale, jeu de données publié le 15 juillet 2021 sur data.gouv.ci). Les mêmes montants sont rapportés par la presse en 2026.
+- **Crédits 2021** transférés à la Direction de l'orientation et des bourses : 1,1 milliard de FCFA pour le secondaire général et 167,5 millions de FCFA pour le secondaire technique (DPPD-PAP 2021-2023).
+
+L'effectif des boursiers en 2021 n'est pas publié dans les pièces trouvées. Aucune bourse de niveau primaire n'a été identifiée ; les bourses de l'enseignement supérieur ne sont pas traitées ici.
+
+## Base législative {.unnumbered}
+
+```{python}
+#| output: asis
+Markdown(dispositif.base_legislative_md(disp))
+```

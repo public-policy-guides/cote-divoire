@@ -1,0 +1,33 @@
+# La gratuité ciblée des soins {#sec-sante-gratuite-ciblee}
+
+```{python}
+#| echo: false
+from socle import dispositif
+from socle.quarto import racine
+from IPython.display import Markdown
+disp = dispositif.charger(racine() / "dispositifs" / "gratuite-ciblee-soins.yml")
+```
+
+La **gratuité ciblée des soins** prend en charge, à titre gracieux, certains actes au bénéfice des **femmes enceintes** (consultations prénatales et postnatales, accouchements et leurs complications, césariennes, paludisme grave) et des **enfants de moins de 5 ans** (anémie, infections respiratoires aiguës, maladies diarrhéiques, paludisme grave), avec une exemption spécifique pour les nouveau-nés (0 à 28 jours) sur certaines pathologies néonatales.
+
+## Continuités et ruptures
+
+```{python}
+#| output: asis
+Markdown(dispositif.chronologie_md(disp))
+```
+
+## Chiffres publiés
+
+- **Crédits 2021** : 18 milliards de FCFA pour la gratuité ciblée des soins de paludisme, d'accouchement et de césarienne (ministère du Budget, *Budget citoyen 2021*). Il s'agit du crédit voté ; l'exécution 2021 n'a pas été relevée.
+- **Kits distribués en 2021** : 352 210 kits d'accouchement, 32 809 kits de césarienne et 25 727 kits d'épisiotomie, avec des kits d'anesthésie ; ces distributions ont accompagné 734 580 accouchements dans les établissements publics. Le rapport fait aussi état de 1 176 109 produits distribués pour le paludisme. Une activité d'investissement « Appui au Fonds d'action sanitaire/gratuité ciblée », ouverte en cours d'année, a exécuté 819 997 942 FCFA (ministère de la Santé, dans les *Rapports annuels de performance 2021* de la direction générale du Budget, p. 709 et 713).
+- **Actes pris en charge, 2022-2024** : 16 734 360 au total, dont 8 788 237 consultations prénatales et postnatales, 1 588 658 accouchements et césariennes, 2 383 477 cas d'anémie et 2 416 875 cas d'infections respiratoires aiguës chez les moins de 5 ans, 14 271 cas de paludisme grave chez la femme enceinte et 201 940 chez l'enfant (portail du Programme social du gouvernement, source ministère de la Santé).
+
+Le nombre total d'actes gratuits réalisés en 2021 n'est pas publié dans les pièces trouvées, et aucune source ne publie de montant pris en charge par acte.
+
+## Base législative {.unnumbered}
+
+```{python}
+#| output: asis
+Markdown(dispositif.base_legislative_md(disp))
+```
