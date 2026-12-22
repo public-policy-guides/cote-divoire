@@ -919,9 +919,11 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   double classement PFSP cohorte 4 / COVID). Base passée à master après fusion de #110.
 - [x] Modèle 2.3.0, questions tranchées le 2026-12-22 (accord de l'utilisateur) : THIMO = revenu d'activité (hors
   `transferts_monetaires_publics`) ; FSS COVID-19 borné à 2020-2021 (`end`) → PR openfisca-cote-d-ivoire#112 (2.3.1), CI verte,
-  **à fusionner (publie le paquet)**.
-- [ ] Reporté : branchement CEQ (imputation EHCVM s15, double classement PFSP cohorte 4 / COVID) ; après fusion de #112,
-  monter le lock du guide sur 2.3.1 et recapturer l'instantané.
+  fusionnée le 2026-12-22, 2.3.1 publiée sur PyPI.
+- [x] (fait le 2026-12-22) Montée du guide sur 2.3.1 : le guide n'épingle pas le modèle (pas dans `pyproject.toml`/`uv.lock`,
+  rendu sur `data/instantanes.yml` seul) ; instantané recapturé sur le paquet PyPI 2.3.1 → **inchangé** (62 entrées ; 2.3.1 ne
+  touche que des variables). Pas de rendu ni de golden à refaire.
+- [ ] Reporté : branchement CEQ (imputation EHCVM s15, double classement PFSP cohorte 4 / COVID).
 - [ ] Reste sans chemin : `bourses-scolaires` (`bourse_entiere`, `demi_bourse`) → reporté (décision du 2026-12-22) : au modèle seulement si l'analyse redistributive en a besoin.
 
 ## 2026-12-22 (suite 19) — période coloniale, étape 2 (non commité ; git en écriture bloqué dans la session)
