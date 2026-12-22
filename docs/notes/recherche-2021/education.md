@@ -157,6 +157,12 @@ Pièces ajoutées à `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/me
     vérifié le 2026-12-22 par `pdftotext`) ; **0 occurrence de « bours »** : l'annuaire ne publie pas
     les boursiers. `.../20212022.pdf`, `20222023.pdf`, `2021_2022.pdf` : HTTP 200 mais page HTML (pas de
     PDF) ; le nom de fichier de l'annuaire 2021-2022 reste à trouver (page statistiques de mena-desps.org).
+  - **Complément du 2026-12-22 (session principale)** : la page `mena-desps.org/view/annuaires-statistic/`
+    ne liste, pour le secondaire, **aucun annuaire 2021-2022** (ni 2022-2023) : 2008-2009 à 2020-2021, puis
+    `20242025.pdf` (titre intérieur « ANNUAIRE STATISTIQUE DU SECONDAIRE GENERAL 2023 -2024 »). Les
+    éditions 2018-2019, 2019-2020, 2020-2021 et 2023-2024 ont été lues par `pdftotext` : **0 occurrence
+    de « bours »**. La série des annuaires ne publie pas les boursiers ; piste close (la donnée relève de
+    la DOB, pas de la DESPS).
   - Recherches web : « nombre de boursiers secondaire Côte d'Ivoire 2021 … DOB » ; « annuaire statistique
     MENA 2020-2021 … boursiers » ; « "boursiers" … 36 000 … 18 000 … 2021 » ; « DOB bourses scolaires
     secondaire 2021-2022 … CNRAB ». Résultats : surtout l'enseignement supérieur (DOB du MESRS, distinct)
@@ -201,3 +207,10 @@ Pièces ajoutées à `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/me
   psgouv 465, GCNF 2021 (pas de coût). Non ouverts/bloqués : 7info.ci (404 à l'ouverture), docplayer (403),
   ResearchGate (bloqué), akondanews (déploiement absent), gouv.ci (page vide en script). Couverture : web
   au 22 déc. 2026 ; rapport final de l'étude Harvard/PAM non retrouvé.
+- Annuaires du primaire 2020-2021 et 2021-2022 (DESPS, `mena-desps-annuaire-primaire-2020{2021,2022}.pdf`,
+  lus le 2026-12-22) : la cantine n'y figure que comme **équipement** (tableau 23, part d'écoles sans
+  cantine fonctionnelle), sans effectif nourri ni coût. 2021-2022, ligne NATIONAL (p. 221 sur 248) :
+  19 132 écoles, **67 %** sans cantine fonctionnelle ; public 15 163 écoles, 62 % (statut `verifie`,
+  extrait : « Public 15 163 59% 71% 62% … » / « Total 19 132 54% 65% 67% … », colonnes point d'eau,
+  électricité, cantine fonctionnelle). Pour 2020-2021, le chiffre déjà retenu (68,4 %, rapport d'analyse,
+  tableau 46) reste la référence. Le nombre d'élèves nourris par l'État n'est publié dans aucun annuaire.
