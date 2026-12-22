@@ -143,6 +143,7 @@ parametres:
     libelle: Impôt sur le revenu foncier, personnes physiques
     champ: immeubles productifs de revenus — valeur locative
     unite: "%"
+    chemin: prelevements_obligatoires.impot_foncier.irf_personnes_physiques
     valeurs: {"2014-01-01": 0.03}
   - id: irf_entreprises
     libelle: Impôt sur le revenu foncier, entreprises et personnes morales

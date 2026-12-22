@@ -1,3 +1,4 @@
+marche_travail.smig_mensuel: valeur
 prelevements_obligatoires.droits_enregistrement.abattement_succession: valeur
 prelevements_obligatoires.droits_enregistrement.abattement_succession_handicap: valeur
 prelevements_obligatoires.droits_enregistrement.associations: valeur
@@ -29,6 +30,7 @@ prelevements_obligatoires.impot_foncier.ipf_productif_entreprises: valeur
 prelevements_obligatoires.impot_foncier.ipf_productif_personnes_physiques: valeur
 prelevements_obligatoires.impot_foncier.ipf_vacants_entreprises: valeur
 prelevements_obligatoires.impot_foncier.irf_entreprises: valeur
+prelevements_obligatoires.impot_foncier.irf_personnes_physiques: valeur
 prelevements_obligatoires.impot_foncier.tvha: valeur
 prelevements_obligatoires.impot_revenu.abattement: valeur
 prelevements_obligatoires.impot_revenu.abattement_igr: valeur
@@ -75,6 +77,14 @@ prelevements_obligatoires.impots_indirects.droits_accises.tabacs_base_autres: va
 prelevements_obligatoires.impots_indirects.droits_accises.tabacs_base_hors_union: valeur
 prelevements_obligatoires.impots_indirects.droits_accises.tabacs_solidarite: valeur
 prelevements_obligatoires.impots_indirects.droits_accises.tabacs_sport: valeur
+prelevements_obligatoires.impots_indirects.droits_accises.tsu_kilogramme.ddo: valeur
+prelevements_obligatoires.impots_indirects.droits_accises.tsu_kilogramme.fuel_oil: valeur
+prelevements_obligatoires.impots_indirects.droits_accises.tsu_kilogramme.graisses: valeur
+prelevements_obligatoires.impots_indirects.droits_accises.tsu_litre.essence_auto: valeur
+prelevements_obligatoires.impots_indirects.droits_accises.tsu_litre.exoneres: valeur
+prelevements_obligatoires.impots_indirects.droits_accises.tsu_litre.gasoil: valeur
+prelevements_obligatoires.impots_indirects.droits_accises.tsu_litre.huiles_minerales: valeur
+prelevements_obligatoires.impots_indirects.droits_accises.tsu_litre.super: valeur
 prelevements_obligatoires.impots_indirects.droits_douane.biens_specifiques: valeur
 prelevements_obligatoires.impots_indirects.droits_douane.consommation_finale: valeur
 prelevements_obligatoires.impots_indirects.droits_douane.consommation_intermediaire: valeur

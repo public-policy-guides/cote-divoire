@@ -297,8 +297,8 @@ etapes:
       DDO et de fuel-oil (domestique, léger, lourd), « à compter du 1er juillet 2025 » (CGI art. 411). Le
       CGI 2026 ne modifie pas pour autant les tarifs de l'art. 408 : les trois parts additionnées (105 F le
       litre de super, 95 F d'essence auto, 30 F de gas-oil ; 65 F le kilogramme de DDO, 30 F de fuel-oil)
-      dépassent ces tarifs. Le texte de l'ordonnance n'a pas été lu : on ne sait s'il relève le tarif ou
-      s'il prélève la part de l'électricité sur les autres ; le tableau des tarifs n'en tient pas compte.
+      dépassent ces tarifs. Le CGI ne reproduit que la répartition : il ne dit pas si l'ordonnance relève le
+      tarif ou prélève la part de l'électricité sur les autres ; le tableau des tarifs n'en tient pas compte.
     date_effet: "2025-07-01"
     statut: verifie
     textes:
@@ -512,6 +512,7 @@ parametres:
       non_alcoolisees: Boissons énergétiques et autres boissons non alcoolisées (hors eau)
   - id: tsu_litre
     type: ensemble
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.tsu_litre
     libelle: Taxe spécifique unique sur les produits pétroliers, par litre
     champ: Produit (litre à 15 °C)
     unite: FCFA/l
@@ -531,6 +532,7 @@ parametres:
       exoneres: Carburéacteur, pétrole lampant, essence pour aérodynes (exonérés)
   - id: tsu_kilogramme
     type: ensemble
+    chemin: prelevements_obligatoires.impots_indirects.droits_accises.tsu_kilogramme
     libelle: Taxe spécifique unique sur les produits pétroliers, par kilogramme
     champ: Produit
     unite: FCFA/kg

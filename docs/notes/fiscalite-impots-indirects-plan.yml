@@ -27,7 +27,7 @@ sections:
       # Prélèvements communautaires assis sur la valeur CAF (les bandes sont dans la figure ;
       # un seul état saisi, d'où pas d'historique).
       - {type: valeurs, id: douane-prelevements, dispositif: dispositifs/droits-douane.yml,
-         ids: [prelevements], glossaire: false}
+         ids: [rs, pcc, pcs, pua], glossaire: false}
       - {type: chronologie, id: douane-chronologie, dispositif: dispositifs/droits-douane.yml}
       # Rendement : ligne « Impôts sur le commerce extérieur » du TOFE (rattachement
       # `droits-douane` de plan-macro.yml), en part des recettes fiscales, des recettes et du PIB.
