@@ -597,6 +597,34 @@
    "page": "490-491",
    "URL": "https://gallica.bnf.fr/ark:/12148/bd6t53607956/f28.item",
    "note": "JOCI du 15 novembre 1914, p. 490-491 (Gallica, vues 28-29). Vise l'arrêté du 14 mai 1901 modifié par l'arrêté du GG du 30 décembre 1908 et l'arrêté du 25 juin 1913 fixant le taux pour 1914."
+  },
+  {
+   "id": "aof-arrete-taxe-actes-1915",
+   "type": "legislation",
+   "title": "Arrêté du 8 mai 1915 établissant dans les colonies et territoires relevant du Gouvernement général de l'Afrique occidentale française, à l'exception des territoires d'administration directe du Sénégal, une taxe sur les actes et conventions, approuvé par décret du 7 septembre 1915",
+   "author": [
+    {
+     "literal": "Gouverneur général de l'Afrique occidentale française"
+    }
+   ],
+   "container-title": "Bulletin officiel du Ministère des colonies",
+   "issued": {
+    "date-parts": [
+     [
+      1916
+     ]
+    ]
+   },
+   "page": "181-186",
+   "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k6471699m/f45.item",
+   "note": "Bulletin officiel du Ministère des colonies, 30e année, 1916, p. 181 et suiv. (Gallica bpt6k6471699m, vues 45-50) : rapport au Président de la République, décret du 7 septembre 1915 et arrêté annexé. Rectifié par décret du 23 décembre 1915 (même bulletin, p. 219-220, OCR). Pages 181 (bas), 182 et 184 lues à l'image."
+  },
+  {
+   "id": "ci-compte-definitif-1917-1921",
+   "type": "report",
+   "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercices 1917 à 1921",
+   "publisher": "Imprimerie du gouvernement",
+   "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k14221049"
   }
  ]
 }
