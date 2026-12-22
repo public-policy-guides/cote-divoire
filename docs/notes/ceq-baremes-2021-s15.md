@@ -52,7 +52,9 @@ imputer zéro avec signalement, ou laisser hors incidence).
    de performance 2021*, p. 713 imprimée) ne donne pas le nombre d'actes mais des volumes : 352 210 kits
    d'accouchement, 32 809 de césarienne, 734 580 accouchements dans le public, 1 176 109 produits
    antipaludiques ; dépense exécutée sur l'activité « gratuité ciblée » du Fonds d'action sanitaire :
-   0,82 Md (p. 709) — l'essentiel des 18 Mds passe donc par d'autres lignes (médicaments, NPSP), non isolées.
+   0,82 Md (p. 709). Le reste des 18 Mds est programmé sur trois lignes du service financier (DAF) du
+   ministère : paludisme 5,8 Mds, césarienne 5,65 Mds, accouchement 5,85 Mds (DPPD-PAP 2021-2023, p. 484 ;
+   FAS 0,7 Md, p. 449), dont l'exécution n'est pas publiée dans le RAP (note `recherche-2021/sante.md`, § 2).
 3. **Cantines et moustiquaires** : même calage sur la dépense publique au prorata des bénéficiaires déclarés (cantines : 3,17 Mds Trésor,
    plus le financement extérieur si l'on impute la part bailleurs).
 4. **Conversion USD → FCFA** (PAM, Fonds mondial) : **1 USD ≈ 554,6 FCFA** (moyenne 2021). Calcul :
