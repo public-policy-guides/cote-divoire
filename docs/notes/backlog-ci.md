@@ -907,8 +907,10 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   origin/master 2.2.0, `ppg-contribute --references` : 0 écart ; golden recapturé — l'écart sur `_couverture_maladie`
   préexistait sur main, rendu identique avant/après) Après fusion de #110 : poser les `chemin:` dans `dispositifs/{couverture-maladie-universelle,filets-sociaux-productifs,soutien-covid-19,travaux-himo}.yml`,
   recapturer l'instantané sur origin/master (/tmp/of-pays), `ppg-contribute --references` → 0 sans chemin, _gen et golden.
-- [ ] Modèle : PR brouillon openfisca-cote-d-ivoire#111 (2.3.0, empilée sur #110) : variables `pfsp_*`, `soutien_covid_transfert`,
+- [x] (fusionnée le 2026-12-22, 6a9aabd, questions ci-dessous toujours ouvertes) Modèle : PR openfisca-cote-d-ivoire#111 (2.3.0) : variables `pfsp_*`, `soutien_covid_transfert`,
   `thimo_remuneration`, agrégat `transferts_monetaires_publics` sur bénéficiaires en entrée. À trancher avant de la sortir du
   brouillon : THIMO transfert ou revenu d'activité ; borner le FSS à 2020-2021 ; branchement CEQ (imputation EHCVM s15,
   double classement PFSP cohorte 4 / COVID). Base passée à master après fusion de #110.
+- [ ] Modèle 2.3.0, questions ouvertes : THIMO transfert ou revenu d'activité (exclu de `transferts_monetaires_publics`) ;
+  borner le FSS COVID-19 à 2020-2021 ; branchement CEQ (imputation EHCVM s15, double classement PFSP cohorte 4 / COVID).
 - [ ] Reste sans chemin : `bourses-scolaires` (`bourse_entiere`, `demi_bourse`) → à verser au modèle si utile.
