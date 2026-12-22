@@ -18,7 +18,8 @@
   République de Côte d'Ivoire. *(2026-12-09 : état 1997-2023 chiffré, voir la section du
   2026-12-09 en fin de fichier ; 1960-1997 reste à reconstituer.)*
 - **Fiscalité coloniale (AOF)** : capitation et cédules des années 1930-1940 ; textes précis à
-  reconstituer dans les JO de l'AOF et de la colonie de Côte d'Ivoire.
+  reconstituer dans les JO de l'AOF et de la colonie de Côte d'Ivoire. *(2026-12-22 : plan validé, étapes 1 (socle-uemoa) et 2 (antécédents
+  AOF dans les chapitres) : `docs/notes/periode-coloniale-plan.md`.)*
 - **Détail du RICF** (barème de réduction pour charges de famille) et des seuils (fraction exonérée
   portée à 320 000 FCFA, qui est celle des pensions et rentes viagères : sourcée sur la note DGI
   00026 le 2026-12-03) : à sourcer article par article sur l'ordonnance 2023-719 et la doctrine
