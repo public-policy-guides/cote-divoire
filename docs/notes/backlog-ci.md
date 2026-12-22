@@ -986,7 +986,7 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - [x] west-africa poussé (ab0807b + 828d876 du Sénégal). Reste dans west-africa une modification non commitée de
   `scripts/gallica_openapi.py` (non faite par la session CI) : à la session qui l'a faite.
 - [x] #31, #32, #33 fusionnées le 2026-12-22 (accord de l'utilisateur) ; déploiement réussi (run 51135815744).
-- [ ] Vue 87 du compte 1937 (détail du chap. Ier) non resondée à l'image.
+- [x] (fait le 2026-12-22) Vue 87 du compte 1937 (détail du chap. Ier) resondée à l'image : conforme (`recettes-1937.md`).
 - [x] (fait le 2026-12-22, branche `benjello/modele-2-3-1`, PR #35) Enregistrement colonial : paragraphe en tête de
   `#sec-enr-mise-en-place` (droits d'enregistrement et de greffe au budget local, 1910-1912, droit fixe / droits
   proportionnels, exposé du compte de 1912 p. IX relu à l'image) ; titre de la référence `ci-compte-definitif-1913` corrigé
