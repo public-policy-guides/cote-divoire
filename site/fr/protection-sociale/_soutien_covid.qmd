@@ -10,14 +10,12 @@ disp = dispositif.charger(racine() / "dispositifs" / "soutien-covid-19.yml")
 
 Le **Fonds spécial de solidarité et de soutien d'urgence humanitaire** (« Fonds spécial de solidarité COVID-19 », FSS), créé par l'ordonnance n° 2020-382 du 15 avril 2020, a versé en 2020 et 2021 des transferts monétaires d'urgence aux ménages vulnérables touchés par la pandémie. Le montant de l'assistance est fixé par le comité de gestion du fonds, non par l'ordonnance.
 
-## Continuités et ruptures
-
-Les étapes sont datées et rattachées à leur source ; celles qui n'ont pas pu être établies sur le
-texte même sont signalées comme restant à reconstituer.
+## L'état du droit
 
 ```{python}
 #| output: asis
-Markdown(dispositif.chronologie_md(disp))
+Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01") + "\n\n"
+         + dispositif.registre_md(disp, "Le soutien d'urgence COVID-19 : les textes, date par date", ancres="all"))
 ```
 
 ## Chiffres publiés

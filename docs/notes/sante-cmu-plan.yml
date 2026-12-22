@@ -14,9 +14,8 @@ sections:
   blocs:
   - type: valeurs
     id: valeurs
-- id: chronologie
-  titre: Continuités et ruptures
-  blocs:
-  - type: chronologie
-    id: chronologie
+  - type: registre
+    id: registre
+    titre: "La couverture maladie universelle : les textes, date par date"
+    ancres: all
 base_legislative: true

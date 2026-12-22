@@ -15,7 +15,7 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - [Direction générale des Impôts, Impôts et taxes en Côte d'Ivoire, édition 2025 (tableau synoptique), TVA, art. 339, 355 et 359 du CGI (taux 18 % et 9 % ; p. 48-49)](https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf)
 - [Annexe fiscale à la loi de finances n° 2025-987 du 19 décembre 2025 portant Budget de l'État pour l'année 2026, art. 6 (suppression d'exonérations de TVA ; p. 51)](https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf)
 - [Ordonnance n° 2026-03 du 7 janvier 2026 instituant un taux réduit de TVA de 9 % (communiqué DGI du 16 janvier 2026)](https://www.fne.dgi.gouv.ci/uploads/communiques/pdf_696e12da46ae5_COMMUNIQUE_TAUX_REDUIT.pdf)
-- Code des douanes et tarifs douaniers nationaux — textes à reconstituer
+- Code des douanes et tarifs douaniers nationaux (textes non identifiés ici)
 - [Tarif extérieur commun de l'UEMOA (quatre catégories de droit de douane) — circulaire ivoirienne de mise en œuvre non retrouvée](https://www.uemoa.int/)
 - Décision A/DEC.17/01/06 du 12 janvier 2006 portant adoption du tarif extérieur commun de la CEDEAO (cinquième bande ajoutée par l'Acte additionnel A/SA.1/06/09 du 22 juin 2009)
 - [Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 des Douanes ivoiriennes (entrée en vigueur du TEC CEDEAO au 1er janvier 2015), p. 1-2 (cinq catégories, taux 0/5/10/20/35 %, RST 1 %, PCC 0,5 %, PCS 1 % transitoire)](https://www.douanes.ci/sites/default/files/tec/circulaires/2488.pdf)

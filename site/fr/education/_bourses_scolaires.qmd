@@ -10,11 +10,12 @@ disp = dispositif.charger(racine() / "dispositifs" / "bourses-scolaires.yml")
 
 La **bourse scolaire** du secondaire général est instituée en 1964 et effectivement mise en œuvre à partir de 1970. Elle est attribuée selon des seuils (points au concours d'entrée en 6e, moyenne d'orientation en seconde) fixés par le ministère de l'Éducation nationale et de l'Alphabétisation (MENA).
 
-## Continuités et ruptures
+## L'état du droit
 
 ```{python}
 #| output: asis
-Markdown(dispositif.chronologie_md(disp))
+Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01") + "\n\n"
+         + dispositif.registre_md(disp, "Les bourses scolaires : les textes, date par date", ancres="all"))
 ```
 
 ## Chiffres publiés
