@@ -1,6 +1,6 @@
 # Enregistrement en Côte d'Ivoire coloniale : texte fondateur et budget local (note documentaire, **partielle**)
 
-Passe du 2026-12-22, selon `CONSIGNES.md`. Destinée au TODO de `_droits_enregistrement.qmd` (§ « La mise en place »). Aucun fichier du site modifié.
+Passe du 2026-12-22, selon `CONSIGNES.md`. Destinée au TODO de `_droits_enregistrement.qmd` (§ « La mise en place »). **Versée au site le 2026-12-22** (PR #35 : paragraphe de `#sec-enr-mise-en-place` ; titre de `ci-compte-definitif-1913` corrigé en « exercices 1912, 1913 et 1914 » ; vue 21 relue à l'image).
 
 ## Réponses en bref
 

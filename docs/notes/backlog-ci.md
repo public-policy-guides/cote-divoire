@@ -987,5 +987,11 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   `scripts/gallica_openapi.py` (non faite par la session CI) : à la session qui l'a faite.
 - [x] #31, #32, #33 fusionnées le 2026-12-22 (accord de l'utilisateur) ; déploiement réussi (run 51135815744).
 - [ ] Vue 87 du compte 1937 (détail du chap. Ier) non resondée à l'image.
-- [ ] Enregistrement colonial pour le TODO de `_droits_enregistrement.qmd` (note `enregistrement-colonial.md` partielle).
+- [x] (fait le 2026-12-22, branche `benjello/modele-2-3-1`, PR #35) Enregistrement colonial : paragraphe en tête de
+  `#sec-enr-mise-en-place` (droits d'enregistrement et de greffe au budget local, 1910-1912, droit fixe / droits
+  proportionnels, exposé du compte de 1912 p. IX relu à l'image) ; titre de la référence `ci-compte-definitif-1913` corrigé
+  (volume 1912-1914). TODO resserré.
+- [ ] Enregistrement colonial, suite : texte fondateur (REC-ENR-1), texte des droits proportionnels après 1913 (REC-ENR-2),
+  texte post-indépendance de remplacement ; 1914 (vue 250) et 1904 à lire à l'image ; question à signaler à la session Sénégal
+  (décret rendant l'enregistrement applicable en AOF). Pistes : `docs/notes/budget-local-ci/enregistrement-colonial.md`.
 - [ ] Reprises : arrêtés de taux de capitation 1914-1915 (fascicules bd6t53607956, bd6t5360796k, bd6t5360797z) ; détail 1937 ch. II-XI.
