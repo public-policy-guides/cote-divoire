@@ -27,7 +27,8 @@
 
 ## Modèle OpenFisca
 
-- **Aucun modèle OpenFisca Côte d'Ivoire** disponible comme dépôt voisin
+- *(Périmé, corrigé le 2026-12-22 : le modèle existe, `../../openfisca-cote-d-ivoire`, v1.8.0 ; voir § du 2026-12-07.)*
+  **Aucun modèle OpenFisca Côte d'Ivoire** disponible comme dépôt voisin
   (`/home/benjello/projets/openfisca-cote-divoire` absent, aucun nom approchant). Le barème est donc
   saisi d'après les textes, pas lu via `socle.openfisca_params`. Quand un modèle existera : l'ajouter
   en dépendance locale de l'extra `site` et lire le barème via le socle (`inventaire`, `bareme`).
@@ -313,10 +314,14 @@ Besoins socle (à remonter, non modifié ici) :
 
 ## Modèle (constat du 2026-12-07, session « agents »)
 
-- [ ] `openfisca-cote-d-ivoire` : `parameters/.../bareme_its.yaml` (ITS 2024, sourcé) existe mais
+- [x] (fait, vérifié le 2026-12-22 par lecture du code : commit 28e576c du modèle, v1.1.0 ;
+  `impot_traitements_salaires.formula_2024_01_01` → `calculs_salaires.its_mensuel` lit `bareme_its` et `ricf`,
+  tests sur la note DGI n° 00026) `openfisca-cote-d-ivoire` : `parameters/.../bareme_its.yaml` (ITS 2024, sourcé) existe mais
   n'est lu par aucune formule ; `variables/impots_directs.py` lit encore l'ancien barème (IGR, non
   sourcé). À brancher (agent `modeliste`). Constat par lecture du code, non testé par simulation.
-- [ ] `README.md` (§ « Modèle OpenFisca ») et § « Modèle OpenFisca » ci-dessus disent qu'aucun modèle
+- [x] (fait le 2026-12-22 : README réécrit — modèle voisin, capture dans `data/instantanes.yml`, rendu sans le
+  modèle ; commentaire périmé `openfisca-core<35` retiré de `pyproject.toml`, le modèle 1.8.0 demande `>= 43`)
+  `README.md` (§ « Modèle OpenFisca ») et § « Modèle OpenFisca » ci-dessus disent qu'aucun modèle
   n'existe (cherché sous `openfisca-cote-divoire`) : il existe, `../../openfisca-cote-d-ivoire`
   (`OpenFisca-Core >=34.2.6,<36.0`, cf. § du 2026-11-30). À corriger.
 
@@ -599,7 +604,11 @@ changes » en impôts directs (SM/89/230). Reste :
 #### 6. Figure `None` si la série est vide (socle L. 1316) — cible `docs/notes/backlog-ci.md`
 
 
-- [ ] À reverser. A4 : « à vérifier » (demande un rendu ; fichier
+- [x] (vérifié le 2026-12-22) Les séries sont non vides (`ci-recettes-fiscales` et `ci-tofe-recettes` 2018-2022,
+  `ci-pib-nominal` 1990-2024) : les deux figures sont tracées. Repli essayé hors rendu (`figure_tabs(None, df vide)`) :
+  pas d'exception, onglet « Données » seul avec un tableau vide et son lien de téléchargement. Acceptable comme
+  garde-fou (une perte du cache serait vue par `ppg-pivots --status`) ; pas de changement.
+  À reverser. A4 : « à vérifier » (demande un rendu ; fichier
   `site/fr/fiscalite/_annexe_comptes_nation.qmd`, l. 144 au 20/12).
 
 Texte complet (socle, inchangé) :
@@ -610,13 +619,21 @@ Texte complet (socle, inchangé) :
 #### 7. CSL sans suffixe d'année (part CI de L. 1324) — cible `docs/notes/backlog-ci.md`
 
 
-- [ ] À reverser : « 1 CSL suivi dans le dépôt (sans `disambiguate-add-year-suffix`) : le recopier depuis le socle
+- [x] (fait le 2026-12-22) `site/guide.csl` supprimé : référencé nulle part, les 7 volumes rendent par
+  `csl: _socle_guide.csl` (copié par le socle, ignoré par git). Reste de 5152c04 (« plus de copies »).
+  À reverser : « 1 CSL suivi dans le dépôt (sans `disambiguate-add-year-suffix`) : le recopier depuis le socle
   ou le supprimer si le volume rend via `csl_pour_langue` » (texte d'origine : § 3 ci-dessus).
 
 #### 8. Libellés FCFA `rr_*` (reste de L. 909, à vérifier) — cible `docs/notes/backlog-ci.md`
 
 
-- [ ] À vérifier puis reverser : A4 note « reste 1 qmd CI » qui recopie les libellés `rr_*` ; le socle offre
+- [x] (vérifié le 2026-12-22) La clé `libelles` (3354bd3) sert aux blocs `bareme_reel` des **plans** de chapitre
+  (`squelette`/`engendrer`) ; `_impot_revenu.qmd` est écrit à la main : `fr.set_ui(rr_*)` y reste la bonne voie.
+  Deuxième usage des mêmes libellés FCFA : plan du Mali (`mali/docs/notes/fiscalite-impot-revenu-plan.yml`,
+  bloc `libelles`). Condition « deuxième usage » remplie → proposition **pour socle-uemoa** (libellés `rr_*` en FCFA
+  par défaut pour les pays UEMOA) : non portée ici, socle-uemoa sans backlog et avec des modifications d'une autre
+  session en cours ; à soumettre au chantier socle-uemoa.
+  À vérifier puis reverser : A4 note « reste 1 qmd CI » qui recopie les libellés `rr_*` ; le socle offre
   désormais la clé `libelles` du bloc `bareme_reel` (3354bd3). Entrée socle retirée (périmée) :
 
 > - [x] (périmée, nuit 20/12, A4) Libellés FCFA `rr_*` recopiés dans les trois chapitres : candidats à `socle-uemoa` (couche

@@ -52,9 +52,12 @@ uv run ppg-render --root . --site site
 
 ### Modèle OpenFisca
 
-Aucun modèle OpenFisca de la Côte d'Ivoire n'est disponible comme dépôt voisin à ce jour. Le barème
-de l'impôt est donc tracé à partir des **textes de loi** (annexes fiscales), pas d'un modèle. Quand
-un modèle existera, l'ajouter en dépendance de l'extra `site` (cf. `pyproject.toml`).
+Le modèle [`openfisca-cote-d-ivoire`](https://github.com/openfisca/openfisca-cote-d-ivoire) (dépôt voisin
+`../../openfisca-cote-d-ivoire`) porte les paramètres sourcés (ITS 2024 et barèmes antérieurs, cotisations,
+accises, enregistrement, SMIG…). Le guide ne l'importe pas : les valeurs des chemins déclarés dans
+`dispositifs/*.yml` sont capturées dans `data/instantanes.yml` et lues au rendu **sans le modèle** (recette
+de capture : docstring de `socle.instantanes`). Les dispositifs absents du modèle sont saisis d'après les
+**textes de loi**.
 
 ### Tests
 
