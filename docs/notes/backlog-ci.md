@@ -932,11 +932,13 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   retirée ; encadré « À reconstituer » mis à jour.
 - [x] Correction de l'inventaire CI : l'IR local figure **dès le compte 1933** (pas 1938) ; réaménagement de la capitation de
   1939 mal daté (la date du 1er janvier 1939 porte sur l'émission des rôles) ; IRVM institué en 1940 (OCR « 1910 »).
-- [ ] **EN ATTENTE** commit d'`aof.py` (socle-uemoa, session Sénégal) → `uv lock --upgrade-package socle-uemoa`,
-  `ppg-assemble`, golden recapturé (`_impot_revenu` + écart préexistant `_couverture_maladie`), branche
-  `benjello/antecedents-coloniaux-ir`, PR.
-- [ ] Registre `west-africa`, section `cote_d_ivoire` : deux entrées CI (JOCI cb32802066f, budget local cb41280719z) à
-  commiter (relecture humaine), **commit séparé** demandé par le Sénégal (wt_e0rcil03ze5p) : ajout partiel, hunk `cote_d_ivoire` seul.
+- [x] (2026-12-22, suite 20) Branche `benjello/antecedents-coloniaux-ir` : eea18c0 (section, références, glossaire, notes),
+  7b8ca4d (golden recapturé avec socle-uemoa local par PYTHONPATH ; `ppg-verify-all --no-render` OK). Non poussée.
+- [ ] **EN ATTENTE** push de socle-uemoa b2295e8 (`aof.py`, commité par la session Sénégal, push soumis à l'accord de
+  l'utilisateur) → `uv lock --upgrade-package socle-uemoa`, commit du lock, push de la branche, PR.
+- [ ] **EN ATTENTE relecture** Registre `west-africa`, section `cote_d_ivoire` : deux entrées CI (JOCI cb32802066f, budget
+  local cb41280719z ; note budget local complétée des montants lus 1933, 1937) + phrase CI dans `docs/inventaire.md`
+  (§ sources fédérales) : à commiter après relecture humaine, **commit séparé** (le Sénégal a commité le reste : 828d876).
 - [ ] Texte instituant l'IR local (1932-1933) : JOCI non numérisé après 1920 ; piste : exposé des motifs du budget primitif
   1933 (non sondé), ANOM BIB AOM 50111.
 - [ ] Capitation : arrêtés de taux 1902-1939 (balayage des sommaires JOCI 1902-1920, ~450 fascicules) ; relèvement de 1937.
