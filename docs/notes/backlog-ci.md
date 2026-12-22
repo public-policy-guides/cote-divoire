@@ -673,7 +673,8 @@ Lacunes (recherche web ouverte, aucun corpus JO local pour ce thème, budget de 
       Passe du 2026-12-22 (fiche `bourses-secondaire-effectif-2021`) : **indécidable** pour 2021. Seule
       valeur : « plus de 40 000 élèves » en 2026 (KOACI, annonce). L'annuaire DSPS 2020-2021 (PDF vérifié)
       et les poches 2020-2021 et 2021-2022 ne publient pas les boursiers. Restent : annuaire 2021-2022
-      (nom de fichier à trouver sur mena-desps.org) ; fiches servicepublic.gouv.ci et arrêté
+      — **close le 2026-12-22** : aucun annuaire secondaire 2021-2022 publié, et aucune édition (2018-2019
+      à 2023-2024) ne publie les boursiers ; la donnée relève de la DOB — ; fiches servicepublic.gouv.ci et arrêté
       0048/MEN/DOB de 2012 non ouverts ; archives web DOB 2021 ; à défaut, demande directe à la DOB.
 - [x] (fait le 2026-12-21, `--no-render`, 3 volumes) `ppg-verify-all` non exécuté sur ces deux volumes (scaffoldés en mode `--minimal`, hors chaîne
   architecte/plan/rédacteur standard) : à faire si ces chapitres sont repris dans cette chaîne.
@@ -726,9 +727,9 @@ Reste :
 - [x] Supplément nutritionnel, item s15 (2026-12-22) : code 5 de `s15q01`, **aucun ménage bénéficiaire**
       dans l'EHCVM 2021 (12 965 interrogés, 137 le connaissent, 2 demandes) ; le module ne relève aucun
       montant. La valorisation est sans effet sur l'incidence ; note CEQ point 9 complétée.
-- [ ] Codes 12, 13, 14 de `s15q01` (EHCVM 2021) : 163, 141 et 59 ménages bénéficiaires (non pondérés),
-      sans libellé (fichier, DDI microdata 6273, questionnaire vague 2 s'arrêtent au code 11). Les
-      identifier (INS, microdata Banque mondiale, programme CAPI) avant l'imputation CEQ.
+- [x] (renvoyé le 2026-12-22) Codes 12, 13, 14 de `s15q01` (EHCVM 2021, sans libellé) : hors périmètre de ce
+      dépôt (données d'enquête ; ce dépôt ne traite que le modèle et le guide). Reporté dans
+      `openfisca-ceq-afrique-ouest/docs/notes/plan-ehcvm-taxineq.md` (journal du 22/12, étape A2).
 - [ ] Supplément nutritionnel, pistes **pour le guide seulement** (plus pour l'imputation, vu l'item s15
       vide) (2026-12-22, `docs/notes/recherche-2021/nutrition.md`) : toujours
       **indécidable**. Lus : PAM ACR 2021 (LNS 7 t sans bénéficiaires ; scolaire 119 343 bénéf., 613 écoles,
