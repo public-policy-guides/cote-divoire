@@ -56,4 +56,5 @@ parametres:
     libelle: Rémunération par jour de travail
     champ: six heures par jour, cinq jours par semaine, contrat de six mois
     unite: FCFA
+    chemin: prestations.travaux_himo.remuneration_journaliere
     valeurs: {"2012-01-01": 2500}

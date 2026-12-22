@@ -89,9 +89,11 @@ parametres:
     libelle: Transfert monétaire trimestriel par ménage bénéficiaire
     champ: pendant trois ans à compter de l'enrôlement
     unite: FCFA
+    chemin: prestations.filets_sociaux_productifs.transfert_trimestriel
     valeurs: {"2016-12-01": 36000}
   - id: forfait_sortie
     libelle: Forfait de sortie (inclusion économique), versé une fois en fin de cycle
     champ: ménages en fin de cycle ; date de première application non relevée (première vague avant octobre 2020)
     unite: FCFA
+    chemin: prestations.filets_sociaux_productifs.forfait_sortie
     valeurs: {"2020-01-01": 72000}

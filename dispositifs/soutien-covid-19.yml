@@ -58,4 +58,5 @@ parametres:
     libelle: Transfert d'urgence par ménage vulnérable (montant total)
     champ: 3 × 25 000 FCFA en 2020 ; versé en une fois en 2021
     unite: FCFA
+    chemin: prestations.soutien_covid_19.transfert_menage
     valeurs: {"2020-05-01": 75000}
