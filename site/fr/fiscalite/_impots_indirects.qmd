@@ -101,8 +101,8 @@ compter du 17 janvier 2026 [@cidgi2026tauxreduit].
 
 ::: {.callout-note title="À confirmer"}
 Les quotités de TVA **antérieures à 2003** et les textes d'origine (passage au taux de 20 %, puis
-historique des taux réduits) restent à reconstituer sur les versions anciennes du Code général des
-impôts et les Journaux officiels.
+historique des taux réduits) ne sont pas identifiés ici (versions anciennes du Code général des
+impôts, Journaux officiels).
 :::
 
 ### Le rendement
@@ -110,11 +110,11 @@ impôts et les Journaux officiels.
 Dans le cadre macro-économique, la TVA est une **recette fiscale** du [TOFE](#g-tofe), comprise
 dans l'agrégat **« Recettes fiscales »**.
 
-::: {.callout-note title="Rendement à reconstituer"}
+::: {.callout-note title="Rendement non isolable"}
 Le TOFE détaillé de la BCEAO (base EDEN) 2018-2022 n'isole **aucune ligne TVA** : seul l'agrégat
 « Recettes fiscales » est disponible (non spécifique à la TVA)
-[@bceaoeden]. Le rendement propre de la TVA reste **à reconstituer** depuis une autre source
-(annuaires DGI, lois de règlement).
+[@bceaoeden]. Les annuaires de la DGI et les lois de règlement, qui pourraient isoler
+le rendement propre de la TVA, ne sont pas exploités ici.
 :::
 
 ## Les droits de douane
@@ -196,8 +196,8 @@ l'[annexe comptes nationaux](_annexe_comptes_nation.html).
 Cette page documente les **taux en vigueur** de la TVA et des droits de douane. Les droits d'accises
 (tabac, alcools, produits pétroliers), les taxes spécifiques et les régimes dérogatoires
 (exonérations d'investissement, zones franches) relèvent d'autres chapitres, non traités ici. Les
-tarifs douaniers nationaux antérieurs à l'union douanière restent **à reconstituer à partir des
-Journaux officiels**.
+tarifs douaniers nationaux antérieurs à l'union douanière ne sont pas
+identifiés ici.
 :::
 
 ## Base législative {.unnumbered}

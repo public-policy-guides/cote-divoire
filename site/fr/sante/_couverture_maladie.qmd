@@ -6,11 +6,7 @@ La **Couverture maladie universelle** (CMU) est le régime obligatoire d'assuran
 
 {{< include _gen/cmu-valeurs.md >}}
 
-## Continuités et ruptures
-
-Les étapes sont datées et rattachées à leur texte quand il a pu être identifié ; plusieurs décrets d'application n'ont pas été ouverts directement dans la recherche qui a produit ce chapitre (voir la note de méthode).
-
-{{< include _gen/cmu-chronologie.md >}}
+{{< include _gen/cmu-registre.md >}}
 
 ## Chiffres publiés
 

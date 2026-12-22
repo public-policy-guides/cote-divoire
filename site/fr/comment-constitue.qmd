@@ -6,7 +6,7 @@ Les textes de loi sont lus dans les ordonnances, lois de finances et leurs annex
 les éditions officielles du Code général des impôts. **Chaque affirmation renvoie au texte qui la
 fonde**, pour que le lecteur puisse la vérifier lui-même. Les barèmes sont saisis d'après ces textes
 et les publications de la Direction générale des impôts, citées avec leur source. On distingue
-toujours ce qui est **vérifié** de ce qui reste **à reconstituer**.
+toujours ce qui est **vérifié** de ce qui n'est **pas établi**.
 
 ## La datation : continuités et ruptures
 
@@ -14,7 +14,7 @@ Chaque dispositif est présenté **dans sa durée**, et non comme un état figé
 où la règle ne change pas (continuités) et les changements (ruptures), datés et rattachés au texte
 qui les introduit — ordonnance, loi de finances, article du Code. On remonte aussi loin que les
 textes le permettent, l'époque coloniale comprise ; ce qui n'a pu être établi est signalé comme
-**à reconstituer**, jamais inventé.
+**non établi**, jamais inventé.
 
 ## Les barèmes chiffrés
 
