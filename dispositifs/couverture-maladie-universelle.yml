@@ -147,6 +147,7 @@ parametres:
     libelle: Cotisation au régime général de base
     champ: par personne assurée et par mois (au régime d'assistance médicale, prise en charge par l'État)
     unite: FCFA
+    chemin: prelevements_obligatoires.prelevements_sociaux.cmu_cotisation_mensuelle
     valeurs: {"2017-02-22": 1000}
     etapes: {"2017-02-22": cmu-cotisation#1}
   - id: cotisation_part

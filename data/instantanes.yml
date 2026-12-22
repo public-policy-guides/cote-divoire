@@ -1,4 +1,9 @@
 _metadonnees:
+  couverture-maladie-universelle.cotisation_mensuelle:
+    reference:
+    - Communiqué du Conseil des ministres du 22 février 2017 (décret n° 2017-123 fixant
+      le montant et les modalités de recouvrement des cotisations ; cotisation de
+      1 000 F CFA par personne et par mois) - https://blog.ivoire-juriste.com/2017/02/les-differents-projets-de-decrets-adoptes-en-conseil-des-ministres-cote-divoire.html
   couverture-maladie-universelle.cotisation_part:
     reference:
     - Communiqué du Conseil des ministres du 22 février 2017 (décret n° 2017-123 fixant
@@ -406,6 +411,19 @@ _metadonnees:
     - Décret n° 61-175 du 18 mai 1961 fixant les modes de publication des lois et
       actes réglementaires (JORCI du 8 juin 1961), art. 1er (exécution trois jours
       francs après la publication au JO) - https://lexterra.ci/data/textes_autres/Publication/1961-05-18_D61-175_Publication.pdf
+  filets-sociaux-productifs.forfait_sortie:
+    reference:
+    - Banque mondiale, Implementation Completion and Results Report, Côte d'Ivoire
+      Productive Social Safety Net Project (P143332), 25 juin 2024, § 15 (i), p. 9
+      - https://documents.worldbank.org/curated/en/099070324080526823/pdf/BOSIB-b370c194-1f21-4147-ac7d-07dcbd2e5ace.pdf
+  filets-sociaux-productifs.transfert_trimestriel:
+    reference:
+    - Banque mondiale, Implementation Completion and Results Report, Côte d'Ivoire
+      Productive Social Safety Net Project (P143332), 25 juin 2024, § 15 (i), p. 9
+      ; § 23, p. 10 ; tableau 2 - https://documents.worldbank.org/curated/en/099070324080526823/pdf/BOSIB-b370c194-1f21-4147-ac7d-07dcbd2e5ace.pdf
+    - Gouvernement de Côte d'Ivoire, Bilan 2011-2020, fiche Solidarité, p. 4 - https://bilan2011-2020.gouv.ci/fichier/theme/1602507980Fiche-SOLIDARITE.pdf
+    - DGBF, Rapports annuels de performance 2021, ministère de la Solidarité, programme
+      3, p. 1508-1515 (quatre versements trimestriels de 36 000 F en 2021) - https://www.dgbf.ci/wp-content/uploads/2024/04/Rapport-Annuel-de-Performance-2021.pdf
   impot-revenu.bareme_cn:
     attestee_le: '1978-01-01'
     reference:
@@ -468,6 +486,13 @@ _metadonnees:
       édition 2022, 2.1.1 IS, p. 18 du PDF - https://www.ccge-ci.com/nos-ressources/item/download/8_029539181e06212e20f87a24cd712043
     - FMI, SCR 98/46, Summary of the Tax System as of December 31, 1997, 1.2.2 ITS,
       p. 41 (p. 43 du PDF) - https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf
+  soutien-covid-19.transfert_menage:
+    reference:
+    - UGP Filets sociaux (ministère de la Solidarité), « Lutte contre le Coronavirus
+      - le Gouvernement accorde des transferts monétaires de 25 000 F CFA à des ménages
+      vulnérables », 4 mai 2020 (« soit un montant cumulé de 75 000 F CFA ») - https://filetsociaux-ci.org/lutte-contre-le-coronavirus-le-gouvernement-accorde-des-transferts-monetaires-de-25-000-f-cfa-a-des-menages-vulnerables/
+    - Ministère de la Solidarité et de la Lutte contre la pauvreté, Rapport d'activités
+      du FSS COVID-19, décembre 2021, p. 6 ; annexe p. 10-11 - https://solidarite.gouv.ci/uploads/doc/Rapport_dactivit%C3%A9s_du_Fonds_Sp%C3%A9cial_de_Solidarit%C3%A9_et_de_Soutien_(FSS_COVID-19)_DECEMBRE_2021.pdf
   taxe-fonciere.exploitations_agricoles:
     reference:
     - DGI, Le système fiscal ivoirien (2024) — impôts fonciers, p. 36-43 du PDF (IRF
@@ -652,6 +677,13 @@ _metadonnees:
       taux de 11 %, art. 153 et 158) et art. 16 (TVHA due par les possesseurs), p.
       75 et 78-79 du PDF (pages imprimées 33 et 36-37) - https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf'
     - Code général des impôts (version HTML DGI 2026), art. 158, 164, 165, 166 - https://dgi.cgici.com/V2026/page-41.html
+  travaux-himo.remuneration_journaliere:
+    reference:
+    - Banque mondiale, Implementation Completion and Results Report, Emergency Youth
+      Employment and Skills Development Project (PEJEDEC, P122546), 29 juin 2021,
+      p. 18, note 20 (« The jobs were paid FCFA 2,500 […] per workday ») - http://documents.worldbank.org/curated/en/695651626689625495/pdf/Cote-dIvoire-Emergency-Youth-Employment-and-Skills-Development-Project.pdf
+    - UCP-PEJEDEC, Résultats à court terme — THIMO, note de politique, p. 1 et 3 («
+      environ 55 000 FCFA par mois ») - http://www.pejedec.org/content/download/policy_note_thimo_pejedec_pdf.pdf
   tva.taux_normal:
     attestee_le: '1982-01-01'
     reference:
@@ -676,6 +708,8 @@ _metadonnees:
     - FMI, SCR 98/46, Summary of the Tax System as of December 31, 1997, 5.1.1 VAT
       (reduced 11 %), p. 44 (p. 46 du PDF) - https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf
     - Banque mondiale, DRD-227, février 1987, p. 12 (p. 19 du PDF) - https://documents1.worldbank.org/curated/en/632961468770351612/pdf/multi-page.pdf
+couverture-maladie-universelle.cotisation_mensuelle:
+  '2017-02-22': 1000
 couverture-maladie-universelle.cotisation_part:
   '2017-02-22': 500
 droits-accises.boissons:
@@ -839,6 +873,10 @@ droits-enregistrement.vente_immeubles:
   '2013-05-19': 0.07
   '2014-04-22': 0.06
   '2015-04-14': 0.04
+filets-sociaux-productifs.forfait_sortie:
+  '2020-01-01': 72000
+filets-sociaux-productifs.transfert_trimestriel:
+  '2016-12-01': 36000
 impot-revenu.bareme_cn:
   '1950-01-01':
   - - 0.0
@@ -912,6 +950,8 @@ impot-revenu.bareme_its:
 impot-revenu.taux_is:
   '1950-01-01': 0.015
   '2024-01-01': null
+soutien-covid-19.transfert_menage:
+  '2020-05-01': 75000
 taxe-fonciere.exploitations_agricoles:
   cacao_cafe:
     '2014-01-01': 5000
@@ -946,6 +986,8 @@ taxe-fonciere.irf_personnes_physiques:
 taxe-fonciere.tvha:
   '2014-01-01': 0.02
   '2026-01-01': 0.002
+travaux-himo.remuneration_journaliere:
+  '2012-01-01': 2500
 tva.taux_normal:
   '1950-01-01': 0.25
   '1994-01-01': 0.2

@@ -888,7 +888,7 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   part salarié/employeur 500 F → `cmu_obligatoire`), plan `docs/notes/sante-cmu-plan.yml`, page en blocs `_gen`
   (valeurs, chronologie, base législative) ; instantané capturé sur origin/master 2.1.1 ; `ppg-contribute
   --references` : 0 écart. Reste sans chemin : `cotisation_mensuelle` (total 1 000 F absent du modèle).
-- [ ] Modèle (local, non poussé) : commit 0871882 « Ignore pi ghost-autocomplete input history » sur master local
+- [x] (2026-12-22 : poussé, fusionné par openfisca-cote-d-ivoire#109, 125fb76) Modèle (local, non poussé) : commit 0871882 « Ignore pi ghost-autocomplete input history » sur master local
   d'openfisca-cote-d-ivoire (.gitignore seulement) — pousser ou abandonner.
 - [ ] Juriste, 2e passe (2026-12-22, ~3 min, tout indécidable) : juriafrica et assemblee-nationale.ci injoignables
   (000), finances.gouv.ci 403/500, catalogue biblio.cndj.ci non interrogeable, openedition rdctss/5484 bloqué (Anubis).
@@ -897,3 +897,18 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   1er juillet 2019 » (= date des formules du modèle) ; Wikipédia : 01/10/2024 (phase active) ; Koaci n° 129006
   (« paiement repoussé de quatre mois », corps non lu). Pistes : autre IP pour juriafrica, demande à la CNDJ,
   exposé des motifs de la loi de ratification, communiqué CNAM/CNPS daté.
+
+## 2026-12-22 (suite 16) — paramètres des transferts versés au modèle
+
+- [x] Modèle : PR openfisca-cote-d-ivoire#110 (2.2.0, fusionnée le 2026-12-22, f7ba2be) : `cmu_cotisation_mensuelle` (1 000 F),
+  `prestations.filets_sociaux_productifs.{transfert_trimestriel,forfait_sortie}`, `prestations.soutien_covid_19.transfert_menage`,
+  `prestations.travaux_himo.remuneration_journaliere` ; sources reprises des dispositifs ; `make test` vert.
+- [x] (fait le 2026-12-22, branche `benjello/transferts-chemins` : chemins posés, instantané et arbre recapturés sur
+  origin/master 2.2.0, `ppg-contribute --references` : 0 écart ; golden recapturé — l'écart sur `_couverture_maladie`
+  préexistait sur main, rendu identique avant/après) Après fusion de #110 : poser les `chemin:` dans `dispositifs/{couverture-maladie-universelle,filets-sociaux-productifs,soutien-covid-19,travaux-himo}.yml`,
+  recapturer l'instantané sur origin/master (/tmp/of-pays), `ppg-contribute --references` → 0 sans chemin, _gen et golden.
+- [ ] Modèle : PR brouillon openfisca-cote-d-ivoire#111 (2.3.0, empilée sur #110) : variables `pfsp_*`, `soutien_covid_transfert`,
+  `thimo_remuneration`, agrégat `transferts_monetaires_publics` sur bénéficiaires en entrée. À trancher avant de la sortir du
+  brouillon : THIMO transfert ou revenu d'activité ; borner le FSS à 2020-2021 ; branchement CEQ (imputation EHCVM s15,
+  double classement PFSP cohorte 4 / COVID). Base passée à master après fusion de #110.
+- [ ] Reste sans chemin : `bourses-scolaires` (`bourse_entiere`, `demi_bourse`) → à verser au modèle si utile.

@@ -2,8 +2,8 @@
  "#resultats": {
   "_annexe_comptes_nation.qmd": "d1d47b7732e5a5276fa4837096a9bb45b64a019d",
   "_droits_enregistrement.qmd": "cce9ebed7d4c92ec3d4f073e65494fa9fe52e766",
-  "_impot_revenu.qmd": "3e509e20b45061f404fe22522f7a82a1b99df6e3",
-  "_impots_indirects.qmd": "f2f681759095ab0b75599f4babfca0f34ca1d30b"
+  "_impot_revenu.qmd": "84a3dae32b1697275b7ecd170c5eac8f1ef5fd82",
+  "_impots_indirects.qmd": "2c1b05b725984e2cc6a1cd88266a08bf93b01980"
  },
  "_annexe_comptes_nation.qmd": {
   "catalog.yml": "384f470121bcc50e0a4176b68138bbf44a31bac6",
@@ -23,7 +23,7 @@
  },
  "_impot_revenu.qmd": {
   "catalog.yml": "384f470121bcc50e0a4176b68138bbf44a31bac6",
-  "data/instantanes.yml": "57b7923e657db61ca7e35bb4baea3649fc9be075",
+  "data/instantanes.yml": "cea584adbfc333ed2a926885c26510529f38f30d",
   "data/seriescache/ci-ipc.csv": "07689c780cb4486d857a375f212dd81d7032d839",
   "dispositifs/impot-revenu.yml": "b9e16b60db9ecfde78d87d654c5e990d19200e2e",
   "plan-macro.yml": "b3e5574d9ef45075702c308afb64f69fb8cb8b80",
