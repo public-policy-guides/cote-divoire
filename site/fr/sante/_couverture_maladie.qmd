@@ -21,7 +21,7 @@ Markdown(dispositif.chronologie_md(disp))
 
 ## Chiffres publiés
 
-- **Cotisation** : 1 000 FCFA par mois et par personne assurée au régime général de base (décret n° 2017-123 du 22 février 2017, rapporté par Wikipédia et par la *Revue de droit comparé du travail et de la sécurité sociale*, 2023 ; le texte du décret n'a pas été trouvé en libre accès). Au régime d'assistance médicale, la cotisation est prise en charge par l'État.
+- **Cotisation** : 1 000 FCFA par mois et par personne assurée au régime général de base (décret n° 2017-123 du 22 février 2017, dont le communiqué du Conseil des ministres du même jour donne le montant ; le texte du décret n'a pas été trouvé en libre accès). Au régime d'assistance médicale, la cotisation est prise en charge par l'État. Pour les salariés du secteur privé, le portail du service public, dans une fiche antérieure aux décrets de 2017, répartit la cotisation à parts égales entre l'employeur et le salarié ; aucun texte réglementaire lu ne le confirme.
 - **Prise en charge** : 70 % du tarif des actes et des médicaments par la CNAM, ticket modérateur de 30 % à la charge de l'assuré du régime général de base (CNAM, *Actes et tarification de la CMU*, 2019 ; Service public de Côte d'Ivoire). Au régime d'assistance médicale, la couverture est totale.
 - **Tarifs des consultations** (arrêté interministériel du 4 janvier 2019, présenté par la CNAM) : 100 FCFA en établissement sanitaire de premier contact rural, 500 FCFA en centre de santé urbain, 1 000 ou 2 000 FCFA (généraliste ou spécialiste) en hôpital général, 1 500 ou 2 500 FCFA en centre hospitalier régional, 5 000 FCFA (spécialiste) en centre hospitalier universitaire.
 

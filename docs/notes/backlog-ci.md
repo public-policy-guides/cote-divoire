@@ -754,7 +754,11 @@ Reste :
       **indécidable** (ni LR ni RELF 2021) — piste close ; (fait le 2026-12-21 : étape 2021 de `travaux-himo` et chapitre THIMO) THIMO de l'Agence
       Emploi Jeunes (5 977 jeunes, 572 701 939 FCFA, p. 1283 imprimée) ; bourses MESRS (36,6 Mds,
       p. 632) non versées (enseignement supérieur hors périmètre actuel du chapitre).
-- [ ] Textes non trouvés en libre accès : décrets CMU 2017-46, 2017-47, 2017-123 ; décret 2019-498 ;
+- [ ] Textes non trouvés en libre accès (relance juriste 2026-12-22, ~20 min : toujours indécidables ; juriafrica.com
+      injoignable, fiches 30452/30453 sur 2017-46/47 à retenter ; NATLEX : titres seuls) : décrets CMU 2017-46, 2017-47,
+      2017-123 (montant connu par le communiqué du CM du 22/02/2017, versé au dispositif CMU, statut « verifie ») ;
+      décret 2019-498 du 12/06/2019 (c'est la **gratuité ciblée**, « exemption sélective », pas la CMU : cité par la
+      Cour des comptes, audit CHU de Treichville 2016-2020, art. 7, 15-17) ;
       arrêtés 003 et 253 de 2019 ; arrêté 0048/MEN/DOB de 2012 ; ordonnance 2020-382 ; décret 2020-997
       à relire sur le scan (extraits pris sur une transcription).
 - [x] Supplément nutritionnel et PAM 2021 (2026-12-21, note CEQ lignes 1, 3, 4) : vivres contre travail
@@ -850,15 +854,29 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   il vise un arrêté n° 043 du 15/03/2021 antérieur) donné en exemple dans `petrole-2014`, **pas** entré dans la série
   (arrêtés suivants inconnus). Nouvelle étape `petrole-2025` : part électricité au 01/07/2025 (ord. 2025-406, CGI
   art. 411 : 20/20/5 F/l, 20 F/kg DDO et fuel-oil). _gen, golden recapturés ; verify-all, acceptance OK.
-- [x] TSU, ord. 2025-406 (2026-12-22, branche `benjello/tsu-ord-2025-406`, non commitée) : communiqué du Conseil des
+- [x] TSU, ord. 2025-406 (2026-12-22, PR #18 fusionnée) : communiqué du Conseil des
   ministres du 18/06/2025 (copie Fratmat, lu sur pièce) : l'ordonnance ne modifie que l'art. 411 ; adoptée avec
   l'abrogation de la TSDAR (ord. 2018-643) ; ~2/3 des prélèvements TSDAR deviennent « une nouvelle composante de la
   TSU » → la part électricité s'ajoute aux parts Budget et FER, art. 408 non modifié. Étape `petrole-2025`
   réécrite, _gen et golden recapturés, verify-all et acceptance OK. Modèle inchangé (tarif légal art. 408).
-- [ ] TSU : texte même de l'ord. 2025-406 et de l'ordonnance d'abrogation de la TSDAR (JO, hors libre accès ; loi
+- [ ] TSU : texte même de l'ord. 2025-406 et de l'ordonnance d'abrogation de la TSDAR (n° 2025-405 du 18/06/2025,
+  effet 01/07/2025 selon CINEWS ; versé au dispositif le 2026-12-22 ; ratification votée par l'AN le 12/05/2026) (JO, hors libre accès ; loi
   de ratification adoptée par le Sénat, RTI 06/11/2026, non lue) ; TSDAR elle-même (2018-2025) absente du guide
   (tarifs, assiette) ; éventuel tarif total de la TSU après juillet 2025 (DGH, structure des prix). Série des arrêtés mensuels de la part Budget (DGH, JO) ; date d'effet de l'ord.
   2014-50 (indécidable en libre accès). Modèle : `tsu_litre`/`tsu_kilogramme` restent « sans chemin » — ne les
   ajouter qu'avec la convention retenue — fait : tarif légal art. 408 (décision du 2026-12-22), modèle 2.1.0.
 - [x] (socle) `ppg-assemble` ne rend pas de nouveau un chapitre quand seul un `dispositifs/*.yml` change (texte ancien
   dans `_site` ; il a fallu `quarto render _droits_accises.qmd --cache-refresh`). Signalé au backlog du socle (2026-12-22) ; non reproduit au rendu suivant.
+
+## 2026-12-22 (suite 14) — PR #18 fusionnée ; CMU et TSDAR (branche `benjello/cmu-communique-tsdar`)
+
+- [x] PR #18 fusionnée (pas de CI sur PR ; déploiement Pages sur `main`).
+- [x] CMU : cotisation 1 000 F/personne/mois appuyée sur le communiqué du CM du 22/02/2017 (copie Ivoire-Juriste, lu
+  sur pièce) → bloc « cotisation » passé à `verifie` ; partage 50/50 employeur-salarié (privé) d'après la fiche
+  servicepublic.gouv.ci (antérieure à 2017), laissé « annonce » dans le texte. Chapitre santé ajusté.
+- [x] TSU : ordonnance d'abrogation de la TSDAR nommée (2025-405) dans l'étape `petrole-2025` (Le Mandat Express
+  26/03/2026, CINEWS). _gen, golden recapturés ; verify-all, acceptance OK.
+- [ ] Modèle : le partage 50/50 de la cotisation CMU (`sante_salarie`) et la date des premiers prélèvements (phase
+  active 01/10/2024 non vérifiée sur pièce) restent sans texte réglementaire lu.
+- [ ] Pistes non suivies : biblio.cndj.ci, assemblee-nationale.ci (rapport de commission sur 2025-406), droit-afrique,
+  legal.ci, cnam.ci ; finances.gouv.ci (HTTP 500, article AN du 12/05/2026 sur 2025-406).
