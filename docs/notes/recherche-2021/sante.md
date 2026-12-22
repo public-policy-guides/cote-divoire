@@ -49,6 +49,20 @@ par code et par libellé, 2026-12-22). Les volumes du RAP (352 210 kits d'accouc
 d'actes 2021 reste **indécidable** : ni le RAP ni le RASS (snisdiis.com/rass/ s'arrête à 2020 au 2026-12-22 ;
 le RASS 2020 ne cite la gratuité qu'une fois, sans chiffre) ne le publient.
 
+**Exécution 2021, total (passe du 2026-12-22, suite 5).** Projet de rapport de présentation du projet de loi
+de règlement 2021 (DGBF, nov. 2022, `official-gazettes/cote-divoire/2022/PROJET-DE-RAPPORT-DE-PRESENTATION-DU-PROJET-DE-LOIS-DE-REGLEMENT-POUR-LANNEE-2021.pdf`,
+copie `west-africa/corpus/cote_ivoire/dgbf/lr-2021-rapport-presentation.pdf`), § I.2.1.1.1.3, p. 15
+imprimée (PDF p. 20), parmi les dépenses d'acquisition de biens et services : « la gratuité des soins ciblés
+pour un montant de 11 344 137 792 FCFA » (statut `verifie`, rang 1-2 : **projet** de rapport, dépense
+exécutée). Pas de prévision associée dans la phrase ; le rattachement aux trois lignes DAF (17,3 Mds
+programmés) est une **inférence** (même nature, même intitulé), non lue. L'annexe XII du même document
+(PDF p. 160) redonne l'activité FAS 78074000695 : prévu 600 000 000, mandaté 819 997 942. Les annexes par
+nature et programme s'arrêtent à l'action 22069 (« Renforcement de la lutte contre la maladie ») : pas de
+détail par activité → exécution **ligne par ligne indécidable** sur cette pièce. Cour des comptes, rapport
+sur l'exécution de la loi de finances 2021 (`cour-comptes/relf-2021.pdf`, 82 p., couche texte lisible) :
+aucune occurrence de « gratuité » (recherche 2026-12-22) → rien de plus. Versé au chapitre
+`site/fr/sante/_gratuite_ciblee.qmd` et au dispositif `gratuite-ciblee-soins`.
+
 ## 3. Moustiquaires (MILDA)
 
 | Programme s15 | Barème / valeur 2021 | Unité | Source | Extrait exact | Statut |
