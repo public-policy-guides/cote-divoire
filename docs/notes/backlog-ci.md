@@ -994,4 +994,11 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - [ ] Enregistrement colonial, suite : texte fondateur (REC-ENR-1), texte des droits proportionnels après 1913 (REC-ENR-2),
   texte post-indépendance de remplacement ; 1914 (vue 250) et 1904 à lire à l'image ; question à signaler à la session Sénégal
   (décret rendant l'enregistrement applicable en AOF). Pistes : `docs/notes/budget-local-ci/enregistrement-colonial.md`.
-- [ ] Reprises : arrêtés de taux de capitation 1914-1915 (fascicules bd6t53607956, bd6t5360796k, bd6t5360797z) ; détail 1937 ch. II-XI.
+- [x] PR #35 fusionnée le 2026-12-22 (accord de l'utilisateur), déploiement réussi (run 51139349159).
+- [x] (fait le 2026-12-22, branche `benjello/capitation-1915`) Arrêté n° 1222 du 12/11/1914 (taux de capitation 1915, 2 F 50 à
+  5 F par cercle/district/tribu, JOCI 15/11/1914 p. 489-490, lu à l'image ; vue 27 resondée) versé à `#sec-ir-colonial` ;
+  note `capitation-taux-1915.md` ; réf. `ci-arrete-capitation-1914` (+ `ci-arrete-roles-capitation-1914`, non citée).
+- [ ] Capitation, suite (`capitation-taux-1915.md` § Reports) : arrêté GG du 21/11/1912 (taux extrêmes) et GG du 30/09/1908 ;
+  discordance de visas 30 sept. / 30 déc. 1908 ; arrêté du 25/06/1913 (taux 1914) ; série annuelle 1909-1920 ; total 8 542,50 F
+  de l'arrêté n° 1226 (vue 29, OCR). Mise en garde : `gallica_openapi.py chercher` muet alors que l'OCR contient le mot.
+- [ ] Détail 1937 ch. II-XI.

@@ -41,6 +41,15 @@ chefs de canton ou de village, qui reçoivent une remise pouvant atteindre 25 % 
 recouvrées. Il se paie en monnaie ayant cours légal, mais l'or, l'ivoire, le caoutchouc et les
 produits du cru sont acceptés selon une mercuriale [@ci-arrete-capitation-1901].
 
+Le taux uniforme ne dure pas. À la veille de la Première Guerre mondiale, le lieutenant-gouverneur
+fixe chaque année le taux de la capitation par arrêté local, dans des « taux extrêmes » arrêtés
+par le Gouverneur général de l'Afrique occidentale française (arrêté du 21 novembre 1912). Pour
+1915, l'arrêté n° 1222 du 12 novembre 1914, signé Angoulvant, module le taux par cercle, district
+ou tribu entre 2 francs 50 et 5 francs par tête : 5 francs pour la « population flottante pour
+toute la Colonie » et pour les cercles d'Assinie, de Bassam, des Lagunes et de l'Indénié, 4 francs
+dans les cercles baoulé et du N'Zi-Comoé, 2 francs 50 dans le district de Bouna ou une partie des
+cercles de Lahou et du Haut-Cavally [@ci-arrete-capitation-1914].
+
 Les recettes de la capitation entrent au [budget local](#g-budget-local) de la colonie. Ses comptes
 définitifs la rangent, sous le nom d'**impôt personnel**, en tête des « impôts perçus sur rôles ».
 Jusqu'en 1932, cet article ne comprend que l'impôt personnel des indigènes, celui des Européens et
