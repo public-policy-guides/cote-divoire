@@ -8,6 +8,15 @@ références relevées aux index (CNDJ, abidjan.net, codinorm) et dans les annex
 Dates d'effet « calculées » : décret n° 61-175, trois jours francs après parution au JO, lecture de la
 note DGI n° 4359 du 29-12-2017 (p. 3, https://budget.gouv.ci/doc/loi/ANNEXE%20FISCALE%202018.pdf).
 
+Précision (2026-12-22, décret lu : JORCI du 8 juin 1961, p. 813,
+https://lexterra.ci/data/textes_autres/Publication/1961-05-18_D61-175_Publication.pdf) : art. 1er, délai uniforme
+de trois jours francs, sans délai de distance ; **art. 2, le jour de publication est celui « constaté » sur un registre
+spécial tenu par le ministre de l'Intérieur**, non la date imprimée du JO ; art. 3-5, procédure d'urgence (affichage
+en préfecture), applicable dès l'affichage. Une date calculée sur la date imprimée du JO est donc une **borne
+inférieure** : la date réelle peut être plus tardive (cas de la loi n° 70-209 : JO spécial du 15/04/1970 + 3 jours
+francs = 19/04, date retenue par les douanes = 26/04, circulaire n° 66). Préférer, quand elle existe, la date
+d'application donnée par l'administration (circulaire, note DGI).
+
 ## 1. Tabacs (`dispositifs/droits-accises.yml`, paramètre `tabacs`, étape `tabacs-2018`)
 
 - **38 % au 2018-01-02** (pas 01-01) : annexe fiscale, loi n° 2017-870, art. 9 ; JO n° 7 spécial du
