@@ -14,7 +14,7 @@ Ce guide documente, dispositif par dispositif, la fiscalité de la Côte d'Ivoir
 
 ::: {.sommaire-parties}
 
-### III. Les revenus du travail et de l'activité {#partie-1}
+### I. Les revenus du travail et de l'activité {#partie-1}
 
 [Formation et affectation primaire des revenus]{.etiquette-compte}
 
@@ -24,7 +24,7 @@ Le salaire minimum interprofessionnel garanti : ses montants successifs et les t
 
   Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.
 
-### IV. Impôts, cotisations et prestations {#partie-2}
+### II. Impôts, cotisations et prestations {#partie-2}
 
 [Distribution secondaire du revenu]{.etiquette-compte}
 
@@ -46,7 +46,7 @@ Ce que l'État et les caisses prélèvent et servent : impôt sur les traitement
 
   Les transferts monétaires aux ménages : filets sociaux productifs, soutien d'urgence COVID-19 et travaux à haute intensité de main-d'œuvre.
 
-### V. Santé et éducation {#partie-3}
+### III. Santé et éducation {#partie-3}
 
 [Redistribution du revenu en nature]{.etiquette-compte}
 

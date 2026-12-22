@@ -29,7 +29,7 @@ site:
   toc_depth: 4
   freeze: true
 parties:
-- titre: III. Les revenus du travail et de l'activité
+- titre: I. Les revenus du travail et de l'activité
   compte: revenus_primaires
   resume: 'Le salaire minimum interprofessionnel garanti : ses montants successifs et les textes
     qui les fixent.'
@@ -40,7 +40,7 @@ parties:
     chapitres:
     - index.qmd
     - _salaire_minimum.qmd
-- titre: IV. Impôts, cotisations et prestations
+- titre: II. Impôts, cotisations et prestations
   compte: distribution_secondaire
   resume: 'Ce que l''État et les caisses prélèvent et servent : impôt sur les traitements et salaires,
     impôts indirects, droits d''enregistrement, taxe foncière et accises ; cotisations sociales et
@@ -90,7 +90,7 @@ parties:
     - _filets_sociaux.qmd
     - _soutien_covid.qmd
     - _travaux_himo.qmd
-- titre: V. Santé et éducation
+- titre: III. Santé et éducation
   compte: redistribution_nature
   resume: 'Les transferts sociaux en nature : soins et école que l''État fournit ou prend en charge.'
   volumes:
