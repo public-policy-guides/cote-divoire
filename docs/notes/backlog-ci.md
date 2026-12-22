@@ -711,6 +711,7 @@ Reste :
       inactif en 2021 (rapport annuel PAM) ; assistance générale PAM 2021 = 29 758 pers., 502 525 USD +
       654 t, sans ration par personne ; supplément nutritionnel **indécidable** (7 t de LNS sans
       bénéficiaires ; vitamine A et malnutrition aiguë sévère : effectifs RAP 2021, sans valeur).
+- [x] Supplément nutritionnel : valeur nulle signalée (décision du 2026-12-22, note CEQ point 9 de la méthode).
 - [ ] Supplément nutritionnel, pistes non suivies : UNICEF Côte d'Ivoire 2021 (ATPE), PNN/sante.gouv.ci,
       Banque mondiale projet nutrition (P161770) ; intitulé exact de l'item s15 dans le questionnaire
       EHCVM ; PAM : annexe des bénéficiaires par activité et section repas scolaires (119 300 enfants,
@@ -753,9 +754,12 @@ PR #3 fusionnée (3244975) ; déploiement bloqué par le golden (accueil modifi�
 - [x] Infobulles du glossaire des 3 volumes ; liens « Comment ce guide est constitué » vers la page du site ;
       formulations de recherche retirées du texte rendu (`gratuite-education-primaire`, `soutien-covid-19`).
 - [x] Assemblage `--optimize`, `ppg-acceptance` OK, golden recapturé (32 pages), `ppg-verify-all` OK.
-- [ ] Commit, PR, fusion (déploiement) — accord utilisateur.
-- [ ] `site/fr/{sante,education,protection-sociale}/comment-constitue.qmd` orphelins (plus listés) : supprimer.
-- [ ] Infobulles de `cotisations-sociales`, `marche-travail`, `retraites` périmées (copie ancienne du glossaire,
-      ≠ fiscalite) : les régénérer (ou lister `_glossaire.qmd` pour que l'assemblage s'en charge).
-- [ ] Contrôle `jargon_depouillement` : sur un site non assemblé (CI `--no-render`) il ne lit que les .qmd et
-      manque le texte engendré des dispositifs ; à signaler au socle (lire les YAML des dispositifs).
+- [x] Commit, PR #4, fusion. Déploiement en échec : titres renumérotés III/IV/V (session parallèle, même copie)
+      partis dans la PR #4 ; rétablis I/II/III par la PR #5 (worktree séparé), déploiement vert le 2026-12-22,
+      3 volumes en ligne.
+- [ ] Renumérotation III/IV/V : si la session « comptes nationaux » prévoit des parties en tête, la refaire
+      avec ces parties dans la même PR (et recapturer le golden).
+- [x] `site/fr/{sante,education,protection-sociale}/comment-constitue.qmd` orphelins : supprimés (2026-12-22, non commité).
+- [x] Infobulles de `cotisations-sociales`, `marche-travail`, `retraites` : alignées sur celles de fiscalite
+      (2026-12-22). Reste à faire régénérer par l'assemblage pour éviter une nouvelle dérive.
+- [x] Contrôle `jargon_depouillement` sans site assemblé : signalé au backlog du socle (2026-12-22).

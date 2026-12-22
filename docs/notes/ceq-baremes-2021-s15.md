@@ -79,6 +79,11 @@ imputer zéro avec signalement, ou laisser hors incidence).
 8. **Tarifs CMU comme valeur de référence** de la gratuité ciblée (option a du point 2) : consultations
    de 100 FCFA (ESPC rural) à 5 000 FCFA (CHU), arrêté n° 003 du 4 janvier 2019 présenté par la CNAM ;
    les tarifs de l'arrêté interministériel n° 253 du 4 avril 2019 n'ont pas été trouvés.
+9. **Supplément nutritionnel (ligne 4)** : valeur **nulle, signalée** (décision de l'utilisateur du
+   2026-12-22). Aucune valeur unitaire n'est publiée (ligne 4) ; les ménages déclarants restent
+   comptés comme bénéficiaires, avec un transfert imputé à 0 et un indicateur « valeur non publiée »,
+   plutôt que d'être retirés de l'incidence. À réviser si une piste de la section suivante aboutit
+   (ATPE de l'UNICEF, projet nutrition P161770).
 
 ## Pistes qui trancheraient les lacunes
 
