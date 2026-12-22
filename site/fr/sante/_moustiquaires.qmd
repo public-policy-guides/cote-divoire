@@ -10,11 +10,12 @@ disp = dispositif.charger(racine() / "dispositifs" / "moustiquaires-milda.yml")
 
 Le **Programme national de lutte contre le paludisme** (PNLP) organise des campagnes nationales périodiques de distribution gratuite de moustiquaires imprégnées d'insecticide à longue durée d'action (MILDA), complétées par des distributions ciblées vers des populations vulnérables.
 
-## Continuités et ruptures
+## L'état du droit
 
 ```{python}
 #| output: asis
-Markdown(dispositif.chronologie_md(disp))
+Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01") + "\n\n"
+         + dispositif.registre_md(disp, "Les moustiquaires imprégnées : les textes, date par date", ancres="all"))
 ```
 
 ## Chiffres publiés

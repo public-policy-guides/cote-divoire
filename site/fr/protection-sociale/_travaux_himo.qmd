@@ -10,14 +10,12 @@ disp = dispositif.charger(racine() / "dispositifs" / "travaux-himo.yml")
 
 Les **travaux à haute intensité de main-d'œuvre** (THIMO) offrent à des jeunes un emploi temporaire rémunéré de six mois dans des travaux d'intérêt collectif. Mis en œuvre par le Projet emploi jeunes et développement des compétences (PEJEDEC) de 2012 à 2020, ils sont repris par l'Agence Emploi Jeunes dans le programme social du Gouvernement.
 
-## Continuités et ruptures
-
-Les étapes sont datées et rattachées à leur source ; celles qui n'ont pas pu être établies sur le
-texte même sont signalées comme restant à reconstituer.
+## L'état du droit
 
 ```{python}
 #| output: asis
-Markdown(dispositif.chronologie_md(disp))
+Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01") + "\n\n"
+         + dispositif.registre_md(disp, "Les travaux à haute intensité de main-d'œuvre : les textes, date par date", ancres="all"))
 ```
 
 ## Chiffres publiés

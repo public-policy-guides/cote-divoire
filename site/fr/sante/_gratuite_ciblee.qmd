@@ -10,11 +10,12 @@ disp = dispositif.charger(racine() / "dispositifs" / "gratuite-ciblee-soins.yml"
 
 La **gratuité ciblée des soins** prend en charge, à titre gracieux, certains actes au bénéfice des **femmes enceintes** (consultations prénatales et postnatales, accouchements et leurs complications, césariennes, paludisme grave) et des **enfants de moins de 5 ans** (anémie, infections respiratoires aiguës, maladies diarrhéiques, paludisme grave), avec une exemption spécifique pour les nouveau-nés (0 à 28 jours) sur certaines pathologies néonatales.
 
-## Continuités et ruptures
+## L'état du droit
 
 ```{python}
 #| output: asis
-Markdown(dispositif.chronologie_md(disp))
+Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01") + "\n\n"
+         + dispositif.registre_md(disp, "La gratuité ciblée des soins : les textes, date par date", ancres="all"))
 ```
 
 ## Chiffres publiés

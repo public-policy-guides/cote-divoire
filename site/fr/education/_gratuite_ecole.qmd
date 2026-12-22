@@ -10,11 +10,12 @@ disp = dispositif.charger(racine() / "dispositifs" / "gratuite-education-primair
 
 La loi de 2015 rend l'école **obligatoire de 6 à 16 ans** et pose le principe de la **gratuité de l'enseignement public**. Depuis janvier 2021, l'État et les collectivités locales prennent en charge les frais dits « COGES », auparavant perçus par les comités de gestion des établissements scolaires auprès des parents. S'y ajoutent des transferts en nature récurrents : distribution gratuite de **kits scolaires** à chaque rentrée, et approvisionnement des **cantines scolaires**.
 
-## Continuités et ruptures
+## L'état du droit
 
 ```{python}
 #| output: asis
-Markdown(dispositif.chronologie_md(disp))
+Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01") + "\n\n"
+         + dispositif.registre_md(disp, "La gratuité de l'école et les transferts en nature : les textes, date par date", ancres="all"))
 ```
 
 ## Chiffres publiés

@@ -10,14 +10,12 @@ disp = dispositif.charger(racine() / "dispositifs" / "filets-sociaux-productifs.
 
 Le **Programme des filets sociaux productifs** (PFSP) est le principal programme gouvernemental de transfert monétaire non conditionnel destiné aux ménages pauvres en Côte d'Ivoire. Lancé en 2015 avec l'appui de la Banque mondiale, il verse aux ménages enrôlés une allocation trimestrielle pendant trois ans.
 
-## Continuités et ruptures
-
-Les étapes sont datées et rattachées à leur source ; celles qui n'ont pas pu être établies sur le
-texte même sont signalées comme restant à reconstituer.
+## L'état du droit
 
 ```{python}
 #| output: asis
-Markdown(dispositif.chronologie_md(disp))
+Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01") + "\n\n"
+         + dispositif.registre_md(disp, "Les filets sociaux productifs : les textes, date par date", ancres="all"))
 ```
 
 ## Chiffres publiés

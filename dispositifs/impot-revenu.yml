@@ -14,8 +14,8 @@ etapes:
       Fiscalité directe coloniale de l'Afrique occidentale française, dont la Côte d'Ivoire est une
       colonie (fédération dirigée depuis Dakar) : impôt de capitation (forfait par tête), puis
       impôts cédulaires sur le revenu hérités du modèle français dans les années 1930-1940. Barèmes
-      et textes précis à reconstituer dans les Journaux officiels de l'AOF et de la colonie de Côte
-      d'Ivoire.
+      et textes précis (Journaux officiels de l'AOF et de la colonie de Côte d'Ivoire) en partie
+      seulement identifiés ici.
     statut: a_reconstituer
     textes:
       - loi: Décret du 18 octobre 1904 réorganisant l'Afrique occidentale française (budgets fédéral et territoriaux)
@@ -29,11 +29,11 @@ etapes:
       la loi n° 62-61 du 16 février 1962), et l'impôt général sur le revenu (IGR), calculé sur un
       système de parts (quotient familial). Le budget de 1968 étend aux traitements et salaires la
       retenue à la source de l'IGR (FMI, Surveys of African Economies, vol. 3, 1970). Les barèmes d'origine et les lois
-      modificatrices jusqu'en 1977 restent à reconstituer (CGI anciens et Journaux officiels non
+      modificatrices jusqu'en 1977 ne sont pas identifiés ici (CGI anciens et Journaux officiels non
       diffusés gratuitement) ; le premier état chiffré connu est celui de janvier 1978 (étape suivante).
     statut: a_reconstituer
     textes:
-      - loi: Code général des impôts (impôts cédulaires sur les traitements et salaires — IS, CN, IGR) — barèmes antérieurs à 1978 à reconstituer
+      - loi: Code général des impôts (impôts cédulaires sur les traitements et salaires — IS, CN, IGR) — barèmes antérieurs à 1978 non identifiés ici
       - titre: Loi n° 62-61 du 16 février 1962 portant institution de la contribution nationale pour le développement économique, culturel et social de la Nation (citée par l'annexe fiscale pour 2023)
         article: annexe fiscale 2023, art. 13 (p. 36 du PDF)
         url: https://www.dgbf.ci/wp-content/uploads/2022/12/ANNEXE-1-ANNEXE-FISCALE-2023.pdf

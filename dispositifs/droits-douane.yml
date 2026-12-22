@@ -10,11 +10,11 @@ etapes:
   - periode: 1960-1999 (tarifs nationaux)
     nature: >
       Avant l'union douanière régionale, la Côte d'Ivoire appliquait ses propres tarifs douaniers
-      à l'importation. Les quotités et les textes successifs sont à reconstituer sur source primaire
-      (Journaux officiels, Code des douanes).
+      à l'importation. Les quotités et les textes successifs (Journaux officiels, Code des douanes) ne sont pas
+      identifiés ici.
     statut: a_reconstituer
     textes:
-      - loi: Code des douanes et tarifs douaniers nationaux — textes à reconstituer
+      - loi: Code des douanes et tarifs douaniers nationaux (textes non identifiés ici)
 
   - periode: 2000-2014
     nature: >
