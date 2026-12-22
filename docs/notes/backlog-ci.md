@@ -920,3 +920,25 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - [ ] Modèle 2.3.0, questions ouvertes : THIMO transfert ou revenu d'activité (exclu de `transferts_monetaires_publics`) ;
   borner le FSS COVID-19 à 2020-2021 ; branchement CEQ (imputation EHCVM s15, double classement PFSP cohorte 4 / COVID).
 - [ ] Reste sans chemin : `bourses-scolaires` (`bourse_entiere`, `demi_bourse`) → à verser au modèle si utile.
+
+## 2026-12-22 (suite 19) — période coloniale, étape 2 (non commité ; git en écriture bloqué dans la session)
+
+- [x] Coordination SN rétablie (volet `local/wS:pG#790j`). Décision de l'utilisateur : **CI seulement, l'AOF à la session
+  Sénégal**. Inventaire AOF commun (`west-africa/docs/notes/aof-sources-federales.md`, registre `commun`, `inventaire.md`)
+  commencé puis transmis au Sénégal (messages wt_9erwnbb2dcel, wt_c30nneuokao8).
+- [x] `_impot_revenu.qmd` § « Aux origines : la capitation et l'impôt sur le revenu de la colonie » : arrêté du 14/05/1901,
+  comptes du budget local 1932, 1933, 1937, 1939, 1940 (lus à l'image), figure AOF par `finances_aof` ; références (4) versées
+  par `ppg-bibliography` ; glossaire `impot-capitation`, `budget-local` ; phrase non sourcée sur l'héritage cédulaire
+  retirée ; encadré « À reconstituer » mis à jour.
+- [x] Correction de l'inventaire CI : l'IR local figure **dès le compte 1933** (pas 1938) ; réaménagement de la capitation de
+  1939 mal daté (la date du 1er janvier 1939 porte sur l'émission des rôles) ; IRVM institué en 1940 (OCR « 1910 »).
+- [x] (2026-12-22, suite 20) Branche `benjello/antecedents-coloniaux-ir` : eea18c0 (section, références, glossaire, notes),
+  7b8ca4d (golden recapturé avec socle-uemoa local par PYTHONPATH ; `ppg-verify-all --no-render` OK). Non poussée.
+- [ ] **EN ATTENTE** push de socle-uemoa b2295e8 (`aof.py`, commité par la session Sénégal, push soumis à l'accord de
+  l'utilisateur) → `uv lock --upgrade-package socle-uemoa`, commit du lock, push de la branche, PR.
+- [ ] **EN ATTENTE relecture** Registre `west-africa`, section `cote_d_ivoire` : deux entrées CI (JOCI cb32802066f, budget
+  local cb41280719z ; note budget local complétée des montants lus 1933, 1937) + phrase CI dans `docs/inventaire.md`
+  (§ sources fédérales) : à commiter après relecture humaine, **commit séparé** (le Sénégal a commité le reste : 828d876).
+- [ ] Texte instituant l'IR local (1932-1933) : JOCI non numérisé après 1920 ; piste : exposé des motifs du budget primitif
+  1933 (non sondé), ANOM BIB AOM 50111.
+- [ ] Capitation : arrêtés de taux 1902-1939 (balayage des sommaires JOCI 1902-1920, ~450 fascicules) ; relèvement de 1937.

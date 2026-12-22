@@ -25,15 +25,63 @@ _ir = _disp.charger(_racine() / "dispositifs" / "impot-revenu.yml")
 bareme_its = [tuple(t) for t in _ir.parametre("bareme_its").valeurs["2024-01-01"]]
 ```
 
+## Aux origines : la capitation et l'impôt sur le revenu de la colonie {#sec-ir-colonial}
+
+**L'impôt direct de la colonie de Côte d'Ivoire commence par un impôt par tête, la
+[capitation](#g-impot-capitation), établie en 1901 ; un impôt sur le revenu apparaît au budget
+local en 1933.**
+
+L'arrêté du 14 mai 1901, pris à Bingerville par le gouverneur par intérim Clozel après
+délibération du Conseil d'administration de la colonie, établit « un impôt de capitation sur les
+indigènes à la Côte d'Ivoire » ; il paraît au *Journal officiel* de la colonie du 15 juillet 1901
+[@ci-arrete-capitation-1901]. L'impôt est dû par chaque habitant indigène, homme, femme ou enfant
+de plus de dix ans, au taux de 2 francs 50 par an. Les rôles sont préparés par les administrateurs
+de cercle et approuvés par le gouverneur en Conseil d'administration ; l'impôt est perçu par les
+chefs de canton ou de village, qui reçoivent une remise pouvant atteindre 25 % des sommes
+recouvrées. Il se paie en monnaie ayant cours légal, mais l'or, l'ivoire, le caoutchouc et les
+produits du cru sont acceptés selon une mercuriale [@ci-arrete-capitation-1901].
+
+Les recettes de la capitation entrent au [budget local](#g-budget-local) de la colonie. Ses comptes
+définitifs la rangent, sous le nom d'**impôt personnel**, en tête des « impôts perçus sur rôles ».
+Jusqu'en 1932, cet article ne comprend que l'impôt personnel des indigènes, celui des Européens et
+les prestations [@ci-compte-definitif-1929-1932, p. 66 du compte de 1932]. Le compte de 1933 y
+ajoute deux lignes : une contribution personnelle mobilière et un **impôt sur le revenu**, prévu pour
+500 000 francs et qui en rapporte 327 874, contre 38,2 millions pour l'impôt personnel des
+indigènes et des Européens [@ci-compte-definitif-1933-1936, p. 72 du compte de 1933]. L'impôt sur
+le revenu figure ensuite chaque année ; en 1937, il rapporte 622 249 francs
+[@ci-compte-definitif-1937-1940, p. 82 du compte de 1937]. Le texte qui l'institue, ses redevables et son barème ne
+sont pas identifiés ici : le *Journal officiel* de la Côte d'Ivoire n'est consultable en ligne que
+de 1899 à 1920.
+
+La capitation reste de loin le premier de ces impôts personnels. En 1937, ses recettes augmentent, explique le compte,
+grâce au relèvement de ses taux destiné à tenir compte de la dévaluation du franc
+[@ci-compte-definitif-1937-1940, p. 15] ; en 1939, un recensement plus exact et un réaménagement de
+ses taux dans plusieurs circonscriptions en accroissent encore le produit
+[@ci-compte-definitif-1937-1940, p. 17 du compte de 1939]. En 1940, les restes à recouvrer portent
+« en très grande partie » sur l'impôt sur le revenu, dont les rôles ont été émis en retard faute de
+personnel au service des Contributions directes et par ménagement pour les contribuables mobilisés
+ou victimes de la guerre ; un impôt sur le revenu des valeurs mobilières est institué la même année
+[@ci-compte-definitif-1937-1940, p. 17 et 19 du compte de 1940].
+
+Ce guide ne dispose pas encore d'une série des recettes fiscales de la colonie. La figure
+ci-dessous situe ces impôts dans les recettes de la fédération de l'Afrique occidentale française,
+dont la Côte d'Ivoire faisait partie.
+
+```{python}
+#| echo: false
+#| output: asis
+from socle_uemoa.aof import finances_aof
+print(finances_aof("de la Côte d'Ivoire"))
+```
+
 ## Avant la réforme : trois impôts cédulaires superposés
 
 Jusqu'aux revenus de 2023, les salaires ivoiriens supportaient **trois
 [impôts cédulaires](#g-impot-cedulaire) distincts**, codifiés au Code général des impôts : l'impôt
 sur salaire (IS), la contribution nationale (CN) et l'[impôt général sur le revenu](#g-igr) (IGR).
 L'IGR était calculé sur un système de parts, le [quotient familial](#g-quotient-familial), et la
-base salariale bénéficiait d'un abattement général de 20 % [@dgi2024doctrineits, p. 5]. Cette architecture
-cédulaire est l'héritière du modèle français, introduit dans l'empire colonial — la Côte d'Ivoire
-relevant alors de l'Afrique occidentale française.
+base salariale bénéficiait d'un abattement général de 20 % [@dgi2024doctrineits, p. 5]. Les impôts
+directs de la colonie qui l'ont précédée sont présentés plus haut (@sec-ir-colonial).
 
 Les barèmes sont connus à partir de **janvier 1978**, grâce aux résumés du système fiscal publiés
 par la Banque mondiale et le FMI. La loi de finances pour 1979 relève les seuils d'exonération
@@ -105,9 +153,10 @@ print("\n".join(_l))
 Restent introuvables en ligne : les barèmes de **1960 à 1977**, l'assiette de l'IS et de la CN avant
 1992 (salaire brut entier ou 80 % du brut), la formule du revenu imposable à l'IGR avant 1992, le
 sort de la contribution de solidarité nationale de 1 % entre 1984 et 1991, le nombre de parts selon
-la situation de famille, et les textes fiscaux de l'**époque coloniale (AOF)**. Ils restent à
-reconstituer dans les **Journaux officiels de la République de Côte d'Ivoire** et de l'AOF, ou dans
-le *Guide fiscal et douanier* de 1985-1986.
+la situation de famille, et les textes fiscaux de l'**époque coloniale** postérieurs à 1920 (dont
+celui qui institue l'impôt sur le revenu de la colonie). Ils restent à reconstituer dans les
+**Journaux officiels** de la colonie, de la République de Côte d'Ivoire et de l'AOF, ou dans le
+*Guide fiscal et douanier* de 1985-1986.
 :::
 
 ## L'IGR année par année, en FCFA constants {#sec-ir-igr-annuel}

@@ -69,7 +69,7 @@ le volume 1950 contient 1950-1954) : la date Gallica est une borne inférieure.
 |---|---|---|---|
 | **1913** | **Non trouvé comme exercice.** Volume 1912 `bpt6k1422102g` (315 vues) : titre « Exercice 1912 » (vue 11) ; `chercher` « exercice 1913 / 1914 » ne ramène que 1912. Le volume suivant est 1915 `bpt6k1422103w`. | Pour 1912 : recettes par article vues 21-26 (droits d'enregistrement, droits de place, etc.) | 1913 et 1914 pourraient manquer en ligne bien que la notice les couvre : à confirmer en ouvrant les volumes 1912 et 1915. Proxy : 1912 (recette totale 7.265.258,71 F, vue 13). |
 | **1925** | **Absent** (BnF : 1923-24 puis 1928). Volume 1924 `bpt6k14221064` (103 vues) : compte 1924, avec comparaison 1922-1924 | 1924 : « Impôts perçus sur rôles, art. 1 Impôt personnel » vue 17 ; récap. vue 15-18 | Proxy : 1924 ; trou 1925-1927 à documenter, pas à combler. |
-| **1937** | `bpt6k1189428v` (675 vues) ; exercice 1937 vues 11-~250 ; 1938 à partir de la vue ~250 ; 1940 vue ~579 | **1937 : « IMPOTS PERÇUS SUR ROLES », vues 27-29 (p. 15 s.)** ; 1938 : détail des recettes vue 257 ; 1940 : vue 579 | Même volume que l'« impôt sur le revenu » local (Q3). |
+| **1937** | `bpt6k1189428v` (675 vues) ; exercice 1937 vues 11-~250 ; 1938 à partir de la vue ~250 ; 1940 vue ~579 | **1937 : « IMPOTS PERÇUS SUR ROLES », vues 27-29 (p. 15 s.)** ; 1938 : détail des recettes vue 257 ; 1940 : vue 579 | IR local : présent dès le compte 1933 (Q3). |
 | **1949** | **Compte 1949 non numérisé** (cb33884125d, Tolbiac seulement). Volume 1945 `bpt6k1189430x` (469 vues) contient **1945 puis 1949** (vue 384 : « Compte définitif 1949 », détail des recettes) | 1945 : vue 21 (taxes assimilées aux impôts directs) ; 1949 : vues 384-385 | **Correction à vérifier** : la recherche « exercice 1949 » dans ce volume n'est tombée que sur 1945 ; mais le plein texte « impôt cédulaire » renvoie la vue 384 titrée 1949 : le volume 1945 contient donc bien 1949. Ouvrir avant saisie. |
 | **1955** | **Absent** : la notice s'arrête à 1954. Volume 1950 `bpt6k1189431b` (545 vues) : 1950-1954 (restes à recouvrer 1954 vues 512-522 ; « impôts perçus sur rôles » 1954 total 189.853.158 F, vue 526, à relire) | vue 526 | Proxy : 1954. Budget du Territoire 1955 : Archives de Côte d'Ivoire / ANOM / JO (non numérisés). |
 | **1959** | **Absent** | — | Seuls les rapports du Comité monétaire (cf. note sénégalaise, § 3) donnent un total ; la CI n'a pas été lue ici. |
@@ -111,8 +111,9 @@ Le terme « impôt personnel » apparaît dans les comptes (art. 1 des « impôt
 ### Modifications et textes ultérieurs de la capitation : **annonce**
 
 - **Relèvement des taux** : le compte 1937 (vue 27, p. 15) l'attribue à « la dévaluation du franc » ; et
-  (vue 363) « un réaménagement des taux de l'impôt de capitation indigène dans plusieurs circonscriptions… au 1er janvier
-  1939 » (exercice 1938/1939) : **verifie** pour la phrase, textes d'application **introuvables** (non cherchés dans le
+  (vue 363, p. 17, exercice 1939) « un recensement plus exact et un réaménagement des taux de l'impôt de capitation
+  indigène dans plusieurs circonscriptions » ; la date « au 1er janvier 1939 » porte sur l'émission complète des rôles
+  numériques de capitation, **pas** sur le réaménagement (relu le 2026-12-22) : **verifie** pour la phrase, textes d'application **introuvables** (non cherchés dans le
   JOCI 1921-1958, non numérisé).
 - Arrêtés de 1902-1920 (taux, tarifs par cercle, mercuriales, Angoulvant 1908-1916) : **introuvables en plein texte** ;
   sommaires 1902 seulement partiellement balayés (7 fascicules, aucune capitation). Piste : l'article « L'impôt de
@@ -125,7 +126,7 @@ Le terme « impôt personnel » apparaît dans les comptes (art. 1 des « impôt
 | Contribution | Indice | Statut |
 |---|---|---|
 | **Patentes** (colporteurs, 22 mai 1901) | JOCI 15 juil. 1901 (verifie) ; arrêté « patente… à la Côte d'Ivoire, art. 3 ‘La patente est personnelle…’ » dans le JOCI du 31 janv. 1902 (`bd6t5360943b`, vue 3-4 environ) | verifie pour la lecture d'un extrait, non analysé |
-| **Impôt sur le revenu** local | Compte définitif 1937 : « Article 1er. IMPOTS PERSONNELS : Impôt personnel ; **Impôt sur le revenu** » dans le détail des recettes de **1938** (vue 257, p. 86) et **1940** (vue 579, p. 82), avec « Taxe additionnelle à l'impôt personnel » et « Prestations rachetées en argent » ; **taxe sur le chiffre d'affaires** (vue 580, 1940) | **verifie** pour l'existence de la ligne budgétaire en 1938-1940 ; texte instituant **introuvable** ; absente du détail 1937 (non lu intégralement) : date d'institution **à fixer entre 1937 et 1938** (indécidable en libre accès : JOCI 1937-1938 non numérisé). **Pas de montant lu.** |
+| **Impôt sur le revenu** local | Compte définitif 1937 : « Article 1er. IMPOTS PERSONNELS : Impôt personnel ; **Impôt sur le revenu** » dans le détail des recettes de **1938** (vue 257, p. 86) et **1940** (vue 579, p. 82), avec « Taxe additionnelle à l'impôt personnel » et « Prestations rachetées en argent » ; **taxe sur le chiffre d'affaires** (vue 580, 1940) | **verifie** pour l'existence de la ligne budgétaire en 1938-1940 ; **CORRIGÉ le 2026-12-22, lu à l'image : la ligne existe dès 1933.** Compte 1932 (`bpt6k1422108z`, vue 567, p. 66) : art. 1 « Impôt personnel » = impôt personnel sur les indigènes, sur les européens, prestations — **ni IR ni contribution personnelle mobilière**. Compte 1933 (`bpt6k1422109c`, vue 78, p. 72) : § 4 « Contribution personnelle mobilière » (prévu 200 000, recouvré 100 342,85) et § 5 « **Impôt sur le revenu** » (prévu 500 000 ; droits 403 819,15 ; recouvré 327 873,62). Présente ensuite en 1934 (vue 222, p. 72 ; exposé du compte 1934, vue 167, p. 11 : « légères plus-values… au titre de la contribution personnelle mobilière et de l'impôt sur le revenu »), 1936 (vue 522, p. 76), 1937 (`bpt6k1189428v`, vue 87, p. 82 : prévu 450 000, droits 905 902,25, recouvré 622 248,61), 1938, 1940. L'exposé 1937 (vue 27, p. 15) ne la cite pas : il ne fallait pas en conclure qu'elle manquait ; compte 1940, exposé (vue 522, p. 17) : restes à recouvrer « en très grande partie au titre de l'impôt sur le revenu », dus au retard d'émission des rôles (pénurie de personnel des Contributions directes, ménagements pour les mobilisés) ; **impôt sur le revenu des valeurs mobilières institué en 1940** (vue 524, p. 19, lu à l'image : l'OCR donne « 1910 ») ; texte instituant **introuvable** (JOCI 1921-1958 non numérisé) ; première année au budget : **1933** (absente du compte 1932, présente au compte 1933). Montants lus à l'image ci-dessus (1933, 1937). |
 | Impôt foncier / propriété non bâtie ; taxe sur propriétés non mises en valeur | compte 1937-38 (vues 28, 257) | verifie (titres) |
 | Prestations / taxe représentative des prestations | idem | verifie (titres) |
 | Cédulaire / « taxes assimilées aux impôts directs » | compte 1945 (vue 21), 1949 (vue 384-385) | verifie (titres) ; texte non cherché |
@@ -138,9 +139,10 @@ vise sa délibération du 13 mai 1901 ; un « Rapport en Conseil d'administratio
 **décret du 30 mars 1925** (collèges électoraux indigènes ; réorganisation des conseils d'administration, trois membres
 indigènes désignés pour la CI) : **annonce**, d'après mjp.univ-perp.fr/constit/aof.htm (JORF 9 déc. 1920 p. 20242 ; JORF
 5 avr. 1925 p. 3461), non ouverts. Assemblée élue après 1945 (conseil général 1946, assemblée territoriale 1952) : **non vérifié ici**.
-Donc l'impôt sur le revenu local de 1938 a été établi par **arrêté du gouverneur** (Conseil d'administration consulté),
-hypothèse non prouvée. À chercher : **décret du 31 décembre 1936** (régime financier des colonies) comme cadre, et
-arrêtés locaux 1937-1938.
+Hypothèse non prouvée : l'impôt sur le revenu local, présent au budget **dès 1933** (corrigé le 2026-12-22), aurait été
+établi par **arrêté du gouverneur** (Conseil d'administration consulté), fin 1932 ou en 1933, comme l'IR du Sénégal
+(délibération du 15 décembre 1932). À chercher : arrêtés locaux 1932-1933 (JOCI non numérisé ; exposés des motifs des
+budgets primitifs 1933, non sondés).
 
 ## Reports et lacunes
 
@@ -177,3 +179,42 @@ Entrées **proposées**, non écrites, section `cote_d_ivoire`, accès par `gall
 6. **Méthode** : catalogue.bnf.fr `rechercher.do?motRecherche=` en curl donne les notices cb… et les arks (page « presse de
    l'ex-AOF » de Gallica bloquée le 2026-12-22) ; le service Issues répond 404 pour les années absentes (boucler sur les
    années listées dans la notice) ; `chercher` inopérant sur les fascicules `bd6t…`.
+
+## Références candidates
+
+```json
+[
+  {
+    "id": "ci-arrete-capitation-1901",
+    "type": "legislation",
+    "title": "Arrêté du 14 mai 1901 établissant un impôt de capitation sur les indigènes à la Côte d'Ivoire",
+    "container-title": "Journal officiel de la Côte d'Ivoire",
+    "issue": "13",
+    "page": "1-2",
+    "issued": {"date-parts": [[1901, 7, 15]]},
+    "jurisdiction": "Colonie de la Côte d'Ivoire",
+    "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5360859n"
+  },
+  {
+    "id": "ci-compte-definitif-1929-1932",
+    "type": "report",
+    "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercices 1929 à 1932",
+    "publisher": "Imprimerie du gouvernement",
+    "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1422108z"
+  },
+  {
+    "id": "ci-compte-definitif-1933-1936",
+    "type": "report",
+    "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercices 1933 à 1936",
+    "publisher": "Imprimerie du gouvernement",
+    "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1422109c"
+  },
+  {
+    "id": "ci-compte-definitif-1937-1940",
+    "type": "report",
+    "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercices 1937 à 1940",
+    "publisher": "Imprimerie du gouvernement",
+    "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1189428v"
+  }
+]
+```
