@@ -881,9 +881,14 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - [ ] Pistes non suivies : biblio.cndj.ci, assemblee-nationale.ci (rapport de commission sur 2025-406), droit-afrique,
   legal.ci, cnam.ci ; finances.gouv.ci (HTTP 500, article AN du 12/05/2026 sur 2025-406).
 - [x] PR #19 fusionnée (CMU communiqué, TSDAR 2025-405). Commit socle f0c7b03 : déjà sur origin/main.
-- [ ] Modèle : PR openfisca-cote-d-ivoire#108 (2.1.1, `cmu_obligatoire` daté du 22/02/2017 et sourcé, sans effet
-  sur les calculs ; CI verte) — **fusion en attente d'accord** (publie le paquet). Worktree `/tmp/ofci-cmu` à
-  retirer après fusion ; puis recapturer l'instantané des paramètres du guide.
+- [x] Modèle : PR openfisca-cote-d-ivoire#108 (2.1.1, `cmu_obligatoire` daté du 22/02/2017 et sourcé, sans effet
+  sur les calculs) fusionnée le 2026-12-22 (5608bd2) ; worktree retiré, branches locales fusionnées supprimées.
+  Instantané du guide inchangé : aucun `chemin` ne vise `cmu_obligatoire` (arbre : type « valeur », inchangé).
+- [ ] Guide : le dispositif CMU n'a pas de bloc `parametres` (cotisation 1 000 F, partage 500/500 → `chemin`
+  `prelevements_obligatoires.prelevements_sociaux.cmu_obligatoire`) ; à ajouter avec sa table si l'on veut le
+  contrôle loi/modèle sur la CMU.
+- [ ] Modèle (local, non poussé) : commit 0871882 « Ignore pi ghost-autocomplete input history » sur master local
+  d'openfisca-cote-d-ivoire (.gitignore seulement) — pousser ou abandonner.
 - [ ] Juriste, 2e passe (2026-12-22, ~3 min, tout indécidable) : juriafrica et assemblee-nationale.ci injoignables
   (000), finances.gouv.ci 403/500, catalogue biblio.cndj.ci non interrogeable, openedition rdctss/5484 bloqué (Anubis).
   Presse (AIP, Koaci 21/05/2026) : ratification de 2025-406 ne cite que l'art. 411 → option (a) du modèle confirmée
