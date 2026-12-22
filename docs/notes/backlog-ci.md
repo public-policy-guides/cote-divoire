@@ -917,9 +917,12 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   `thimo_remuneration`, agrégat `transferts_monetaires_publics` sur bénéficiaires en entrée. À trancher avant de la sortir du
   brouillon : THIMO transfert ou revenu d'activité ; borner le FSS à 2020-2021 ; branchement CEQ (imputation EHCVM s15,
   double classement PFSP cohorte 4 / COVID). Base passée à master après fusion de #110.
-- [ ] Modèle 2.3.0, questions ouvertes : THIMO transfert ou revenu d'activité (exclu de `transferts_monetaires_publics`) ;
-  borner le FSS COVID-19 à 2020-2021 ; branchement CEQ (imputation EHCVM s15, double classement PFSP cohorte 4 / COVID).
-- [ ] Reste sans chemin : `bourses-scolaires` (`bourse_entiere`, `demi_bourse`) → à verser au modèle si utile.
+- [x] Modèle 2.3.0, questions tranchées le 2026-12-22 (accord de l'utilisateur) : THIMO = revenu d'activité (hors
+  `transferts_monetaires_publics`) ; FSS COVID-19 borné à 2020-2021 (`end`) → PR openfisca-cote-d-ivoire#112 (2.3.1), CI verte,
+  **à fusionner (publie le paquet)**.
+- [ ] Reporté : branchement CEQ (imputation EHCVM s15, double classement PFSP cohorte 4 / COVID) ; après fusion de #112,
+  monter le lock du guide sur 2.3.1 et recapturer l'instantané.
+- [ ] Reste sans chemin : `bourses-scolaires` (`bourse_entiere`, `demi_bourse`) → reporté (décision du 2026-12-22) : au modèle seulement si l'analyse redistributive en a besoin.
 
 ## 2026-12-22 (suite 19) — période coloniale, étape 2 (non commité ; git en écriture bloqué dans la session)
 
@@ -980,7 +983,7 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - [x] Sondages à l'image 1937 (vue 81) et 1954 (vue 472) conformes ; CSV 1954 : 8 lignes « néant » réalignées (forme seulement).
 - [x] west-africa poussé (ab0807b + 828d876 du Sénégal). Reste dans west-africa une modification non commitée de
   `scripts/gallica_openapi.py` (non faite par la session CI) : à la session qui l'a faite.
-- [ ] Fusionner #31, #32 puis #33 (la fusion publie) — décision de l'utilisateur.
+- [x] #31, #32, #33 fusionnées le 2026-12-22 (accord de l'utilisateur) ; déploiement réussi (run 51135815744).
 - [ ] Vue 87 du compte 1937 (détail du chap. Ier) non resondée à l'image.
 - [ ] Enregistrement colonial pour le TODO de `_droits_enregistrement.qmd` (note `enregistrement-colonial.md` partielle).
 - [ ] Reprises : arrêtés de taux de capitation 1914-1915 (fascicules bd6t53607956, bd6t5360796k, bd6t5360797z) ; détail 1937 ch. II-XI.
