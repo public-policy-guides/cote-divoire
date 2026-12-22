@@ -84,6 +84,11 @@ imputer zéro avec signalement, ou laisser hors incidence).
    comptés comme bénéficiaires, avec un transfert imputé à 0 et un indicateur « valeur non publiée »,
    plutôt que d'être retirés de l'incidence. À réviser si une piste de la section suivante aboutit
    (ATPE de l'UNICEF, projet nutrition P161770).
+   **Constat du 2026-12-22 (microdonnées)** : l'item (code 5 de `s15q01`, « Supplément alimentaire pour
+   les enfants malnutrits ») ne compte **aucun ménage bénéficiaire** (12 965 interrogés, 137 le
+   connaissent, 2 demandes). La ligne est vide dans l'EHCVM 2021 : la valeur imputée est sans effet et
+   les pistes de valorisation ne changent plus l'incidence. Détail : `recherche-2021/nutrition.md`.
+   Les codes 12 à 14 de `s15q01` existent dans les données sans libellé (voir le backlog).
 
 ## Pistes qui trancheraient les lacunes
 
