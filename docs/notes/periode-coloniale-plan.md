@@ -20,14 +20,28 @@ le plan sénégalais (`senegal/docs/notes/backlog-periode-coloniale.md`).
   chiffres inutilisable) ; la série mêle comptes et budgets ; citer la page imprimée, pas le classeur ; relecture
   contradictoire avant toute affirmation.
 
+## Pas de doublon avec le Sénégal (consigne du 2026-12-22)
+
+- Tout ce qui porte sur l'AOF (fédération) est **commun** et vit une seule fois dans `socle-uemoa` : données
+  `donnees/aof-cogneau.csv` (+ LICENCE), module `socle_uemoa/aof.py` (`finances_aof(pays_de)` rend le texte et la
+  figure, `CITATION`, `structure`, `figure_structure`), écrit pour SN, CI et ML. **En cours dans une autre session**
+  (fichiers non suivis de socle-uemoa le 2026-12-22) : ne pas y toucher, attendre son commit.
+- Le guide CI **appelle** `finances_aof("de la Côte d'Ivoire")` ; il ne recopie ni les chiffres AOF (parts de la
+  capitation, ratio au PIB), ni la citation, ni la figure, ni le texte sénégalais (décret de 1860 sur la capitation,
+  impôt sur le revenu du Sénégal des années 1930 : propres au Sénégal).
+- Le guide CI n'ajoute que le propre à la Côte d'Ivoire : textes de la colonie (arrêtés locaux de la capitation,
+  budget local), estimation 1949-1959 du document 2021-62 si retenue, renvois aux chapitres CI.
+- Une définition commune (capitation, AOF, budget général / budget local) manquant au socle se signale au backlog de
+  socle-uemoa plutôt que d'être recopiée d'un guide à l'autre.
+
 ## Plan
 
-1. **Commun AOF (socle-uemoa)**, partagé Sénégal, Côte d'Ivoire, Mali : tranche « West Africa » de la base Cogneau,
+1. **Commun AOF (socle-uemoa)** — en cours ailleurs (`aof.py`, voir ci-dessus) ; reste éventuel : tranche « West Africa » de la base Cogneau,
    retour aux francs courants (généraliser `cogneau_nominal` de tunisia-data : coefficient PPA et territoire en
    paramètres), figure « recettes fiscales de l'AOF » (structure : capitation, douane, autres), références JEH 2021 +
    openICPSR. Aligner la note `cogneau-finances-coloniales.md` (« diffusion non tranchée ») sur la licence CC BY-SA.
-2. **Sections d'antécédents dans le guide CI (option A tunisienne)**, titrées « AOF (fédération) », sans chiffre CI
-   tiré de l'agrégat : `_impot_revenu` (capitation → impôt personnel ; impôt cédulaire des années 1930), droits de
+2. **Sections d'antécédents dans le guide CI (option A tunisienne)** : appel à `finances_aof` pour le commun, texte
+   propre à la CI seulement, sans chiffre CI tiré de l'agrégat : `_impot_revenu` (capitation → impôt personnel ; impôt cédulaire des années 1930), droits de
    douane (budget général de l'AOF), enregistrement. Glossaire : capitation, AOF, budget général / budget local.
 3. **Raccord 1949-1960** : encadré sur l'estimation CI du document 2021-62, présentée comme estimation des auteurs ;
    pas de page « séries longues » tant qu'il n'existe pas de série CI.
