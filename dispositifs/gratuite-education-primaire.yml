@@ -36,9 +36,9 @@ etapes:
       antérieur des cotisations n'est pas fixé par le décret. Subvention de l'État aux COGES : 1,55
       milliard FCFA prévus pour 3 488 COGES en 2021, 1 527 741 260 FCFA exécutés ; à partir de 2022,
       3 000 FCFA par élève du primaire et 5 000 FCFA par élève du secondaire. Le droit d'inscription au
-      secondaire public est maintenu (6 000 FCFA, constaté pour 2023-2024 seulement). Statut « annonce »
-      tant que les articles du décret n'ont pas été relus sur le scan ; les montants budgétaires sont lus
-      sur pièce.
+      secondaire public est maintenu (6 000 FCFA, constaté pour 2023-2024 seulement). Les articles du décret
+      sont cités d'après une transcription, en attendant la copie officielle ; les montants budgétaires
+      proviennent des rapports d'exécution.
     date_effet: "2021-01-01"
     rupture: true
     statut: annonce
@@ -128,7 +128,7 @@ etapes:
       l'équipement de collèges et lycées et de la latrinisation des écoles. Le portail PSGouv liste ce
       volet sans publier, à la page consultée, de nombre de bénéficiaires, de coût par repas ou de coût
       total du volet « cantines » — contrairement au tableau chiffré publié pour la gratuité ciblée des
-      soins. Statut « a_reconstituer » pour tout barème ou coût unitaire ; le volet est attesté comme
+      soins. Le barème et le coût unitaire restent à reconstituer ; le volet est attesté comme
       existant, pas chiffré ici.
     statut: a_reconstituer
     textes:

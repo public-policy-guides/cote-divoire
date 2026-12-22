@@ -1,0 +1,12 @@
+{
+ "#resultats": {
+  "_bourses_scolaires.qmd": "13e70f0dd593727b6ffa7ad3c222353eb54be40b",
+  "_gratuite_ecole.qmd": "754045498c72796a375d47bb63a4e465e6475252"
+ },
+ "_bourses_scolaires.qmd": {
+  "dispositifs/bourses-scolaires.yml": "ec8bf5c6dc55bb70945c8089c089786896079ba2"
+ },
+ "_gratuite_ecole.qmd": {
+  "dispositifs/gratuite-education-primaire.yml": "cab0521386cb4490ac9e700dcb3a0f83aec85ab9"
+ }
+}

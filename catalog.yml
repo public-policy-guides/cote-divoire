@@ -192,3 +192,37 @@
   caveats:
     - 'Relevé documentaire : data/releves/ci-its-cns-igr-1987-1991.yml (ppg-manual-series), cache data/seriescache/ci-its-cns-igr-1987-1991.csv. Valeurs lues sur l''image de la page (2026-12-09), couche texte concordante.'
     - 'Périmètre distinct de ci.ir_personnes_1981_1985 ; le plan (plan-macro.yml) les met bout à bout avec une rupture marquée en 1987.'
+
+- id: ci.bdsm_ere_agregats
+  titre: Équilibre ressources-emplois et agrégats des comptes nationaux annuels, à prix courants (BDSM UEMOA, fiche SFCN11-01)
+  unite: "milliards FCFA (population et emploi, en personnes)"
+  perimetre: Côte d'Ivoire, économie totale (S.1), consommation par secteur (S.13, S.14, S.15) et reste du monde (S.2)
+  frequence: A
+  base: "2015 (SCN 2008) à partir de 2015 ; 2000-2014 : rétropolation officielle ANStat ; 2000-2019 définitif, 2020 estimé, 2021-2023 prévisionnel (colonne statut)"
+  sources:
+    - nom: BDSM UEMOA, fiche SFCN11-01, export Côte d'Ivoire 2000-2024 (export .xls, relevé le 2026-12-09)
+      url: https://bdsm.uemoa.int/index.php?module=StatisticsSM&action=CreateXL&param=A||SFCN11-01||CI||||2000||||2024||DOWNLOADDATAS
+      consulte_le: 2026-12-09
+  caveats:
+    - 'Snapshot : data/seriescache/ci-bdsm-ere-agregats.csv (1 536 valeurs, 69 lignes, 2000-2023), colonnes période, valeur, base, source, édition, secteur, code_scn, code_source, variable, libellé, statut, unité, correspondance. Une seule édition BDSM ; jamais de raccord avec les PIB EDEN / WEO.'
+    - 'Pas de compte par secteur institutionnel : seuls le PIB et ses emplois (P.3 par S.13/S.14/S.15, P.51g public/privé), l''optique revenus (D.1, D.2-D.3, B.2g+B.3g, 2000-2021) et le PIB par branche ; le bloc RNB / RNDB / épargne (UR.11.14.03 à .06, B.5g B.6g B.8g B.9) est vide pour la Côte d''Ivoire dans l''export.'
+    - 'Contrôles (sources-afrique-ouest, scripts/bdsm_cn_extraire.py + ci_comptes_cache.py) : sommes des branches, PIB = VA + impôts, ressources = emplois, optique production = optique revenus à l''arrondi (tolérance 0,05 Md par valeur) ; trois écarts de la publication sur UR.11.08 (2002 : -158,0 ; 2017 : -0,2 ; 2018 : +0,3), classés incohérences de la publication.'
+    - 'Codes SCN 2008 dans la colonne code_scn ; colonne correspondance = exacte, approchée ou aucune. Le fichier source n''indique pas sa base : identifiée par confrontation (PIB BDSM = EDEN / WEO 2015, 2017-2021 à 0,5 Md près ; 2016 : -0,51 Md).'
+    - 'Les lignes population et emploi portent l''en-tête « milliards FCFA » dans la fiche ; l''unité réelle (personnes) est dans la colonne unité.'
+
+- id: ci.fmi_gfs_s13
+  titre: Opérations des administrations publiques et de leurs sous-secteurs, par rubrique GFS (FMI, annuel)
+  unite: milliards FCFA
+  perimetre: Côte d'Ivoire, administrations publiques (S.13 ; S.1311 administration centrale, S.1311B budgétaire, S.13112, S.1313 locales, S.1314 sécurité sociale)
+  frequence: A
+  base: "GFS 2014 (flux IMF.STA:GFS_SOO), 1972-2023 selon secteur ; le S.13 consolidé n'existe que de 2018 à 2023"
+  sources:
+    - nom: FMI, Government Finance Statistics, flux IMF.STA:GFS_SOO (état des opérations), pays CIV, annuel, monnaie nationale
+      url: https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/GFS_SOO/+/CIV.*.*.*.*.A?attributes=dsd&measures=all
+      consulte_le: 2026-12-22
+  caveats:
+    - 'Snapshot : data/seriescache/ci-fmi-gfs-s13.csv (9 137 valeurs ; groupes G1 recettes, G2M dépenses, BI soldes ; transformation XDC, valeurs publiées en francs entiers, converties en milliards). Une seule édition (appel du 2026-12-22) ; l''API ne donne pas le millésime.'
+    - 'Codes SCN 2008 de la colonne code_scn : correspondance GFS -> SCN exacte (D.1, D.11, D.12, P.51c, D.41, D.3, B.9) ou approchée (les autres) ; elle est indiquée ligne à ligne dans la colonne correspondance. La GFS n''est pas le compte SCN des administrations publiques : pas de B.5/B.6 ni de D.62/D.61 stricts.'
+    - 'S.13 consolidé 2018-2023 seulement ; avant 2018, utiliser les sous-secteurs, dont la couverture varie (S.1311B 1995-2023, S.1314 2001-2023 avec des trous). Aucun raccord entre sous-secteurs.'
+    - 'Contrôles (west-africa, scripts/ci_comptes_cache.py -> corpus/fmi/gfs-ci-controles.csv) : revenus = impôts + cotisations + dons + autres, impôts G11, cotisations G12, dépenses G2, rémunérations, prestations, G2M = G2 + investissement net, solde net de prêt = G1 - G2M ; 530 contrôles dans l''arrondi, un écart : S.1314 en 2002 (recettes totales 113,1 Md sans ventilation, composantes à 0), classé incohérence de la publication.'
+    - 'À rapprocher du TOFE EDEN (ci.tofe_recettes), non identique : 2019, TOFE 5 158,4 Md contre 4 507,3 (S.1311B) ou 5 031,1 (S.13).'

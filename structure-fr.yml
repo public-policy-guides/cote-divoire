@@ -29,7 +29,7 @@ site:
   toc_depth: 4
   freeze: true
 parties:
-- titre: I. Les revenus du travail et de l'activité
+- titre: III. Les revenus du travail et de l'activité
   compte: revenus_primaires
   resume: 'Le salaire minimum interprofessionnel garanti : ses montants successifs et les textes
     qui les fixent.'
@@ -40,11 +40,12 @@ parties:
     chapitres:
     - index.qmd
     - _salaire_minimum.qmd
-- titre: II. Impôts, cotisations et prestations
+- titre: IV. Impôts, cotisations et prestations
   compte: distribution_secondaire
   resume: 'Ce que l''État et les caisses prélèvent et servent : impôt sur les traitements et salaires,
     impôts indirects, droits d''enregistrement, taxe foncière et accises ; cotisations sociales et
-    prestations familiales ; retraites des salariés et des agents publics.'
+    prestations familiales ; retraites des salariés et des agents publics ; transferts monétaires
+    aux ménages.'
   volumes:
   - slug: fiscalite
     titre: Fiscalité
@@ -80,3 +81,34 @@ parties:
     - index.qmd
     - _retraites_salaries_du_secteur_prive.qmd
     - _retraites_agents_publics.qmd
+  - slug: protection-sociale
+    titre: La protection sociale
+    resume: 'Les transferts monétaires aux ménages : filets sociaux productifs, soutien d''urgence
+      COVID-19 et travaux à haute intensité de main-d''œuvre.'
+    chapitres:
+    - index.qmd
+    - _filets_sociaux.qmd
+    - _soutien_covid.qmd
+    - _travaux_himo.qmd
+- titre: V. Santé et éducation
+  compte: redistribution_nature
+  resume: 'Les transferts sociaux en nature : soins et école que l''État fournit ou prend en charge.'
+  volumes:
+  - slug: sante
+    titre: La santé
+    resume: 'La couverture maladie universelle (cotisation, taux de prise en charge), la gratuité
+      ciblée des soins pour les femmes enceintes et les enfants de moins de 5 ans, et les campagnes de
+      moustiquaires imprégnées.'
+    chapitres:
+    - index.qmd
+    - _couverture_maladie.qmd
+    - _gratuite_ciblee.qmd
+    - _moustiquaires.qmd
+  - slug: education
+    titre: L'éducation
+    resume: 'L''école obligatoire et gratuite, la suppression des frais COGES, les kits scolaires, les
+      cantines et les bourses du secondaire.'
+    chapitres:
+    - index.qmd
+    - _gratuite_ecole.qmd
+    - _bourses_scolaires.qmd

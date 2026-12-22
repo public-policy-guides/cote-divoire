@@ -1,9 +1,11 @@
 {
  "format": 2,
- "n_pages": 21,
+ "n_pages": 32,
  "pages": {
   "fr/comment-constitue.html": {
    "empreinte": "b4b09bd2c22a0c84dd4a1446f239d4c64e171bb7",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "6af9a87ebde88e448e03f2ad8ea412b7b89f3747",
    "figures": 0,
    "mots_prose": 204,
    "n_cellules": 0,
@@ -16,6 +18,8 @@
   },
   "fr/cotisations-sociales/_cotisations_sociales_agents_publics.html": {
    "empreinte": "d53e234d3b1d4d019c0e92ae1640b7322313b93a",
+   "empreinte_cellules": "380b4dbbdddb89082538b40e3e4d07091ee44129",
+   "empreinte_titres": "3baf57b01c55aa1aef088e52dfa1d36112c0f65e",
    "figures": 0,
    "mots_prose": 128,
    "n_cellules": 9,
@@ -28,6 +32,8 @@
   },
   "fr/cotisations-sociales/_cotisations_sociales_non_salaries_et_regimes_universels.html": {
    "empreinte": "423631b068e961a1e9b2b57bf5af1c68a26ee64e",
+   "empreinte_cellules": "6493fc9dcc2bbaa9bdb99babea7689666d0902d9",
+   "empreinte_titres": "11cb15c3ce01a8b6d0717d573ade09bc6bed189c",
    "figures": 0,
    "mots_prose": 138,
    "n_cellules": 6,
@@ -40,6 +46,8 @@
   },
   "fr/cotisations-sociales/_cotisations_sociales_salaries_du_secteur_prive.html": {
    "empreinte": "65818024991a8a98f70edd4cfedf9abc00739b1d",
+   "empreinte_cellules": "31ab072ad801a29a74ea9bdda33e1c536eebdab8",
+   "empreinte_titres": "a4531626d8e1d6bcf41590340443a2d4ccaf712c",
    "figures": 0,
    "mots_prose": 401,
    "n_cellules": 21,
@@ -52,6 +60,8 @@
   },
   "fr/cotisations-sociales/_prestations_familiales.html": {
    "empreinte": "39acef43ec032f7a57b4c9533fca46c5bfad598e",
+   "empreinte_cellules": "92824f81ff6f0c6ec5246fc0751b6d9b08f77165",
+   "empreinte_titres": "582fc9be8243efe48e598313fff640618624329b",
    "figures": 0,
    "mots_prose": 290,
    "n_cellules": 18,
@@ -64,6 +74,8 @@
   },
   "fr/cotisations-sociales/index.html": {
    "empreinte": "9e3e55439d359eaa47b0a47253e04c915994716a",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "62a8bafb91ecdbb331b4d6ee0dc879049798f44d",
    "figures": 0,
    "mots_prose": 59,
    "n_cellules": 0,
@@ -73,8 +85,56 @@
     "Présentation"
    ]
   },
+  "fr/education/_bourses_scolaires.html": {
+   "empreinte": "d60269202b1057ad96acc5ed0376215226147b62",
+   "empreinte_cellules": "0d7cfbf39bb1fc9428f9b378268aeeefcfc41f58",
+   "empreinte_titres": "bb2c7ec7af87ce57177c842cc9e0cd92751ae4b8",
+   "figures": 0,
+   "mots_prose": 393,
+   "n_cellules": 15,
+   "titres": [
+    "Table des matières",
+    "2 Les bourses scolaires",
+    "2.1 Continuités et ruptures",
+    "2.2 Chiffres publiés",
+    "Base législative"
+   ]
+  },
+  "fr/education/_gratuite_ecole.html": {
+   "empreinte": "64c24f259ae238c5e7087d60c4760b8057efbad1",
+   "empreinte_cellules": "3b108d921ffd61e09ee1edaf687ca29be66cb9ec",
+   "empreinte_titres": "c601eea66e79e03b22f3dff370f26cca20c77c4f",
+   "figures": 0,
+   "mots_prose": 955,
+   "n_cellules": 18,
+   "titres": [
+    "Table des matières",
+    "1 La gratuité de l'école et les transferts en nature",
+    "1.1 Continuités et ruptures",
+    "1.2 Chiffres publiés",
+    "Base législative"
+   ]
+  },
+  "fr/education/index.html": {
+   "empreinte": "c855e56d57ac26b78826a83b428b8d4af8230184",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "86206604562d69f33d1db913ca1402a174aea06b",
+   "figures": 0,
+   "mots_prose": 135,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "L'éducation",
+    "L'éducation",
+    "Ce que couvre ce guide",
+    "Périmètre",
+    "En savoir plus"
+   ]
+  },
   "fr/fiscalite/_annexe_comptes_nation.html": {
    "empreinte": "5607ffd646bb0c622a453ba951525fd30c83662e",
+   "empreinte_cellules": "f1a24a6255f81858a49f212fbfd9697616454e38",
+   "empreinte_titres": "bdc980139937a4fa83d04d92f25a092b17927960",
    "figures": 4,
    "mots_prose": 1414,
    "n_cellules": 467,
@@ -91,6 +151,8 @@
   },
   "fr/fiscalite/_droits_accises.html": {
    "empreinte": "dacde1bb9771785b16323572f788f41796af5959",
+   "empreinte_cellules": "353eb30fc2fdf1bfd5dbfaf7136aad28d69498f9",
+   "empreinte_titres": "469ed7f9850547979530d50177b5be3adc6db4d1",
    "figures": 0,
    "mots_prose": 1055,
    "n_cellules": 242,
@@ -104,6 +166,8 @@
   },
   "fr/fiscalite/_droits_enregistrement.html": {
    "empreinte": "5a49abdd0e38329e43eb46b53e3beaceb454800b",
+   "empreinte_cellules": "a243156fe626d17bef0f70d76e4875befc7cfa4b",
+   "empreinte_titres": "a2093db90d355ea5809770d15271cf36cdae5aa8",
    "figures": 0,
    "mots_prose": 5302,
    "n_cellules": 358,
@@ -130,6 +194,8 @@
   },
   "fr/fiscalite/_glossaire.html": {
    "empreinte": "6f845b0c15b415956ee7a61af375964e0cd6c517",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "43fbd3b40fd9a8964e47e31f9c3ac15ae85662eb",
    "figures": 0,
    "mots_prose": 1083,
    "n_cellules": 0,
@@ -159,6 +225,8 @@
   },
   "fr/fiscalite/_impot_revenu.html": {
    "empreinte": "d4d82a722424b732112254c7a50af7150bcd3f2f",
+   "empreinte_cellules": "8120b67ac7398168c5b91422139fcee6d793b1d1",
+   "empreinte_titres": "3710a8628ae099ab4c735e6107d8a1fa5fef1131",
    "figures": 3,
    "mots_prose": 3085,
    "n_cellules": 851,
@@ -178,6 +246,8 @@
   },
   "fr/fiscalite/_impots_indirects.html": {
    "empreinte": "1ed5e77c3dff52375deedb9f8b6fcdedc27b091c",
+   "empreinte_cellules": "0b6984a0e76cf96bcbd74369b50a4f4a5adae13a",
+   "empreinte_titres": "0541afd1f711cd2010034735c56699ab8ff204a3",
    "figures": 3,
    "mots_prose": 2044,
    "n_cellules": 127,
@@ -195,6 +265,8 @@
   },
   "fr/fiscalite/_taxe_fonciere.html": {
    "empreinte": "30b42f465bc82ab3c1e2fcd5a1af922797c855a1",
+   "empreinte_cellules": "3bb6abd27174bb3a7a66a8d97c2052ba8b88d42a",
+   "empreinte_titres": "6599058ce613e2dd499b8b1757bab152b09c9cb9",
    "figures": 0,
    "mots_prose": 676,
    "n_cellules": 138,
@@ -208,6 +280,8 @@
   },
   "fr/fiscalite/index.html": {
    "empreinte": "8021f05de021cf36d4b713a332d9b377d5f3c4ab",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "7e7fecc4c4d736792d86e99ed04050ddfaaddc3a",
    "figures": 0,
    "mots_prose": 197,
    "n_cellules": 0,
@@ -218,19 +292,24 @@
    ]
   },
   "fr/index.html": {
-   "empreinte": "4fdfb88f489f389d9e6b92595723f569ec906930",
+   "empreinte": "892a5c8f348f972b4de147eafe27c2e7aa0d680c",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "6518a9cd5637177776823416761f485ed88ac0a7",
    "figures": 0,
-   "mots_prose": 258,
+   "mots_prose": 361,
    "n_cellules": 0,
    "titres": [
     "Guide des politiques publiques — Côte d'Ivoire",
     "Les parties",
     "I. Les revenus du travail et de l'activité",
-    "II. Impôts, cotisations et prestations"
+    "II. Impôts, cotisations et prestations",
+    "III. Santé et éducation"
    ]
   },
   "fr/marche-travail/_salaire_minimum.html": {
    "empreinte": "42652f51934410afa1618e0444b8db2adc5a4a33",
+   "empreinte_cellules": "ea881408efd74f19d3a65189cd9f7ec39dc9489e",
+   "empreinte_titres": "a0c71e34de80f9eadfcaa5b046d07a1b11eb8760",
    "figures": 1,
    "mots_prose": 333,
    "n_cellules": 72,
@@ -244,6 +323,8 @@
   },
   "fr/marche-travail/index.html": {
    "empreinte": "0dc73cc0e0954f85126bfd05fc3ff5f83186d564",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "6ed857cc1e1d5d19444ef80a9669dc4f92aaa912",
    "figures": 0,
    "mots_prose": 51,
    "n_cellules": 0,
@@ -253,8 +334,71 @@
     "Présentation"
    ]
   },
+  "fr/protection-sociale/_filets_sociaux.html": {
+   "empreinte": "9f539d6164088c9b134d60d9e194514a9e79be0c",
+   "empreinte_cellules": "e14c000192aaf834b6e496588c7e26459e84b6a2",
+   "empreinte_titres": "abf391a94625532066d359be9322c4094b960ab5",
+   "figures": 0,
+   "mots_prose": 669,
+   "n_cellules": 12,
+   "titres": [
+    "Table des matières",
+    "1 Les filets sociaux productifs",
+    "1.1 Continuités et ruptures",
+    "1.2 Chiffres publiés",
+    "Base législative"
+   ]
+  },
+  "fr/protection-sociale/_soutien_covid.html": {
+   "empreinte": "ddbe3377d8345c228d97bc5c9becc830cbaaaa13",
+   "empreinte_cellules": "d158ca1482ab20aed7e9a880e5be95f8e06c09e8",
+   "empreinte_titres": "cce232adcf5918feb6eeb7b09539d148426120a4",
+   "figures": 0,
+   "mots_prose": 375,
+   "n_cellules": 12,
+   "titres": [
+    "Table des matières",
+    "2 Le soutien d'urgence COVID-19",
+    "2.1 Continuités et ruptures",
+    "2.2 Chiffres publiés",
+    "Base législative"
+   ]
+  },
+  "fr/protection-sociale/_travaux_himo.html": {
+   "empreinte": "cb3f7e1316ab6fdf674d63f21282839dc50073e9",
+   "empreinte_cellules": "e8df4f720c1b98e2445f186b255b4bb86cd9a564",
+   "empreinte_titres": "30a561ed2af1a0da9b3102d2374e276d41c9d325",
+   "figures": 0,
+   "mots_prose": 387,
+   "n_cellules": 12,
+   "titres": [
+    "Table des matières",
+    "3 Les travaux à haute intensité de main-d'œuvre",
+    "3.1 Continuités et ruptures",
+    "3.2 Chiffres publiés",
+    "Base législative"
+   ]
+  },
+  "fr/protection-sociale/index.html": {
+   "empreinte": "fd79cf1498a92ade7e06958d444e72e9effb9d17",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "1758af3a1ddf1fb54bf6a5bcb1e5c3165d15fec8",
+   "figures": 0,
+   "mots_prose": 173,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "La protection sociale",
+    "La protection sociale",
+    "Ce que couvre ce guide",
+    "Périmètre",
+    "En savoir plus"
+   ]
+  },
   "fr/retraites/_retraites_agents_publics.html": {
    "empreinte": "34151c9c55e29d087b9187f722d13c4e6501853d",
+   "empreinte_cellules": "6d109c3c2eef63c9bacf724bba0b5f5f707ab415",
+   "empreinte_titres": "982f7f3e3d7c65807cd7e728356598ec9c0094e9",
    "figures": 0,
    "mots_prose": 206,
    "n_cellules": 12,
@@ -267,6 +411,8 @@
   },
   "fr/retraites/_retraites_salaries_du_secteur_prive.html": {
    "empreinte": "25c737fe387d95ba304b32bdaae7ae00c57100c0",
+   "empreinte_cellules": "73c8d78936a63cb0a8a282478f4a8f45eefbc4ff",
+   "empreinte_titres": "1e5eb6b13d884c33801de591323c21d7e10173ae",
    "figures": 0,
    "mots_prose": 308,
    "n_cellules": 15,
@@ -279,6 +425,8 @@
   },
   "fr/retraites/index.html": {
    "empreinte": "ace2a9f222da8850af38b9d6ae2eea0fc8df1ed7",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "180a4d44772ce508b796f2e42d8f6fcf33b0045c",
    "figures": 0,
    "mots_prose": 72,
    "n_cellules": 0,
@@ -288,8 +436,71 @@
     "Présentation"
    ]
   },
+  "fr/sante/_couverture_maladie.html": {
+   "empreinte": "4a0cadc02dbcb5c084ffb618a080abea1bc14654",
+   "empreinte_cellules": "cda1b3d96ebfcfb990108411a7876504bc2198f7",
+   "empreinte_titres": "6c21f6dcfea55dd9ba9e7c31575762b8312e85ae",
+   "figures": 0,
+   "mots_prose": 672,
+   "n_cellules": 18,
+   "titres": [
+    "Table des matières",
+    "1 La couverture maladie universelle",
+    "1.1 Continuités et ruptures",
+    "1.2 Chiffres publiés",
+    "Base législative"
+   ]
+  },
+  "fr/sante/_gratuite_ciblee.html": {
+   "empreinte": "569daf60195f629834d766b3ec58355c0c7380e1",
+   "empreinte_cellules": "89889b5c3651cd4c1ef8f4256d7b3688291f7542",
+   "empreinte_titres": "64f260045433aae5f6d9af7458f958a6a9b13ce7",
+   "figures": 0,
+   "mots_prose": 525,
+   "n_cellules": 18,
+   "titres": [
+    "Table des matières",
+    "2 La gratuité ciblée des soins",
+    "2.1 Continuités et ruptures",
+    "2.2 Chiffres publiés",
+    "Base législative"
+   ]
+  },
+  "fr/sante/_moustiquaires.html": {
+   "empreinte": "a417a8c7e34d525eb3b9d65b038adcad443085af",
+   "empreinte_cellules": "d4781120943d84404215b7d09ebf79dd7a0d7b94",
+   "empreinte_titres": "cb6972d472a947740c56fd62e23d716bde6faad8",
+   "figures": 0,
+   "mots_prose": 317,
+   "n_cellules": 12,
+   "titres": [
+    "Table des matières",
+    "3 Les moustiquaires imprégnées",
+    "3.1 Continuités et ruptures",
+    "3.2 Chiffres publiés",
+    "Base législative"
+   ]
+  },
+  "fr/sante/index.html": {
+   "empreinte": "fcd76e649ce9f06d1f9def23006d2c033266d41a",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "c5413e7f22aa969001192e0ed1addd4eaf09d949",
+   "figures": 0,
+   "mots_prose": 176,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "La santé",
+    "La santé",
+    "Ce que couvre ce guide",
+    "Périmètre",
+    "En savoir plus"
+   ]
+  },
   "index.html": {
    "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "figures": 0,
    "mots_prose": 7,
    "n_cellules": 0,

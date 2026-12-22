@@ -17,4 +17,4 @@ Ce volume traite des **transferts monétaires et des emplois temporaires** finan
 
 ## En savoir plus {.unnumbered}
 
-- [Comment ce guide est constitué](comment-constitue.html)
+- [Comment ce guide est constitué](../comment-constitue.html)
