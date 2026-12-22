@@ -1,0 +1,44 @@
+# Période coloniale (1893-1960) — plan validé (2026-12-22)
+
+Établi d'après : Cogneau, Dupraz, Mesplé-Somps, « Fiscal Capacity and Dualism in Colonial States: The French
+Empire 1830-1962 », *Journal of Economic History* 81(2), 2021 (données openICPSR 133361, CC BY-SA 4.0, envoyées
+par les auteurs) ; le chantier tunisien (`tunisia-data/scripts/protectorat/`, `tunisia/site/fr/series-longues.qmd`) ;
+le plan sénégalais (`senegal/docs/notes/backlog-periode-coloniale.md`).
+
+## Faits établis (vérifiés le 2026-12-22)
+
+- La base Cogneau (`sources-afrique-ouest/corpus/cogneau/cogneau-series.csv`, extraite par `scripts/cogneau_extraire.py`)
+  n'a **aucune série Côte d'Ivoire** : territoire « West Africa » = fédération AOF, 1905, 1907, tous les 3 ans
+  1910-1958, annuel 1958-1967 ; francs 1937 PPA par habitant.
+- Seule source par pays : document de travail PSE 2021-62 (Cogneau, Dupraz, Knebelmann, Mesplé-Somps), 1949-2018,
+  mais 1949-1959 **estimés** (douane fédérale répartie au prorata) et sans valeurs annuelles publiées.
+- Guide CI : une phrase non sourcée (`fiscalite/_impot_revenu.qmd` l. 35-36), un encadré « à reconstituer »
+  (l. 104-110), un TODO (`_droits_enregistrement.qmd` l. 52). Ni référence Cogneau, ni glossaire (capitation, AOF).
+- Sources primaires CI non inventoriées au registre : Journal officiel de la Côte d'Ivoire 1895-1985 (ANOM, BIB AOM
+  50111), budgets de la colonie (ANOM, série CIV IX, p. ex. CIV IX 18 « Budget 1895 »), Gallica (à vérifier).
+- Leçons tunisiennes : la reconstitution article par article a coûté plusieurs jours de saisie à l'image (OCR des
+  chiffres inutilisable) ; la série mêle comptes et budgets ; citer la page imprimée, pas le classeur ; relecture
+  contradictoire avant toute affirmation.
+
+## Plan
+
+1. **Commun AOF (socle-uemoa)**, partagé Sénégal, Côte d'Ivoire, Mali : tranche « West Africa » de la base Cogneau,
+   retour aux francs courants (généraliser `cogneau_nominal` de tunisia-data : coefficient PPA et territoire en
+   paramètres), figure « recettes fiscales de l'AOF » (structure : capitation, douane, autres), références JEH 2021 +
+   openICPSR. Aligner la note `cogneau-finances-coloniales.md` (« diffusion non tranchée ») sur la licence CC BY-SA.
+2. **Sections d'antécédents dans le guide CI (option A tunisienne)**, titrées « AOF (fédération) », sans chiffre CI
+   tiré de l'agrégat : `_impot_revenu` (capitation → impôt personnel ; impôt cédulaire des années 1930), droits de
+   douane (budget général de l'AOF), enregistrement. Glossaire : capitation, AOF, budget général / budget local.
+3. **Raccord 1949-1960** : encadré sur l'estimation CI du document 2021-62, présentée comme estimation des auteurs ;
+   pas de page « séries longues » tant qu'il n'existe pas de série CI.
+4. **Sources CI propres** : inventaire au registre (JO de la colonie, budgets locaux et comptes définitifs, ANOM,
+   Gallica), sans saisie. Saisie éventuelle ensuite, périmètre étroit : années de référence du Sénégal (1913, 1925,
+   1937, 1949, 1955, 1959), recettes du budget local par grande famille.
+
+## Décisions (utilisateur, 2026-12-22)
+
+- Périmètre retenu : étapes 1 et 2. Étape 3 et saisie (4) seulement si les budgets CI s'avèrent numérisés.
+- Figure AOF portée par socle-uemoa (commune Sénégal, Côte d'Ivoire, Mali).
+- Ordre : étape 1 attend que socle-uemoa soit libre (travaux dbnomics en cours d'une autre session, non commités
+  le 2026-12-22) ; étape 2 (texte, glossaire, références) peut commencer avant, chiffres AOF vérifiés sur les pages
+  du JEH 2021 / document de travail, jamais sur la seule note `cogneau-finances-coloniales.md`.
