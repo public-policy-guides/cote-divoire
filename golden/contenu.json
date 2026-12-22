@@ -168,7 +168,7 @@
    "empreinte_cellules": "a243156fe626d17bef0f70d76e4875befc7cfa4b",
    "empreinte_titres": "a2093db90d355ea5809770d15271cf36cdae5aa8",
    "figures": 0,
-   "mots_prose": 5302,
+   "mots_prose": 5489,
    "n_cellules": 358,
    "titres": [
     "Table des matières",
@@ -225,8 +225,8 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "69a11a66c365f5c060dd02c15e057d02e15d2135",
-   "empreinte_cellules": "ea56282c70c4aa2e3d0fbe674f4490437c249156",
+   "empreinte": "40baeaaef3299320e8471a87a71fc4c10cf84fb8",
+   "empreinte_cellules": "e007e383d9df8ad5b20c5564ac53327ab518f8d6",
    "empreinte_titres": "95bf8c0231255f54da22ead36820adf68752ef84",
    "figures": 4,
    "mots_prose": 4198,

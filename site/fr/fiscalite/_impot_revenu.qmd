@@ -73,7 +73,7 @@ l'autre, la nomenclature change et les totaux ne couvrent pas le même champ.
 
 | Exercice | Total des recettes recouvrées (F) | Impôt personnel : libellé et montant (F) | Impôts sur le revenu : libellé et montant (F) | Source |
 |---|---:|---|---|---|
-| 1913 | 8 947 145 | Impôt personnel de capitation : 3 844 628 | (aucune ligne) | [@ci-compte-definitif-1913, p. 2 et 4 du tableau des recettes] |
+| 1913 | 8 947 145 | Impôt personnel de capitation : 3 844 628 | (aucune ligne) | [@ci-compte-definitif-1913, compte de 1913, p. 2 et 4 du tableau des recettes] |
 | 1924 | 20 913 000 (estimation arrondie de l'exposé des motifs) | Impôt personnel : 11 723 888 (estimation de l'exposé, restes de 1922 compris) | (aucune ligne) | [@ci-compte-definitif-1924, p. XI et XIII] |
 | 1937 | 123 607 816 | Impôt personnel sur les indigènes : 42 278 441 | Impôt sur le revenu : 622 249 | [@ci-compte-definitif-1937-1940, p. 74 et 82 du compte de 1937] |
 | 1949 | 1 968 110 669 | Cote personnelle (minimum fiscal) : 240 024 039 | Impôts cédulaires sur les revenus : 166 987 620 ; impôt général sur le revenu, avec les amendes et pénalités : 34 732 094 | [@ci-compte-definitif-1949, p. 22 et 38] |

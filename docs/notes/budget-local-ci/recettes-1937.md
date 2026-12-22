@@ -25,4 +25,4 @@ Source : `bpt6k1189428v` (Gallica, volume 1937-1940), compte définitif 1937, lu
 
 ## Sondage à l'image (2026-12-22)
 
-- Vue 81 (p. 74), relue à 1600 px : les 16 valeurs du récapitulatif (prévisions et recouvrements, chap. 1-11, totaux 104.725.201,63 / 18.882.614,76 / 123.607.816,39) concordent avec le CSV. Vue 87 (détail du chap. Ier) non resondée.
+- Vue 81 (p. 74), relue à 1600 px : les 16 valeurs du récapitulatif (prévisions et recouvrements, chap. 1-11, totaux 104.725.201,63 / 18.882.614,76 / 123.607.816,39) concordent avec le CSV. Vue 87 (p. 82, détail du chap. Ier) relue à l'image le 2026-12-22 (1600 px, art. 1er zoomé à 1800 px) : prévisions, droits acquis et recouvrements de l'art. 1er concordent avec le CSV ; totaux des art. 3 (4.103.066,10), 4 (5.176.910,60) et du chapitre Ier (49.125.000 / 53.013.506,60) aussi. Contrôle : somme des §§ de l'art. 1er = 43.496.118,11 contre 43.496.118,10 imprimé (arrondi).

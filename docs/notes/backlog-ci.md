@@ -919,9 +919,11 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   double classement PFSP cohorte 4 / COVID). Base passée à master après fusion de #110.
 - [x] Modèle 2.3.0, questions tranchées le 2026-12-22 (accord de l'utilisateur) : THIMO = revenu d'activité (hors
   `transferts_monetaires_publics`) ; FSS COVID-19 borné à 2020-2021 (`end`) → PR openfisca-cote-d-ivoire#112 (2.3.1), CI verte,
-  **à fusionner (publie le paquet)**.
-- [ ] Reporté : branchement CEQ (imputation EHCVM s15, double classement PFSP cohorte 4 / COVID) ; après fusion de #112,
-  monter le lock du guide sur 2.3.1 et recapturer l'instantané.
+  fusionnée le 2026-12-22, 2.3.1 publiée sur PyPI.
+- [x] (fait le 2026-12-22) Montée du guide sur 2.3.1 : le guide n'épingle pas le modèle (pas dans `pyproject.toml`/`uv.lock`,
+  rendu sur `data/instantanes.yml` seul) ; instantané recapturé sur le paquet PyPI 2.3.1 → **inchangé** (62 entrées ; 2.3.1 ne
+  touche que des variables). Pas de rendu ni de golden à refaire.
+- [ ] Reporté : branchement CEQ (imputation EHCVM s15, double classement PFSP cohorte 4 / COVID).
 - [ ] Reste sans chemin : `bourses-scolaires` (`bourse_entiere`, `demi_bourse`) → reporté (décision du 2026-12-22) : au modèle seulement si l'analyse redistributive en a besoin.
 
 ## 2026-12-22 (suite 19) — période coloniale, étape 2 (non commité ; git en écriture bloqué dans la session)
@@ -984,6 +986,12 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - [x] west-africa poussé (ab0807b + 828d876 du Sénégal). Reste dans west-africa une modification non commitée de
   `scripts/gallica_openapi.py` (non faite par la session CI) : à la session qui l'a faite.
 - [x] #31, #32, #33 fusionnées le 2026-12-22 (accord de l'utilisateur) ; déploiement réussi (run 51135815744).
-- [ ] Vue 87 du compte 1937 (détail du chap. Ier) non resondée à l'image.
-- [ ] Enregistrement colonial pour le TODO de `_droits_enregistrement.qmd` (note `enregistrement-colonial.md` partielle).
+- [x] (fait le 2026-12-22) Vue 87 du compte 1937 (détail du chap. Ier) resondée à l'image : conforme (`recettes-1937.md`).
+- [x] (fait le 2026-12-22, branche `benjello/modele-2-3-1`, PR #35) Enregistrement colonial : paragraphe en tête de
+  `#sec-enr-mise-en-place` (droits d'enregistrement et de greffe au budget local, 1910-1912, droit fixe / droits
+  proportionnels, exposé du compte de 1912 p. IX relu à l'image) ; titre de la référence `ci-compte-definitif-1913` corrigé
+  (volume 1912-1914). TODO resserré.
+- [ ] Enregistrement colonial, suite : texte fondateur (REC-ENR-1), texte des droits proportionnels après 1913 (REC-ENR-2),
+  texte post-indépendance de remplacement ; 1914 (vue 250) et 1904 à lire à l'image ; question à signaler à la session Sénégal
+  (décret rendant l'enregistrement applicable en AOF). Pistes : `docs/notes/budget-local-ci/enregistrement-colonial.md`.
 - [ ] Reprises : arrêtés de taux de capitation 1914-1915 (fascicules bd6t53607956, bd6t5360796k, bd6t5360797z) ; détail 1937 ch. II-XI.
