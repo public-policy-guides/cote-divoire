@@ -712,10 +712,19 @@ Reste :
       654 t, sans ration par personne ; supplément nutritionnel **indécidable** (7 t de LNS sans
       bénéficiaires ; vitamine A et malnutrition aiguë sévère : effectifs RAP 2021, sans valeur).
 - [x] Supplément nutritionnel : valeur nulle signalée (décision du 2026-12-22, note CEQ point 9 de la méthode).
-- [ ] Supplément nutritionnel, pistes non suivies : UNICEF Côte d'Ivoire 2021 (ATPE), PNN/sante.gouv.ci,
-      Banque mondiale projet nutrition (P161770) ; intitulé exact de l'item s15 dans le questionnaire
-      EHCVM ; PAM : annexe des bénéficiaires par activité et section repas scolaires (119 300 enfants,
-      à recouper avec les cantines) non lues.
+- [x] Supplément nutritionnel, item s15 (2026-12-22) : code 5 de `s15q01`, **aucun ménage bénéficiaire**
+      dans l'EHCVM 2021 (12 965 interrogés, 137 le connaissent, 2 demandes) ; le module ne relève aucun
+      montant. La valorisation est sans effet sur l'incidence ; note CEQ point 9 complétée.
+- [ ] Codes 12, 13, 14 de `s15q01` (EHCVM 2021) : 163, 141 et 59 ménages bénéficiaires (non pondérés),
+      sans libellé (fichier, DDI microdata 6273, questionnaire vague 2 s'arrêtent au code 11). Les
+      identifier (INS, microdata Banque mondiale, programme CAPI) avant l'imputation CEQ.
+- [ ] Supplément nutritionnel, pistes **pour le guide seulement** (plus pour l'imputation, vu l'item s15
+      vide) (2026-12-22, `docs/notes/recherche-2021/nutrition.md`) : toujours
+      **indécidable**. Lus : PAM ACR 2021 (LNS 7 t sans bénéficiaires ; scolaire 119 343 bénéf., 613 écoles,
+      95 jours ; nutrition 100 247 USD sans ventilation) ; BM P161770 ICR (900 004 cumulés, sans valeur).
+      Restent : UNICEF CI 2021 (portail 403) et prix
+      ATPE (Supply Division) ; PNN et annuaire sanitaire 2021 ; ISR P161770 2021-2022 ; recouper les
+      119 343 écoliers PAM avec les cantines du RAP 2021.
 - [x] Décisions de méthode côté microsimulation (valeur des kits, calage de la gratuité ciblée, taux
       USD/FCFA 2021, double classement PFSP/COVID) : énoncées dans `ceq-baremes-2021-s15.md`.
 - [x] Taux USD/FCFA moyen 2021 (2026-12-21) : 1 USD ≈ 554,6 FCFA = 655,957 ÷ 1,18274 (BCE, série
