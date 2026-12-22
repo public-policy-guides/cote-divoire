@@ -31,22 +31,27 @@ le plan sénégalais (`senegal/docs/notes/backlog-periode-coloniale.md`).
   impôt sur le revenu du Sénégal des années 1930 : propres au Sénégal).
 - Le guide CI n'ajoute que le propre à la Côte d'Ivoire : textes de la colonie (arrêtés locaux de la capitation,
   budget local), estimation 1949-1959 du document 2021-62 si retenue, renvois aux chapitres CI.
-- Une définition commune (capitation, AOF, budget général / budget local) manquant au socle se signale au backlog de
-  socle-uemoa plutôt que d'être recopiée d'un guide à l'autre.
+- Glossaire : le Sénégal a déjà `impot-capitation` et `AOF`. Une définition commune se signale au backlog de
+  socle-uemoa (glossaire commun) plutôt que d'être recopiée d'un guide à l'autre.
 
 ## Plan
 
-1. **Commun AOF (socle-uemoa)** — en cours ailleurs (`aof.py`, voir ci-dessus) ; reste éventuel : tranche « West Africa » de la base Cogneau,
-   retour aux francs courants (généraliser `cogneau_nominal` de tunisia-data : coefficient PPA et territoire en
-   paramètres), figure « recettes fiscales de l'AOF » (structure : capitation, douane, autres), références JEH 2021 +
-   openICPSR. Aligner la note `cogneau-finances-coloniales.md` (« diffusion non tranchée ») sur la licence CC BY-SA.
+1. **Commun AOF (socle-uemoa)** — FAIT par la session Sénégal (message du 2026-12-22, non commité à cette date :
+   `aof.py`, `donnees/aof-cogneau.csv` + LICENCE, `scripts/construire_aof_cogneau.py`, `tests/test_aof.py`). Ne pas
+   le refaire. Choix retenu : **pas de montants en francs courants** pour l'AOF (unité FF ou FCFA après 1945 non
+   établie) ; seulement francs 1937 PPA par tête, parts et ratio au PIB. Coordination :
+   `senegal/docs/notes/backlog-periode-coloniale.md` § Coordination.
 2. **Sections d'antécédents dans le guide CI (option A tunisienne)** : appel à `finances_aof` pour le commun, texte
    propre à la CI seulement, sans chiffre CI tiré de l'agrégat : `_impot_revenu` (capitation → impôt personnel ; impôt cédulaire des années 1930), droits de
    douane (budget général de l'AOF), enregistrement. Glossaire : capitation, AOF, budget général / budget local.
 3. **Raccord 1949-1960** : encadré sur l'estimation CI du document 2021-62, présentée comme estimation des auteurs ;
    pas de page « séries longues » tant qu'il n'existe pas de série CI.
 4. **Sources CI propres** : inventaire au registre (JO de la colonie, budgets locaux et comptes définitifs, ANOM,
-   Gallica), sans saisie. Saisie éventuelle ensuite, périmètre étroit : années de référence du Sénégal (1913, 1925,
+   Gallica), sans saisie. Outils et modèles réutilisables sans recopie : `sources-afrique-ouest/scripts/gallica_openapi.py`
+   (contourne le 403 de Gallica par l'API IIIF : vues, texte, chercher, fascicules) ; forme de
+   `senegal/docs/notes/inventaire-budgets-coloniaux.md` (le budget général AOF, notice Gallica cb412724736, y est
+   déjà inventorié : renvoyer, ne pas recopier) et de `textes-fiscaux-coloniaux.md` (l'IR sénégalais de 1932 est une
+   délibération du Conseil colonial du Sénégal, propre au SN : chercher l'équivalent ivoirien, s'il existe). Saisie éventuelle ensuite, périmètre étroit : années de référence du Sénégal (1913, 1925,
    1937, 1949, 1955, 1959), recettes du budget local par grande famille.
 
 ## Décisions (utilisateur, 2026-12-22)
