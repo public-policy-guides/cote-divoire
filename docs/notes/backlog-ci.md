@@ -597,7 +597,7 @@ changes » en impôts directs (SM/89/230). Reste :
 - [ ] Sans chemin (repli sur la loi) : accises tsu_litre, tsu_kilogramme ; douane prelevements (modèle : seul prelevement_communautaire_de_solidarite) ; foncier irf_personnes_physiques — absents du modèle.
 - [x] Rendu et golden des dispositifs alignés : faits avec le commit « figures riches » (même pages _impots_indirects) ; déploiement à la prochaine poussée.
 - [ ] Taux AT minimal/maximal avant 1999 : texte non retrouvé (FMI 1986 donne 2,5 % unique).
-- [ ] Autres paramètres droits_accises du modèle (cartouches, eau, marbres_vehicules, cosmetiques, tabacs_base_*, tabacs_solidarite, tabacs_sport) : dates non vérifiées.
+- [x] (2026-12-22) Autres paramètres droits_accises du modèle : datés depuis les versions 1.5-1.7 d’après les dispositifs ; eau et cartouches datées le 2026-12-22 (§ en fin de fichier).
 
 ## Reversé du backlog du socle (D20, 20/12/2026 ; source : socle-socio-fiscal/docs/notes/a-reverser-aux-guides-2026-12-20.md)
 
@@ -822,3 +822,29 @@ PR #3 fusionnée (3244975) ; déploiement bloqué par le golden (accueil modifi�
 - [x] Infobulles de `cotisations-sociales`, `marche-travail`, `retraites` : alignées sur celles de fiscalite
       (2026-12-22). Reste à faire régénérer par l'assemblage pour éviter une nouvelle dérive.
 - [x] Contrôle `jargon_depouillement` sans site assemblé : signalé au backlog du socle (2026-12-22).
+
+## Accises : dates d'effet de l'eau, des cartouches et de la TSU (2026-12-22)
+
+Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pièce.
+- [x] **Cartouches** : 12 F au **26 avril 1970** (loi n° 70-209, art. 19 ; JO spécial n° 20 du 15/04/1970 ;
+  date d'application de la circulaire des douanes n° 66 du 30/04/1970, douanes.ci 2708.pdf, lue). Étape
+  `cartouches-1970` du dispositif ; modèle 1.8.1, PR openfisca-cote-d-ivoire#106 (ouverte).
+- [x] **Eau** : tarifs 0/27/165/221/108 F/m³ au **9 janvier 1995** (décret n° 94-657, art. 1er, JO du 05/01/1995
+  p. 17-18, copie FAOLEX `corpus/cote_ivoire/faolex/ivc195652.pdf`, lue ; JO + 3 jours francs). Étape `eau-1995`.
+- [ ] **Convention de délai à revoir** : pour la loi de 1970, JO du 15/04 + 3 jours francs donnerait le 19/04 ; les
+  douanes appliquent le décret 61-175 au **26/04**. Lire l'art. 1er du décret 61-175 (délai selon le lieu ?) avant
+  de généraliser « JO + 3 jours francs » (convention de date ci-dessus, et date de l'eau 1995 calculée ainsi).
+- [ ] Après fusion du modèle 1.8.1 : recapturer `data/instantanes.yml` (métadonnées `attestee_le` d'eau et cartouches).
+- [ ] Tarif des cartouches avant 1970 (10 F) : non daté.
+- [ ] **TSU (produits pétroliers)** : date d'effet de l'ordonnance 2014-50 indécidable en libre accès (JO non
+  trouvé ; Codinorm : intitulé seul ; ratification au Conseil des ministres du 01/10/2014, PDF gouv.ci non lu).
+  Tarifs **modifiés depuis**, à vérifier avant de toucher au dispositif `petrole-2014` :
+  arrêté de mars 2021 (effet 1er avril 2021 : super 86,40 F = 13,40 Budget + 73 FER ; gasoil 124,53 F ; essence
+  75 F), lu par OCR par le juriste, numéro illisible, DGH :
+  https://apisite.dgh.ci/Files/Prix_maxima_%C3%A0_la_pompe,_Base_Taxable_et_TSU/Taxe_Sp%C3%A9cifique_Unique/6065248e9244a.pdf ;
+  arrêté interministériel n° 043 du 15/03/2021 (cité, non lu) ; **ordonnance n° 2025-406 du 18/06/2025** (CGI HTML
+  page-118, art. 408-411) : répartition Budget / FER / électricité, part électricité au 1er juillet 2025 (texte
+  non lu en entier). Le dispositif dit le CGI 2026 limité à l'ordonnance 2014-50 : à revoir. Puis ajouter
+  `tsu_litre` et `tsu_kilogramme` au modèle (aujourd'hui « sans chemin »).
+- [ ] (socle) `ppg-assemble` ne rend pas de nouveau un chapitre quand seul un `dispositifs/*.yml` change (texte ancien
+  dans `_site` ; il a fallu `quarto render _droits_accises.qmd --cache-refresh`). À signaler au socle.
