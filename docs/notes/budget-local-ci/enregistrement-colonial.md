@@ -1,0 +1,79 @@
+# Enregistrement en Côte d'Ivoire coloniale : texte fondateur et budget local (note documentaire, **partielle**)
+
+Passe du 2026-12-22, selon `CONSIGNES.md`. Destinée au TODO de `_droits_enregistrement.qmd` (§ « La mise en place »). Aucun fichier du site modifié.
+
+## Réponses en bref
+
+| Question | Réponse | Statut |
+|---|---|---|
+| (a) Texte qui a rendu l'enregistrement applicable en Côte d'Ivoire (date, source primaire) | **Non identifié.** Ni décret AOF ni arrêté local trouvé en ligne. | indécidable en ligne (fiche ci-dessous) |
+| (b) Droits d'enregistrement au budget local ? | **Oui**, dès le budget de 1904 au moins (libellé « Droits de greffe et d'enregistrement »), puis « Droits d'enregistrement et de greffe » (1909-1914), au chapitre des **contributions indirectes** ; montants minuscules, régime de **droits fixes** | verifie (image pour 1912 ; OCR pour 1904) |
+| (c) Texte post-indépendance de remplacement | **Non traité** : faute de temps, aucune recherche aboutie | reporté |
+
+## (a) Texte fondateur : recherches et état
+
+- **Sénégal d'abord** (lecture seule, `grep -ril enregistrement docs/ site/`) : le décret n'y est pas. Seuls indices : `textes-fiscaux-coloniaux.md` l. 23 (« Délibération du 9 novembre 1932 réglementant enregistrement, timbre, hypothèques », Conseil colonial du Sénégal, ark `bpt6k5454478x`, **non lu**, local au Sénégal) ; `depouillement-pf-enregistrement-foncier.md` (régime postcolonial sénégalais seulement). Rien dans `west-africa/docs/notes/aof-sources-federales.md` (grep `enregistrement` : aucune ligne).
+- **Ce que disent les sources de l'époque** (Côte d'Ivoire, compte définitif 1912-1914, `bpt6k1422102g`) : il existe un « système de droit fixe actuellement en vigueur » ; « il est depuis longtemps question de substituer des droits proportionnels aux droits fixes ; cette réforme, actuellement à l'étude… » (exposé 1912, vue 21, p. IX, lu à l'image) ; en 1913 : « Ces recettes ne donneront jamais qu'un faible rendement, tant que le système de droit fixe actuellement en vigueur ne sera pas remplacé par l'application de droits proportionnels pour tous les actes susceptibles de ce mode de tarification » (vue 120, texte OCR, non vérifié à l'image). Aucune référence de texte n'est donnée. **Constat : en 1912-1913, la Côte d'Ivoire n'appliquait pas les droits proportionnels** à la plupart des actes ; le tarif lourd métropolitain-type (proportionnel) y est donc postérieur. Le texte qui l'a introduit reste à trouver (1913-1920 ?).
+- **Pistes sondées, sans résultat** : recherche web (formulations « décret enregistrement AOF », « arrêté Côte d'Ivoire enregistrement », « loi du 22 frimaire an VII colonies ») ; `chercher` sur les comptes définitifs 1901 et 1903 (`bpt6k14220981`, `bpt6k1422099f`) : aucune occurrence « enregistrement » (OCR) ; sur le Bulletin officiel du ministère des Colonies (`bpt6k55104426`, `bpt6k64321192`) : occurrences pour l'AEF (décret du 30 juin 1925 « modifiant la réglementation de l'enregistrement en Afrique équatoriale française », vue 1088-1089), la Martinique et l'Indochine, **pas pour l'AOF ou la Côte d'Ivoire** (extraits d'OCR de recherche, non ouverts).
+- **Pistes non suivies** (à faire, par ordre de rendement) :
+  1. Sommaires (vue 1) du **JO de la Côte d'Ivoire** 1899-1920 (cb32802066f, Gallica) : repérer arrêtés « enregistrement / timbre / greffe » ; surtout 1913-1914 (réforme proportionnelle annoncée) et 1895-1898 (non numérisés).
+  2. **Bulletin officiel du ministère des Colonies**, 1895-1930 : décrets « rendant applicable aux colonies de l'AOF la législation sur l'enregistrement » ; `chercher` ne marche que par volume, il faut un balayage des volumes.
+  3. **JO de l'AOF** (volet fédéral, session Sénégal) ; Dalloz, *Répertoire pratique de législation coloniale* et *Recueil Penant*, mot « Enregistrement » (non en ligne).
+  4. Archives économiques et financières, instrument de recherche *Comptabilité des colonies* : article « Droits d'enregistrement et du timbre dans les colonies (1881-1941) » (indice trouvé par le moteur ; PDF `economie.gouv.fr/.../Bureau_colonies_B-0019191_B-0019239.pdf` refusé à curl : à ouvrir à la main).
+  5. ANOM (Aix) : *Bulletin officiel de la Côte d'Ivoire 1900-1908*, BIB AOM 50111.
+- **Texte AOF commun** : aucun décret AOF n'a été identifié, donc rien à verser pour l'instant à l'inventaire commun (`west-africa/docs/notes/aof-sources-federales.md`, tenu par la session Sénégal). À signaler à cette session : question ouverte « décret rendant l'enregistrement applicable en AOF / en Côte d'Ivoire ; tarif des droits fixes avant 1913 ».
+- Hors enregistrement mais voisin, **déjà identifié** dans les résultats : décret du 20 juillet 1900 (immatriculation foncière en Côte d'Ivoire) et décret du 24 juillet 1906 (conservation de la propriété foncière en AOF), réorganisés par le décret du 26 juillet 1932 (DGI : `dgi.gouv.ci/assets/documents/transfert_propriete/lois_reglements/DECRET_DU_26_JUILLET_1932_...pdf`). Le texte du 26 juillet 1932 est cité par le décret ivoirien n° 2023-238 du 5 avril 2023. Les dates 1900 et 1906 sont **annoncées** (extraits de recherche, PDF non ouverts) ; ils concernent la publicité foncière, non l'enregistrement.
+
+## (b) Budget local : libellé et montants (lus)
+
+Exercice 1912, compte définitif, ark `bpt6k1422102g` (volume = exercices 1912, 1913, 1914).
+
+| Exercice | Libellé imprimé | Prévu (F) | Recouvré (F) | Vue / page | Statut |
+|---|---|---|---|---|---|
+| 1912 | Art. 2 « Contributions indirectes » — « Droits d'enregistrement et de greffe » | 6 000 | 2 664,27 | 48 / p. 10-11 (tableau « Détail des recettes ») ; 21 / p. IX (exposé : même couple, « en moins 3 335,73 ») | lu |
+| 1913 | idem | 4 500 | 2 369,50 | 143 / p. 2 (saisie voisine, `recettes-1913.csv`) ; exposé vue 120 | lu (autre saisie) |
+| 1914 | idem | 2 000 | 2 733,50 | 222 (exposé) ; 250 (tableau) | **ocr** (non lu à l'image) |
+
+Détails de lecture de 1912 (vue 48, colonnes « Prévisions budgétaires / Droits constatés au profit de la colonie / Recouvrements effectués ») : droits constatés = recouvrés = 2 664,27. Contrôle : total art. 2 imprimé : prévu 126 000, recouvré 163 484,90 = taxe de circulation sur les kolas 160 820,63 + 2 664,27 : **juste**. Rapport à l'ensemble : total général des recettes 1912 recouvrées 7 265 258,71 F ; **l'enregistrement pèse ~0,04 %** (calcul simple, non imprimé).
+
+Série rétrospective de l'exposé 1912 (vue 14, p. II, « Recouvrements effectués en », lue à l'image) : « Droits d'enregistrement et de greffe » 1909 : 4 230,05 ; 1910 : 6 785,32 ; 1911 : 2 559,28 ; 1912 : 2 664,27 F.
+
+Explications imprimées (vue 21, image) : la prévision 1912 (6 000) tenait compte de 1910, « mais ces résultats provenaient de ce que l'exercice considéré avait bénéficié de droits **proportionnels** perçus à l'occasion de l'enregistrement de **permis miniers** » ; à partir de 1911 « il n'a guère été enregistré que des actes frappés du **droit fixe** ». (L'OCR portait « 1914 » et « 1011 » : l'image donne 1911.)
+
+Antériorité : l'état comparatif des recettes du budget de **1904** (`bpt6k1422100n`, vue 8, OCR) porte « Droits de greffe et d'enregistrement » aux contributions indirectes (montants non lus). Budgets 1901 et 1903 : occurrence non trouvée par l'OCR (volumes non lus ; OCR possiblement défaillant). Rendement 1915 (vue 34 / 40 de `bpt6k1422103w`, OCR) : prévu 1 500, recouvré 2 769.
+
+Correctif à l'inventaire (`inventaire-sources-coloniales-ci.md` l. 70) : le volume `bpt6k1422102g` contient **aussi 1913 (compte définitif 1913 en vue 190, p. 90) et 1914**, et pas seulement 1912.
+
+Remarque de périmètre : l'article cumule enregistrement **et greffe** ; il est un produit de recettes locales de la colonie, distinct des droits d'**immatriculation des biens fonciers** (ligne séparée, art. « Domaine » en 1912 ; rattachée à l'art. 1 en 1914-1915).
+
+## (c) Texte post-indépendance de remplacement : non traité
+
+Seul fait dans le dépôt : le tarif d'avant 2012 est connu par les lois de 2012-2024 ; la loi n° 91-270 du 29 avril 1991 est citée par les notes du CGI (art. 715, 721). Le texte de 1960-1970 qui a remplacé la législation coloniale n'est pas identifié (aucune recherche aboutie). Piste : Code de l'enregistrement et du timbre ivoirien des années 1960 (JO RCI, hors abonnement SGG à vérifier ; `corpus-jo-sgg.md`).
+
+## Formulation proposée pour le site (prudente, tirée de ce qui est lu)
+
+« Dès les premiers budgets de la colonie, le produit des droits d'enregistrement et de greffe figure aux contributions indirectes du budget local ; il est très faible (2 664 F recouvrés en 1912 sur 7,27 millions de recettes), parce que la colonie applique alors surtout des droits fixes ; l'administration envisage de leur substituer des droits proportionnels (compte définitif 1912, exposé des motifs). » Ne pas écrire de date ni de texte fondateur : non sourcés.
+
+## Fiches de recherche rejouables (à verser au backlog)
+
+- **REC-ENR-1** — *Texte rendant l'enregistrement applicable en Côte d'Ivoire / en AOF.* Où : Gallica (JOCI 1899-1920, comptes définitifs 1901-1915, BOMC), web. Requêtes lancées le 2026-12-22 : web (4 formulations ci-dessus) ; `chercher` « enregistrement » sur `bpt6k14220981`, `bpt6k1422099f`, `bpt6k1422100n`, `bpt6k14221012`, `bpt6k1422103w`, `bpt6k55104426`, `bpt6k64321192`. Couverture : aucun fascicule du JOCI lu ; JOCI 1895-1898 et 1921-1958 non numérisés ; BOMC non balayé. Le silence ne prouve rien.
+- **REC-ENR-2** — *Texte instituant les droits proportionnels (après 1913).* Même méthode ; commencer par les sommaires du JOCI 1913-1920 et les exposés des comptes définitifs 1915-1924 (`bpt6k1422103w`, `bpt6k14221049`, `bpt6k1422105q`) : relever quand le libellé et le rendement changent.
+
+## Références candidates
+
+```json
+[
+  {"id":"ci-compte-definitif-budget-local-1912","type":"report","title":"Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercices 1912, 1913 et 1914","publisher":"Imprimerie du Gouvernement, Bingerville","URL":"https://gallica.bnf.fr/ark:/12148/bpt6k1422102g","note":"Gallica ; exposé des motifs 1912 vues 14 et 21 ; tableau des recettes vue 48"},
+  {"id":"ci-compte-definitif-budget-local-1904","type":"report","title":"Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercice 1904","publisher":"Imprimerie du Gouvernement, Bingerville","URL":"https://gallica.bnf.fr/ark:/12148/bpt6k1422100n"}
+]
+```
+Aucune n'est présente dans `references.json` à ma connaissance (non vérifié : fichier non ouvert). PDF/provenance non récupérés (Gallica 403, images en cache `~/.cache/gallica/bpt6k1422102g/`).
+
+## Notions à glossaire
+Droit fixe / droit proportionnel ; droits de greffe ; contributions indirectes (budget colonial) ; budget local (voir plan coloniale) ; régie de l'enregistrement.
+
+## Reports et lacunes
+- Texte fondateur (a) : non trouvé ; REC-ENR-1 et -2 à rejouer (pistes 1 à 5).
+- (c) : non fait.
+- 1914 : lecture à l'image de la vue 250 à faire ; 1904 : montants à lire (vue 8 ou suivante) ; 1901 et 1903 : lire les tableaux à la main (OCR sans « enregistrement »).
+- À signaler à la session Sénégal : voir (a), dernier point.

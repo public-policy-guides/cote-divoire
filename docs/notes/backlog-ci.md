@@ -939,6 +939,33 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - [ ] **EN ATTENTE relecture** Registre `west-africa`, section `cote_d_ivoire` : deux entrées CI (JOCI cb32802066f, budget
   local cb41280719z ; note budget local complétée des montants lus 1933, 1937) + phrase CI dans `docs/inventaire.md`
   (§ sources fédérales) : à commiter après relecture humaine, **commit séparé** (le Sénégal a commité le reste : 828d876).
-- [ ] Texte instituant l'IR local (1932-1933) : JOCI non numérisé après 1920 ; piste : exposé des motifs du budget primitif
-  1933 (non sondé), ANOM BIB AOM 50111.
-- [ ] Capitation : arrêtés de taux 1902-1939 (balayage des sommaires JOCI 1902-1920, ~450 fascicules) ; relèvement de 1937.
+- [x] (2026-12-22, suite 20) socle-uemoa poussé (843f095..3d82817) ; lock CI sur 3d82817 ; **PR #30** ouverte (pas de CI de
+  PR : la fusion publie, décision de l'utilisateur). west-africa : entrées CI commitées à part (ab0807b, au-dessus de 828d876
+  du Sénégal), **non poussé**.
+- [x] (2026-12-22, suite 20, non commité : git bloqué) **Purge des notes de travail** (G1 du socle, 18 chapitres) : script
+  `socle-socio-fiscal/scripts/g1_continuites_vers_registre.py` (+ `_impot_revenu` à la main) → « L'état du droit » au
+  1er décembre 2026 + registre ancré ; 23 tournures « à reconstituer » réécrites en constat neutre (règle 4) dans 9 YAML de
+  dispositifs et 4 qmd ; socle-socio-fiscal → bb7dee3 ; `_gen` régénérés ; rendu : working_notes 0 ; `socle.toml`
+  `working_notes_blocking = true` ; golden recapturé ; `ppg-verify-all` OK. À commiter sur `benjello/purge-notes-travail`
+  (base : PR #30).
+- [x] (2026-12-22, suite 20, non commité) Saisie à l'image des recettes du budget local (`docs/notes/budget-local-ci/`) :
+  1913 (55 articles, total 8 947 144,52 F = somme ; sondé à l'image vue 143), 1924 (attention : recouvrements de Bingerville
+  seulement, ~20,9 MF réels selon l'exposé), 1937 (récapitulatif + ch. I ; partiel), 1949 et 1954 (récapitulatifs ; unité
+  « francs », CFA non imprimé). Sondages restant à faire : 1937, 1949, 1954.
+- [ ] Saisies : détail 1937 ch. II-XI (vues 88-95) ; annexes 1924 (opérations hors Bingerville, vues 36-103) ; détail 1954.
+- [ ] Enregistrement colonial (`docs/notes/budget-local-ci/enregistrement-colonial.md`, partiel) : « Droits d'enregistrement et
+  de greffe » au budget local dès 1904 (OCR) ; lus : 1909 4 230,05 F, 1910 6 785,32, 1911 2 559,28, 1912 2 664,27, 1913
+  2 369,50 F (droits fixes ; passage aux droits proportionnels « à l'étude » en 1912). Texte fondateur (décret AOF ou arrêté
+  local) **non trouvé** ; pistes : sommaires JOCI 1913-1920, Bulletin officiel du ministère des Colonies, instrument
+  « Comptabilité des colonies ». Texte ivoirien des années 1960 non cherché. Peut alimenter le TODO de
+  `_droits_enregistrement.qmd` (§ mise en place).
+- [ ] Usage des saisies dans le guide (figure ou tableau des recettes du budget local, années de référence) : à décider.
+- [ ] Texte instituant l'IR local (1932-1933) : **indécidable en ligne** (`docs/notes/budget-local-ci/ir-local-1933.md`). Borne :
+  ligne « Impôt sur le revenu » (prévu 500 000 F) au budget primitif 1933, approuvé par l'arrêté général n° 2894 F du
+  25 novembre 1932 (cité vue 19 de bpt6k1422109c). Pistes : JOAOF et JORF 1932-1933, ANOM, Archives nationales de CI, Penant.
+- [ ] Capitation : arrêtés de taux 1902-1939. Balayage partiel des sommaires JOCI (vue 5 de 244/361 fascicules 1902-1920,
+  tous les prioritaires ; OCR seulement) : `docs/notes/budget-local-ci/capitation-arretes-jo.{csv,md}` (17 actes, liste des
+  fascicules restants). Taux **fixés chaque année** (arrêté du 12/11/1914 « fixant le taux … pour l'année 1915 ») : lire à
+  l'image les fascicules bd6t53607956, bd6t5360796k, bd6t5360797z (nov.-déc. 1914) ; arrêté du GG du 30/12/1908 modifiant
+  celui de 1901 (JOAOF, AOF) ; remises aux chefs (9/7/1904, 25/11/1908). Restent la vue 6 des sommaires et 117 fascicules.
+  Relèvement de 1937.
