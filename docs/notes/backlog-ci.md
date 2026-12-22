@@ -880,3 +880,14 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   active 01/10/2024 non vérifiée sur pièce) restent sans texte réglementaire lu.
 - [ ] Pistes non suivies : biblio.cndj.ci, assemblee-nationale.ci (rapport de commission sur 2025-406), droit-afrique,
   legal.ci, cnam.ci ; finances.gouv.ci (HTTP 500, article AN du 12/05/2026 sur 2025-406).
+- [x] PR #19 fusionnée (CMU communiqué, TSDAR 2025-405). Commit socle f0c7b03 : déjà sur origin/main.
+- [ ] Modèle : PR openfisca-cote-d-ivoire#108 (2.1.1, `cmu_obligatoire` daté du 22/02/2017 et sourcé, sans effet
+  sur les calculs ; CI verte) — **fusion en attente d'accord** (publie le paquet). Worktree `/tmp/ofci-cmu` à
+  retirer après fusion ; puis recapturer l'instantané des paramètres du guide.
+- [ ] Juriste, 2e passe (2026-12-22, ~3 min, tout indécidable) : juriafrica et assemblee-nationale.ci injoignables
+  (000), finances.gouv.ci 403/500, catalogue biblio.cndj.ci non interrogeable, openedition rdctss/5484 bloqué (Anubis).
+  Presse (AIP, Koaci 21/05/2026) : ratification de 2025-406 ne cite que l'art. 411 → option (a) du modèle confirmée
+  faute de mieux. Date des premiers prélèvements CMU : seul indice un blog tiers (FAAPA) « recouvrement démarré le
+  1er juillet 2019 » (= date des formules du modèle) ; Wikipédia : 01/10/2024 (phase active) ; Koaci n° 129006
+  (« paiement repoussé de quatre mois », corps non lu). Pistes : autre IP pour juriafrica, demande à la CNDJ,
+  exposé des motifs de la loi de ratification, communiqué CNAM/CNPS daté.
