@@ -1015,3 +1015,20 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   JOCI de mai-décembre de l'année précédente) ; arrêtés GG 30/09/1908 et 21/11/1912 (JOAOF) ; rôles supplémentaires
   1912-1913 (JOCI 31/07/1913, p. 396-397, OCR seulement).
 
+- [x] PR #37 fusionnée (7e8495f) et déployée (run 51142711041).
+
+## 2026-12-22 (suite 27) — enregistrement colonial : la taxe fédérale de 1915
+
+- [x] Compte 1914 vue 250 lu à l'image : « Droits d'enregistrement et de greffe » prévu 2 000, recouvré 2 733,50 (chap. II
+  « Contributions perçues sur liquidations »).
+- [x] (non commité, sur main) **REC-ENR-2 résolu** : arrêté du GG de l'AOF du **8 mai 1915** (taxe sur les actes et conventions,
+  proportionnelle ou fixe, payée à l'enregistrement ou par vignettes ; remplace les droits d'enregistrement, de timbre et de
+  greffe des arrêtés locaux ; produit aux budgets locaux), approuvé par décret du 7/09/1915, rectifié par décret du 23/12/1915
+  (BOMC 1916, p. 181-186 et 219-220, `bpt6k6471699m`, lu à l'image p. 181-182 et 184). En CI : timbre-taxe en vigueur le
+  1/10/1916 ; tarifs doublés en 1917 ; enregistrement 5 806 F (1917) → 52 558 F (1918) ; timbre 52 021 F (1918) (compte
+  1917-1921 `bpt6k14221049`, vues 28, 153-154, image). Versé : paragraphe dans `#sec-enr-mise-en-place`, réf.
+  `aof-arrete-taxe-actes-1915` et `ci-compte-definitif-1917-1921`, note `enregistrement-colonial.md` § Passe 2. Golden identique,
+  verify-all OK. **À livrer en PR (accord requis).**
+- [ ] Enregistrement colonial, reste : « textes récents » locaux d'avant 1915 (REC-ENR-1 réduit) ; texte du doublement des tarifs
+  en 1917 ; arrêté local de mise en vigueur au 1/10/1916 ; texte post-indépendance. À signaler à la session Sénégal : arrêté GG
+  8/05/1915, décrets 7/09/1915, 23/12/1915, 14/09/1913 (Sénégal), 4/08/1860 (inventaire AOF commun, non modifié ici).

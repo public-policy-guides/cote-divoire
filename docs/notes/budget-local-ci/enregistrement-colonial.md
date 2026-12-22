@@ -32,7 +32,7 @@ Exercice 1912, compte définitif, ark `bpt6k1422102g` (volume = exercices 1912, 
 |---|---|---|---|---|---|
 | 1912 | Art. 2 « Contributions indirectes » — « Droits d'enregistrement et de greffe » | 6 000 | 2 664,27 | 48 / p. 10-11 (tableau « Détail des recettes ») ; 21 / p. IX (exposé : même couple, « en moins 3 335,73 ») | lu |
 | 1913 | idem | 4 500 | 2 369,50 | 143 / p. 2 (saisie voisine, `recettes-1913.csv`) ; exposé vue 120 | lu (autre saisie) |
-| 1914 | idem | 2 000 | 2 733,50 | 222 (exposé) ; 250 (tableau) | **ocr** (non lu à l'image) |
+| 1914 | Chap. II « Contributions perçues sur liquidations », art. 1er — « Droits d'enregistrement et de greffe » | 2 000 | 2 733,50 (droits constatés = recouvrés ; en plus 733,50) | 250 / p. 14-15 (tableau, **lu à l'image** le 2026-12-22 ; contrôle : total art. 1er 4 298,14 = 2 733,50 + immatriculation 1 564,64, juste) ; 222 (exposé, OCR) | lu |
 
 Détails de lecture de 1912 (vue 48, colonnes « Prévisions budgétaires / Droits constatés au profit de la colonie / Recouvrements effectués ») : droits constatés = recouvrés = 2 664,27. Contrôle : total art. 2 imprimé : prévu 126 000, recouvré 163 484,90 = taxe de circulation sur les kolas 160 820,63 + 2 664,27 : **juste**. Rapport à l'ensemble : total général des recettes 1912 recouvrées 7 265 258,71 F ; **l'enregistrement pèse ~0,04 %** (calcul simple, non imprimé).
 
@@ -75,5 +75,57 @@ Droit fixe / droit proportionnel ; droits de greffe ; contributions indirectes (
 ## Reports et lacunes
 - Texte fondateur (a) : non trouvé ; REC-ENR-1 et -2 à rejouer (pistes 1 à 5).
 - (c) : non fait.
-- 1914 : lecture à l'image de la vue 250 à faire ; 1904 : montants à lire (vue 8 ou suivante) ; 1901 et 1903 : lire les tableaux à la main (OCR sans « enregistrement »).
+- ~~1914 : vue 250~~ (lue le 2026-12-22) ; 1904 : montants à lire (vue 8 ou suivante) ; 1901 et 1903 : lire les tableaux à la main (OCR sans « enregistrement »).
 - À signaler à la session Sénégal : voir (a), dernier point.
+
+## Passe 2 (2026-12-22, suite 27) : la taxe fédérale sur les actes et conventions (1915)
+
+**Réponse à REC-ENR-2, et réponse partielle à REC-ENR-1** (verifie, lu à l'image sauf mention).
+
+- **Texte** : arrêté du gouverneur général de l'AOF du **8 mai 1915** « établissant dans les colonies et territoires relevant du
+  Gouvernement général de l'AOF, à l'exception des territoires d'administration directe du Sénégal, une taxe sur les actes et
+  conventions », approuvé par **décret du 7 septembre 1915** ; publié au *Bulletin officiel du Ministère des colonies*, 30e année,
+  **1916**, p. 181-186 et suiv. (Gallica `bpt6k6471699m`, vues 45-50 ; le volume 1916 est découpé en plusieurs arks :
+  `bpt6k64716986` = p. I-CXXIX (tables) et 1-136 ; `bpt6k6471699m` = p. 137-316 ; `bpt6k6471700t` = p. 317-…). Repéré par la
+  table du volume (`bpt6k64716986`, vues 13 et 108, rubrique « Taxes »). Rectifié par **décret du 23 décembre 1915** (même
+  bulletin, p. 219-220, vues 83-84, **OCR** : « diverses inexactitudes d'ordre matériel » ; cinq catégories de timbres au lieu de six
+  pour les mutations de meubles ; l'OCR de l'intitulé du décret porte « 1916 », la table et le rapport portent 1915).
+- **Rapport au Président** (p. 181 bas – 182, image) : « Aucune réglementation d'ensemble n'est encore intervenue en ce qui concerne
+  l'enregistrement des actes et conventions en Afrique Occidentale française. Seuls les territoires d'administration directe du
+  Sénégal sont depuis longtemps soumis à cet égard à une législation semblable à celle de la métropole. Des textes récents ont
+  institué, il est vrai, mais sous une forme très rudimentaire, des droits sur certains actes, ou des taxes de timbre en Guinée, à
+  la Côte d'Ivoire et au Dahomey. Le Haut-Sénégal Niger et les territoires de protectorat du Sénégal sont exempts de tout impôt
+  d'enregistrement ou de timbre. » Sénégal (territoires d'administration directe) : taxe « de même nature » approuvée par décret du
+  14 septembre 1913 ; enregistrement et timbre au Sénégal : décret du 4 août 1860 (visa).
+- **Arrêté, art. 1er** (p. 184, image) : « une contribution ou taxe variable sur les actes et conventions qui sera acquittée soit au
+  moment de leur enregistrement, soit au moyen de l'apposition de vignettes mobiles » ; « Cette contribution est destinée à
+  remplacer […] les droits d'enregistrement, de timbre ou de greffe pouvant y être perçus en vertu d'arrêtés locaux et à tenir
+  lieu de tous impôts similaires. Le produit […] profite aux budgets locaux. » Art. 3 : « Le montant de la taxe est proportionnel
+  ou fixe suivant la nature des actes et conventions ». Art. 4-5 (OCR) : taxe proportionnelle aux actes translatifs etc., perçue
+  par tranches de 100 F. Visas : décrets du 18/10/1904 (GG AOF), 10/11/1903 (justice), 2/5/1906 (conventions entre indigènes),
+  4/8/1860, décret financier du 30/12/1912 (art. 74).
+- **Application en Côte d'Ivoire** (compte définitif 1917-1921, `bpt6k14221049`) :
+  - compte 1917, vue 28, p. X (image) : nouvelle nomenclature « Chapitre II — Contributions perçues sur liquidations, art. 1er
+    Enregistrement » : § 1 « Enregistrement des actes soumis à cette formalité » prévu 10 000, réalisé 5 806,43 ; « les tarifs
+    d'enregistrement ont doublé au cours de l'année 1917 » (texte **non identifié**) ; bureau de l'Enregistrement hors du chef-lieu
+    judiciaire → jugements et actes du greffier-notaire paient par timbres-taxe ; § 2 « Amendes et contraventions à l'arrêté du
+    8 mai **1815** » (coquille imprimée pour 1915) 25 F ; § 3 immatriculation 820,88 ; « De nouvelles rubriques ayant été créées
+    cette année à l'Enregistrement et au Domaine, il n'est pas possible d'établir des rapprochements avec l'exercice 1916 ».
+  - compte 1918, vues 153-154, p. XIV-XV (image) : art. 1er Enregistrement prévu 14 400, réalisé 65 373,85 ; § 1 « actes soumis
+    obligatoirement » 52 557,55 F en 1918 (5 806,43 en 1917 ; mutations d'immeubles paralysées par la guerre) ; § 2 amendes 79,60 ;
+    art. 2 « Produit de la taxe sur le timbre » prévu 50 000, réalisé 52 020,90 (1917 : 38 381,80 ; 1916 : 26 414,20) ;
+    « l'arrêté du 8 mai 1915, portant création du timbre-taxe, n'est entré en vigueur que le 1er octobre 1916 » (texte local de
+    promulgation **non trouvé** : JOCI 1916 n'a que 7 fascicules en ligne, sommaires sans occurrence).
+  - Budget 1915 (`bpt6k1422103w`, vue 34, OCR) : encore « Droits d'enregistrement et de greffe » 2 769 F ; 1916 : compte absent de la BnF.
+  - Compte 1914 (vue 250, image) : la ligne est déjà au chap. II « Contributions perçues sur liquidations » (et non plus aux
+    « contributions indirectes » comme en 1912).
+- **JOCI de mai 1915** (`bd6t5358947t`, sommaire) : les arrêtés locaux du 8 mai 1915 sont sans rapport (rôles, vin de palme…) ;
+  l'arrêté du 8 mai 1915 est donc bien l'arrêté **fédéral**.
+
+**À signaler à la session Sénégal / inventaire AOF commun** (`west-africa/docs/notes/aof-sources-federales.md`, non modifié par
+cette session) : arrêté GG du 8 mai 1915 + décrets du 7/09/1915 et du 23/12/1915 (BOMC 1916, p. 181 et 219) ; décret du
+14/09/1913 (Sénégal, taxe de même nature) ; décret du 4/08/1860.
+
+**Reste ouvert** : REC-ENR-1 réduit aux « textes récents » locaux d'avant 1915 (droits sur certains actes, Côte d'Ivoire : date
+inconnue ; la ligne existe au budget de 1904) ; texte du doublement des tarifs en 1917 ; arrêté local de mise en vigueur au
+1er octobre 1916 ; texte post-indépendance.
