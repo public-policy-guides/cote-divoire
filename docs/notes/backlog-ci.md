@@ -1032,3 +1032,31 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - [ ] Enregistrement colonial, reste : « textes récents » locaux d'avant 1915 (REC-ENR-1 réduit) ; texte du doublement des tarifs
   en 1917 ; arrêté local de mise en vigueur au 1/10/1916 ; texte post-indépendance. À signaler à la session Sénégal : arrêté GG
   8/05/1915, décrets 7/09/1915, 23/12/1915, 14/09/1913 (Sénégal), 4/08/1860 (inventaire AOF commun, non modifié ici).
+- [x] PR #38 fusionnée (f3f2bee, accord de l'utilisateur ; dépôt sans CI de PR, vérification locale) ; déploiement réussi
+  (run 51148290645).
+
+## 2026-12-22 (suite 28) — capitation : le tarif de 1913 et la réforme des taux extrêmes de 1912
+
+- [x] (sur main, non commité) Taux 1913 lus à l'image : arrêté n° 322 du 23/04/1912 (JOCI 30/04/1912, p. 226-227,
+  `bd6t53608719` vues 14-15 ; 2 F 50-4 F 50), arrêté GG n° 1711² du 21/11/1912 (JOCI 15/02/1913, p. 35, `bd6t53616866`
+  vue 3 ; rapporte l'arrêté n° 1311 du 30/12/1908 ; taux 1 F 50-5 F fixé chaque année par le LG en Conseil
+  d'administration), arrêté n° 1009 bis du 26/11/1912 (JOCI 28/02/1913, p. 107, `bd6t5361721j` vue 35 ; refait le tarif
+  1913, cinq lignes à 5 F). Note `capitation-taux-1913.md` ; réf. `ci-arrete-capitation-1912-avril`,
+  `aof-arrete-capitation-1912`, `ci-arrete-capitation-1912-novembre` ; paragraphe de `#sec-ir-colonial` réécrit. Golden
+  identique, verify-all OK. **À livrer en PR (accord requis)**, avec la ligne #38 de la suite 27.
+- [x] Discordance 30 sept. / 30 déc. 1908 : trois textes lus à l'image donnent **30 décembre 1908** (n° 1311, approuvé
+  par dépêche ministérielle du 24/02/1909) ; le « 30 septembre » des arrêtés n° 581 et 1222 est vraisemblablement une
+  coquille de visa. Texte de 1908 non vu.
+- [x] Balayage des sommaires JOCI 1908-1911 et 1916-1919 ; lus à l'image et versés : n° 598 du 18/09/1909 (taux 1910,
+  1 F 50-4 F 50), n° 518 du 14/09/1910 (taux 1911), n° 911 A du 30/11/1917 (**impôt personnel indigène** 1918, 2 F-10 F),
+  n° 910 A du 30/11/1917 (**impôt personnel des Européens**, 10 F/an dès le 1/01/1918), n° 698 A du 31/10/1918 (tarif
+  1918 maintenu pour 1919). Cinq réf. de plus (`ci-arrete-capitation-1909`, `-1910`, `ci-arrete-impot-personnel-1917`,
+  `-1918`, `ci-arrete-impot-personnel-europeens-1917`) ; nouveau paragraphe dans `#sec-ir-colonial` ; note
+  `capitation-taux-1913.md` (§ Autres années). Golden identique, verify-all OK. Même PR.
+- [ ] Taux 1916 : **indécidable par le JOCI numérisé**. Piste nouvelle : l'arrêté du **14 août 1915** « portant
+  modification du taux de l'impôt de capitation à la Côte d'Ivoire » (abrogé par le n° 911 A), absent des JOCI
+  d'août-sept. 1915 : sans doute un arrêté GG (JOAOF 1915). Taux 1909, 1912, 1917, 1920 non trouvés (séries lacunaires).
+- [ ] Capitation, détails : arrêté GG n° 1311 du 30/12/1908 (texte, plafond) ; arrêtés 1908 « … dans le cercle de »
+  (régime par cercle avant 1909 ?) ; « produit de l'impôt de capitation dans le cercle » (sommaires 1911) ; taux du
+  district de Tombougou (JOCI 30/06/1912, p. 347) ; arrêté du 22/10/1915 sur les exemptions (mod. 24/02/1917) et
+  n° 506 I A du 31/07/1918 ; visas « 14 mai » / « 14 mars 1901 » discordants.

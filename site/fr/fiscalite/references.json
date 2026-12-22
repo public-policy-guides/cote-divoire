@@ -530,6 +530,121 @@
    "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1189431b"
   },
   {
+   "id": "ci-arrete-capitation-1909",
+   "type": "legislation",
+   "title": "Arrêté n° 598 du 18 septembre 1909 fixant le taux de l'impôt de capitation par cercle pour l'année 1910",
+   "author": [
+    {
+     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+    }
+   ],
+   "container-title": "Journal officiel de la Côte d'Ivoire",
+   "issued": {
+    "date-parts": [
+     [
+      1909,
+      9,
+      30
+     ]
+    ]
+   },
+   "page": "419",
+   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358637j/f7.item",
+   "note": "Signé Angoulvant, Bingerville, 18 septembre 1909. JOCI du 30 septembre 1909, p. 419 (Gallica, vue 7 ; série cb32802066f). Taux de 1 F 50 à 4 F 50. L'article 1er imprime « 1909 », corrigé à la main en « 1910 » sur l'exemplaire numérisé. Lu à l'image."
+  },
+  {
+   "id": "ci-arrete-capitation-1910",
+   "type": "legislation",
+   "title": "Arrêté n° 518 du 14 septembre 1910 fixant le taux de l'impôt de capitation par cercle pour l'année 1911",
+   "author": [
+    {
+     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+    }
+   ],
+   "container-title": "Journal officiel de la Côte d'Ivoire",
+   "issued": {
+    "date-parts": [
+     [
+      1910,
+      9,
+      15
+     ]
+    ]
+   },
+   "page": "407",
+   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358510w/f15.item",
+   "note": "Signé Angoulvant, Bingerville, 14 septembre 1910. JOCI du 15 septembre 1910, p. 407 (Gallica, vue 15 ; série cb32802066f). Taux de 1 F 50 à 4 F 50. Lu à l'image."
+  },
+  {
+   "id": "ci-arrete-capitation-1912-avril",
+   "type": "legislation",
+   "title": "Arrêté n° 322 du 23 avril 1912 fixant le taux de l'impôt de capitation, par cercle, pour l'année 1913",
+   "author": [
+    {
+     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+    }
+   ],
+   "container-title": "Journal officiel de la Côte d'Ivoire",
+   "issued": {
+    "date-parts": [
+     [
+      1912,
+      4,
+      30
+     ]
+    ]
+   },
+   "page": "226-227",
+   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t53608719/f14.item",
+   "note": "Signé Angoulvant, Bingerville, 23 avril 1912. JOCI du 30 avril 1912, p. 226-227 (Gallica, vues 14-15 ; série cb32802066f). Vise l'arrêté du GG de l'AOF du 30 décembre 1908 approuvé par dépêche ministérielle du 24 février 1909. Rapporté par l'arrêté n° 1009 bis du 26 novembre 1912. Lu à l'image."
+  },
+  {
+   "id": "aof-arrete-capitation-1912",
+   "type": "legislation",
+   "title": "Arrêté n° 1711 (2) du 21 novembre 1912 portant modification du taux de l'impôt de capitation à la Côte d'Ivoire",
+   "author": [
+    {
+     "literal": "Gouverneur général de l'Afrique occidentale française"
+    }
+   ],
+   "container-title": "Journal officiel de la Côte d'Ivoire",
+   "issued": {
+    "date-parts": [
+     [
+      1913,
+      2,
+      15
+     ]
+    ]
+   },
+   "page": "35",
+   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t53616866/f3.item",
+   "note": "Signé W. Ponty, Dakar, 21 novembre 1912. Reproduit au JOCI du 15 février 1913, p. 35 (Gallica, vue 3 ; série cb32802066f). Rapporte l'arrêté n° 1311 du 30 décembre 1908 ; taux de 1 F 50 à 5 F. Numéro imprimé « 1711 » suivi d'un exposant 2. Lu à l'image."
+  },
+  {
+   "id": "ci-arrete-capitation-1912-novembre",
+   "type": "legislation",
+   "title": "Arrêté n° 1009 bis du 26 novembre 1912 fixant le taux de l'impôt de capitation pour l'année 1913",
+   "author": [
+    {
+     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+    }
+   ],
+   "container-title": "Journal officiel de la Côte d'Ivoire",
+   "issued": {
+    "date-parts": [
+     [
+      1913,
+      2,
+      28
+     ]
+    ]
+   },
+   "page": "107",
+   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5361721j/f35.item",
+   "note": "Signé Angoulvant, Dakar, 26 novembre 1912. JOCI du 28 février 1913, p. 107 (Gallica, vue 35 ; série cb32802066f). Rapporte l'arrêté local n° 322 du 23 avril 1912. Le sommaire OCR lit « 1099 bis », la page imprime « 1009 bis ». Lu à l'image."
+  },
+  {
    "id": "ci-arrete-capitation-1913",
    "type": "legislation",
    "title": "Arrêté n° 581 du 14 juin 1913 fixant le taux de l'impôt de capitation pour l'année 1914",
@@ -574,6 +689,75 @@
    "page": "489-490",
    "URL": "https://gallica.bnf.fr/ark:/12148/bd6t53607956/f27.item",
    "note": "Signé Angoulvant, Bingerville, 12 novembre 1914. JOCI du 15 novembre 1914, p. 489-490 (Gallica, vues 27-28 ; série cb32802066f). Lu à l'image."
+  },
+  {
+   "id": "ci-arrete-impot-personnel-europeens-1917",
+   "type": "legislation",
+   "title": "Arrêté n° 910 A du 30 novembre 1917 portant création d'un impôt personnel sur les Européens",
+   "author": [
+    {
+     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+    }
+   ],
+   "container-title": "Journal officiel de la Côte d'Ivoire",
+   "issued": {
+    "date-parts": [
+     [
+      1918,
+      1,
+      31
+     ]
+    ]
+   },
+   "page": "18",
+   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358647w/f6.item",
+   "note": "Signé M. Lapalud (lieutenant-gouverneur p. i.), Bassam, 30 novembre 1917. JOCI du 31 janvier 1918, p. 18 (Gallica, vue 6 ; série cb32802066f). 10 francs par an, à compter du 1er janvier 1918. Approuvé par arrêté du GG de l'AOF du 31 décembre 1917 rendu en Conseil du Gouvernement. Lu à l'image."
+  },
+  {
+   "id": "ci-arrete-impot-personnel-1917",
+   "type": "legislation",
+   "title": "Arrêté n° 911 A du 30 novembre 1917 fixant le taux de l'impôt personnel indigène pour l'année 1918",
+   "author": [
+    {
+     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+    }
+   ],
+   "container-title": "Journal officiel de la Côte d'Ivoire",
+   "issued": {
+    "date-parts": [
+     [
+      1918,
+      1,
+      31
+     ]
+    ]
+   },
+   "page": "18-19",
+   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358647w/f6.item",
+   "note": "Signé M. Lapalud (lieutenant-gouverneur p. i.), Bassam, 30 novembre 1917. JOCI du 31 janvier 1918, p. 18-19 (Gallica, vues 6-7 ; série cb32802066f). Abroge l'arrêté du 14 août 1915 portant modification du taux de l'impôt de capitation. Taux de 2 F à 10 F ; population flottante 10 F. Approuvé par arrêté du GG de l'AOF du 31 décembre 1917. Lu à l'image."
+  },
+  {
+   "id": "ci-arrete-impot-personnel-1918",
+   "type": "legislation",
+   "title": "Arrêté n° 698 A du 31 octobre 1918 fixant le taux de l'impôt personnel indigène pour 1919",
+   "author": [
+    {
+     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+    }
+   ],
+   "container-title": "Journal officiel de la Côte d'Ivoire",
+   "issued": {
+    "date-parts": [
+     [
+      1918,
+      12,
+      31
+     ]
+    ]
+   },
+   "page": "477",
+   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358658m/f11.item",
+   "note": "Signé R. Antonetti, Bingerville, 31 octobre 1918. JOCI du 31 décembre 1918, p. 477 (Gallica, vue 11 ; série cb32802066f). Maintient pour 1919 le tarif de l'arrêté n° 911 A. Approuvé par arrêté du GG du 18 décembre 1918. Lu à l'image."
   },
   {
    "id": "ci-arrete-roles-capitation-1914",

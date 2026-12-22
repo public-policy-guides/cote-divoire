@@ -43,13 +43,33 @@ produits du cru sont acceptés selon une mercuriale [@ci-arrete-capitation-1901]
 
 Le taux uniforme ne dure pas. À la veille de la Première Guerre mondiale, le lieutenant-gouverneur
 fixe chaque année le taux de la capitation par arrêté local, dans des « taux extrêmes » arrêtés
-par le Gouverneur général de l'Afrique occidentale française (arrêté du 21 novembre 1912). Le
-tarif de 1914, fixé par l'arrêté n° 581 du 14 juin 1913, échelonne déjà les taux entre 2 francs 50
+par le Gouverneur général de l'Afrique occidentale française. Les tarifs de 1910 et de 1911 vont
+de 1 franc 50 à 4 francs 50 selon les cercles et les secteurs
+[@ci-arrete-capitation-1909; @ci-arrete-capitation-1910]. L'arrêté n° 322 du 23 avril 1912
+fixe ensuite, par cercle, le tarif de 1913, entre 2 francs 50 et 4 francs 50, en visant l'arrêté du
+Gouverneur général du 30 décembre 1908 [@ci-arrete-capitation-1912-avril]. Le 21 novembre 1912,
+le Gouverneur général rapporte cet arrêté de 1908 : le taux varie désormais de 1 franc 50 à
+5 francs suivant les régions et il est fixé chaque année, sur la proposition des commandants de
+cercle, par le lieutenant-gouverneur en Conseil d'administration [@aof-arrete-capitation-1912].
+Cinq jours plus tard, l'arrêté n° 1009 bis refait le tarif de 1913 : les cercles de Bassam et des
+Lagunes, les districts de Lahou, de Fresco et de Sassandra et la population flottante passent à
+5 francs [@ci-arrete-capitation-1912-novembre]. Le
+tarif de 1914, fixé par l'arrêté n° 581 du 14 juin 1913, échelonne les taux entre 2 francs 50
 et 5 francs [@ci-arrete-capitation-1913]. Pour 1915, l'arrêté n° 1222 du 12 novembre 1914, signé Angoulvant, module le taux par cercle, district
 ou tribu entre 2 francs 50 et 5 francs par tête : 5 francs pour la « population flottante pour
 toute la Colonie » et pour les cercles d'Assinie, de Bassam, des Lagunes et de l'Indénié, 4 francs
 dans les cercles baoulé et du N'Zi-Comoé, 2 francs 50 dans le district de Bouna ou une partie des
 cercles de Lahou et du Haut-Cavally [@ci-arrete-capitation-1914].
+
+La capitation change de nom et d'échelle à la fin de la guerre. L'arrêté n° 911 A du
+30 novembre 1917 fixe le taux de l'**impôt personnel indigène** pour 1918 : de 10 francs pour la
+population flottante et pour les cercles de Bassam, des Lagunes et une partie de celui de Lahou,
+à 2 francs dans les cantons Koulinlé et Toulépleu (subdivision de Danané) et à Zikisso
+(subdivision de Lakota) ; il est maintenu tel quel pour 1919
+[@ci-arrete-impot-personnel-1917; @ci-arrete-impot-personnel-1918]. Le même jour, l'arrêté
+n° 910 A crée, à compter du 1^er^ janvier 1918, un impôt personnel de 10 francs par an sur tout
+habitant « de statut européen ou assimilé », sans distinction de nationalité ni de sexe, qui jouit
+de ses droits civils et n'est pas réputé indigent [@ci-arrete-impot-personnel-europeens-1917].
 
 Les recettes de la capitation entrent au [budget local](#g-budget-local) de la colonie. Ses comptes
 définitifs la rangent, sous le nom d'**impôt personnel**, en tête des « impôts perçus sur rôles ».
