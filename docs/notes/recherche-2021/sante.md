@@ -28,6 +28,27 @@
 | idem | Nombre d'actes 2021 : **non trouvé** → coût moyen 2021 non calculable sur pièce. Indication seulement : PSGouv 2022-2024 = 16 734 360 actes sur 3 ans (pilote), soit ~5,6 M/an ; 18 Mds / 5,6 M ≈ 3 200 FCFA/acte — **calcul hybride (crédit 2021 / actes 2022-2024), à ne pas publier tel quel** | FCFA/acte | — | — | a_reconstituer |
 | idem | Contexte : RASS 2020 (MSHPCMU/DIIS) mentionne le « renforcement du cadre règlementaire et législatif de la mesure de gratuité » ; comptes d'activité par district (MILDA en CPN, etc.) sans coûts | — | RASS 2020, <https://www.snisdiis.com/wp-content/uploads/2022/03/Rapport-Annuel-sur-la-Situation-Sanitaire-RASS-2020-VF.pdf>, rang 2 | — | (contexte) |
 
+**Répartition des 18 Mds de 2021 par activité (passe du 2026-12-22).** DPPD-PAP 2021-2023 (annexe 4 de la
+loi n° 2020-972 du 23 décembre 2020, `official-gazettes/cote-divoire/2021/annexe-4_DPPD-PAP-2021-2023.pdf`,
+rang 1), crédits programmés 2021 du ministère de la Santé (statut `verifie`, crédit programmé, pas l'exécution) :
+
+| Activité | Code | Crédit 2021 (FCFA) | Page imprimée | Extrait |
+|---|---|---|---|---|
+| Gratuité lutte contre le paludisme / DAF | 22069010004 | 5 800 000 000 | p. 484 sur 1017 (programme 22068) | « 22069010004 Mettre en œuvre la Gratuité Lutte contre le Paludisme / DAF 5 800 000 000 » |
+| Gratuité césarienne / DAF | 22069040007 | 5 650 000 000 | p. 484 | « 22069040007 Renforcer la Mise en œuvre Gratuité Césarienne / DAF 5 650 000 000 » |
+| Gratuité accouchement / DAF | 22069040009 | 5 850 000 000 | p. 484 | « 22069040009 Renforcer la Mise en œuvre Gratuité Accouchement / DAF 5 850 000 000 » |
+| Gratuité ciblée, Fonds d'action sanitaire | 21067030004 | 700 000 000 | p. 449 sur 1017 (programme 21067) | « 21067030004 Mettre en œuvre la gratuité ciblée - Fonds d'action sanitaire 700 000 000 » |
+| **Total** | | **18 000 000 000** | | somme des quatre lignes = enveloppe du Budget citoyen 2021 |
+
+Mêmes montants reconduits en 2022 (DPPD-PAP 2022-2024, `dgbf-annexe4-dppd-pap-2022-2024.pdf`, p. 522 sur
+985 pour les trois lignes DAF, codes 78074000505/527/528 ; FAS 78074000570). **Exécution 2021** : le RAP 2021
+(`official-gazettes/cote-divoire/2022/Rapport-Annuel-de-Performance-2021.pdf`) ne la donne que pour le Fonds
+d'action sanitaire (819 997 942 FCFA, activité 78074000695) ; les trois lignes DAF n'y figurent pas (recherche
+par code et par libellé, 2026-12-22). Les volumes du RAP (352 210 kits d'accouchement, 32 809 de césarienne,
+734 580 accouchements, 1 176 109 produits antipaludiques) correspondent à ces trois volets. Le nombre total
+d'actes 2021 reste **indécidable** : ni le RAP ni le RASS (snisdiis.com/rass/ s'arrête à 2020 au 2026-12-22 ;
+le RASS 2020 ne cite la gratuité qu'une fois, sans chiffre) ne le publient.
+
 ## 3. Moustiquaires (MILDA)
 
 | Programme s15 | Barème / valeur 2021 | Unité | Source | Extrait exact | Statut |
