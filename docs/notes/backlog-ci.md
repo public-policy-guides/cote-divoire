@@ -884,9 +884,10 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - [x] Modèle : PR openfisca-cote-d-ivoire#108 (2.1.1, `cmu_obligatoire` daté du 22/02/2017 et sourcé, sans effet
   sur les calculs) fusionnée le 2026-12-22 (5608bd2) ; worktree retiré, branches locales fusionnées supprimées.
   Instantané du guide inchangé : aucun `chemin` ne vise `cmu_obligatoire` (arbre : type « valeur », inchangé).
-- [ ] Guide : le dispositif CMU n'a pas de bloc `parametres` (cotisation 1 000 F, partage 500/500 → `chemin`
-  `prelevements_obligatoires.prelevements_sociaux.cmu_obligatoire`) ; à ajouter avec sa table si l'on veut le
-  contrôle loi/modèle sur la CMU.
+- [x] Guide : dispositif CMU relié au modèle (2026-12-22) : bloc `parametres` (cotisation 1 000 F, sans chemin ;
+  part salarié/employeur 500 F → `cmu_obligatoire`), plan `docs/notes/sante-cmu-plan.yml`, page en blocs `_gen`
+  (valeurs, chronologie, base législative) ; instantané capturé sur origin/master 2.1.1 ; `ppg-contribute
+  --references` : 0 écart. Reste sans chemin : `cotisation_mensuelle` (total 1 000 F absent du modèle).
 - [ ] Modèle (local, non poussé) : commit 0871882 « Ignore pi ghost-autocomplete input history » sur master local
   d'openfisca-cote-d-ivoire (.gitignore seulement) — pousser ou abandonner.
 - [ ] Juriste, 2e passe (2026-12-22, ~3 min, tout indécidable) : juriafrica et assemblee-nationale.ci injoignables

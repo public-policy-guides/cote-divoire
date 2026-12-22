@@ -437,17 +437,18 @@
    ]
   },
   "fr/sante/_couverture_maladie.html": {
-   "empreinte": "df7fa9f93f19b68d573ecf5b768659e510905e9e",
-   "empreinte_cellules": "8e189cadb0b4f53129984572cc8f3e9c2e04c80a",
-   "empreinte_titres": "6c21f6dcfea55dd9ba9e7c31575762b8312e85ae",
+   "empreinte": "8ea16f162f69ff26fa4c12db67dd1424b1f3489c",
+   "empreinte_cellules": "6f95e086e59574bace0775a303559dc6c27409a5",
+   "empreinte_titres": "8372a75449b486cc5bd020217cfe12ea6ee322f8",
    "figures": 0,
    "mots_prose": 780,
-   "n_cellules": 18,
+   "n_cellules": 33,
    "titres": [
     "Table des matières",
     "1 La couverture maladie universelle",
-    "1.1 Continuités et ruptures",
-    "1.2 Chiffres publiés",
+    "1.1 Les valeurs en vigueur",
+    "1.2 Continuités et ruptures",
+    "1.3 Chiffres publiés",
     "Base législative"
    ]
   },

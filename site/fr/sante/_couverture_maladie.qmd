@@ -1,23 +1,16 @@
 # La couverture maladie universelle {#sec-sante-cmu}
 
-```{python}
-#| echo: false
-from socle import dispositif
-from socle.quarto import racine
-from IPython.display import Markdown
-disp = dispositif.charger(racine() / "dispositifs" / "couverture-maladie-universelle.yml")
-```
-
 La **Couverture maladie universelle** (CMU) est le régime obligatoire d'assurance maladie instituée par la loi n° 2014-131 du 24 mars 2014. Elle comprend un **régime général de base**, contributif (cotisations des assurés), et un **régime d'assistance médicale**, non contributif, destiné aux ménages à faibles revenus et financé par l'État. Les deux régimes sont gérés par la Caisse nationale d'assurance maladie (CNAM).
+
+## Les valeurs en vigueur {#sec-sante-cmu-valeurs}
+
+{{< include _gen/cmu-valeurs.md >}}
 
 ## Continuités et ruptures
 
 Les étapes sont datées et rattachées à leur texte quand il a pu être identifié ; plusieurs décrets d'application n'ont pas été ouverts directement dans la recherche qui a produit ce chapitre (voir la note de méthode).
 
-```{python}
-#| output: asis
-Markdown(dispositif.chronologie_md(disp))
-```
+{{< include _gen/cmu-chronologie.md >}}
 
 ## Chiffres publiés
 
@@ -29,7 +22,4 @@ Les cotisations ne sont effectivement recouvrées qu'à partir de la phase activ
 
 ## Base législative {.unnumbered}
 
-```{python}
-#| output: asis
-Markdown(dispositif.base_legislative_md(disp))
-```
+{{< include _gen/cmu-base-legislative.md >}}

@@ -1,0 +1,22 @@
+# Plan de la page « La couverture maladie universelle » (site/fr/sante/_couverture_maladie.qmd), en blocs
+# écrits par `ppg-generate` dans site/fr/sante/_gen/ (même patron que docs/notes/fiscalite-taxe-fonciere-plan.yml).
+# Valeurs : le dispositif (d'après la loi, il fait foi) et l'instantané figé data/instantanes.yml.
+chapitre:
+  titre: La couverture maladie universelle
+  ancre: sec-sante-cmu
+  prefixe: cmu
+dispositif: dispositifs/couverture-maladie-universelle.yml
+qmd: site/fr/sante/_couverture_maladie.qmd
+date_etat: '2026-12-01'
+sections:
+- id: valeurs
+  titre: Les valeurs en vigueur
+  blocs:
+  - type: valeurs
+    id: valeurs
+- id: chronologie
+  titre: Continuités et ruptures
+  blocs:
+  - type: chronologie
+    id: chronologie
+base_legislative: true

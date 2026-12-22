@@ -93,7 +93,8 @@ etapes:
         url: https://dap.ci/wp-content/uploads/2021/06/CMU_Actes-et-tarification_13-Juin-2019.pdf
         lecture: "copie : corpus JO cote_ivoire-2019-03 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2019/CMU_Actes-et-tarification_13-Juin-2019.pdf)"
 
-  - periode: cotisation et prise en charge constatées depuis 2017 (barème en vigueur)
+  - id: cmu-cotisation
+    periode: cotisation et prise en charge constatées depuis 2017 (barème en vigueur)
     nature: >
       Cotisation forfaitaire de 1 000 FCFA par mois et par personne assurée au régime général de base.
       L'assuré du régime général de base paie un ticket modérateur de 30 % du
@@ -140,3 +141,18 @@ etapes:
       - titre: "p4h.world, « Point sur la CMU en Côte d'Ivoire », mai 2020 (note institutionnelle, enrôlement et montants de cotisation au régime général, ~59 Md FCFA de cotisations en août 2022 selon Wikipédia)"
         article: ""
         url: https://p4h.world/app/uploads/2023/02/Point20sur20la20CMU20en20CC3B4te20d27Ivoire20fin202019.pdf
+
+parametres:
+  - id: cotisation_mensuelle
+    libelle: Cotisation au régime général de base
+    champ: par personne assurée et par mois (au régime d'assistance médicale, prise en charge par l'État)
+    unite: FCFA
+    valeurs: {"2017-02-22": 1000}
+    etapes: {"2017-02-22": cmu-cotisation#1}
+  - id: cotisation_part
+    libelle: Part de la cotisation à la charge du salarié et part à la charge de l'employeur (chacune)
+    champ: salarié du secteur privé, par mois (partage 50/50 annoncé par le service public, non confirmé par un texte lu)
+    unite: FCFA
+    chemin: prelevements_obligatoires.prelevements_sociaux.cmu_obligatoire
+    valeurs: {"2017-02-22": 500}
+    etapes: {"2017-02-22": cmu-cotisation#2}
