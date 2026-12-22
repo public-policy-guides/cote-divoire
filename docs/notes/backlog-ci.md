@@ -743,3 +743,19 @@ Reste :
       prestations en espèces ; 3 volumes rendus, `ppg-check-jargon` propre, `ppg-verify-all --no-render` OK
       (6 tests). Commité par l'utilisateur le 2026-12-21.
 - [x] Pousser `benjello/sante-education` et ouvrir la PR (accordé le 2026-12-21).
+
+## Publication des volumes santé, éducation, protection sociale (2026-12-21)
+
+PR #3 fusionnée (3244975) ; déploiement bloqué par le golden (accueil modifié) et, au fond, volumes absents de
+`structure-fr.yml`. Branche `benjello/structure-transferts` (option A, plan par comptes du socle) :
+- [x] `structure-fr.yml` : protection sociale en partie II (prestations en espèces) ; partie III « Santé et
+      éducation » (`redistribution_nature`) ; `ppg-structure` régénère accueil et `_quarto.yml`.
+- [x] Infobulles du glossaire des 3 volumes ; liens « Comment ce guide est constitué » vers la page du site ;
+      formulations de recherche retirées du texte rendu (`gratuite-education-primaire`, `soutien-covid-19`).
+- [x] Assemblage `--optimize`, `ppg-acceptance` OK, golden recapturé (32 pages), `ppg-verify-all` OK.
+- [ ] Commit, PR, fusion (déploiement) — accord utilisateur.
+- [ ] `site/fr/{sante,education,protection-sociale}/comment-constitue.qmd` orphelins (plus listés) : supprimer.
+- [ ] Infobulles de `cotisations-sociales`, `marche-travail`, `retraites` périmées (copie ancienne du glossaire,
+      ≠ fiscalite) : les régénérer (ou lister `_glossaire.qmd` pour que l'assemblage s'en charge).
+- [ ] Contrôle `jargon_depouillement` : sur un site non assemblé (CI `--no-render`) il ne lit que les .qmd et
+      manque le texte engendré des dispositifs ; à signaler au socle (lire les YAML des dispositifs).

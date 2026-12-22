@@ -14,7 +14,7 @@ Ce guide documente, dispositif par dispositif, la fiscalité de la Côte d'Ivoir
 
 ::: {.sommaire-parties}
 
-### I. Les revenus du travail et de l'activité {#partie-1}
+### III. Les revenus du travail et de l'activité {#partie-1}
 
 [Formation et affectation primaire des revenus]{.etiquette-compte}
 
@@ -24,11 +24,11 @@ Le salaire minimum interprofessionnel garanti : ses montants successifs et les t
 
   Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.
 
-### II. Impôts, cotisations et prestations {#partie-2}
+### IV. Impôts, cotisations et prestations {#partie-2}
 
 [Distribution secondaire du revenu]{.etiquette-compte}
 
-Ce que l'État et les caisses prélèvent et servent : impôt sur les traitements et salaires, impôts indirects, droits d'enregistrement, taxe foncière et accises ; cotisations sociales et prestations familiales ; retraites des salariés et des agents publics.
+Ce que l'État et les caisses prélèvent et servent : impôt sur les traitements et salaires, impôts indirects, droits d'enregistrement, taxe foncière et accises ; cotisations sociales et prestations familiales ; retraites des salariés et des agents publics ; transferts monétaires aux ménages.
 
 - [Fiscalité](./fiscalite/)
 
@@ -42,11 +42,15 @@ Ce que l'État et les caisses prélèvent et servent : impôt sur les traitement
 
   Âge de départ, durée requise, calcul de la pension et pension minimale, pour les salariés et les agents publics.
 
-### III. Transferts sociaux : santé, éducation, protection sociale {#partie-3}
+- [La protection sociale](./protection-sociale/)
 
-[Transferts sociaux en nature et prestations en espèces]{.etiquette-compte}
+  Les transferts monétaires aux ménages : filets sociaux productifs, soutien d'urgence COVID-19 et travaux à haute intensité de main-d'œuvre.
 
-Les dispositifs financés par l'État et destinés aux ménages : couverture maladie, gratuité ciblée des soins, moustiquaires ; gratuité de l'école, kits scolaires, cantines et bourses ; transferts monétaires et emplois temporaires.
+### V. Santé et éducation {#partie-3}
+
+[Redistribution du revenu en nature]{.etiquette-compte}
+
+Les transferts sociaux en nature : soins et école que l'État fournit ou prend en charge.
 
 - [La santé](./sante/)
 
@@ -55,9 +59,5 @@ Les dispositifs financés par l'État et destinés aux ménages : couverture mal
 - [L'éducation](./education/)
 
   L'école obligatoire et gratuite, la suppression des frais COGES, les kits scolaires, les cantines et les bourses du secondaire.
-
-- [La protection sociale](./protection-sociale/)
-
-  Les filets sociaux productifs, le soutien d'urgence COVID-19 aux ménages vulnérables et les travaux à haute intensité de main-d'œuvre.
 
 :::

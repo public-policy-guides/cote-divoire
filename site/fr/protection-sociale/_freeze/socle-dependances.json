@@ -1,0 +1,16 @@
+{
+ "#resultats": {
+  "_filets_sociaux.qmd": "319032dab13a63a0a736fa41fc68024000fe7965",
+  "_soutien_covid.qmd": "3c37662751b871b5346c202ca65c3b7a8ded461a",
+  "_travaux_himo.qmd": "e7f4c590de8ebfb4c8d12510878181dbb90e3d11"
+ },
+ "_filets_sociaux.qmd": {
+  "dispositifs/filets-sociaux-productifs.yml": "5cd0cdde813ed5567c3dc41c273c058476f304ce"
+ },
+ "_soutien_covid.qmd": {
+  "dispositifs/soutien-covid-19.yml": "ce1fca5dd466b54c799065b2ccdd8de709d930ec"
+ },
+ "_travaux_himo.qmd": {
+  "dispositifs/travaux-himo.yml": "f1a27d80d7a38d2071b7cdc0c2b5ab7b8c2234df"
+ }
+}
