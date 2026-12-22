@@ -147,6 +147,26 @@ Pièces ajoutées à `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/me
   (18 000), mais rien ne le prouve.
 - **Seuils 2020-2021 (annonce)** : 157,75 de total général pondéré (6e), moyenne d'orientation 14,35 (2nde)
   (KOACI, 5 janv. 2021 ; `koaci-2021-01-05-...html`). Aucun effectif.
+- **Règle d'attribution (passe DOB du 2026-12-22, seconde session)** :
+  - Fiches servicepublic.gouv.ci (démarches 37, 38, 39, 41, 42, 43 ; rang 2, portail officiel ; corpus
+    `mena/servicepublic-demarche-1-3{7,8}-bourse.html`, `...-1-41-...`) : « L'attribution d'une bourse au
+    niveau de la classe de sixième se fait sur la base du Total Général Pondéré (TGP) déterminé comme barre
+    par la Commission Nationale de Renouvellement et d'Attribution de Bourses (CNRAB), en fonction de
+    l'enveloppe budgétaire » ; en seconde, même règle sur la « Moyenne d'Orientation (M.O) » ;
+    renouvellement (2nde et 1re, général) : « MGA ≥ 11 » ; demandeurs « de nationalité ivoirienne ».
+    Statut `verifie`. Base citée : arrêté n° 0048/MEN/DOB du 21 mai 2012 ; **texte non publié** (le lien
+    « Textes de références » pointe vers `servicepublic.gouv.ci/assets/fichier/` sans nom de fichier ;
+    recherche web sans autre copie). Piste close jusqu'à une copie officielle.
+  - **Conséquence pour la simulation** : le seuil n'est pas une règle fixe, c'est une **barre annuelle
+    rationnée par l'enveloppe** ; on peut le simuler comme paramètre daté par année scolaire
+    (2020-2021 : TGP ≥ 157,75 en 6e, MO ≥ 14,35 en 2nde, KOACI 2021 ; 2025-2026 : 150,44 et 14,41), avec
+    la condition de nationalité ; le renouvellement suit les MGA déjà notées (bourse entière ou demi-bourse).
+  - DOB, 28 avr. 2026 (tribune du CICG ; ivoireinter, `mena/ivoireinter-2026-04-28-dob-bourses-criteres.html`,
+    rang 4, `annonce`) : condition supplémentaire d'**inscription à la CMU** ; « la bourse annuelle, d'un
+    montant de 36 000 francs CFA, est désormais versée en une seule tranche via la plateforme numérique
+    TrésorMoney », réforme « mise en place depuis 2023 ». La condition CMU n'est pas datée : ne pas
+    l'appliquer à 2021. 7info (2020) écrit « 36 000 FCFA par trimestre » : contredit par la DOB et
+    data.gouv.ci (annuel), à ne pas reprendre.
 - **Fiche rejouable `bourses-secondaire-effectif-2021`** (passe 2026-12-22) :
   - `mena-desps.org` (nouveau domaine de la DESPS, ex-DSPS) **répond** : `.../statistics/rapport/rap_ana_20202021.pdf`
     (déjà au corpus), `.../poche/poche_20212022fr.pdf`, `poche_20202021fr.pdf` : 0 occurrence de « bours »
@@ -207,6 +227,37 @@ Pièces ajoutées à `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/me
   psgouv 465, GCNF 2021 (pas de coût). Non ouverts/bloqués : 7info.ci (404 à l'ouverture), docplayer (403),
   ResearchGate (bloqué), akondanews (déploiement absent), gouv.ci (page vide en script). Couverture : web
   au 22 déc. 2026 ; rapport final de l'étude Harvard/PAM non retrouvé.
+- **Rapport « En route pour la pérennisation des cantines scolaires » : piste close (2026-12-22).** Le
+  document est daté : JFL Consultants pour la DCS, **juin 2016**, 79 p. (GCNF 2021, rubrique « Recherches
+  utiles » : « June 2016 » ; ACAREF/Allah 2024 : « JFL Consultants Côte d'Ivoire (2016), […] Abidjan : DCS,
+  79 p. » ; Diarrassouba 2020 : « DNCS […] JFL Consultant 2016, p. 16 »). Il ne peut donc donner ni le
+  coût unitaire 2021 ni l'effectif nourri en 2020-2021 ; au mieux une citation primaire (2016) des
+  25 FCFA. Toujours inaccessible : docplayer 66250707 (403), ResearchGate 363432216 (403),
+  PDF ACAREF Diarrassouba (406). Statut : sans objet pour 2021.
+- **Effectif nourri par l'État : 888 000 élèves en 2018-2019, 18 jours sur 120** (vérifié, année
+  2018-2019 et non 2020-2021). Engagement OGP CI0035 « Augmentation du nombre de jours d'ouverture des
+  cantines scolaires » (plan d'action national Côte d'Ivoire 2020-2022, porteur MENETFP/DCS ; rang 2,
+  engagement du gouvernement publié par l'OGP). Extrait (version anglaise) : « There were 5,422 canteens
+  that operated during the 2018-2019 school year. [WFP] 613 canteen schools, or 11.31% […] 125,000
+  students […] over 120 days […] The government of Côte d'Ivoire supplied 4,809 canteen schools, or
+  88.69%, for 888,000 students for 18 days out of 120 days of canteen operation over 160 school days. »
+  URL : `https://web.archive.org/web/20210511171323/https://www.opengovpartnership.org/members/cote-divoire/commitments/CI0035/`
+  (original 403) ; fichier `corpus/cote_ivoire/ogp/ogp-ci0035-cantines-2018-2019-en.html`. La page
+  française est une traduction automatique aux nombres déplacés (« 88.69 888,000 cantines … 120 160
+  élèves pendant 102 jours ») : ne pas la citer.
+  - Les **18 jours** de 2018-2019 coïncident avec les « vivres pour 18 jours sur 120 » du RAP 2021 et
+    avec CLEF (« 18 days during the 2020–2021 school year », rang 4) : la dotation en jours est stable
+    de 2018-2019 à 2020-2021. **Recoupement des effectifs obtenu** : 888 000 (2018-2019, OGP), 899 401
+    (2021, GCNF, questionnaire DCS, déjà au chapitre) et 903 338 rationnaires (PSGouv, 2022) concordent.
+  - Ordre de grandeur, **à ne pas publier comme coût unitaire** : 3 164 230 569 FCFA (mandaté Trésor
+    PIPCS 2021, RAP) / (899 401 × 18 repas) ≈ **195 FCFA par repas** à la charge de l'État ; soit
+    ≈ 792 FCFA par kg sur les 3 997 t achetées par l'État, et ≈ 2 880 t pour une ration de 178 g
+    (PSGouv 2022) : cohérent à l'ordre de grandeur, sans plus. Le PIPCS ne finance pas que des vivres
+    et les 18 jours sont un régime « par cantine ». Statut `a_reconstituer`.
+- Étude PAM/Harvard : le seul article coût-bénéfice publié retrouvé (medRxiv, 24 juin 2026,
+  « Value-for-money of school feeding programs in sub-Saharan Africa ») porte sur Burundi, Éthiopie,
+  Malawi, Mozambique et Namibie, **pas sur la Côte d'Ivoire** (un co-auteur du CIRES). Rapport ivoirien
+  toujours non retrouvé.
 - Annuaires du primaire 2020-2021 et 2021-2022 (DESPS, `mena-desps-annuaire-primaire-2020{2021,2022}.pdf`,
   lus le 2026-12-22) : la cantine n'y figure que comme **équipement** (tableau 23, part d'écoles sans
   cantine fonctionnelle), sans effectif nourri ni coût. 2021-2022, ligne NATIONAL (p. 221 sur 248) :

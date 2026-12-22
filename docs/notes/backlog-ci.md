@@ -665,9 +665,14 @@ Lacunes (recherche web ouverte, aucun corpus JO local pour ce thème, budget de 
       Passe du 2026-12-22 (`docs/notes/recherche-2021/education.md`, fiche `cantines-cout-unitaire-2021`) :
       contribution des parents **25 FCFA par jour** (annonce : témoignage d'élève, MENA 2024, Daloa) ;
       coût unitaire **indécidable** (étude coût-bénéfice DCS/PAM lancée en janvier 2023, non publiée en
-      août 2024). Restent : rapport « En route pour la pérennisation des cantines scolaires » (DCS/BM/PAM ;
-      docplayer 403, ResearchGate bloqué) ; rapport final de l'étude (wfp.org, site DCS en JavaScript) ;
-      effectif nourri par l'État en 2020-2021, à recouper avec les 119 343 du PAM.
+      août 2024). Rapport « En route pour la pérennisation des cantines scolaires » : **clos le
+      2026-12-22**, il date de juin 2016 (JFL Consultants/DCS, 79 p.), donc sans objet pour 2021 (toujours
+      403/406). Effectif : **888 000 élèves nourris par l'État, 18 jours sur 120, en 2018-2019** (OGP
+      CI0035, PAN 2020-2022, vérifié ; archive au corpus `ogp/`), concordant avec les 899 401 de 2021
+      (GCNF) déjà au chapitre : recoupement fait. Ordre de grandeur ≈ 195 FCFA par repas (mandaté RAP
+      2021 / 899 401 × 18, non publiable). Reste : rapport final de l'étude coût-bénéfice
+      PAM/Harvard (wfp.org, site DCS en JavaScript ; l'article medRxiv 2026 ne couvre pas la Côte d'Ivoire),
+      seule source possible d'un coût unitaire officiel.
 - [ ] (effectif du secondaire absent du RAP 2021, voir ci-dessous) **Bourses** : effectifs de boursiers par niveau non recherchés ; seuils d'éligibilité (points, moyenne
   d'orientation) non traduits en règle simulable.
       Passe du 2026-12-22 (fiche `bourses-secondaire-effectif-2021`) : **indécidable** pour 2021. Seule
@@ -676,6 +681,12 @@ Lacunes (recherche web ouverte, aucun corpus JO local pour ce thème, budget de 
       — **close le 2026-12-22** : aucun annuaire secondaire 2021-2022 publié, et aucune édition (2018-2019
       à 2023-2024) ne publie les boursiers ; la donnée relève de la DOB — ; fiches servicepublic.gouv.ci et arrêté
       0048/MEN/DOB de 2012 non ouverts ; archives web DOB 2021 ; à défaut, demande directe à la DOB.
+      Passe DOB du 2026-12-22 (seconde session) : fiches servicepublic lues (barre annuelle de TGP ou de
+      moyenne d'orientation fixée par la CNRAB « en fonction de l'enveloppe budgétaire » ; renouvellement
+      MGA ≥ 11 ; nationalité) ; **arrêté 0048 non publié** (lien vide), piste close. Règle simulable :
+      seuil = paramètre daté par année (2020-2021 : 157,75 / 14,35). Effectif 2021 : toujours
+      **indécidable**, seule voie restante = demande directe à la DOB (hors web). Non reporté au chapitre :
+      la condition CMU et le versement TrésorMoney (depuis 2023) sont postérieurs à 2021.
 - [x] (fait le 2026-12-21, `--no-render`, 3 volumes) `ppg-verify-all` non exécuté sur ces deux volumes (scaffoldés en mode `--minimal`, hors chaîne
   architecte/plan/rédacteur standard) : à faire si ces chapitres sont repris dans cette chaîne.
 
