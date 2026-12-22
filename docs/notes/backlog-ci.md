@@ -662,8 +662,19 @@ Lacunes (recherche web ouverte, aucun corpus JO local pour ce thème, budget de 
 - [ ] (en partie : RAP 2021 donne 3,16 Mds Trésor, 18 jours sur 120 ; coût par repas et effectif toujours
   non publiés) **Cantines scolaires** : volet cité par le PSGouv sans effectif ni coût par repas publiés à la page
   consultée ; à rechercher spécifiquement (rapports PAM/UNICEF, budget MENA détaillé).
+      Passe du 2026-12-22 (`docs/notes/recherche-2021/education.md`, fiche `cantines-cout-unitaire-2021`) :
+      contribution des parents **25 FCFA par jour** (annonce : témoignage d'élève, MENA 2024, Daloa) ;
+      coût unitaire **indécidable** (étude coût-bénéfice DCS/PAM lancée en janvier 2023, non publiée en
+      août 2024). Restent : rapport « En route pour la pérennisation des cantines scolaires » (DCS/BM/PAM ;
+      docplayer 403, ResearchGate bloqué) ; rapport final de l'étude (wfp.org, site DCS en JavaScript) ;
+      effectif nourri par l'État en 2020-2021, à recouper avec les 119 343 du PAM.
 - [ ] (effectif du secondaire absent du RAP 2021, voir ci-dessous) **Bourses** : effectifs de boursiers par niveau non recherchés ; seuils d'éligibilité (points, moyenne
   d'orientation) non traduits en règle simulable.
+      Passe du 2026-12-22 (fiche `bourses-secondaire-effectif-2021`) : **indécidable** pour 2021. Seule
+      valeur : « plus de 40 000 élèves » en 2026 (KOACI, annonce). L'annuaire DSPS 2020-2021 (PDF vérifié)
+      et les poches 2020-2021 et 2021-2022 ne publient pas les boursiers. Restent : annuaire 2021-2022
+      (nom de fichier à trouver sur mena-desps.org) ; fiches servicepublic.gouv.ci et arrêté
+      0048/MEN/DOB de 2012 non ouverts ; archives web DOB 2021 ; à défaut, demande directe à la DOB.
 - [x] (fait le 2026-12-21, `--no-render`, 3 volumes) `ppg-verify-all` non exécuté sur ces deux volumes (scaffoldés en mode `--minimal`, hors chaîne
   architecte/plan/rédacteur standard) : à faire si ces chapitres sont repris dans cette chaîne.
 
