@@ -594,17 +594,12 @@ changes » en impôts directs (SM/89/230). Reste :
   éditable, `uv sync --extra site` le rétablit.
 - [x] PR modèle https://github.com/openfisca/openfisca-cote-d-ivoire/pull/99 (1.7.0, FUSIONNÉE le 10/12, 404c5b9 ; instantané recapturé, dispositif accises aligné au 2018-01-02, 41 chemins ajoutés accises/enregistrement/foncier) : AT/PF JO 1999 sur clé
   1999-09-06, PF 5,5 % avant 1999 (FMI SM/86/128), accises boissons/tabacs 2018-01-02. Fait.
-- [ ] Sans chemin (repli sur la loi) — état du 2026-12-22 :
-  - `irf_personnes_physiques` : ajouté au modèle (3 % au 2014-01-01), worktree `~/projets/openfisca-cote-d-ivoire-wt-douane`,
-    branche `benjello/douane-foncier` empilée sur #106, version 1.8.2, **non commitée**, tests OK. Après publication :
-    `chemin: prelevements_obligatoires.impot_foncier.irf_personnes_physiques` dans `dispositifs/taxe-fonciere.yml`.
-  - douane `prelevements` : le modèle a DÉJÀ les quatre taux, datés comme le guide
-    (`impots_indirects.prelevements_communautaires.{redevance_statistique, prelevement_communautaire_cedeao,
-    prelevement_communautaire_solidarite, prelevement_union_africaine}`) ; le dispositif en fait un seul ensemble et
-    `chemin` est unique par paramètre (`socle.dispositif`) : scinder en quatre paramètres, ou demander au socle un
-    chemin par clé (**décision**). Doublon modèle `droits_douane.prelevement_communautaire_de_solidarite` (1 %) conservé,
-    à retirer en version majeure.
-  - accises `tsu_litre`/`tsu_kilogramme` : convention à trancher (voir § TSU).
+- [x] Sans chemin (2026-12-22) : modèle 2.1.0 (PR openfisca-cote-d-ivoire#107, fusionnée) : `irf_personnes_physiques`,
+  `tsu_litre`, `tsu_kilogramme` (tarifs légaux de l'art. 408, convention retenue) ; douane : `prelevements` scindé en
+  `rs`, `pcc`, `pcs`, `pua` (chemins vers `impots_indirects.prelevements_communautaires.*`, qui existaient déjà).
+  Instantané et arbre recapturés sur origin/master 2.1.0 ; `parametres` : 0 écart.
+- [ ] Modèle : doublon `droits_douane.prelevement_communautaire_de_solidarite` (1 %, lu par aucune formule) à retirer
+  dans une prochaine version majeure.
 - [x] Rendu et golden des dispositifs alignés : faits avec le commit « figures riches » (même pages _impots_indirects) ; déploiement à la prochaine poussée.
 - [ ] Taux AT minimal/maximal avant 1999 : texte non retrouvé (FMI 1986 donne 2,5 % unique).
 - [x] (2026-12-22) Autres paramètres droits_accises du modèle : datés depuis les versions 1.5-1.7 d’après les dispositifs ; eau et cartouches datées le 2026-12-22 (§ en fin de fichier).
@@ -846,7 +841,7 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   « JO + 3 jours francs » sont des bornes inférieures ; préférer la date administrative quand elle existe. Consigné
   dans `docs/notes/sourcage-etapes-tabacs-mutations.md`. Aucune date de dispositif changée (eau 1995 : pas de date
   administrative connue).
-- [ ] Après fusion du modèle 1.8.1 : recapturer `data/instantanes.yml` (métadonnées `attestee_le` d'eau et cartouches).
+- [x] Modèle 2.0.1 (ex-1.8.1, PR #106 fusionnée après rebase sur 2.0.0) ; `data/instantanes.yml` recapturé (2026-12-22).
 - [ ] Tarif des cartouches avant 1970 (10 F) : non daté.
 - [x] **TSU (produits pétroliers)** (2026-12-22, branche `benjello/tsu-affectation`, non commitée) : vérifié sur pièce
   que l'art. 408 du CGI = part Budget + part FER de l'art. 411 (12+73 = 85 super ; 55+20 = 75 essence) ; part Budget
@@ -858,6 +853,6 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - [ ] TSU : texte de l'ord. 2025-406 (la part électricité s'ajoute-t-elle aux tarifs de l'art. 408 ? les trois parts
   font 105 F/l pour le super) ; série des arrêtés mensuels de la part Budget (DGH, JO) ; date d'effet de l'ord.
   2014-50 (indécidable en libre accès). Modèle : `tsu_litre`/`tsu_kilogramme` restent « sans chemin » — ne les
-  ajouter qu'avec la convention retenue (tarif légal art. 408, ou tarif perçu par arrêté) : **décision utilisateur**.
+  ajouter qu'avec la convention retenue — fait : tarif légal art. 408 (décision du 2026-12-22), modèle 2.1.0.
 - [x] (socle) `ppg-assemble` ne rend pas de nouveau un chapitre quand seul un `dispositifs/*.yml` change (texte ancien
   dans `_site` ; il a fallu `quarto render _droits_accises.qmd --cache-refresh`). Signalé au backlog du socle (2026-12-22) ; non reproduit au rendu suivant.

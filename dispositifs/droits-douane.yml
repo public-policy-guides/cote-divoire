@@ -92,23 +92,27 @@ parametres:
       consommation_intermediaire: Catégorie 2 — intrants et produits intermédiaires
       consommation_finale: Catégorie 3 — biens de consommation finale
       biens_specifiques: Catégorie 4 — biens spécifiques pour le développement économique
-  - id: prelevements
-    type: ensemble
-    libelle: Prélèvements communautaires
-    glossaire: prelevements-communautaires
-    champ: Prélèvement
+  - id: rs
+    libelle: Redevance statistique (RS)
+    champ: valeur en douane (importations)
     unite: "%"
-    valeurs:
-      "2015-01-01":
-        rs: 0.01
-        pcc: 0.005
-      "2018-01-01":
-        rs: 0.01
-        pcc: 0.005
-        pcs: 0.008
-        pua: 0.002
-    libelles:
-      rs: Redevance statistique (RS)
-      pcc: Prélèvement communautaire de la CEDEAO (PCC)
-      pcs: Prélèvement communautaire de solidarité de l'UEMOA (PCS)
-      pua: Prélèvement de l'Union africaine (PUA)
+    chemin: prelevements_obligatoires.impots_indirects.prelevements_communautaires.redevance_statistique
+    valeurs: {"2015-01-01": 0.01, "2018-01-01": 0.01}
+  - id: pcc
+    libelle: Prélèvement communautaire de la CEDEAO (PCC)
+    champ: valeur en douane (importations)
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.prelevements_communautaires.prelevement_communautaire_cedeao
+    valeurs: {"2015-01-01": 0.005, "2018-01-01": 0.005}
+  - id: pcs
+    libelle: Prélèvement communautaire de solidarité de l'UEMOA (PCS)
+    champ: valeur en douane (importations)
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.prelevements_communautaires.prelevement_communautaire_solidarite
+    valeurs: {"2018-01-01": 0.008}
+  - id: pua
+    libelle: Prélèvement de l'Union africaine (PUA)
+    champ: valeur en douane (importations)
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.prelevements_communautaires.prelevement_union_africaine
+    valeurs: {"2018-01-01": 0.002}

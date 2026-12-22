@@ -8,8 +8,9 @@ _metadonnees:
     - DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 (taxe spéciale sur les boissons),
       p. 53-54 du PDF - https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
   droits-accises.cartouches:
-    attestee_le: '2024-01-01'
     reference:
+    - Direction des douanes, circulaire n° 66 du 30 avril 1970 (loi de finances pour
+      1970, n° 70-209, art. 19), « Date d'application » - https://www.douanes.ci/sites/default/files/base_documentaire/2708.pdf
     - DGI, Impôts et taxes en Côte d'Ivoire, édition 2025, p. 53 (eau) et p. 55 (cartouches)
       du PDF - https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
     - DGI, Le système fiscal ivoirien (2024), p. 54 du PDF (eau) - https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
@@ -30,8 +31,10 @@ _metadonnees:
       5-3, p. 31 du PDF - https://budget.gouv.ci/doc/loi/An2022.pdf
     - Code général des impôts (HTML DGI 2026), art. 418-VII - https://dgi.cgici.com/V2026/page-124.html
   droits-accises.eau:
-    attestee_le: '2024-01-01'
     reference:
+    - Décret n° 94-657 du 14 décembre 1994 fixant le tarif de la taxe spéciale sur
+      la consommation d'eau, art. 1er, JO du 5 janvier 1995, p. 17-18 (copie FAOLEX
+      ivc195652)
     - DGI, Impôts et taxes en Côte d'Ivoire, édition 2025, p. 53 (eau) et p. 55 (cartouches)
       du PDF - https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
     - DGI, Le système fiscal ivoirien (2024), p. 54 du PDF (eau) - https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
@@ -113,12 +116,61 @@ _metadonnees:
       minimale 20 000 F) - https://dgi.cgici.com/V2026/page-124.html
     - Code général des impôts (HTML DGI 2026), art. 1085 (7 %) - https://dgi.cgici.com/V2026/page-250.html
     - Code général des impôts (HTML DGI 2026), art. 1133 (6 %) - https://dgi.cgici.com/V2026/page-284.html
+  droits-accises.tsu_kilogramme:
+    reference:
+    - Code général des impôts (HTML DGI 2026), art. 407-408 - https://dgi.cgici.com/V2026/page-116.html
+    - Code général des impôts (HTML DGI 2026), art. 411 - https://dgi.cgici.com/V2026/page-118.html
+    - DGI, Impôts et taxes en Côte d'Ivoire, édition 2025, p. 52-53 du PDF - https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+    - Arrêté interministériel de mars 2021 portant modification du tarif de la TSU
+      (copie DGH) - https://apisite.dgh.ci/Files/Prix_maxima_%C3%A0_la_pompe,_Base_Taxable_et_TSU/Taxe_Sp%C3%A9cifique_Unique/6065248e9244a.pdf
+  droits-accises.tsu_litre:
+    reference:
+    - Code général des impôts (HTML DGI 2026), art. 407-408 - https://dgi.cgici.com/V2026/page-116.html
+    - Code général des impôts (HTML DGI 2026), art. 411 - https://dgi.cgici.com/V2026/page-118.html
+    - DGI, Impôts et taxes en Côte d'Ivoire, édition 2025, p. 52-53 du PDF - https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+    - Arrêté interministériel de mars 2021 portant modification du tarif de la TSU
+      (copie DGH) - https://apisite.dgh.ci/Files/Prix_maxima_%C3%A0_la_pompe,_Base_Taxable_et_TSU/Taxe_Sp%C3%A9cifique_Unique/6065248e9244a.pdf
   droits-douane.bandes:
     reference:
     - Circulaire n° 1687/MPMB/DGD du 29 décembre 2014, Direction générale des Douanes,
       entrée en vigueur du TEC de la CEDEAO au 1er janvier 2015, p. 1-2 du PDF - https://www.douanes.ci/sites/default/files/tec/circulaires/2488.pdf
     - Circulaire n° 1883/SEPMBPE/DGD du 12 décembre 2017, Direction générale des Douanes,
       TEC de la CEDEAO basé sur le SH 2017 au 1er janvier 2018, p. 1-2 du PDF - https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
+  droits-douane.pcc:
+    reference:
+    - Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 des Douanes ivoiriennes (entrée
+      en vigueur du TEC CEDEAO au 1er janvier 2015), p. 1-2 (RST 1 %, PCC 0,5 %, PCS
+      1 % transitoire) - https://www.douanes.ci/sites/default/files/tec/circulaires/2488.pdf
+    - Circulaire n° 1883 du 12 décembre 2017 des Douanes ivoiriennes (TEC CEDEAO base
+      SH 2017 ; RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %), p. 1-2 - https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
+    - Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 des Douanes ivoiriennes (TEC
+      CEDEAO base SH 2022 au 8 août 2023 ; mêmes taux), p. 2 - https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf
+  droits-douane.pcs:
+    attestee_le: '2018-01-01'
+    reference:
+    - Circulaire n° 1883 du 12 décembre 2017 des Douanes ivoiriennes (TEC CEDEAO base
+      SH 2017 ; RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %), p. 1-2 - https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
+    - Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 des Douanes ivoiriennes (TEC
+      CEDEAO base SH 2022 au 8 août 2023 ; mêmes taux), p. 2 - https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf
+    - Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 des Douanes ivoiriennes (entrée
+      en vigueur du TEC CEDEAO au 1er janvier 2015), p. 1-2 (RST 1 %, PCC 0,5 %, PCS
+      1 % transitoire) - https://www.douanes.ci/sites/default/files/tec/circulaires/2488.pdf
+  droits-douane.pua:
+    attestee_le: '2018-01-01'
+    reference:
+    - Circulaire n° 1883 du 12 décembre 2017 des Douanes ivoiriennes (TEC CEDEAO base
+      SH 2017 ; RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %), p. 1-2 - https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
+    - Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 des Douanes ivoiriennes (TEC
+      CEDEAO base SH 2022 au 8 août 2023 ; mêmes taux), p. 2 - https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf
+  droits-douane.rs:
+    reference:
+    - Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 des Douanes ivoiriennes (entrée
+      en vigueur du TEC CEDEAO au 1er janvier 2015), p. 1-2 (RST 1 %, PCC 0,5 %, PCS
+      1 % transitoire) - https://www.douanes.ci/sites/default/files/tec/circulaires/2488.pdf
+    - Circulaire n° 1883 du 12 décembre 2017 des Douanes ivoiriennes (TEC CEDEAO base
+      SH 2017 ; RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %), p. 1-2 - https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
+    - Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 des Douanes ivoiriennes (TEC
+      CEDEAO base SH 2022 au 8 août 2023 ; mêmes taux), p. 2 - https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf
   droits-enregistrement.abattement_succession:
     attestee_le: '2011-12-31'
     reference:
@@ -559,6 +611,19 @@ _metadonnees:
     - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
       antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11 ;
       loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
+  taxe-fonciere.irf_personnes_physiques:
+    reference:
+    - DGI, Le système fiscal ivoirien (2024) — impôts fonciers, p. 36-43 du PDF (IRF
+      p. 39 ; IPF bâti p. 39-40 ; non bâti p. 41 ; TVHA p. 43) - https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
+    - Annexe fiscale à la loi n° 2019-1080 du 18 décembre 2019 (budget 2020), art.
+      8 (SCI de copropriété ; taux de 15 % des entreprises), p. 36-37 du PDF (pages
+      imprimées 16-17) - https://budget.gouv.ci/doc/loi/ANNEXE%20FISCALE%202020.pdf
+    - Annexe fiscale à la loi de finances n° 2021-899 du 21 décembre 2021 (budget
+      2022), art. 16 (constructions inachevées 15 % → 10 % ; art. 158, 161 bis, 165,
+      177, 179 bis), p. 51-53 du PDF (pages imprimées 32-34) - https://budget.gouv.ci/doc/loi/An2022.pdf
+    - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
+      antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11 ;
+      loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
   taxe-fonciere.tvha:
     reference:
     - DGI, Le système fiscal ivoirien (2024) — impôts fonciers, p. 36-43 du PDF (IRF
@@ -626,7 +691,7 @@ droits-accises.boissons:
     '2018-01-02': 0.35
     '2018-02-15': 0.35
 droits-accises.cartouches:
-  '1950-01-01': 12
+  '1970-04-26': 12
 droits-accises.cosmetiques:
   '2021-01-01': 0.1
 droits-accises.cosmetiques_hydroquinone:
@@ -634,15 +699,15 @@ droits-accises.cosmetiques_hydroquinone:
   '2022-01-01': 0.15
 droits-accises.eau:
   administration:
-    '1950-01-01': 108
+    '1995-01-09': 108
   domestique:
-    '1950-01-01': 27
+    '1995-01-09': 27
   industrielle:
-    '1950-01-01': 221
+    '1995-01-09': 221
   normale:
-    '1950-01-01': 165
+    '1995-01-09': 165
   sociale:
-    '1950-01-01': 0
+    '1995-01-09': 0
 droits-accises.marbres_vehicules:
   '2019-01-01': 0.1
 droits-accises.tabacs:
@@ -665,6 +730,24 @@ droits-accises.tabacs_solidarite:
   '2025-01-01': 0.06
 droits-accises.tabacs_sport:
   '2025-01-01': 0.07
+droits-accises.tsu_kilogramme:
+  ddo:
+    '2014-02-04': 45
+  fuel_oil:
+    '2014-02-04': 10
+  graisses:
+    '2014-02-04': 20
+droits-accises.tsu_litre:
+  essence_auto:
+    '2014-02-04': 75
+  exoneres:
+    '2014-02-04': 0
+  gasoil:
+    '2014-02-04': 25
+  huiles_minerales:
+    '2014-02-04': 25
+  super:
+    '2014-02-04': 85
 droits-douane.bandes:
   biens_specifiques:
     '2015-01-01': 0.35
@@ -678,6 +761,14 @@ droits-douane.bandes:
     '2007-01-01': 0
   prelevement_communautaire_de_solidarite:
     '2007-01-01': 0.01
+droits-douane.pcc:
+  '2015-01-01': 0.005
+droits-douane.pcs:
+  '2018-01-01': 0.008
+droits-douane.pua:
+  '2018-01-01': 0.002
+droits-douane.rs:
+  '2015-01-01': 0.01
 droits-enregistrement.abattement_succession:
   '1950-01-01': 20000000
   '2017-01-01': 100000000
@@ -840,6 +931,8 @@ taxe-fonciere.ipf_vacants_entreprises:
   '2025-01-01': 0.005
 taxe-fonciere.irf_entreprises:
   '2014-01-01': 0.04
+taxe-fonciere.irf_personnes_physiques:
+  '2014-01-01': 0.03
 taxe-fonciere.tvha:
   '2014-01-01': 0.02
   '2026-01-01': 0.002

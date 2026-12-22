@@ -150,8 +150,8 @@
    ]
   },
   "fr/fiscalite/_droits_accises.html": {
-   "empreinte": "9aaa914bd9dc2c7f6d7ca87b18a4dcd9f1abc7a1",
-   "empreinte_cellules": "332784b9005b8f4b701a7a561cf9ca1abe068942",
+   "empreinte": "54629597b310e46a5df954cba903c73d59355afa",
+   "empreinte_cellules": "cee56763332e633faaaa78c94ef94093ae0ced46",
    "empreinte_titres": "469ed7f9850547979530d50177b5be3adc6db4d1",
    "figures": 0,
    "mots_prose": 1345,
@@ -245,12 +245,12 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "1ed5e77c3dff52375deedb9f8b6fcdedc27b091c",
-   "empreinte_cellules": "0b6984a0e76cf96bcbd74369b50a4f4a5adae13a",
+   "empreinte": "2d960a5238fc6ed4c7326ed07215ed6758715255",
+   "empreinte_cellules": "8b05caaa67aee9f1c6498253063749586fd5bd33",
    "empreinte_titres": "0541afd1f711cd2010034735c56699ab8ff204a3",
    "figures": 3,
-   "mots_prose": 2044,
-   "n_cellules": 127,
+   "mots_prose": 1961,
+   "n_cellules": 142,
    "titres": [
     "Table des matières",
     "2 Les impôts indirects",
