@@ -850,8 +850,14 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   il vise un arrêté n° 043 du 15/03/2021 antérieur) donné en exemple dans `petrole-2014`, **pas** entré dans la série
   (arrêtés suivants inconnus). Nouvelle étape `petrole-2025` : part électricité au 01/07/2025 (ord. 2025-406, CGI
   art. 411 : 20/20/5 F/l, 20 F/kg DDO et fuel-oil). _gen, golden recapturés ; verify-all, acceptance OK.
-- [ ] TSU : texte de l'ord. 2025-406 (la part électricité s'ajoute-t-elle aux tarifs de l'art. 408 ? les trois parts
-  font 105 F/l pour le super) ; série des arrêtés mensuels de la part Budget (DGH, JO) ; date d'effet de l'ord.
+- [x] TSU, ord. 2025-406 (2026-12-22, branche `benjello/tsu-ord-2025-406`, non commitée) : communiqué du Conseil des
+  ministres du 18/06/2025 (copie Fratmat, lu sur pièce) : l'ordonnance ne modifie que l'art. 411 ; adoptée avec
+  l'abrogation de la TSDAR (ord. 2018-643) ; ~2/3 des prélèvements TSDAR deviennent « une nouvelle composante de la
+  TSU » → la part électricité s'ajoute aux parts Budget et FER, art. 408 non modifié. Étape `petrole-2025`
+  réécrite, _gen et golden recapturés, verify-all et acceptance OK. Modèle inchangé (tarif légal art. 408).
+- [ ] TSU : texte même de l'ord. 2025-406 et de l'ordonnance d'abrogation de la TSDAR (JO, hors libre accès ; loi
+  de ratification adoptée par le Sénat, RTI 06/11/2026, non lue) ; TSDAR elle-même (2018-2025) absente du guide
+  (tarifs, assiette) ; éventuel tarif total de la TSU après juillet 2025 (DGH, structure des prix). Série des arrêtés mensuels de la part Budget (DGH, JO) ; date d'effet de l'ord.
   2014-50 (indécidable en libre accès). Modèle : `tsu_litre`/`tsu_kilogramme` restent « sans chemin » — ne les
   ajouter qu'avec la convention retenue — fait : tarif légal art. 408 (décision du 2026-12-22), modèle 2.1.0.
 - [x] (socle) `ppg-assemble` ne rend pas de nouveau un chapitre quand seul un `dispositifs/*.yml` change (texte ancien
