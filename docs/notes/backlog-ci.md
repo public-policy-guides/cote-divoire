@@ -580,7 +580,7 @@ changes » en impôts directs (SM/89/230). Reste :
 
 ## Convention de date
 
-- **Dates (décision du 10/12/2026, voir socle `.pi/agents/modeliste.md`)** : date de la valeur = entrée en vigueur (obligatoire) ; sans clause d'effet, JO + délai légal (CIV 3 jours francs, décret 61-175 ; SN lois 70-14/2021-21 ; Mali à documenter). `official_journal_date` = date réelle du JO, absente si pas de JO ou inconnue ; signature, délai, raisonnement → `documentation`.
+- **Dates (décision du 10/12/2026, voir socle `.pi/agents/modeliste.md`)** : date de la valeur = entrée en vigueur (obligatoire) ; sans clause d'effet, JO + délai légal (CIV 3 jours francs, décret 61-175 — borne inférieure : le jour de publication est celui du registre du ministère de l'Intérieur, art. 2 ; SN lois 70-14/2021-21 ; Mali à documenter). `official_journal_date` = date réelle du JO, absente si pas de JO ou inconnue ; signature, délai, raisonnement → `documentation`.
 
 
 ## Figures riches (2026-12-09, chantier « figures riches » du socle)
@@ -594,7 +594,17 @@ changes » en impôts directs (SM/89/230). Reste :
   éditable, `uv sync --extra site` le rétablit.
 - [x] PR modèle https://github.com/openfisca/openfisca-cote-d-ivoire/pull/99 (1.7.0, FUSIONNÉE le 10/12, 404c5b9 ; instantané recapturé, dispositif accises aligné au 2018-01-02, 41 chemins ajoutés accises/enregistrement/foncier) : AT/PF JO 1999 sur clé
   1999-09-06, PF 5,5 % avant 1999 (FMI SM/86/128), accises boissons/tabacs 2018-01-02. Fait.
-- [ ] Sans chemin (repli sur la loi) : accises tsu_litre, tsu_kilogramme ; douane prelevements (modèle : seul prelevement_communautaire_de_solidarite) ; foncier irf_personnes_physiques — absents du modèle.
+- [ ] Sans chemin (repli sur la loi) — état du 2026-12-22 :
+  - `irf_personnes_physiques` : ajouté au modèle (3 % au 2014-01-01), worktree `~/projets/openfisca-cote-d-ivoire-wt-douane`,
+    branche `benjello/douane-foncier` empilée sur #106, version 1.8.2, **non commitée**, tests OK. Après publication :
+    `chemin: prelevements_obligatoires.impot_foncier.irf_personnes_physiques` dans `dispositifs/taxe-fonciere.yml`.
+  - douane `prelevements` : le modèle a DÉJÀ les quatre taux, datés comme le guide
+    (`impots_indirects.prelevements_communautaires.{redevance_statistique, prelevement_communautaire_cedeao,
+    prelevement_communautaire_solidarite, prelevement_union_africaine}`) ; le dispositif en fait un seul ensemble et
+    `chemin` est unique par paramètre (`socle.dispositif`) : scinder en quatre paramètres, ou demander au socle un
+    chemin par clé (**décision**). Doublon modèle `droits_douane.prelevement_communautaire_de_solidarite` (1 %) conservé,
+    à retirer en version majeure.
+  - accises `tsu_litre`/`tsu_kilogramme` : convention à trancher (voir § TSU).
 - [x] Rendu et golden des dispositifs alignés : faits avec le commit « figures riches » (même pages _impots_indirects) ; déploiement à la prochaine poussée.
 - [ ] Taux AT minimal/maximal avant 1999 : texte non retrouvé (FMI 1986 donne 2,5 % unique).
 - [x] (2026-12-22) Autres paramètres droits_accises du modèle : datés depuis les versions 1.5-1.7 d’après les dispositifs ; eau et cartouches datées le 2026-12-22 (§ en fin de fichier).
@@ -831,20 +841,23 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   `cartouches-1970` du dispositif ; modèle 1.8.1, PR openfisca-cote-d-ivoire#106 (ouverte).
 - [x] **Eau** : tarifs 0/27/165/221/108 F/m³ au **9 janvier 1995** (décret n° 94-657, art. 1er, JO du 05/01/1995
   p. 17-18, copie FAOLEX `corpus/cote_ivoire/faolex/ivc195652.pdf`, lue ; JO + 3 jours francs). Étape `eau-1995`.
-- [ ] **Convention de délai à revoir** : pour la loi de 1970, JO du 15/04 + 3 jours francs donnerait le 19/04 ; les
-  douanes appliquent le décret 61-175 au **26/04**. Lire l'art. 1er du décret 61-175 (délai selon le lieu ?) avant
-  de généraliser « JO + 3 jours francs » (convention de date ci-dessus, et date de l'eau 1995 calculée ainsi).
+- [x] **Convention de délai revue** (2026-12-22) : décret 61-175 relu ; art. 1er = trois jours francs uniformes ; art. 2 =
+  jour de publication constaté sur un registre du ministère de l'Intérieur (peut suivre la date imprimée). Les dates
+  « JO + 3 jours francs » sont des bornes inférieures ; préférer la date administrative quand elle existe. Consigné
+  dans `docs/notes/sourcage-etapes-tabacs-mutations.md`. Aucune date de dispositif changée (eau 1995 : pas de date
+  administrative connue).
 - [ ] Après fusion du modèle 1.8.1 : recapturer `data/instantanes.yml` (métadonnées `attestee_le` d'eau et cartouches).
 - [ ] Tarif des cartouches avant 1970 (10 F) : non daté.
-- [ ] **TSU (produits pétroliers)** : date d'effet de l'ordonnance 2014-50 indécidable en libre accès (JO non
-  trouvé ; Codinorm : intitulé seul ; ratification au Conseil des ministres du 01/10/2014, PDF gouv.ci non lu).
-  Tarifs **modifiés depuis**, à vérifier avant de toucher au dispositif `petrole-2014` :
-  arrêté de mars 2021 (effet 1er avril 2021 : super 86,40 F = 13,40 Budget + 73 FER ; gasoil 124,53 F ; essence
-  75 F), lu par OCR par le juriste, numéro illisible, DGH :
-  https://apisite.dgh.ci/Files/Prix_maxima_%C3%A0_la_pompe,_Base_Taxable_et_TSU/Taxe_Sp%C3%A9cifique_Unique/6065248e9244a.pdf ;
-  arrêté interministériel n° 043 du 15/03/2021 (cité, non lu) ; **ordonnance n° 2025-406 du 18/06/2025** (CGI HTML
-  page-118, art. 408-411) : répartition Budget / FER / électricité, part électricité au 1er juillet 2025 (texte
-  non lu en entier). Le dispositif dit le CGI 2026 limité à l'ordonnance 2014-50 : à revoir. Puis ajouter
-  `tsu_litre` et `tsu_kilogramme` au modèle (aujourd'hui « sans chemin »).
-- [ ] (socle) `ppg-assemble` ne rend pas de nouveau un chapitre quand seul un `dispositifs/*.yml` change (texte ancien
-  dans `_site` ; il a fallu `quarto render _droits_accises.qmd --cache-refresh`). À signaler au socle.
+- [x] **TSU (produits pétroliers)** (2026-12-22, branche `benjello/tsu-affectation`, non commitée) : vérifié sur pièce
+  que l'art. 408 du CGI = part Budget + part FER de l'art. 411 (12+73 = 85 super ; 55+20 = 75 essence) ; part Budget
+  « modifiable par arrêté interministériel » (art. 411), « fixée par arrêté mensuel » (rapports dépenses fiscales 2018
+  p. 9 et 2020-2025 p. 10) ; arrêté de mars 2021 (copie DGH, OCR lu : effet 01/04/2021, super 86,40, gasoil 124,53 ;
+  il vise un arrêté n° 043 du 15/03/2021 antérieur) donné en exemple dans `petrole-2014`, **pas** entré dans la série
+  (arrêtés suivants inconnus). Nouvelle étape `petrole-2025` : part électricité au 01/07/2025 (ord. 2025-406, CGI
+  art. 411 : 20/20/5 F/l, 20 F/kg DDO et fuel-oil). _gen, golden recapturés ; verify-all, acceptance OK.
+- [ ] TSU : texte de l'ord. 2025-406 (la part électricité s'ajoute-t-elle aux tarifs de l'art. 408 ? les trois parts
+  font 105 F/l pour le super) ; série des arrêtés mensuels de la part Budget (DGH, JO) ; date d'effet de l'ord.
+  2014-50 (indécidable en libre accès). Modèle : `tsu_litre`/`tsu_kilogramme` restent « sans chemin » — ne les
+  ajouter qu'avec la convention retenue (tarif légal art. 408, ou tarif perçu par arrêté) : **décision utilisateur**.
+- [x] (socle) `ppg-assemble` ne rend pas de nouveau un chapitre quand seul un `dispositifs/*.yml` change (texte ancien
+  dans `_site` ; il a fallu `quarto render _droits_accises.qmd --cache-refresh`). Signalé au backlog du socle (2026-12-22) ; non reproduit au rendu suivant.

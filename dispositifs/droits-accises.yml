@@ -255,7 +255,17 @@ etapes:
       par un projet de loi adopté au Conseil des ministres du 1er octobre 2014), pas sa date d'effet :
       texte et JO non retrouvés, la date d'effet (parution au JO plus trois jours francs, décret
       n° 61-175, sauf clause contraire) reste à établir ; la date de signature n'est conservée que comme
-      borne inférieure.
+      borne inférieure. Affectation (CGI art. 411) : le produit va au Budget de l'État (super 12 F, essence
+      auto 55 F, huiles minérales 25 F par litre ; DDO 45 F, fuel-oil 10 F, graisses 20 F par kilogramme) et
+      au Fonds d'entretien routier (super 73 F, essence auto 20 F, gas-oil 25 F par litre) ; les tarifs de
+      l'art. 408 sont la somme des deux parts. La part du Budget « peut être modifiée, en cas de nécessité,
+      par arrêté interministériel » (art. 411) ; les rapports sur les dépenses fiscales (2018, p. 9 ;
+      2020-2025, p. 10) la disent « fixée par arrêté mensuel ». Le tarif effectivement perçu s'écarte
+      donc de l'art. 408, que le CGI ne met pas à jour : ainsi, au 1er avril 2021, un arrêté
+      interministériel de mars 2021 (numéro illisible sur la copie de la DGH) porte la TSU à 86,40 F le
+      litre de super (13,40 Budget + 73 FER) et à 124,53 F le litre de gas-oil (99,53 + 25), essence auto
+      inchangée à 75 F. La suite de ces arrêtés n'est pas publiée en libre accès : les tarifs ci-dessous
+      restent ceux de l'art. 408.
     date_effet: "2014-02-04"
     rupture: true
     statut: verifie
@@ -267,6 +277,33 @@ etapes:
       - titre: DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 (taxe spécifique unique)
         article: p. 52-53 du PDF
         url: https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+      - titre: Code général des impôts (HTML DGI 2026), art. 411
+        url: https://dgi.cgici.com/V2026/page-118.html
+      - titre: Arrêté interministériel de mars 2021 portant modification du tarif de la TSU (copie DGH)
+        article: art. 1er (tarifs), art. 2 (effet au 1er avril 2021)
+        url: https://apisite.dgh.ci/Files/Prix_maxima_%C3%A0_la_pompe,_Base_Taxable_et_TSU/Taxe_Sp%C3%A9cifique_Unique/6065248e9244a.pdf
+      - titre: Comité national d'évaluation des dépenses fiscales, Rapport sur les dépenses fiscales 2018
+        article: p. 9, lignes 12-13
+        url: https://budget.gouv.ci/doc/loi/RAPPORT%20DEPENSE%20FISCALE%20%202018.pdf
+      - titre: DGBF, Annexe 12, Rapport sur les dépenses fiscales 2020-2025
+        article: p. 10, lignes 13-14
+        url: https://www.dgbf.ci/wp-content/uploads/2025/11/Annexe12-Rapport-sur-les-Depenses-Fiscales-2020-2025.pdf
+  - id: petrole-2025
+    periode: Produits pétroliers — part du secteur de l'électricité, depuis juillet 2025
+    nature: >
+      L'ordonnance n° 2025-406 du 18 juin 2025 (art. 1-2) ajoute aux affectataires de la TSU le secteur de
+      l'électricité (financement des investissements prioritaires non productifs réalisés pour le compte de
+      l'État) : 20 F par litre de super et d'essence auto, 5 F par litre de gas-oil, 20 F par kilogramme de
+      DDO et de fuel-oil (domestique, léger, lourd), « à compter du 1er juillet 2025 » (CGI art. 411). Le
+      CGI 2026 ne modifie pas pour autant les tarifs de l'art. 408 : les trois parts additionnées (105 F le
+      litre de super, 95 F d'essence auto, 30 F de gas-oil ; 65 F le kilogramme de DDO, 30 F de fuel-oil)
+      dépassent ces tarifs. Le texte de l'ordonnance n'a pas été lu : on ne sait s'il relève le tarif ou
+      s'il prélève la part de l'électricité sur les autres ; le tableau des tarifs n'en tient pas compte.
+    date_effet: "2025-07-01"
+    statut: verifie
+    textes:
+      - titre: Code général des impôts (HTML DGI 2026), art. 411 (ordonnance n° 2025-406 du 18 juin 2025, art. 1-2)
+        url: https://dgi.cgici.com/V2026/page-118.html
 
   # ------------------------------------------------------------------ Autres produits
   - id: cartouches-1970
