@@ -6,6 +6,12 @@ Année de référence des comptes nationaux : les prix de cette année servent �
 
 *Voir aussi :* [Changement de base](#g-rebasing), [Système de comptabilité nationale](#g-scn).
 
+## Budget local {#g-budget-local}
+
+Budget propre d'une colonie de l'Afrique occidentale française, distinct du budget général de la fédération. Celui de la Côte d'Ivoire reçoit notamment les impôts perçus sur rôles : impôt personnel, impôt foncier, patentes et, à partir de 1933, impôt sur le revenu.
+
+*Voir aussi :* [Impôt de capitation](#g-impot-capitation).
+
 ## Changement de base {#g-rebasing}
 
 Rénovation des comptes nationaux qui actualise l'année de base (et parfois le système comptable). En Côte d'Ivoire, le passage à la base 2015 (SCN 2008), annoncé en mars 2020, a relevé le PIB d'environ +38,2 %. Un changement de base crée une rupture dans les séries.
@@ -51,6 +57,14 @@ Impôt perçu par l'administration de l'Enregistrement lorsqu'un acte ou une op�
 Impôt frappant séparément chaque catégorie (cédule) de revenu. Hérité du modèle français (lois de 1914-1917), ce système précède l'impôt synthétique sur le revenu global. Jusqu'en 2023, les salaires ivoiriens supportaient trois cédules distinctes, fusionnées depuis dans l'ITS.
 
 *Voir aussi :* [Impôt sur les traitements, salaires, pensions et rentes viagères](#g-its), [Impôt général sur le revenu](#g-igr).
+
+## Impôt de capitation {#g-impot-capitation}
+
+Impôt direct forfaitaire par tête de l'époque coloniale. En Côte d'Ivoire, un arrêté du 14 mai 1901 le fixe à 2 francs 50 par an pour chaque habitant indigène de plus de dix ans ; les comptes du budget local le désignent comme « impôt personnel ».
+
+*Synonymes :* capitation, impôt personnel.
+
+*Voir aussi :* [Budget local](#g-budget-local).
 
 ## Impôt général sur le revenu (IGR) {#g-igr}
 

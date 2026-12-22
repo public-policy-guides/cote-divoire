@@ -969,3 +969,18 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   l'image les fascicules bd6t53607956, bd6t5360796k, bd6t5360797z (nov.-déc. 1914) ; arrêté du GG du 30/12/1908 modifiant
   celui de 1901 (JOAOF, AOF) ; remises aux chefs (9/7/1904, 25/11/1908). Restent la vue 6 des sommaires et 117 fascicules.
   Relèvement de 1937.
+
+## 2026-12-22 (suite 21) — livraison période coloniale
+
+- [x] PR #30 fusionnée (antécédents coloniaux de l'IR) ; déploiement Pages réussi (run 51133140022).
+- [x] PR #31 (purge des notes de travail, G1 sur 18 chapitres) et #32 (saisies `docs/notes/budget-local-ci/`) ouvertes, base main.
+- [x] PR #33 (contient #31 et #32) : tableau `#tbl-budget-local-ci` (recettes du budget local 1913-1954) dans `#sec-ir-colonial` ;
+  borne de l'IR colonial (arrêté général n° 2894 F du 25/11/1932, visé par l'arrêté n° 3763 F. 1 du 4/12/1934, lu à l'image) ;
+  références des comptes 1913, 1924, 1949, 1954.
+- [x] Sondages à l'image 1937 (vue 81) et 1954 (vue 472) conformes ; CSV 1954 : 8 lignes « néant » réalignées (forme seulement).
+- [x] west-africa poussé (ab0807b + 828d876 du Sénégal). Reste dans west-africa une modification non commitée de
+  `scripts/gallica_openapi.py` (non faite par la session CI) : à la session qui l'a faite.
+- [ ] Fusionner #31, #32 puis #33 (la fusion publie) — décision de l'utilisateur.
+- [ ] Vue 87 du compte 1937 (détail du chap. Ier) non resondée à l'image.
+- [ ] Enregistrement colonial pour le TODO de `_droits_enregistrement.qmd` (note `enregistrement-colonial.md` partielle).
+- [ ] Reprises : arrêtés de taux de capitation 1914-1915 (fascicules bd6t53607956, bd6t5360796k, bd6t5360797z) ; détail 1937 ch. II-XI.
