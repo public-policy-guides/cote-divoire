@@ -292,18 +292,18 @@
    ]
   },
   "fr/index.html": {
-   "empreinte": "892a5c8f348f972b4de147eafe27c2e7aa0d680c",
+   "empreinte": "fb382da3b05e4ba4f60916f1354cf590ade75bf6",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "6518a9cd5637177776823416761f485ed88ac0a7",
+   "empreinte_titres": "70d8d461a0c98e0ae3ab6542d68e79b439944aa3",
    "figures": 0,
    "mots_prose": 361,
    "n_cellules": 0,
    "titres": [
     "Guide des politiques publiques — Côte d'Ivoire",
     "Les parties",
-    "I. Les revenus du travail et de l'activité",
-    "II. Impôts, cotisations et prestations",
-    "III. Santé et éducation"
+    "III. Les revenus du travail et de l'activité",
+    "IV. Impôts, cotisations et prestations",
+    "V. Santé et éducation"
    ]
   },
   "fr/marche-travail/_salaire_minimum.html": {

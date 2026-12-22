@@ -757,8 +757,13 @@ PR #3 fusionnée (3244975) ; déploiement bloqué par le golden (accueil modifi�
 - [x] Commit, PR #4, fusion. Déploiement en échec : titres renumérotés III/IV/V (session parallèle, même copie)
       partis dans la PR #4 ; rétablis I/II/III par la PR #5 (worktree séparé), déploiement vert le 2026-12-22,
       3 volumes en ligne.
-- [ ] Renumérotation III/IV/V : si la session « comptes nationaux » prévoit des parties en tête, la refaire
-      avec ces parties dans la même PR (et recapturer le golden).
+- [x] Renumérotation III/IV/V (2026-12-22, branche `benjello/numeros-fixes`) : ce n'était pas une affaire de
+      parties en tête mais la règle des numéros fixes décidée le 22/12 (option A du chantier G3, session du socle) :
+      chaque partie porte le rang de son compte dans le gabarit `sequence-comptes`, contrôlé par
+      `structure.check_fixed_numeral` (socle 0070da3). Socle monté (cad435f → bdc1d5c), titres III/IV/V,
+      `ppg-structure`, assemblage, golden recapturé (seul écart : titres de l'accueil), gel des pages
+      fiscalité et SMIG rafraîchi (catalogue `west-africa` modifié, contenu inchangé au golden),
+      `ppg-verify-all --no-render` et `ppg-acceptance` OK.
 - [x] `site/fr/{sante,education,protection-sociale}/comment-constitue.qmd` orphelins : supprimés (2026-12-22, non commité).
 - [x] Infobulles de `cotisations-sociales`, `marche-travail`, `retraites` : alignées sur celles de fiscalite
       (2026-12-22). Reste à faire régénérer par l'assemblage pour éviter une nouvelle dérive.
