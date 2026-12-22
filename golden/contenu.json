@@ -150,12 +150,12 @@
    ]
   },
   "fr/fiscalite/_droits_accises.html": {
-   "empreinte": "dacde1bb9771785b16323572f788f41796af5959",
-   "empreinte_cellules": "353eb30fc2fdf1bfd5dbfaf7136aad28d69498f9",
+   "empreinte": "0c4eb6b7648c4cf1009985ee4ccc18d9576c0a83",
+   "empreinte_cellules": "1fec6e887a2a305fccbea0b6c1b66399ea67caad",
    "empreinte_titres": "469ed7f9850547979530d50177b5be3adc6db4d1",
    "figures": 0,
-   "mots_prose": 1055,
-   "n_cellules": 242,
+   "mots_prose": 1133,
+   "n_cellules": 245,
    "titres": [
     "Table des matières",
     "5 Les droits d'accises",

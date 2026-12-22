@@ -269,23 +269,45 @@ etapes:
         url: https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
 
   # ------------------------------------------------------------------ Autres produits
-  - id: eau-cartouches-2024
-    periode: Eau, cartouches — situation 2024-2025
+  - id: cartouches-1970
+    periode: Cartouches — depuis 1970
     nature: >
-      Taxe spéciale sur la consommation d'eau (CGI art. 412), par m³ : tranche sociale 0 F, domestique
-      27 F, normale 165 F, industrielle 221 F, administration 108 F. Taxe spéciale sur les cartouches
-      (art. 418-IV) : 12 F par cartouche chargée, douille amorcée ou amorce (loi n° 70-209, an. fiscale,
-      art. 19). Dates d'institution des tarifs de l'eau non établies.
+      Taxe spéciale sur les cartouches (CGI art. 418-IV) portée de 10 F à 12 F par cartouche chargée,
+      douille amorcée ou amorce par la loi de finances pour 1970 (loi n° 70-209 du 20 mars 1970, art. 19 ;
+      publiée au JO spécial n° 20 du 15 avril 1970, selon la circulaire des douanes). Date d'application retenue par la Direction des
+      douanes « en vertu du décret n° 61-175 » : 26 avril 1970 (circulaire n° 66 du 30 avril 1970). Le tarif de 12 F est celui que donne encore la DGI en 2025 ; le CGI 2026 ne cite
+      aucune modification postérieure.
+    date_effet: "1970-04-26"
     statut: verifie
     textes:
+      - titre: Direction des douanes, circulaire n° 66 du 30 avril 1970 (loi de finances pour 1970, n° 70-209)
+        article: B (taxe spéciale sur les cartouches) et « Date d'application »
+        url: https://www.douanes.ci/sites/default/files/base_documentaire/2708.pdf
       - titre: DGI, Impôts et taxes en Côte d'Ivoire, édition 2025
-        article: p. 53 (eau) et p. 55 (cartouches) du PDF
+        article: p. 55 du PDF (cartouches, tarif 2025)
+        url: https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+      - titre: Code général des impôts (HTML DGI 2026), art. 418-IV
+        url: https://dgi.cgici.com/V2026/page-124.html
+
+  - id: eau-1995
+    periode: Eau — depuis 1995
+    nature: >
+      Tarif de la taxe spéciale sur la consommation d'eau (CGI art. 412, alors « alinéa 250 bis »), par m³ :
+      tranche sociale 0 F, domestique 27 F, normale 165 F, industrielle 221 F, administrative 108 F
+      (décret n° 94-657 du 14 décembre 1994, art. 1er ; JO du 5 janvier 1995, p. 17-18). Sans clause
+      d'effet : en vigueur le 9 janvier 1995 (parution plus trois jours francs, décret n° 61-175). Mêmes
+      tarifs dans les brochures de la DGI de 2024 et 2025 ; le CGI 2026 ne cite aucune modification.
+    date_effet: "1995-01-09"
+    statut: verifie
+    textes:
+      - titre: Décret n° 94-657 du 14 décembre 1994 (tarif de la taxe spéciale sur la consommation d'eau), art. 1er
+        article: JO du 5 janvier 1995, p. 17-18 (copie FAOLEX)
+      - titre: DGI, Impôts et taxes en Côte d'Ivoire, édition 2025
+        article: p. 53 du PDF (eau)
         url: https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
       - titre: DGI, Le système fiscal ivoirien (2024)
         article: p. 54 du PDF (eau)
         url: https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
-      - titre: Code général des impôts (HTML DGI 2026), art. 418-IV
-        url: https://dgi.cgici.com/V2026/page-124.html
 
   - periode: Marbres, véhicules ≥ 13 CV, cosmétiques — 2018
     nature: >
@@ -417,8 +439,8 @@ parametres:
     champ: cartouche chargée, douille amorcée ou amorce (art. 418-IV du CGI)
     unite: FCFA par unité
     chemin: prelevements_obligatoires.impots_indirects.droits_accises.cartouches
-    valeurs: {"2024-01-01": 12}    # date d'ATTESTATION (DGI 2025), pas d'effet (modèle : 1950 + attestee_le)
-    etapes: {"2024-01-01": eau-cartouches-2024}
+    valeurs: {"1970-04-26": 12}
+    etapes: {"1970-04-26": cartouches-1970}
   - id: boissons
     type: ensemble
     libelle: Taxe spéciale sur les boissons
@@ -491,14 +513,14 @@ parametres:
     champ: Tranche de consommation
     unite: FCFA/m³
     chemin: prelevements_obligatoires.impots_indirects.droits_accises.eau
-    valeurs:            # 2024-01-01 : date d'ATTESTATION (DGI 2024-2025), pas d'effet (modèle : 1950 + attestee_le)
-      "2024-01-01":
+    valeurs:
+      "1995-01-09":
         sociale: 0
         domestique: 27
         normale: 165
         industrielle: 221
         administration: 108
-    etapes: {"2024-01-01": eau-cartouches-2024}
+    etapes: {"1995-01-09": eau-1995}
     libelles:
       sociale: Tranche sociale
       domestique: Tranche domestique
