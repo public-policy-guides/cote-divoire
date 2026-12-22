@@ -452,11 +452,11 @@
    ]
   },
   "fr/sante/_gratuite_ciblee.html": {
-   "empreinte": "569daf60195f629834d766b3ec58355c0c7380e1",
-   "empreinte_cellules": "89889b5c3651cd4c1ef8f4256d7b3688291f7542",
+   "empreinte": "416ae705138108a3b4ed8d6ef41eba05df194a8a",
+   "empreinte_cellules": "c03eed8af85eb0576c10290bc90f30a3abc5f7b0",
    "empreinte_titres": "64f260045433aae5f6d9af7458f958a6a9b13ce7",
    "figures": 0,
-   "mots_prose": 525,
+   "mots_prose": 735,
    "n_cellules": 18,
    "titres": [
     "Table des matières",

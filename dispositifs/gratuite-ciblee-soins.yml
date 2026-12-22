@@ -39,7 +39,9 @@ etapes:
   - periode: crédits de l'année 2021 et tarifs de 2019
     nature: >
       La loi de finances 2021 prévoit 18 milliards FCFA de crédits pour la gratuité ciblée des soins de
-      paludisme, d'accouchement et de césarienne (crédit voté ; l'exécution 2021 n'est pas relevée). La
+      paludisme, d'accouchement et de césarienne (crédit voté). Le projet de loi de règlement 2021 donne
+      11 344 137 792 FCFA exécutés au titre de « la gratuité des soins ciblés » (biens et services), sans
+      détail par ligne ; la Cour des comptes (rapport sur l'exécution 2021) ne le détaille pas non plus. La
       grille des actes de la CMU (CNAM, 2019) classe les accouchements normaux (avec kit gratuit) et
       pathologiques en « gratuité ciblée ». Le RAP 2021 de la santé compte 352 210 kits d'accouchement,
       32 809 kits de césarienne et 25 727 kits d'épisiotomie distribués (plus des kits d'anesthésie), pour
@@ -61,6 +63,10 @@ etapes:
         article: "p. 709 et 713"
         url: https://www.dgbf.ci/wp-content/uploads/2024/04/Rapport-Annuel-de-Performance-2021.pdf
         lecture: "copie : corpus JO cote_ivoire-2022-09 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2022/Rapport-Annuel-de-Performance-2021.pdf) ; pagination imprimée = page PDF − 4"
+      - titre: "DGBF, projet de rapport de présentation du projet de loi de règlement 2021 (« la gratuité des soins ciblés pour un montant de 11 344 137 792 FCFA »)"
+        article: "p. 15"
+        url: https://www.dgbf.ci/wp-content/uploads/2022/11/PROJET-DE-RAPPORT-DE-PRESENTATION-DU-PROJET-DE-LOIS-DE-REGLEMENT-POUR-LANNEE-2021.pdf
+        lecture: "PDF p. 20 ; copie : corpus JO cote_ivoire-2022-08 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2022/PROJET-DE-RAPPORT-DE-PRESENTATION-DU-PROJET-DE-LOIS-DE-REGLEMENT-POUR-LANNEE-2021.pdf)"
 
   - periode: contenu constaté 2022-2024 (Programme social du gouvernement, PS-Gouv 2022-2024)
     nature: >

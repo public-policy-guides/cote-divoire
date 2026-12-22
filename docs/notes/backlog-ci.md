@@ -716,7 +716,9 @@ Reste :
       absents du RAP — passe du 2026-12-22 : actes **indécidables** (ni RAP ni RASS, ce dernier non publié
       après 2020) ; acquis : répartition des 18 Mds (DPPD-PAP 2021-2023 : paludisme 5,8, césarienne 5,65,
       accouchement 5,85, FAS 0,7 Md ; `recherche-2021/sante.md` § 2), exécution des lignes DAF non publiée.
-      Piste restante : loi de règlement 2021 ou rapport de la Cour des comptes par activité ; (fait le 2026-12-21 : étape 2021 de `travaux-himo` et chapitre THIMO) THIMO de l'Agence
+      Loi de règlement 2021 et Cour des comptes lues (2026-12-22, suite 5) : exécuté total 11,34 Mds
+      (« gratuité des soins ciblés », projet de LR 2021 p. 15), versé au chapitre ; détail par ligne DAF
+      **indécidable** (ni LR ni RELF 2021) — piste close ; (fait le 2026-12-21 : étape 2021 de `travaux-himo` et chapitre THIMO) THIMO de l'Agence
       Emploi Jeunes (5 977 jeunes, 572 701 939 FCFA, p. 1283 imprimée) ; bourses MESRS (36,6 Mds,
       p. 632) non versées (enseignement supérieur hors périmètre actuel du chapitre).
 - [ ] Textes non trouvés en libre accès : décrets CMU 2017-46, 2017-47, 2017-123 ; décret 2019-498 ;

@@ -1,14 +1,14 @@
 {
  "#resultats": {
   "_couverture_maladie.qmd": "f553eea3dec8937118ec3efc3387a366a6211058",
-  "_gratuite_ciblee.qmd": "299bf12e11f6347a751ef0d8a24d39df13c6a451",
+  "_gratuite_ciblee.qmd": "c0ffc8a1e176a267a1fc8d9071e22d47043d91a2",
   "_moustiquaires.qmd": "d3ef5cdae26b57fe7379905f4f3129e71c7b290d"
  },
  "_couverture_maladie.qmd": {
   "dispositifs/couverture-maladie-universelle.yml": "a50361e51c890a44e2a46078e0bce7ae255d336f"
  },
  "_gratuite_ciblee.qmd": {
-  "dispositifs/gratuite-ciblee-soins.yml": "f9af9a321445d9f2d48a00e2eda120973fa26dc4"
+  "dispositifs/gratuite-ciblee-soins.yml": "6f58eb7fe65c13b870ee66a18dfcea1ebd13d5e9"
  },
  "_moustiquaires.qmd": {
   "dispositifs/moustiquaires-milda.yml": "ca65e3ce0a8ccf51217cd9a5fc1a76c2c5c6e860"
