@@ -20,6 +20,11 @@
 - **Fiscalité coloniale (AOF)** : capitation et cédules des années 1930-1940 ; textes précis à
   reconstituer dans les JO de l'AOF et de la colonie de Côte d'Ivoire. *(2026-12-22 : plan validé, étapes 1 (socle-uemoa) et 2 (antécédents
   AOF dans les chapitres) : `docs/notes/periode-coloniale-plan.md`.)*
+  *(2026-12-22 : inventaire des sources propres à la colonie, `docs/notes/inventaire-sources-coloniales-ci.md` :
+  JO CI sur Gallica 1899-1920 (cb32802066f), budget local et comptes 1901-1950 (cb41280719z, 16 vol.) ; capitation :
+  arrêté du 14/05/1901, 2,50 F, plus de 10 ans (JO n° 13, vérifié sur pièce). Reste : texte de l'impôt sur le revenu
+  local (présent dans les comptes 1938-1940), arrêtés modifiant la capitation (balayage JO 1902-1920), 1955-59,
+  6 entrées à verser au registre commun ; inventaire AOF commun proposé à la session Sénégal.)*
 - **Détail du RICF** (barème de réduction pour charges de famille) et des seuils (fraction exonérée
   portée à 320 000 FCFA, qui est celle des pensions et rentes viagères : sourcée sur la note DGI
   00026 le 2026-12-03) : à sourcer article par article sur l'ordonnance 2023-719 et la doctrine
