@@ -7,7 +7,7 @@ Ne pas confondre avec l'IR du Sénégal (délibération du Conseil colonial du 1
 - Compte définitif 1933, ark `bpt6k1422109c`, vue 78 (p. 72) : art. 1er « Impôt personnel » : § « Contribution personnelle mobilière »
   et § « Impôt sur le rerenu [sic, OCR] », prévu 500 000 F (déjà lu à l'image, cf. inventaire : droits 403 819,15 ; recouvré 327 873,62).
   Le tableau ne porte **aucune** colonne « titre » ni « observations » citant l'acte (colonnes : prévisions, droits acquis, recouvrements).
-- **Cadre budgétaire (nouveau, OCR lu)** : vue 19 (arrêté n° 3765 p. i. du 4 déc. 1934, Lieutenant-Gouverneur Reste) vise
+- **Cadre budgétaire (nouveau, lu à l'image)** : vue 19 (arrêté n° 3763 F. 1 du 4 déc. 1934 (vérifié à l'image, 2026-12-22), Lieutenant-Gouverneur Reste) vise
   « l'arrêté général n° 2894 F. du 25 novembre 1932, approuvant le budget du Service local, exercice 1933 », puis les arrêtés généraux
   des 31 août 1933, 29 sept. 1933, 10 déc. 1933, 31 mars 1934, 12 mai 1934 (crédits supplémentaires). La ligne IR (prévision 500 000 F)
   figure donc dans le **budget primitif 1933, approuvé par le Gouverneur général (AOF) le 25 nov. 1932** : l'impôt a été créé

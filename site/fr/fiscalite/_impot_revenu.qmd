@@ -49,9 +49,12 @@ ajoute deux lignes : une contribution personnelle mobilière et un **impôt sur 
 500 000 francs et qui en rapporte 327 874, contre 38,2 millions pour l'impôt personnel des
 indigènes et des Européens [@ci-compte-definitif-1933-1936, p. 72 du compte de 1933]. L'impôt sur
 le revenu figure ensuite chaque année ; en 1937, il rapporte 622 249 francs
-[@ci-compte-definitif-1937-1940, p. 82 du compte de 1937]. Le texte qui l'institue, ses redevables et son barème ne
-sont pas identifiés ici : le *Journal officiel* de la Côte d'Ivoire n'est consultable en ligne que
-de 1899 à 1920.
+[@ci-compte-definitif-1937-1940, p. 82 du compte de 1937]. La ligne figure déjà au budget primitif
+de 1933, que l'arrêté général n° 2894 F du 25 novembre 1932 a approuvé ; l'arrêté qui règle le
+compte de 1933 vise cet arrêté [@ci-compte-definitif-1933-1936, arrêté n° 3763 F. 1 du 4 décembre
+1934, en tête du compte de 1933]. L'impôt est donc établi au plus tard à la fin de 1932. Le texte
+qui l'institue, ses redevables et son barème ne sont pas identifiés ici : le *Journal officiel* de
+la Côte d'Ivoire n'est consultable en ligne que de 1899 à 1920.
 
 La capitation reste de loin le premier de ces impôts personnels. En 1937, ses recettes augmentent, explique le compte,
 grâce au relèvement de ses taux destiné à tenir compte de la dévaluation du franc
@@ -63,9 +66,37 @@ personnel au service des Contributions directes et par ménagement pour les cont
 ou victimes de la guerre ; un impôt sur le revenu des valeurs mobilières est institué la même année
 [@ci-compte-definitif-1937-1940, p. 17 et 19 du compte de 1940].
 
-Ce guide ne dispose pas encore d'une série des recettes fiscales de la colonie. La figure
-ci-dessous situe ces impôts dans les recettes de la fédération de l'Afrique occidentale française,
-dont la Côte d'Ivoire faisait partie.
+Le tableau ci-dessous relève, à cinq dates, le total des recettes du budget local et ce qu'y
+rapportent l'impôt personnel et les impôts sur le revenu. Les montants sont ceux des comptes
+définitifs, en francs courants, sous le libellé qu'ils portent dans chaque compte ; d'un compte à
+l'autre, la nomenclature change et les totaux ne couvrent pas le même champ.
+
+| Exercice | Total des recettes recouvrées (F) | Impôt personnel : libellé et montant (F) | Impôts sur le revenu : libellé et montant (F) | Source |
+|---|---:|---|---|---|
+| 1913 | 8 947 145 | Impôt personnel de capitation : 3 844 628 | (aucune ligne) | [@ci-compte-definitif-1913, p. 2 et 4 du tableau des recettes] |
+| 1924 | 20 913 000 (estimation arrondie de l'exposé des motifs) | Impôt personnel : 11 723 888 (estimation de l'exposé, restes de 1922 compris) | (aucune ligne) | [@ci-compte-definitif-1924, p. XI et XIII] |
+| 1937 | 123 607 816 | Impôt personnel sur les indigènes : 42 278 441 | Impôt sur le revenu : 622 249 | [@ci-compte-definitif-1937-1940, p. 74 et 82 du compte de 1937] |
+| 1949 | 1 968 110 669 | Cote personnelle (minimum fiscal) : 240 024 039 | Impôts cédulaires sur les revenus : 166 987 620 ; impôt général sur le revenu, avec les amendes et pénalités : 34 732 094 | [@ci-compte-definitif-1949, p. 22 et 38] |
+| 1954 | 5 844 273 311, dont 489 522 278 d'avances du Trésor | Impôts forfaitaires sur le revenu : 1 062 283 880 | Impôts proportionnels et progressifs sur le revenu : 508 808 992 | [@ci-compte-definitif-1954, p. 54, 58 et 60] |
+
+: Recettes du budget local de la Côte d'Ivoire, 1913-1954 (francs courants, recouvrements arrondis au franc) {#tbl-budget-local-ci}
+
+Trois réserves s'attachent à ces chiffres. En 1924, le compte n'enregistre que les recettes
+constatées au Trésor à Bingerville, soit 6 083 209 francs [@ci-compte-definitif-1924, p. 8] ;
+l'exposé des motifs estime les
+recouvrements effectifs à 20 913 000 francs, et ce sont ces estimations que le tableau reprend
+[@ci-compte-definitif-1924, p. XI et XIII]. En 1954, les recettes comprennent une avance du Trésor
+de 489 522 278 francs, qui couvre le déficit de l'exercice [@ci-compte-definitif-1954, p. 18 et
+58]. Enfin, les comptes rangent
+l'impôt personnel sous des noms successifs (capitation, impôt personnel, cote personnelle ou minimum
+fiscal, impôts forfaitaires) : le tableau rapproche les lignes de même rang, sans établir que leur
+assiette est restée la même.
+
+Ainsi, en 1913, la capitation fournit 3,8 des 8,9 millions de francs du budget local ; en 1937,
+l'impôt personnel des indigènes en fournit 42,3 sur 123,6 millions, et l'impôt sur le revenu 0,6.
+
+La figure ci-dessous situe ces impôts dans les recettes de la fédération de l'Afrique occidentale
+française, dont la Côte d'Ivoire faisait partie.
 
 ```{python}
 #| echo: false
