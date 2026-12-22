@@ -131,3 +131,73 @@ jeu data.gouv.ci des bourses (`datagouvci-renouvellement-bourses-scolaires.csv`)
   scan avant publication.
 - **Pistes non suivies** : budget citoyen 2021 ; RAP 2021 MENA ; Banque mondiale/PME (PAPSE) pour
   les kits et les COGES ; enquête GCNF 2019 pour l'unité du budget.
+
+## Passe du 2026-12-22 : effectif des boursiers et coût des cantines
+
+Pièces ajoutées à `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/mena/` (provenance dans `capture.txt`).
+
+### 1. Effectif des boursiers du secondaire : indécidable pour 2020-2021 / 2021-2022
+
+- **Seule valeur trouvée, hors période** : « La bourse est versée en une seule tranche au cours de
+  l'année scolaire et concerne actuellement **plus de 40 000 élèves** » (KOACI, 28 avr. 2026, compte rendu
+  d'une tribune du CICG avec le directeur de l'orientation et des bourses ; `koaci-2026-04-28-bourse-scolaire-seuils-40000.html`).
+  Statut : `annonce` (presse, 2026, secondaire général, sans ventilation boursiers/demi-boursiers). Non
+  transposable à 2021. Ordre de grandeur de cohérence (reconstitution) : 1,1 Md / 36 000 ≈ 30 500
+  boursiers à taux plein ; l'écart avec « plus de 40 000 » est compatible avec un mélange de demi-bourses
+  (18 000), mais rien ne le prouve.
+- **Seuils 2020-2021 (annonce)** : 157,75 de total général pondéré (6e), moyenne d'orientation 14,35 (2nde)
+  (KOACI, 5 janv. 2021 ; `koaci-2021-01-05-...html`). Aucun effectif.
+- **Fiche rejouable `bourses-secondaire-effectif-2021`** (passe 2026-12-22) :
+  - `mena-desps.org` (nouveau domaine de la DESPS, ex-DSPS) **répond** : `.../statistics/rapport/rap_ana_20202021.pdf`
+    (déjà au corpus), `.../poche/poche_20212022fr.pdf`, `poche_20202021fr.pdf` : 0 occurrence de « bours »
+    (hors tableaux « sans cantine »).
+  - `.../annuaires/secondaire/20202021.pdf` (`mena-desps-annuaire-secondaire-2020-2021.pdf`) : c'est bien
+    l'annuaire **2020-2021** (125 en-têtes de page « ANNUAIRE STATISTIQUE DU SECONDAIRE GENERAL ET
+    TECHNIQUE 2020 -2021 » ; seules 3 pages liminaires gardent « 2019 _2020 », reste d'un gabarit ;
+    vérifié le 2026-12-22 par `pdftotext`) ; **0 occurrence de « bours »** : l'annuaire ne publie pas
+    les boursiers. `.../20212022.pdf`, `20222023.pdf`, `2021_2022.pdf` : HTTP 200 mais page HTML (pas de
+    PDF) ; le nom de fichier de l'annuaire 2021-2022 reste à trouver (page statistiques de mena-desps.org).
+  - Recherches web : « nombre de boursiers secondaire Côte d'Ivoire 2021 … DOB » ; « annuaire statistique
+    MENA 2020-2021 … boursiers » ; « "boursiers" … 36 000 … 18 000 … 2021 » ; « DOB bourses scolaires
+    secondaire 2021-2022 … CNRAB ». Résultats : surtout l'enseignement supérieur (DOB du MESRS, distinct)
+    et les seuils d'attribution. Rien sur les effectifs.
+  - `servicepublic.gouv.ci` : fiches démarches (renouvellement, arrêté 0048/MEN/DOB 2012) vues dans les
+    résultats, non ouvertes. GPE (ESP-IR 2020) : 403 au téléchargement.
+  - Couverture : web jusqu'au 22 déc. 2026 ; annuaires 2020-2021 et 2021-2022 non lus ; lois de règlement
+    locales (2016, 2017 : bourses citées, périodes sans rapport). L'absence de résultat ne prouve pas
+    l'absence de la donnée.
+
+### 2. Cantines : contribution des parents (vérifié), coût unitaire (indécidable)
+
+- **Contribution des familles : 25 FCFA par élève et par jour de repas.**
+  - MENA / CICG, 9 mars 2024, DRENA de Daloa : « Avec seulement 25 FCFA par jour, je reste sur place pour
+    manger un repas équilibré à midi » (propos d'une élève de CM1 recueillis par la mission du PSGouv/DCS) ;
+    `https://www.education.gouv.ci/index.php/Activite/details/114`, fichier `mena-actualite-114-cantine-daloa-25fcfa.html`.
+    Statut : `annonce` (témoignage, site officiel, 2024).
+  - Page PSGouv (déjà au corpus) : « d'un repas copieux à 25 fcfa ». AIP (Koro) : « contribution
+    communautaire de 25 FCFA par rationnaire planifié ». Source ancienne : IEP Plateau, 2013, « 25 F. CFA
+    pour 150 g de vivres par jour » (blog, faible). Document « En route pour la pérennisation des cantines
+    scolaires » (DCS/BM/PAM), cité par une recherche comme « ils payent 25 F CFA par repas et par jour » :
+    non ouvert (docplayer 403, ResearchGate bloqué). À ouvrir pour une citation primaire datée.
+  - Contribution **de principe constante, non datée 2021** : à présenter comme « environ 25 FCFA par
+    repas, d'après les témoignages officiels 2024 », statut `annonce`, pas comme règle chiffrée de 2021.
+- **Jours de l'État** : « 120 ouvrables de l'année, y compris les 26 jours offerts par le gouvernement » ;
+  « Jusqu'à 2021-2022, on était à 56 jours, y compris les 26 jours de l'État » (directeur d'une école,
+  même page MENA ; cas local). Cohérent avec « vivres pour 18 jours sur 120 » du RAP 2021 si l'on admet
+  une hausse de 18 à 26 jours entre 2021 et 2022-2023 ; non vérifié.
+- **Coût officiel par repas ou par élève : indécidable.** FratMat, 12 janv. 2023 : l'étude coût-bénéfice
+  DCS/PAM (experts de Harvard) est seulement **lancée** ; « le coût unitaire de la prestation des repas
+  scolaires est désormais évalué et connu » est un livrable attendu, pas un chiffre. Le directeur des
+  cantines (AIP, 21 août 2024) cite l'« Étude coût-bénéfice » parmi ses chantiers (donc non publiée en
+  2024) et donne : 94 jours et 64 % des écoles à couvrir sur 120 jours ; PAM : 613 écoles, **136 500
+  rationnaires**, 70 jours (chiffres 2024, ≠ 119 343 du PAM 2021).
+- **Recoupement des effectifs 2020-2021** : non obtenu. Rapport DESPS 2020-2021 : « 68 écoles sur 100 »
+  sans cantine fonctionnelle (18 757 écoles primaires), tableaux 46-47 ; pas d'effectif de rationnaires.
+  Cas régional 2024 : DRENA Daloa, 44 145 élèves sur 284 180 (25,5 %) mangent à la cantine, 176 écoles
+  sur 737.
+- Fiche rejouable `cantines-cout-unitaire-2021` : requêtes « cantines scolaires Côte d'Ivoire coût du
+  repas par élève FCFA contribution des parents DCS » ; « fratmat cantines … coût unitaire … étude DCS PAM » ;
+  « … contribution 25 FCFA par jour … » ; pages ouvertes : fratmat 226454, aip.ci 97724, MENA Activite/114,
+  psgouv 465, GCNF 2021 (pas de coût). Non ouverts/bloqués : 7info.ci (404 à l'ouverture), docplayer (403),
+  ResearchGate (bloqué), akondanews (déploiement absent), gouv.ci (page vide en script). Couverture : web
+  au 22 déc. 2026 ; rapport final de l'étude Harvard/PAM non retrouvé.
