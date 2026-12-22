@@ -61,3 +61,17 @@ le plan sénégalais (`senegal/docs/notes/backlog-periode-coloniale.md`).
 - Ordre : étape 1 attend que socle-uemoa soit libre (travaux dbnomics en cours d'une autre session, non commités
   le 2026-12-22) ; étape 2 (texte, glossaire, références) peut commencer avant, chiffres AOF vérifiés sur les pages
   du JEH 2021 / document de travail, jamais sur la seule note `cogneau-finances-coloniales.md`.
+
+## État au 2026-12-22 (soir)
+
+- Partage confirmé par l'utilisateur : **la session CI ne s'occupe que de la Côte d'Ivoire ; l'AOF revient à la session
+  Sénégal.** Inventaire AOF commun commencé par la session CI dans `west-africa/docs/notes/aof-sources-federales.md` (+ deux
+  entrées `commun` du registre, paragraphe d'`inventaire.md`), **transmis à la session Sénégal** (non commité). Restent à la
+  CI dans ce dépôt-là : deux entrées `cote_d_ivoire` du registre (JOCI cb32802066f ; budget local cb41280719z).
+- Étape 2 rédigée (non commitée) : `site/fr/fiscalite/_impot_revenu.qmd` § « Aux origines » (`#sec-ir-colonial`) : capitation
+  (arrêté du 14/05/1901), impôt personnel au budget local, **IR local présent dès le compte 1933** (absent en 1932 ; lu à
+  l'image), IRVM 1940, appel unique à `finances_aof("de la Côte d'Ivoire")` ; 4 références `ci-arrete-capitation-1901`,
+  `ci-compte-definitif-{1929-1932,1933-1936,1937-1940}` ; glossaire `impot-capitation`, `budget-local`. Rendu local OK
+  avec `PYTHONPATH=~/projets/socle-uemoa/src` (aof.py non commité).
+- **Bloquant pour la PR** : commit d'`aof.py` dans socle-uemoa (session Sénégal, relecture humaine), puis
+  `uv lock --upgrade-package socle-uemoa`, rendu, golden recapturé.

@@ -2,6 +2,32 @@
 # Chaque entrée : id (slug -> ancre #g-<id>), acronyme, statut, voir_aussi, fr{terme, definition, synonymes}.
 
 entries:
+  - id: impot-capitation
+    acronyme: null
+    statut: valide
+    references: [ci-arrete-capitation-1901, ci-compte-definitif-1933-1936]
+    voir_aussi: [budget-local]
+    fr:
+      terme: Impôt de capitation
+      definition: >
+        Impôt direct forfaitaire par tête de l'époque coloniale. En Côte d'Ivoire, un arrêté du
+        14 mai 1901 le fixe à 2 francs 50 par an pour chaque habitant indigène de plus de dix ans ;
+        les comptes du budget local le désignent comme « impôt personnel ».
+      synonymes: [capitation, impôt personnel]
+
+  - id: budget-local
+    acronyme: null
+    statut: valide
+    references: [ci-compte-definitif-1933-1936]
+    voir_aussi: [impot-capitation]
+    fr:
+      terme: Budget local
+      definition: >
+        Budget propre d'une colonie de l'Afrique occidentale française, distinct du budget général
+        de la fédération. Celui de la Côte d'Ivoire reçoit notamment les impôts perçus sur rôles :
+        impôt personnel, impôt foncier, patentes et, à partir de 1933, impôt sur le revenu.
+      synonymes: []
+
   - id: its
     acronyme: ITS
     statut: valide
