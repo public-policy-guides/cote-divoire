@@ -147,6 +147,26 @@ Pièces ajoutées à `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/me
   (18 000), mais rien ne le prouve.
 - **Seuils 2020-2021 (annonce)** : 157,75 de total général pondéré (6e), moyenne d'orientation 14,35 (2nde)
   (KOACI, 5 janv. 2021 ; `koaci-2021-01-05-...html`). Aucun effectif.
+- **Règle d'attribution (passe DOB du 2026-12-22, seconde session)** :
+  - Fiches servicepublic.gouv.ci (démarches 37, 38, 39, 41, 42, 43 ; rang 2, portail officiel ; corpus
+    `mena/servicepublic-demarche-1-3{7,8}-bourse.html`, `...-1-41-...`) : « L'attribution d'une bourse au
+    niveau de la classe de sixième se fait sur la base du Total Général Pondéré (TGP) déterminé comme barre
+    par la Commission Nationale de Renouvellement et d'Attribution de Bourses (CNRAB), en fonction de
+    l'enveloppe budgétaire » ; en seconde, même règle sur la « Moyenne d'Orientation (M.O) » ;
+    renouvellement (2nde et 1re, général) : « MGA ≥ 11 » ; demandeurs « de nationalité ivoirienne ».
+    Statut `verifie`. Base citée : arrêté n° 0048/MEN/DOB du 21 mai 2012 ; **texte non publié** (le lien
+    « Textes de références » pointe vers `servicepublic.gouv.ci/assets/fichier/` sans nom de fichier ;
+    recherche web sans autre copie). Piste close jusqu'à une copie officielle.
+  - **Conséquence pour la simulation** : le seuil n'est pas une règle fixe, c'est une **barre annuelle
+    rationnée par l'enveloppe** ; on peut le simuler comme paramètre daté par année scolaire
+    (2020-2021 : TGP ≥ 157,75 en 6e, MO ≥ 14,35 en 2nde, KOACI 2021 ; 2025-2026 : 150,44 et 14,41), avec
+    la condition de nationalité ; le renouvellement suit les MGA déjà notées (bourse entière ou demi-bourse).
+  - DOB, 28 avr. 2026 (tribune du CICG ; ivoireinter, `mena/ivoireinter-2026-04-28-dob-bourses-criteres.html`,
+    rang 4, `annonce`) : condition supplémentaire d'**inscription à la CMU** ; « la bourse annuelle, d'un
+    montant de 36 000 francs CFA, est désormais versée en une seule tranche via la plateforme numérique
+    TrésorMoney », réforme « mise en place depuis 2023 ». La condition CMU n'est pas datée : ne pas
+    l'appliquer à 2021. 7info (2020) écrit « 36 000 FCFA par trimestre » : contredit par la DOB et
+    data.gouv.ci (annuel), à ne pas reprendre.
 - **Fiche rejouable `bourses-secondaire-effectif-2021`** (passe 2026-12-22) :
   - `mena-desps.org` (nouveau domaine de la DESPS, ex-DSPS) **répond** : `.../statistics/rapport/rap_ana_20202021.pdf`
     (déjà au corpus), `.../poche/poche_20212022fr.pdf`, `poche_20202021fr.pdf` : 0 occurrence de « bours »
@@ -207,7 +227,7 @@ Pièces ajoutées à `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/me
   psgouv 465, GCNF 2021 (pas de coût). Non ouverts/bloqués : 7info.ci (404 à l'ouverture), docplayer (403),
   ResearchGate (bloqué), akondanews (déploiement absent), gouv.ci (page vide en script). Couverture : web
   au 22 déc. 2026 ; rapport final de l'étude Harvard/PAM non retrouvé.
-- **Rapport « En route pour la pérennisation des cantines scolaires » : piste close (2026-12-23).** Le
+- **Rapport « En route pour la pérennisation des cantines scolaires » : piste close (2026-12-22).** Le
   document est daté : JFL Consultants pour la DCS, **juin 2016**, 79 p. (GCNF 2021, rubrique « Recherches
   utiles » : « June 2016 » ; ACAREF/Allah 2024 : « JFL Consultants Côte d'Ivoire (2016), […] Abidjan : DCS,
   79 p. » ; Diarrassouba 2020 : « DNCS […] JFL Consultant 2016, p. 16 »). Il ne peut donc donner ni le
