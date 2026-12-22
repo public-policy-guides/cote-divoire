@@ -297,13 +297,23 @@ etapes:
       DDO et de fuel-oil (domestique, léger, lourd), « à compter du 1er juillet 2025 » (CGI art. 411). Le
       CGI 2026 ne modifie pas pour autant les tarifs de l'art. 408 : les trois parts additionnées (105 F le
       litre de super, 95 F d'essence auto, 30 F de gas-oil ; 65 F le kilogramme de DDO, 30 F de fuel-oil)
-      dépassent ces tarifs. Le CGI ne reproduit que la répartition : il ne dit pas si l'ordonnance relève le
-      tarif ou prélève la part de l'électricité sur les autres ; le tableau des tarifs n'en tient pas compte.
+      dépassent ces tarifs. Le communiqué du Conseil des ministres du 18 juin 2025 éclaire ce décalage.
+      L'ordonnance, qui ne modifie que l'art. 411, a été adoptée avec une seconde ordonnance abrogeant la
+      taxe de soutien au développement de l'activité de raffinage (TSDAR, ordonnance n° 2018-643 du 1er août
+      2018) ; le communiqué précise que les ressources correspondant à « environ deux-tiers (2/3) des prélèvements anciennement
+      effectués au titre de la TSDAR seront allouées, sous forme d'une nouvelle composante de la Taxe
+      Spécifique Unique » au secteur de l'électricité (50 milliards de F CFA par an
+      attendus). La part de l'électricité s'ajoute donc aux parts du budget et du FER, en lieu et place d'une
+      partie de la TSDAR, sans que l'art. 408 ait été modifié ; le tableau des tarifs suit l'art. 408 et
+      n'en tient pas compte.
     date_effet: "2025-07-01"
     statut: verifie
     textes:
       - titre: Code général des impôts (HTML DGI 2026), art. 411 (ordonnance n° 2025-406 du 18 juin 2025, art. 1-2)
         url: https://dgi.cgici.com/V2026/page-118.html
+      - titre: Communiqué du Conseil des ministres du 18 juin 2025 (copie Fraternité Matin)
+        article: A. Mesures générales, projets d'ordonnances (Ministère des Finances et du Budget)
+        url: https://www.fratmat.info/article/2634726/politique/communique-du-conseil-des-ministres-ce-mercredi-18-juin-2025
 
   # ------------------------------------------------------------------ Autres produits
   - id: cartouches-1970

@@ -35,6 +35,7 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - [Comité national d'évaluation des dépenses fiscales, Rapport sur les dépenses fiscales 2018, p. 9, lignes 12-13](https://budget.gouv.ci/doc/loi/RAPPORT%20DEPENSE%20FISCALE%20%202018.pdf)
 - [DGBF, Annexe 12, Rapport sur les dépenses fiscales 2020-2025, p. 10, lignes 13-14](https://www.dgbf.ci/wp-content/uploads/2025/11/Annexe12-Rapport-sur-les-Depenses-Fiscales-2020-2025.pdf)
 - [Code général des impôts (HTML DGI 2026), art. 411 (ordonnance n° 2025-406 du 18 juin 2025, art. 1-2)](https://dgi.cgici.com/V2026/page-118.html)
+- [Communiqué du Conseil des ministres du 18 juin 2025 (copie Fraternité Matin), A. Mesures générales, projets d'ordonnances (Ministère des Finances et du Budget)](https://www.fratmat.info/article/2634726/politique/communique-du-conseil-des-ministres-ce-mercredi-18-juin-2025)
 - [Direction des douanes, circulaire n° 66 du 30 avril 1970 (loi de finances pour 1970, n° 70-209), B (taxe spéciale sur les cartouches) et « Date d'application »](https://www.douanes.ci/sites/default/files/base_documentaire/2708.pdf)
 - [DGI, Impôts et taxes en Côte d'Ivoire, édition 2025, p. 55 (cartouches, tarif 2025)](https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf)
 - [Code général des impôts (HTML DGI 2026), art. 418-IV](https://dgi.cgici.com/V2026/page-124.html)
