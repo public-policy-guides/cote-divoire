@@ -150,7 +150,7 @@ reproposée).
   chercher au JO de l'AOF (fin 1912 / oct. 1908) et au JOCI (déc. 1912-janv. 1913, oct.-nov. 1908).
 - **Discordance 30 sept. / 30 déc. 1908** entre les visas des arrêtés n° 1222 et n° 1226 : à
   trancher sur le JO de l'AOF.
-- **Arrêté du 25 juin 1913** (taux 1914) : JOCI du 30 juin ou 15 juil. 1913 ; non cherché
+- **Arrêté du 25 juin 1913** (taux 1914) : **trouvé** = arrêté n° 581 du 14 juin 1913 (JOCI 15/06/1913) ; voir `capitation-taux-1914.md`
   (consigne). Permettrait une seconde année de la série des taux.
 - Série annuelle des taux (1909-1920) : à reconstituer par la même méthode (sommaire + `texte | grep`).
 - Total 8 542,50 F de l'arrêté n° 1226 : ocr seulement, à vérifier à l'image (vue 29).

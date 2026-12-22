@@ -530,6 +530,29 @@
    "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1189431b"
   },
   {
+   "id": "ci-arrete-capitation-1913",
+   "type": "legislation",
+   "title": "Arrêté n° 581 du 14 juin 1913 fixant le taux de l'impôt de capitation pour l'année 1914",
+   "author": [
+    {
+     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+    }
+   ],
+   "container-title": "Journal officiel de la Côte d'Ivoire",
+   "issued": {
+    "date-parts": [
+     [
+      1913,
+      6,
+      15
+     ]
+    ]
+   },
+   "page": "337-338",
+   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5360883d/f21.item",
+   "note": "Signé Angoulvant, Bingerville, 14 juin 1913. JOCI du 15 juin 1913, p. 337-338 (Gallica, vues 21-22 ; série cb32802066f). Erratum au JOCI du 30 juin 1913, p. 355 (bd6t5360884s, vue 15) : District de Boundiali 3 F 25 et non 2 F 25. Lu à l'image."
+  },
+  {
    "id": "ci-arrete-capitation-1914",
    "type": "legislation",
    "title": "Arrêté n° 1222 du 12 novembre 1914 fixant le taux de l'impôt de capitation pour l'année 1915",

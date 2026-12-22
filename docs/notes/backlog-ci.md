@@ -1002,3 +1002,16 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   discordance de visas 30 sept. / 30 déc. 1908 ; arrêté du 25/06/1913 (taux 1914) ; série annuelle 1909-1920 ; total 8 542,50 F
   de l'arrêté n° 1226 (vue 29, OCR). Mise en garde : `gallica_openapi.py chercher` muet alors que l'OCR contient le mot.
 - [ ] Détail 1937 ch. II-XI.
+
+## 2026-12-22 (suite 26) — capitation 1914
+
+- [x] PR #36 (capitation 1915) déjà fusionnée à la reprise (941db80).
+- [x] (branche `benjello/capitation-1914`, non commitée) Arrêté n° 581 du **14 juin 1913** fixant les taux de capitation pour
+  1914 (JOCI 15/06/1913, p. 337-338, `bd6t5360883d` vues 21-22, lu à l'image ; erratum JOCI 30/06/1913 p. 355 : Boundiali
+  3 F 25) : note `docs/notes/budget-local-ci/capitation-taux-1914.md` ; réf. `ci-arrete-capitation-1913` ; une phrase dans
+  `#sec-ir-colonial`. Golden identique ; `ppg-verify-all` OK. Le visa « 25 juin 1913 » de l'arrêté n° 1226 est discordant
+  avec la date imprimée (14 juin) : non tranché.
+- [ ] Capitation, suite : taux 1913 et 1909-1912, 1916-1920 (même méthode : `texte <ark> 1-N | grep -i capitation` sur les
+  JOCI de mai-décembre de l'année précédente) ; arrêtés GG 30/09/1908 et 21/11/1912 (JOAOF) ; rôles supplémentaires
+  1912-1913 (JOCI 31/07/1913, p. 396-397, OCR seulement).
+

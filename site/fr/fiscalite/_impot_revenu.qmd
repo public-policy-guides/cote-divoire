@@ -43,8 +43,9 @@ produits du cru sont acceptés selon une mercuriale [@ci-arrete-capitation-1901]
 
 Le taux uniforme ne dure pas. À la veille de la Première Guerre mondiale, le lieutenant-gouverneur
 fixe chaque année le taux de la capitation par arrêté local, dans des « taux extrêmes » arrêtés
-par le Gouverneur général de l'Afrique occidentale française (arrêté du 21 novembre 1912). Pour
-1915, l'arrêté n° 1222 du 12 novembre 1914, signé Angoulvant, module le taux par cercle, district
+par le Gouverneur général de l'Afrique occidentale française (arrêté du 21 novembre 1912). Le
+tarif de 1914, fixé par l'arrêté n° 581 du 14 juin 1913, échelonne déjà les taux entre 2 francs 50
+et 5 francs [@ci-arrete-capitation-1913]. Pour 1915, l'arrêté n° 1222 du 12 novembre 1914, signé Angoulvant, module le taux par cercle, district
 ou tribu entre 2 francs 50 et 5 francs par tête : 5 francs pour la « population flottante pour
 toute la Colonie » et pour les cercles d'Assinie, de Bassam, des Lagunes et de l'Indénié, 4 francs
 dans les cercles baoulé et du N'Zi-Comoé, 2 francs 50 dans le district de Bouna ou une partie des
