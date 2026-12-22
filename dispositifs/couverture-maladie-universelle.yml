@@ -101,15 +101,30 @@ etapes:
       d'assistance médicale (ménages à faibles revenus), la cotisation est financée par l'État et la
       couverture est totale (0 % à charge du bénéficiaire). La CNAM publie elle-même le taux de prise en
       charge « jusqu'à 70 % » sans détailler la liste des soins exclus de ce taux. Montant de la
-      cotisation vérifié par deux sources convergentes (Wikipédia, revue académique RDCTSS) mais le texte
-      réglementaire source (décret n° 2017-123) n'a pas été ouvert : statut « annonce »
-      maintenu tant que le décret n'est pas lu sur pièce.
+      cotisation confirmé par le communiqué du Conseil des ministres du 22 février 2017, qui annonce
+      l'adoption du décret : « le Président de la République a décidé de fixer la cotisation aux différents
+      régimes gérés par l'IPS-CNAM à mille (1000) francs CFA par personne et par mois. Ainsi, le décret
+      entérine ce montant » ; les personnes « économiquement faibles ou démunies » sont affiliées au régime
+      d'assistance médicale, « leurs cotisations sont prises en charge par l'État ». Le décret n° 2017-123
+      lui-même n'a pas été ouvert (non trouvé en libre accès). Partage pour les salariés du secteur privé,
+      selon la fiche du portail du service public (antérieure aux décrets de 2017, pied de page « mis à jour
+      le 08/11/2016 ») : l'employeur prend en charge les cotisations du salarié, de son conjoint et de six
+      enfants au plus de moins de 21 ans, « réparties en raison de 50 % à la charge de l'employeur et 50 % à
+      la charge du salarié » ; au-delà de six enfants, tout est dû par le salarié ; prélèvement par la CNPS
+      (privé), les directions des soldes (agents de l'État) et la CGRAE (retraités de l'État). Ce partage
+      n'est confirmé par aucun texte réglementaire lu : il reste à l'état d'annonce.
       Phase active (début effectif des cotisations) lancée le 1er octobre 2024. Enrôlement rendu
       obligatoire pour l'accès à certains services publics (concours, inscriptions universitaires) par
       décret du 28 septembre 2022 (texte non ouvert ici).
     date_effet: "2017-02-22"
-    statut: annonce
+    statut: verifie
     textes:
+      - titre: "Communiqué du Conseil des ministres du 22 février 2017 (copie Ivoire-Juriste) : décret fixant le montant et les modalités de recouvrement des cotisations du régime général de base et du régime d'assistance médicale"
+        article: "Ministère de la Santé et de l'Hygiène publique"
+        url: https://blog.ivoire-juriste.com/2017/02/les-differents-projets-de-decrets-adoptes-en-conseil-des-ministres-cote-divoire.html
+      - titre: "Service public de Côte d'Ivoire (servicepublic.gouv.ci), « Procédure relative aux prestations de la CMU : le paiement des cotisations » (1 000 F par personne et par mois ; partage 50/50 employeur-salarié dans le privé)"
+        article: ""
+        url: https://www.servicepublic.gouv.ci/accueil/detaildemarcheparticulier/1/189/14
       - titre: "Wikipédia, « Couverture maladie universelle (Côte d'Ivoire) », section « Cotisation » (cotisation 1 000 FCFA/mois, prise en charge 70/30, régime d'assistance médicale)"
         article: ""
         url: https://fr.wikipedia.org/wiki/Couverture_maladie_universelle_(C%C3%B4te_d'Ivoire)

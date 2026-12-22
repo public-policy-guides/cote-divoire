@@ -298,9 +298,11 @@ etapes:
       CGI 2026 ne modifie pas pour autant les tarifs de l'art. 408 : les trois parts additionnées (105 F le
       litre de super, 95 F d'essence auto, 30 F de gas-oil ; 65 F le kilogramme de DDO, 30 F de fuel-oil)
       dépassent ces tarifs. Le communiqué du Conseil des ministres du 18 juin 2025 éclaire ce décalage.
-      L'ordonnance, qui ne modifie que l'art. 411, a été adoptée avec une seconde ordonnance abrogeant la
-      taxe de soutien au développement de l'activité de raffinage (TSDAR, ordonnance n° 2018-643 du 1er août
-      2018) ; le communiqué précise que les ressources correspondant à « environ deux-tiers (2/3) des prélèvements anciennement
+      L'ordonnance, qui ne modifie que l'art. 411, a été adoptée avec une seconde ordonnance (n° 2025-405 du
+      18 juin 2025, abrogation « à compter du 1er juillet 2025 » selon la presse rendant compte de sa
+      ratification) abrogeant la taxe de soutien au développement de l'activité de raffinage (TSDAR,
+      ordonnance n° 2018-643 du 1er août 2018), devenue sans objet après le remboursement du prêt de
+      restructuration de la dette de la Société ivoirienne de raffinage ; le communiqué précise que les ressources correspondant à « environ deux-tiers (2/3) des prélèvements anciennement
       effectués au titre de la TSDAR seront allouées, sous forme d'une nouvelle composante de la Taxe
       Spécifique Unique » au secteur de l'électricité (50 milliards de F CFA par an
       attendus). La part de l'électricité s'ajoute donc aux parts du budget et du FER, en lieu et place d'une
@@ -314,6 +316,10 @@ etapes:
       - titre: Communiqué du Conseil des ministres du 18 juin 2025 (copie Fraternité Matin)
         article: A. Mesures générales, projets d'ordonnances (Ministère des Finances et du Budget)
         url: https://www.fratmat.info/article/2634726/politique/communique-du-conseil-des-ministres-ce-mercredi-18-juin-2025
+      - titre: "Le Mandat Express, 26 mars 2026, « Activité parlementaire : la commission des affaires économiques et financières adopte trois projets de lois » (ordonnance n° 2025-405 du 18 juin 2025 portant abrogation de l'ordonnance n° 2018-643)"
+        url: https://www.lemandatexpress.net/2026/03/26/activite-parlementaire-la-commission-des-affaires-economiques-et-financieres-adopte-trois-projets-de-lois/
+      - titre: "CINEWS, « Commande publique, ZLECAf, raffinage : le Sénat adopte en commission trois projets » (abrogation de la TSDAR à compter du 1er juillet 2025)"
+        url: https://cinews.ci/commande-publique-zlecaf-raffinage-le-senat-adopte-en-commission-trois-projets/
 
   # ------------------------------------------------------------------ Autres produits
   - id: cartouches-1970

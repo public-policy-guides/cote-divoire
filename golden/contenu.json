@@ -150,11 +150,11 @@
    ]
   },
   "fr/fiscalite/_droits_accises.html": {
-   "empreinte": "4b70dc99f2fafd00cd0eca9399d8122cf25b0fcb",
-   "empreinte_cellules": "a2a1bd4f2ae892292bc3aef1145b6b5b92ca919d",
+   "empreinte": "fbe47b2bc39d49f9045970d1bc26378cc736f3d3",
+   "empreinte_cellules": "d81ba33b618617e12e1b48d4649ced2d7140dae8",
    "empreinte_titres": "469ed7f9850547979530d50177b5be3adc6db4d1",
    "figures": 0,
-   "mots_prose": 1368,
+   "mots_prose": 1429,
    "n_cellules": 248,
    "titres": [
     "Table des matières",
@@ -437,11 +437,11 @@
    ]
   },
   "fr/sante/_couverture_maladie.html": {
-   "empreinte": "4a0cadc02dbcb5c084ffb618a080abea1bc14654",
-   "empreinte_cellules": "cda1b3d96ebfcfb990108411a7876504bc2198f7",
+   "empreinte": "df7fa9f93f19b68d573ecf5b768659e510905e9e",
+   "empreinte_cellules": "8e189cadb0b4f53129984572cc8f3e9c2e04c80a",
    "empreinte_titres": "6c21f6dcfea55dd9ba9e7c31575762b8312e85ae",
    "figures": 0,
-   "mots_prose": 672,
+   "mots_prose": 780,
    "n_cellules": 18,
    "titres": [
     "Table des matières",
