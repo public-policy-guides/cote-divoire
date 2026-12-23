@@ -85,13 +85,21 @@ JOCI 15/09/1910, p. 407, `bd6t5358510w` vue 15 (l'OCR mêle une circulaire du 9/
 1910**, lu à l'image). Fourchette 1 F 50 (secteur de Pagouéhi, Haut-Cavally) - 4 F 50 (Assinie, Bassam, Lagunes
 sauf Agboville, Lahou-Fresco côtier, population flottante). Tableau complet non recopié (vue 15).
 
-### 1916 — arrêté du 14 août 1915 (non vu)
+### 1916 — arrêtés locaux n° 624 G.P. du 14 août 1915 et n° 802 G.P. du 22 octobre 1915 (titres vus, textes non vus)
 L'arrêté n° 911 A (1917) vise et abroge « l'arrêté du 14 août 1915 portant modification du taux de l'impôt de
 capitation à la Côte d'Ivoire », ainsi que « l'arrêté du 22 octobre 1915 modifié par l'arrêté du 24 février 1917, en
-ce qui concerne les exemptions ». L'intitulé reprend celui de l'arrêté GG de 1912 (n° 1711²) : vraisemblablement un
-arrêté **du Gouverneur général** (taux extrêmes), **non publié dans les JOCI d'août-septembre 1915** (sommaires et
-plein texte des 15/08, 31/08, 15/09, 30/09/1915 lus en OCR : seul un arrêté local du 14/08/1915 sur la propriété non
-bâtie de Bassam). À chercher au JOAOF 1915. Le tarif 1916 lui-même reste non trouvé.
+ce qui concerne les exemptions ». **Correction (2026-12-22)** : l'hypothèse d'un arrêté du GG est inexacte. La table
+annuelle du JOCI 1915 (`bd6t53589452`, étiqueté « 15 janvier 1915 » par Gallica, vue 19 = p. XV, rubrique « Décisions
+du Gouvernement local », lue à l'image et en OCR) donne :
+- « 14 août. 624 g. p. — Arrêté portant modification du taux de l'impôt de capitation à la Côte d'Ivoire », **p. 453** ;
+- « 22 octob. 802 g. p. — Arrêté fixant le taux de l'impôt de capitation pour l'année 1916 », **p. 454**.
+Les p. 453-454 relèvent du JOCI du 31/12/1915, **absent de Gallica** : publication tardive, sans doute après
+approbation du GG (entrée « Décisions du GG » du 3/12/1915, p. 453, « portant approbation d'un arrêté du
+Lieutenant-Gouverneur … fixant le mode d'assiette, le taux et les règles de perception de l'impôt » : rapprochement
+déduit). Les visas des JOCI 1916-1917 (`bd6t5358598p`, `bd6t5358607h`, OCR) citent l'arrêté n° 802 et le maintiennent
+pour 1917. Autres modifications de taux 1915 (table, OCR) : 6/03/1915 n° 197 G.P. (Gouros, p. 176) ; 8/05/1915 n° 354
+G.P. (Haut-Sassandra, p. 199) ; approbation GG du 12/02/1915 de l'arrêté du 12/11/1914 fixant le taux 1915 (p. 112).
+**Tarifs 1916 (et 1917) non lus** : JOCI du 31/12/1915 à consulter aux ANOM ou à la BnF (FOL-LC12-341, microfilm).
 
 ### 1918 — arrêté n° 911 A du 30 novembre 1917 : « impôt personnel indigène »
 JOCI 31/01/1918, p. 18-19, `bd6t5358647w` vues 6-7. Signé **M. Lapalud**, LG p. i., **Bassam**. Visas : décret
@@ -131,11 +139,12 @@ capitation population flottante » (rôle, non lu).
 - **Taux 1916** : aucun arrêté de taux dans les sommaires des JOCI du 15/05 au 15/12/1915 (le n° du 31/12/1915
   manque à Gallica ; `bd6t53585945` daté 30/11/1915 est bien le n° 22 du 30 novembre) ni dans les 7 fascicules
   1916 numérisés (29/02, 15/03, 15/05, 31/07, 15/11, 30/11, 15/12 ; janvier et la plupart des mois manquent).
-  **Indécidable par le JOCI numérisé** ; pistes : JOAOF, compte définitif 1916, rapports politiques.
+  **Indécidable par le JOCI numérisé** (voir § 1916 : arrêtés n° 624 et 802 G.P. publiés p. 453-454, numéro manquant) ;
+  pistes : JOCI 31/12/1915 hors Gallica, compte définitif 1916, rapports politiques.
 - Les sommaires 1912 de mai à décembre n'ont aucun arrêté de taux (seulement rôles et, au 30/06/1912, un taux pour
   le district de Tombougou, non lu).
 
 ## Reports
 - Taux 1909 (JOCI 1908, sommaires sans arrêté de taux) et 1912 (JOCI 1911) ; taux 1916, 1917, 1920 ; arrêtés du
-  14/08/1915 (JOAOF) et du 22/10/1915 (exemptions) ; arrêté GG n° 1311 du
+  n° 624 G.P. du 14/08/1915 et n° 802 G.P. du 22/10/1915 (JOCI 31/12/1915, p. 453-454, non numérisé) ; arrêté GG n° 1311 du
   30/12/1908 (texte, plafond) ; capitation du district de Tombougou (JOCI 30/06/1912, p. 347).

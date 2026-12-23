@@ -129,3 +129,49 @@ cette session) : arrêté GG du 8 mai 1915 + décrets du 7/09/1915 et du 23/12/1
 **Reste ouvert** : REC-ENR-1 réduit aux « textes récents » locaux d'avant 1915 (droits sur certains actes, Côte d'Ivoire : date
 inconnue ; la ligne existe au budget de 1904) ; texte du doublement des tarifs en 1917 ; arrêté local de mise en vigueur au
 1er octobre 1916 ; texte post-indépendance.
+
+## Passe 3 (2026-12-22, suite 30) : mise en vigueur, tarif de 1917, permis miniers
+
+- **Mise en vigueur au 1/10/1916 : fédérale.** Rapport au Président du 4/09/1917 (BOMC 1917, n° 304, p. 919-920,
+  `bpt6k62043281` vues 1063-1064, **image** p. 919) : l'arrêté du 8 mai 1915 « est entré en application à la date du
+  1er octobre 1916, sauf dans le territoire militaire du Niger, où la mise en vigueur a été reportée au 1er juin 1917 ».
+  L'arrêté local de promulgation en Côte d'Ivoire reste non vu (JOCI 1916 : 7 fascicules en ligne, sans occurrence ;
+  balayage OCR de tous les fascicules 1916-1917, 2026-12-22).
+- **Doublement des tarifs en 1917 : arrêté GG du 14 mai 1917**, approuvé par **décret du 4 septembre 1917** (même n° 304,
+  p. 920-934, vues 1064-1078) ; « doit être approuvé par décret avant toute perception sur les nouvelles bases » (art. 74
+  du décret financier de 1912) ; promulgué en AOF par arrêté du 2 octobre 1917 (table du JOCI 1917, `bd6t5358593s` vue 12,
+  OCR ; texte au JOCI 1917 p. 542, non numérisé). Chap. X refait (p. 926-929) :
+
+  | Catégorie | 1915 (BOMC 1916, p. 198-200) | 1917 (BOMC 1917, p. 926-929) | Statut |
+  |---|---|---|---|
+  | Mutations d'immeubles | 1 % | 2 % | image (p. 198 et 926) |
+  | Mutations de meubles | 0,50 % | 1 % | image (p. 199 et 927) |
+  | Obligations de sommes | 0,20 % | 0,50 % | OCR |
+  | Jugements, condamnation | 0,25 % | 0,40 % | OCR |
+  | Partages, actes déclaratifs | 0,05 % | 0,20 % | OCR |
+  | Libérations | ? | 0,25 % | OCR (1917) |
+
+  Le « doublement » du compte 1917 (vue 28, p. X) correspond exactement aux deux mutations ; les autres taux font plus que
+  doubler (OCR, non vu à l'image). L'arrêté de 1917 modifie aussi l'assiette (art. 10-13, 16), l'enregistrement obligatoire
+  (art. 20 : délai 10 jours pour les actes notariés, 20 pour les autres), la tarification spéciale (chap. XI : effets 5 c.
+  p. 100, quittances 10 c., connaissements 1 fr. 20 / 2 fr. 40) et les exemptions (chap. XII).
+- Autres textes fédéraux 1917 (table du JOCI 1917, OCR) : arrêté GG du 16 mars 1917 (exemptions : pièces des porteurs et
+  travailleurs de l'administration payés ≤ 3 F/jour, quittances de secours ; JOCI 30/04/1917 p. 175, `bd6t5358598p` vue 9,
+  OCR) ; arrêté GG de mai 1917 sur le fonctionnement de la perception du timbre-taxe (JOCI p. 271, non numérisé) ;
+  instructions du 17 octobre 1917 (JOAOF p. 556). Circulaire GG n° 248 D.M. du 24/10/1916 (JOCI 30/11/1916 p. 443) :
+  suppression de la remise spéciale de 2 % des receveurs sur le timbre-taxe (arrêté du 30/08/1916).
+- **Droits proportionnels sur les permis miniers (1910)** : base = **décret du 6 juillet 1899** (mines, colonies d'Afrique
+  continentale), promulgué en CI par arrêté du 2/01/1900 (JOCI 15/01/1900, p. 2-5, `bd6t5360823b`) : art. 25 (p. 4,
+  **image**) et 33 (p. 5, OCR), cession d'un permis = « droit d'enregistrement qui ne pourra dépasser 5 p. 100 du prix de
+  cession et qui sera perçu conformément aux règles en vigueur dans la colonie ». Ces « règles en vigueur » (droits fixes)
+  restent non identifiées.
+- Tables annuelles du JOCI 1900-1915 (premier fascicule de chaque année) balayées à l'OCR (`enregistrement|timbre|greffe`) :
+  rien d'autre qu'un arrêté de 1904 « chargeant le Receveur de l'Enregistrement du recouvrement des … » (`bd6t53615577`,
+  non lu) et le Conseil de gouvernement de l'AOF de fin 1905 étudiant « une réglementation d'un service du Timbre … pour
+  remplacer le service de l'Enregistrement » (JOCI 15/01/1906, `bd6t5358671n`, OCR).
+- Versé au guide : `#sec-enr-mise-en-place` (deux phrases), réf. `aof-arrete-taxe-actes-1917`, `aof-decret-mines-1899` ;
+  `aof-arrete-taxe-actes-1915` : pages 181-206 (fin « Fait à Dakar, le 8 mai 1915 » p. 206, OCR).
+
+**Reste ouvert** : arrêtés locaux des droits fixes (avant 1915) ; arrêté de 1904 (Receveur de l'Enregistrement, à lire) ;
+arrêté local de promulgation de 1916 ; texte post-indépendance. **À signaler à la session Sénégal** : arrêté GG du
+14/05/1917 + décret du 4/09/1917 (BOMC 1917 p. 919) ; arrêté GG du 16/03/1917 ; décret du 6/07/1899 (mines, art. 25 et 33).
