@@ -1110,3 +1110,14 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   ancien modificatif : annexe fiscale, loi 67-588). Non versé. Note `enregistrement-colonial.md`.
 - [ ] Enregistrement : lire la loi n° 63-524 au JORCI (fin 1963 / début 1964) — accès manuel (abonnement SGG, Juriscope
   derrière Cloudflare, British Library, ANOM, revue Penant 1964). Hors ligne.
+
+## 2026-12-23 (suite 34) — tarif des contributions et taxes locales de 1908
+
+- [x] Supplément « Tarif des contributions et taxes locales » relié au JOCI du 31/12/1908 (`bd6t5361731w`, vues 29-35, lu à
+  l'image vues 29 et 33) : capitation 2 F 50 par an (arrêté du 14 mai 1901) ; enregistrement 1 F 50 par acte (arrêtés
+  du 3/04/1891 et 28/02/1906) ; droits de greffe (arrêté du 27/08/1894), droits fixes de 0 F 75 à 12 F. Versé : une phrase
+  dans `#sec-ir-colonial`, une dans `#sec-enr-mise-en-place`, réf. `ci-tarif-contributions-1908` ; notes
+  `capitation-taux-1913.md` et `enregistrement-colonial.md` § Passe 5. verify-all OK.
+- [x] Aucun autre supplément de tarif dans les derniers fascicules de 1902-1920 (aucune pagination romaine) ; le compte
+  du JOCI 31/12/1913 (237 vues) contient un « Rapport en Conseil de gouvernement » (non dépouillé).
+- [ ] Arrêté du 27/08/1894 (droits de greffe) : JOCI 1894 non numérisé (série Gallica à partir de 1899). Hors ligne.
