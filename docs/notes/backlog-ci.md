@@ -1146,3 +1146,6 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   corrigée, à confirmer si besoin par une seconde lecture.
 - [ ] Vues 94-95 (p. 96-97) non consultées (probablement début du tableau des dépenses) : hors sujet de cette saisie
   des recettes.
+- [x] Versé dans `#sec-enr-mise-en-place` : recettes 1937 de l'enregistrement (art. 1er, 1 527 003,73 F, dont actes
+  1 520 739,93) et du timbre (art. 2, 1 253 872,12 F, dont timbre-taxe 1 192 182,90), prévisions 1 306 000 et 1 050 000
+  (vue 88, p. 84, relu à l'image par la session principale) ; réf. `ci-compte-definitif-1937-1940`. verify-all OK.
