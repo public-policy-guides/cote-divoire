@@ -39,3 +39,6 @@ exercice;tableau;rubrique;libelle;montant_F;ark;vue;page_imprimee;statut;note
 1937;8;Portefeuille, cours du 30 juin 1938;Titres de rente 4 1/2 % au cours de 80,20;624838.20;bpt6k1189428v;134;167;lu;
 1937;8;Portefeuille, cours du 30 juin 1938;632 obligations AOF au cours de 348 F;219936;bpt6k1189428v;134;167;lu;"632 × 348 = 219.936 ✓ ;  81 + 266 + 285 = 632 titres ✓."
 1937;8;Portefeuille, cours du 30 juin 1938;Total imprimé;1240597.71;bpt6k1189428v;134;167;incertain;ÉCART : les quatre lignes somment à 1.240.577,71 (20 F de moins que le total imprimé). Total relu à pleine résolution : « 1.240.597 71 ».
+1937;9;Procès-verbal de concordance;Recettes (commission du 25 septembre 1938, en lettres);123607816.39;bpt6k1189428v;136;169;lu;"Identique au Tableau n° 7. Folio imprimé « 22 » sur la page ; p. 169 = numéro du manifeste."
+1937;9;Procès-verbal de concordance;Dépenses (en lettres);106843457.28;bpt6k1189428v;136;169;lu;"Identique au Tableau n° 7."
+1937;9;Procès-verbal de concordance;Excédent des recettes sur les dépenses (en lettres);16764359.11;bpt6k1189428v;136;169;lu;"Confirme …359,11 (Tableau n° 7) ; le …369,11 de la vue 81 est une coquille. Commission : de Closets (président), Lasserre, Jean Rose ; « concordance parfaite » avec les écritures du Trésorier-Payeur."
