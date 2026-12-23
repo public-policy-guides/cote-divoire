@@ -853,6 +853,52 @@
    "page": "2-5",
    "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5360823b/f4.item",
    "note": "JOCI du 15 janvier 1900, p. 2-5 (Gallica bd6t5360823b, vues 2-5). Art. 25 (p. 4, lu à l'image) et art. 33 (p. 5, OCR) : la cession d'un permis de recherches ou d'exploitation donne lieu à un droit d'enregistrement ne pouvant dépasser 5 p. 100 du prix, perçu « conformément aux règles en vigueur dans la colonie »."
+  },
+  {
+   "id": "ci-arrete-enregistrement-permis-1902",
+   "type": "legislation",
+   "title": "Arrêté du 1er juillet 1902 fixant le droit d'enregistrement à percevoir sur les cessions de permis de recherches et d'exploitation",
+   "author": [
+    {
+     "literal": "Gouverneur de la Côte d'Ivoire"
+    }
+   ],
+   "container-title": "Journal officiel de la Côte d'Ivoire",
+   "issued": {
+    "date-parts": [
+     [
+      1902,
+      7,
+      15
+     ]
+    ]
+   },
+   "page": "9",
+   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t53618062/f11.item",
+   "note": "Signé Roberdeau, Bingerville, 1er juillet 1902. JOCI du 15 juillet 1902, p. 9 (Gallica bd6t53618062, vue 11 ; série cb32802066f). Vise le décret du 6 juillet 1899 sur les mines et l'arrêté du 3 avril 1891 portant création du service de l'enregistrement dans les Rivières du Sud et dépendances. Art. 1er : droit fixé à 5 % du prix de cession. Abrogé par l'arrêté du 28 février 1906. Lu à l'image."
+  },
+  {
+   "id": "ci-arrete-enregistrement-1906",
+   "type": "legislation",
+   "title": "Arrêté du 28 février 1906 modifiant l'arrêté du 3 avril 1891 sur le Service de l'Enregistrement",
+   "author": [
+    {
+     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+    }
+   ],
+   "container-title": "Journal officiel de la Côte d'Ivoire",
+   "issued": {
+    "date-parts": [
+     [
+      1906,
+      3,
+      15
+     ]
+    ]
+   },
+   "page": "106",
+   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358674s/f10.item",
+   "note": "Signé A. Nebout (lieutenant-gouverneur p. i.), Bingerville, 28 février 1906. JOCI du 15 mars 1906, p. 106 (Gallica bd6t5358674s, vue 10). Vise l'arrêté du gouverneur de la Guinée française du 3 avril 1891 « portant création de l'enregistrement dans les Rivières du Sud et Dépendances », l'arrêté local du 1er juillet 1902 et l'arrêté du 3 juin 1905. Art. 1er : droit fixe de 1 F 50 par acte ; mutations de permis miniers : droit proportionnel à la surface, 0 F 10 par hectare (recherches) et 0 F 50 par hectare (exploitation). Abroge l'art. 6 de l'arrêté de 1891 et les arrêtés de 1902 et 1905. Lu à l'image."
   }
  ]
 }

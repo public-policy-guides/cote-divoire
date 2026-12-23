@@ -1078,8 +1078,21 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   1917). Permis miniers 1910 : décret du 6/07/1899, art. 25 et 33 (≤ 5 % du prix de cession), JOCI 15/01/1900 p. 4-5.
   Versé : deux phrases dans `#sec-enr-mise-en-place`, réf. `aof-arrete-taxe-actes-1917`, `aof-decret-mines-1899`, pages
   de `aof-arrete-taxe-actes-1915` portées à 181-206. Note `enregistrement-colonial.md` § Passe 3. Golden identique,
-  verify-all OK. **À livrer en PR (accord requis)**, avec les deux notes de la suite 29.
+  verify-all OK. Livré : PR #40 fusionnée (4815d70), déploiement run 51272147097.
 - [ ] Enregistrement colonial, reste : arrêtés locaux des droits fixes avant 1915 ; arrêté de 1904 « chargeant le Receveur
   de l'Enregistrement du recouvrement des … » (table JOCI 1904, `bd6t53615577`, à lire) ; arrêté local de promulgation
   1916 (non numérisé) ; textes JOCI 1917 p. 271 et 542 (non numérisés) ; texte post-indépendance. À signaler à la session
   Sénégal : arrêté GG 14/05/1917 + décret 4/09/1917, arrêté GG 16/03/1917, décret 6/07/1899 (mines).
+
+## 2026-12-22 (suite 31) — enregistrement colonial : arrêtés de 1891, 1902 et 1906
+
+- [x] Arrêté du 11/01/1904 lu (OCR) : produits domaniaux confiés au Receveur de l'Enregistrement ; hors tarif, non versé.
+- [x] (non commité, sur main) Droits fixes avant 1915 : service créé par l'arrêté du gouverneur de la Guinée du 3/04/1891
+  (Rivières du Sud et Dépendances ; visa « 1894 » de 1904 = coquille) ; arrêté local du 1/07/1902 (cessions de permis :
+  5 % du prix) ; arrêté local du 28/02/1906 (droit fixe 1 F 50 par acte ; permis : 0 F 10 / 0 F 50 par ha). Lus à
+  l'image. Versé dans `#sec-enr-mise-en-place`, deux réf. ; note `enregistrement-colonial.md` § Passe 4. Golden
+  identique, verify-all OK. **À livrer en PR (accord requis).**
+- [ ] Enregistrement colonial, reste : texte de l'arrêté du 3/04/1891 (tarif d'origine ; JO des Rivières du Sud, hors
+  JOCI) ; arrêtés du 9/02/1905 (perceptions et remises) et du 3/06/1905 (non trouvé au JOCI du 15/06/1905) ; arrêté local
+  de promulgation 1916 et JOCI 1917 p. 271 et 542 (non numérisés) ; texte post-indépendance. À signaler à la session
+  Sénégal / Guinée : arrêté du gouverneur de la Guinée du 3/04/1891 (création de l'enregistrement aux Rivières du Sud).

@@ -175,3 +175,32 @@ inconnue ; la ligne existe au budget de 1904) ; texte du doublement des tarifs e
 **Reste ouvert** : arrêtés locaux des droits fixes (avant 1915) ; arrêté de 1904 (Receveur de l'Enregistrement, à lire) ;
 arrêté local de promulgation de 1916 ; texte post-indépendance. **À signaler à la session Sénégal** : arrêté GG du
 14/05/1917 + décret du 4/09/1917 (BOMC 1917 p. 919) ; arrêté GG du 16/03/1917 ; décret du 6/07/1899 (mines, art. 25 et 33).
+
+## Passe 4 (2026-12-22, suite 31) : le service de 1891 et les droits fixes avant 1915
+
+**Réponse à REC-ENR-1** (verifie, lu à l'image sauf mention). Méthode : grep des ALTO du cache Gallica (336 fascicules
+du JOCI déjà téléchargés) sur « Arrêté|Décret … enregistrement|droit fixe », puis lecture des fascicules cités en visa.
+
+- **Arrêté du 11 janvier 1904** (JOCI 15/01/1904, `bd6t53615577`, vue 9, p. 7, OCR) : charge le Receveur de
+  l'Enregistrement et des Domaines de Bingerville du recouvrement des **produits domaniaux** (concessions, redevances).
+  Hors sujet pour le tarif ; atteste seulement l'existence du bureau en 1904. Non versé au guide.
+- **Texte fondateur** : arrêté du **gouverneur de la Guinée française du 3 avril 1891** « portant création de
+  l'enregistrement dans les Rivières du Sud et Dépendances » (visas des arrêtés de 1902 et 1906, lus à l'image ; visas de
+  1912, JOCI `bd6t5360872p` vue 10, OCR). Le visa « arrêté local du 3 avril 1894 » de l'arrêté sur les huissiers du
+  27/12/1904 (`bd6t5361565t` vue 5, OCR) est une coquille ou une erreur d'OCR. Texte de 1891 **non lu** (JO des Rivières du
+  Sud ; JOCI commencé en 1895) : son droit fixe d'origine (art. 1er § 2) reste inconnu.
+- **Arrêté local du 1er juillet 1902** (Roberdeau ; JOCI 15/07/1902 p. 9, `bd6t53618062` vue 11, image) : droit
+  d'enregistrement des cessions de permis de recherches ou d'exploitation fixé à **5 % du prix de cession**.
+- **Arrêté du 3 juin 1905** modifiant celui de 1891 : cité en visa, non trouvé (JOCI 15/06/1905 sans hit hors budget).
+- **Arrêté local du 28 février 1906** (Nebout p. i. ; JOCI 15/03/1906 p. 106, `bd6t5358674s` vue 10, image) : remplace
+  l'art. 1er § 2 et l'art. 5 de l'arrêté de 1891 : **droit fixe de 1 F 50 par acte** ; mutations de permis miniers :
+  droit proportionnel à la surface, **0 F 10/ha** (recherches), **0 F 50/ha** (exploitation) ; abroge l'art. 6 de 1891 et
+  les arrêtés de 1902 et 1905. Concorde avec l'exposé du compte de 1912 (droits proportionnels sur permis en 1910, droit
+  fixe ensuite).
+- Autres visas relevés (non lus) : arrêté du 9 février 1905 « attribuant certaines perceptions et fixant les remises du
+  Receveur de l'Enregistrement » ; arrêté n° 357 du 3 mai 1912 (cautionnement : perceptions évaluées à ~30 000 F/an) et
+  n° 358 (paiement par mandat-poste) — JOCI `bd6t5360872p` vue 10, OCR.
+
+Versé : `#sec-enr-mise-en-place` (deux phrases), réf. `ci-arrete-enregistrement-permis-1902`,
+`ci-arrete-enregistrement-1906`. **Reste ouvert** : texte de 1891 (tarif d'origine) ; arrêté du 3 juin 1905 ; arrêté du
+9 février 1905 ; texte post-indépendance.
