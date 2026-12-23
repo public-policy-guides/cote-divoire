@@ -209,3 +209,16 @@ du JOCI déjà téléchargés) sur « Arrêté|Décret … enregistrement|droit 
 
 Versé : `#sec-enr-mise-en-place` (deux phrases), réf. `ci-arrete-enregistrement-permis-1902`,
 `ci-arrete-enregistrement-1906`. **Reste ouvert** : texte de 1891 (tarif d'origine) ; texte post-indépendance.
+
+### Texte post-indépendance (REC-ENR-2, 2026-12-23)
+
+- Piste **secondaire, non vérifiée** : présentation de l'éditeur Droit-Afrique (« Côte d'Ivoire – Code général des
+  impôts 2026 », reprise par Eyrolles, https://www.eyrolles.com/Entreprise/Livre/cote-d-ivoire-code-general-des-impots-2026-9782353083299/,
+  vérifiée le 23/12) : « Le Code Général des Impôts ivoirien est issu de la loi de la loi n°63-524 du 26 décembre 1963.
+  Ses articles ont été refondus conformément aux dispositions de l'article 45 de l'annexe fiscale à la loi de finances
+  pour 2003 ». Intitulé, JORCI et périmètre (enregistrement et timbre compris ? abrogation du régime AOF ?) inconnus.
+- CGI DGI 2026, livre III (droits d'enregistrement, art. 444 et s., dgi.cgici.com/V2026/page-137 à 215) : aucune
+  référence d'origine ; plus anciens textes modificatifs cités : loi n° 67-588 du 31/12/1967 (annexe fiscale), lois
+  n° 70-483, 71-683, 72-833 ; renvois aux lois civiles n° 64-378 à 64-380 du 7/10/1964.
+- Non versé (pas de source primaire). Reports : JORCI fin 1963-début 1964 (abonnement SGG ; Juriscope derrière
+  Cloudflare) ; British Library (JO 1959-1976), ANOM, revue Penant 1964 — accès manuels.
