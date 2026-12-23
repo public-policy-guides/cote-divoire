@@ -72,7 +72,7 @@ Sommes de contrôle de ce sondage (V à VIII) : crédits 21.875.000 ; mandats 20
 Chaque retenue est justifiée dans la note de la ligne concernée. Les ambiguïtés non levées par un total imprimé n'ont pas été rencontrées.
 
 ### Observations (colonne de droite)
-Seuls les totaux de chapitre portent une mention : « Arrêté local n° 177 F. 1 du 14 juin 1937 » (ch. V, VI, VII, VIII) ; ch. VII, en plus : « Arrêté local n° 469 F. 1 du 19 novembre 1937 ». Textes des arrêtés absents du corpus examiné.
+Seuls les totaux de chapitre portent une mention : « Arrêté local n° 177 F. 1 du 14 juin 1937 » (ch. V, VI, VII, VIII) ; ch. VII, en plus : « Arrêté local n° 469 F. 1 du 19 novembre 1937 » (numéro relu à l'image le 2026-12-25 ; les chap. IX, XI, XIII portent « n° 467 » à la même date). Textes des arrêtés absents du corpus examiné.
 
 ### Faits de lecture notables
 Ch. V art. 3 « Circonscriptions administratives » : 2.282.022,43 contre 2.033.000 (+ 249.022,43), dont § 9 Moyens de transport 1.581.348,45 / 1.346.000 ; art. 11 « Magasins » (rachat du stock du Dépôt des gardes de cercle) : 731.287 contre 550.000 (+ 181.287). Ch. VI art. 6 Remises et primes diverses : 188.153,04 contre 728.000 (§ 1 Contributions directes : 77.642,90 / 635.800). Ch. VII art. 6 : remboursements de droits et taxes indûment perçues 744.070,35 / 520.000. Ch. VIII art. 5 Travaux publics (Arrondissement) : 2.445.893,59 / 2.073.000 ; art. 12 Personnel de relève : 997.892,36 / 1.110.000.
