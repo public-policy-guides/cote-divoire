@@ -1105,3 +1105,8 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   tarif. Versé (incise dans `#sec-enr-mise-en-place`, réf. `ci-arrete-enregistrement-1905`).
 - [x] Arrêté du 9/02/1905 (remises du Receveur) : non trouvé aux JOCI 15/02-15/05 et 15/07/1905 ; sans effet sur le
   tarif, recherche close (note `enregistrement-colonial.md`).
+- [x] Texte post-indépendance (REC-ENR-2) : piste secondaire seule — loi n° 63-524 du 26/12/1963 dont « est issu »
+  le CGI (présentation Droit-Afrique / Eyrolles, vérifiée) ; le livre III du CGI 2026 ne cite pas son origine (plus
+  ancien modificatif : annexe fiscale, loi 67-588). Non versé. Note `enregistrement-colonial.md`.
+- [ ] Enregistrement : lire la loi n° 63-524 au JORCI (fin 1963 / début 1964) — accès manuel (abonnement SGG, Juriscope
+  derrière Cloudflare, British Library, ANOM, revue Penant 1964). Hors ligne.
