@@ -1133,19 +1133,70 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   (chap. II art.1er) : recouvrement 1 527 003,73 F (prévu 1 306 000) ; Timbre (art. 2) : 1 253 872,12 F (prévu
   1 050 000). Tous les totaux de chapitre recoupent le récapitulatif p. 74, sauf deux écarts internes signalés non
   résolus.
-- [ ] Écart de 300 000,00 F sur le recouvrement de l'art. 4 « Forêts » (chap. II) : somme des 10 lignes = 2 464 822,63
-  contre total imprimé 2 164 822,63 (propagé au total du chapitre II).
-  Relu à l'image (vue 88, session principale) : les dix lignes ont la même valeur en droits acquis et en recouvrements,
-  et le total des droits acquis est imprimé 2 464 822,63 = somme ; l'écart est donc **dans le document** (coquille d'un
-  chiffre au total des recouvrements ou d'une ligne), lecture confirmée. Écart de 10 000,00 F sur les droits de l'art. 3
-  « Revenus de la colonie » (chap. IV, probablement la ligne « Formations sanitaires ») et sur le total du chapitre.
-  Piste non suivie faute de temps : lire la page de droite (p. 85, 89…, restes à recouvrer/observations) et le renvoi
-  « (1) » aux totaux de la récapitulation finale (vue 93/p. 94), qui pourraient expliquer ces deux écarts.
-- [ ] Coquille probable à la récapitulation finale des recettes (vue 93/p. 94) : recouvrement du chapitre IV imprimé
-  7 120 743,48, contre 7 120 638,53 partout ailleurs (récapitulatif p. 74, récapitulation interne p. 90) ; non
-  corrigée, à confirmer si besoin par une seconde lecture.
-- [ ] Vues 94-95 (p. 96-97) non consultées (probablement début du tableau des dépenses) : hors sujet de cette saisie
-  des recettes.
+- [x] **Résolu le 2026-12-23** : écart de 300 000,00 F sur le total de l'art. 4 « Forêts » (chap. II) et écart de
+  10 000,00 F sur les droits de l'art. 3 « Revenus de la colonie » (chap. IV) — lecture des pages de droite (p. 85,
+  89, restes à recouvrer/observations) et du renvoi « (1) » (vue 93, p. 95) : les deux totaux d'article imprimés
+  (2 164 822,63 et 1 474 109,12) sont des **coquilles du document**, contredites chacune par une seconde occurrence
+  imprimée ailleurs (récapitulation de chapitre, vues 89 et 91, qui donnent les valeurs correctes 2 464 822,63 et
+  1 464 109,12, cohérentes avec la somme des lignes). Les totaux de chapitre (II et IV) étaient déjà justes. Renvoi
+  « (1) » lu : « dont 1.159.020 fr. 40 d'excédents de recouvrement au chapitre Ier », n'explique aucun des écarts.
+  Détail dans `docs/notes/budget-local-ci/recettes-1937.md` (sondage du 2026-12-23, « pages de droite et renvoi
+  (1) »). CSV non modifié (valeurs lignées restées justes, seuls les totaux d'article en cause).
+- [x] **Résolu le 2026-12-23** : coquille confirmée à la récapitulation finale des recettes (vue 93/p. 94) :
+  recouvrement du chapitre IV imprimé 7 120 743,48 contre 7 120 638,53 partout ailleurs ; confirmé par la colonne
+  plus-values de la même ligne (p. 95), cohérente seulement avec 7 120 638,53.
+- [ ] Lecture de l'observation p. 83 (sens des « Dégrèvements » dans la colonne recouvrements, chapitre Ier) :
+  toujours non faite, report maintenu.
+- [x] Vues 94-95 (p. 96-97) : **pas le début du tableau des dépenses** — vue 94/p. 96 est une page blanche (verso) ;
+  le Tableau n° 5 « Développement des dépenses » commence vue 95/p. 97. Voir entrée ci-dessous.
+
+## 2026-12-23 (suite 36) — budget local 1937, dépenses : amorce du Tableau n° 5
+
+- [x] Localisé et début de saisie : Tableau n° 5 « Développement des dépenses », `bpt6k1189428v`, vues 95 à 127
+  (p. 97 à ≈ 160 ; Tableau n° 6 à partir de la vue 128/p. 161). Chapitre Ier « Dettes exigibles » saisi intégralement
+  dans `docs/notes/budget-local-ci/depenses-1937.csv` (10 lignes) et `.md` homonyme (structure des colonnes : crédits,
+  mandats émis, paiements rubrique, effectués par article/chapitre, différences en plus/en moins ; chaque vue = page
+  de gauche + page de droite). Contrôles somme = total : crédits et mandats du chapitre Ier ✓, sauf un écart de
+  500 F signé non résolu (colonne « effectués par chapitre » imprime 316 691,69 contre 316 191,69 = somme des
+  articles et colonne mandats).
+- [ ] **Statut : partiel.** Reste à saisir : chapitres II à XX (vues 96-127, ~19 chapitres repérés par leurs titres OCR
+  seulement — Gouvernement, Services d'administration générale, Travaux publics, Services d'intérêt social, Dépenses
+  diverses…, non confirmés à l'image), puis les totaux par section et la récapitulation (vue ≈ 126-127), puis le
+  rapprochement avec la colonne dépenses du récapitulatif général (Tableau n° 2, vue 81/p. 74, non saisie côté
+  dépenses). Chantier de même ampleur que celui des recettes (voire plus grand : 19 chapitres contre 11). À reprendre
+  en lots comme les recettes, en suivant le format posé dans `depenses-1937.md`.
+- [x] **Résolu le 2026-12-25** : écart de 500 F au total du chapitre Ier des dépenses — confirmé coquille/mauvaise
+  lecture par DEUX recoupements indépendants (récapitulation générale du Tableau n° 5, vue 126, et colonne dépenses
+  du Tableau n° 2, vue 81/p. 75) qui impriment toutes deux 316 191,69 pour ce chapitre, contre 316 691,69 à la p. 99.
+  Ligne du CSV conservée telle que lue (consigne : valeur lue, pas corrigée).
+
+## 2026-12-25 (suite 37) — budget local 1937, dépenses : Tableau n° 5 complet (21 chapitres) + rapprochement
+
+- [x] Saisie complète du Tableau n° 5 « Développement des dépenses » (`bpt6k1189428v`, vues 96-126, p. 98-159) en
+  4 lots délégués bornés (I-IV, V-VIII, IX-XIII, XIV-XXI + récapitulation générale) : `depenses-1937.csv`
+  (720 lignes, 18 champs vérifiés par script à chaque lot) et `depenses-1937.md` (localisation, structure des
+  colonnes, contrôles somme = total par chapitre et par section, doutes). Totaux généraux imprimés : crédits
+  primitifs 97 357 000 F ; crédits définitifs 144 036 953,51 F ; mandats = paiements effectués 106 843 457,28 F ;
+  différence en moins 37 193 496,23 F. Tous les contrôles somme = total concordent (21 chapitres, 3 sections, total
+  général), sauf quelques coquilles mineures signées non corrigées (chap. XV art. 10, 10 000 F ; deux lectures
+  `incertain` chap. XX).
+- [x] Rapprochement avec le récapitulatif général (Tableau n° 2, vue 81, p. 74-75) : la colonne dépenses de ce
+  tableau (jamais lue avant) recoupe exactement les totaux de chapitre et de section du Tableau n° 5 (prévisions =
+  crédits primitifs, paiements = mandats), y compris une **troisième confirmation** que le chapitre Ier est à
+  316 191,69 F (coquille p. 99 définitivement close). Excédent définitif de l'exercice imprimé à la vue 81
+  (recouvrements 123 607 816,39 − paiements 106 843 457,28) : **16 764 369,11 F imprimé contre 16 764 359,11 F
+  calculé, écart de 10 F non tranché** (chiffre des dizaines, cache local à 1500 px de large insuffisant).
+- [ ] Écart de 10 F sur l'excédent définitif de l'exercice 1937 (vue 81) : à confirmer sur un scan haute résolution.
+- [ ] Lectures `incertain` à revoir sur un second scan (tous lots) : chap. III art. 1er § 5 (crédit 4.100/1.100,
+  glyphe ambigu) ; chap. IV art. 4 (4 F) ; chap. XIII (en moins 653 940,27 F, report de l'art. 9) ; chap. XV
+  art. 10 (10 000 F) ; chap. XX art. 5 § 9 et art. 6 § 1 (glyphes 4/1).
+- [ ] Tableau n° 6 (« État détaillé des mandats impayés : Néant », vue 128/p. 161) et suivants (Tableau n° 7 vue 130,
+  Tableau n° 8 vue 132) non dépouillés, hors périmètre de cette saisie.
+- [ ] Normaliser si besoin les guillemets des notes CSV contenant des « ; » (la lecture par `csv` standard passe
+  déjà, testé).
+- [ ] Textes des arrêtés locaux cités en observations (n° 177 F.1 du 14/06/1937, n° 204 F.1 du 27/05/1938, n° 467
+  F.1 du 19/11/1937, n° 3961 F.3 du 28/12/1936, n° 62 F.3 du 03/02/1937) : absents du corpus examiné, non cherchés.
+- Branche `benjello/depenses-1937`, 5 commits (recettes résolus + 4 lots dépenses + rapprochement), PR à ouvrir.
 - [x] Versé dans `#sec-enr-mise-en-place` : recettes 1937 de l'enregistrement (art. 1er, 1 527 003,73 F, dont actes
   1 520 739,93) et du timbre (art. 2, 1 253 872,12 F, dont timbre-taxe 1 192 182,90), prévisions 1 306 000 et 1 050 000
   (vue 88, p. 84, relu à l'image par la session principale) ; réf. `ci-compte-definitif-1937-1940`. verify-all OK.
