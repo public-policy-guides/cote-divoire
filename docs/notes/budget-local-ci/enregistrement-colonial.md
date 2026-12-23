@@ -191,16 +191,21 @@ du JOCI déjà téléchargés) sur « Arrêté|Décret … enregistrement|droit 
   Sud ; JOCI commencé en 1895) : son droit fixe d'origine (art. 1er § 2) reste inconnu.
 - **Arrêté local du 1er juillet 1902** (Roberdeau ; JOCI 15/07/1902 p. 9, `bd6t53618062` vue 11, image) : droit
   d'enregistrement des cessions de permis de recherches ou d'exploitation fixé à **5 % du prix de cession**.
-- **Arrêté du 3 juin 1905** modifiant celui de 1891 : cité en visa, non trouvé (JOCI 15/06/1905 sans hit hors budget).
+- **Arrêté du 3 juin 1905** (Clozel ; JOCI 15/07/1905 p. 200-201, `bd6t5358665t` vues 4-5, image) : remplace l'art. 5
+  de 1891 — actes notariés, jugements, actes de greffe, exploits d'huissier enregistrés par analyse sur un registre
+  spécial, autres actes transcrits in extenso sur un second registre ; maintient le tarif de 1902 sur les cessions de
+  permis ; enregistrement au fur et à mesure, récépissé sinon. **Aucun tarif.** Versé (une incise), réf.
+  `ci-arrete-enregistrement-1905`.
 - **Arrêté local du 28 février 1906** (Nebout p. i. ; JOCI 15/03/1906 p. 106, `bd6t5358674s` vue 10, image) : remplace
   l'art. 1er § 2 et l'art. 5 de l'arrêté de 1891 : **droit fixe de 1 F 50 par acte** ; mutations de permis miniers :
   droit proportionnel à la surface, **0 F 10/ha** (recherches), **0 F 50/ha** (exploitation) ; abroge l'art. 6 de 1891 et
   les arrêtés de 1902 et 1905. Concorde avec l'exposé du compte de 1912 (droits proportionnels sur permis en 1910, droit
   fixe ensuite).
+- Arrêté du 9 février 1905 (remises du Receveur) : **non trouvé** dans les JOCI des 15/02, 15/03, 15/04, 15/05 et
+  15/07/1905 (OCR, regex enregistr|remises|receveur). Sans effet sur le tarif (rémunération de l'agent) : recherche close.
 - Autres visas relevés (non lus) : arrêté du 9 février 1905 « attribuant certaines perceptions et fixant les remises du
   Receveur de l'Enregistrement » ; arrêté n° 357 du 3 mai 1912 (cautionnement : perceptions évaluées à ~30 000 F/an) et
   n° 358 (paiement par mandat-poste) — JOCI `bd6t5360872p` vue 10, OCR.
 
 Versé : `#sec-enr-mise-en-place` (deux phrases), réf. `ci-arrete-enregistrement-permis-1902`,
-`ci-arrete-enregistrement-1906`. **Reste ouvert** : texte de 1891 (tarif d'origine) ; arrêté du 3 juin 1905 ; arrêté du
-9 février 1905 ; texte post-indépendance.
+`ci-arrete-enregistrement-1906`. **Reste ouvert** : texte de 1891 (tarif d'origine) ; texte post-indépendance.

@@ -1091,8 +1091,17 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   (Rivières du Sud et Dépendances ; visa « 1894 » de 1904 = coquille) ; arrêté local du 1/07/1902 (cessions de permis :
   5 % du prix) ; arrêté local du 28/02/1906 (droit fixe 1 F 50 par acte ; permis : 0 F 10 / 0 F 50 par ha). Lus à
   l'image. Versé dans `#sec-enr-mise-en-place`, deux réf. ; note `enregistrement-colonial.md` § Passe 4. Golden
-  identique, verify-all OK. **À livrer en PR (accord requis).**
+  identique, verify-all OK. Livré : PR #41 fusionnée (a946f14 ; dépôt sans CI de PR, vérification locale),
+  déploiement run 51291670760.
 - [ ] Enregistrement colonial, reste : texte de l'arrêté du 3/04/1891 (tarif d'origine ; JO des Rivières du Sud, hors
-  JOCI) ; arrêtés du 9/02/1905 (perceptions et remises) et du 3/06/1905 (non trouvé au JOCI du 15/06/1905) ; arrêté local
+  JOCI) ; arrêté local
   de promulgation 1916 et JOCI 1917 p. 271 et 542 (non numérisés) ; texte post-indépendance. À signaler à la session
   Sénégal / Guinée : arrêté du gouverneur de la Guinée du 3/04/1891 (création de l'enregistrement aux Rivières du Sud).
+
+## 2026-12-23 (suite 33) — enregistrement colonial : arrêtés de 1905
+
+- [x] Arrêté du 3/06/1905 (Clozel ; JOCI 15/07/1905 p. 200-201, lu à l'image) : règles de forme (registre spécial par
+  analyse pour actes notariés, jugements, greffe, huissiers ; transcription in extenso des autres ; récépissé) ; aucun
+  tarif. Versé (incise dans `#sec-enr-mise-en-place`, réf. `ci-arrete-enregistrement-1905`).
+- [x] Arrêté du 9/02/1905 (remises du Receveur) : non trouvé aux JOCI 15/02-15/05 et 15/07/1905 ; sans effet sur le
+  tarif, recherche close (note `enregistrement-colonial.md`).
