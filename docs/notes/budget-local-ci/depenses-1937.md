@@ -160,3 +160,24 @@ Chap. XV art. 1er et 2 (transports de personnel et de matériel à l'intérieur 
 
 ## Reste à faire
 Saisie du Tableau n° 5 terminée. Restent : (1) revérifier sur un second scan les lectures `incertain` (lots I-VIII, XIII, XV art. 10, XX art. 5 § 9 et art. 6 § 1) et les écarts d'impression (chap. XIII en moins 653.940,27 et report de l'art. 9 ; chap. XV art. 10 ; chap. I effectués par chapitre 316.691,69) ; (2) rapprochement avec le Tableau n° 2 (vue 81, p. 74, colonne dépenses non saisie) et avec la récapitulation finale des recettes (vue 93, p. 94) ; (3) Tableau n° 6 (« État détaillé des mandats impayés : Néant », vue 128, p. 161) et suivants (vue 130 « Tableau n° 7 », vue 132 « Tableau n° 8 ») non dépouillés ici ; (4) normaliser les guillemets des notes contenant « ; » si le fichier est relu par un outil strict (la vérification des 18 champs passe).
+
+## Rapprochement avec le Tableau n° 2 (vue 81, p. 74-75) — contrôle de cohérence, 2025 (relecture de la page de droite)
+
+La vue 81 est un double page : recettes à gauche (p. 74), **dépenses à droite (p. 75, « Budget local de la Côte d'Ivoire », colonnes « Prévisions budgétaires » et « Paiements effectués »)**. Le Tableau n° 2 ne donne **pas** de colonne « crédits définitifs » : seules les prévisions budgétaires (= crédits primitifs) et les paiements.
+
+| Rubrique | Prévisions (T2) | Paiements (T2) | Tableau n° 5 |
+|---|---|---|---|
+| Total dépenses ordinaires (chap. 1-18) | 83.467.000 | 87.818.151 | crédits primitifs 83.467.000 ; mandats 87.818.151 ✓ |
+| Chap. 19 (section II) | 200.000 | 142.691,52 | ✓ |
+| Chap. 20 | 13.690.000 | 18.665.627,36 | ✓ |
+| Chap. 21 | néant | 216.987,40 | ✓ |
+| Total dépenses extraordinaires | 13.690.000 | 18.882.614,76 | ✓ |
+| **Totaux généraux** | **97.357.000** | **106.843.457,28** | ✓ identique (crédits primitifs et paiements) |
+
+- Les 21 paiements par chapitre du T2 recoupent la récapitulation du T5, **y compris le chap. 1 : 316.191,69** (confirme que 316.691,69 p. 99 est une coquille). Les prévisions par chapitre (367.000, 939.000… 110.000, 10.000) sont les crédits primitifs.
+- « En plus aux dépenses » : **9.486.457,28** = 106.843.457,28 − 97.357.000 (dépassement des paiements sur les prévisions primitives ; ce n'est pas la « différence en moins » de 37.193.496,23 du T5, qui se mesure sur les crédits définitifs).
+- Les crédits définitifs (144.036.953,51) et la différence en moins ne figurent **pas** au T2 : pas de recoupement possible sur ces deux grandeurs.
+- **Résultats définitifs de l'exercice 1937** (bas de page) : en plus aux recouvrements 26.250.816,39 (= 123.607.816,39 − 97.357.000 ✓) ; en plus aux dépenses 9.486.457,28 ; **excédent définitif des recettes imprimé 16.764.369,11** (lecture au zoom). Le calcul 26.250.816,39 − 9.486.457,28 = 16.764.359,11 : **écart de 10 F** (chiffre des dizaines : 6 imprimé / lu contre 5 calculé ; coquille d'impression ou mauvaise lecture, non tranchée). Et 123.607.816,39 − 106.843.457,28 = 16.764.359,11 : la comparaison recouvrements − paiements est bien le périmètre du T2.
+- Textes d'arrêté sous le tableau : recettes arrêtées à 123.607.816,39 F ; dépenses à 106.843.457,28 F (« cent six millions huit cent quarante-trois mille quatre cent cinquante-sept francs vingt-huit centimes ») ✓. Arrêté à Abidjan le 26 septembre 1938 (Bressolles, gouverneur p. i.) ; approuvé en Commission permanente du Conseil de gouvernement (Dakar, 26 juin 1939).
+- Les chiffres sont des recouvrements et des paiements (caisse), non des droits constatés ni des mandats à payer (Tableau n° 6 : mandats impayés « Néant », mandats = paiements).
+- Lacune : vérifier l'excédent (…369,11 ou …359,11) sur un scan haute résolution (le cache local est à 1500 px de large).
