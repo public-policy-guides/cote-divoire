@@ -964,7 +964,7 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   local) **non trouvé** ; pistes : sommaires JOCI 1913-1920, Bulletin officiel du ministère des Colonies, instrument
   « Comptabilité des colonies ». Texte ivoirien des années 1960 non cherché. Peut alimenter le TODO de
   `_droits_enregistrement.qmd` (§ mise en place).
-- [ ] Usage des saisies dans le guide (figure ou tableau des recettes du budget local, années de référence) : à décider.
+- [x] Usage des saisies dans le guide : tableau `#tbl-budget-local-ci` (1913-1954) dans `#sec-ir-colonial`, livré par la PR #33 (constaté le 2026-12-23).
 - [ ] Texte instituant l'IR local (1932-1933) : **indécidable en ligne** (`docs/notes/budget-local-ci/ir-local-1933.md`). Borne :
   ligne « Impôt sur le revenu » (prévu 500 000 F) au budget primitif 1933, approuvé par l'arrêté général n° 2894 F du
   25 novembre 1932 (cité vue 19 de bpt6k1422109c). Pistes : JOAOF et JORF 1932-1933, ANOM, Archives nationales de CI, Penant.
@@ -1121,3 +1121,28 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - [x] Aucun autre supplément de tarif dans les derniers fascicules de 1902-1920 (aucune pagination romaine) ; le compte
   du JOCI 31/12/1913 (237 vues) contient un « Rapport en Conseil de gouvernement » (non dépouillé).
 - [ ] Arrêté du 27/08/1894 (droits de greffe) : JOCI 1894 non numérisé (série Gallica à partir de 1899). Hors ligne.
+- [x] Arrêté GG n° 1311 du 30/12/1908 : BOMC 1909 (`cb344836924`, 22 fascicules) balayé par ContentSearch (« capitation »,
+  « 30 décembre 1908 ») : absent (le BOMC publie les décrets, non les arrêtés GG approuvés par dépêche). **Indécidable en
+  ligne** ; reste JOAOF fin 1908 / début 1909 (ANOM, BnF). Recherche close.
+
+## 2026-12-23 (suite 35) — budget local 1937, recettes : détail des chapitres II à XI
+
+- [x] Compte définitif 1937, recettes, `bpt6k1189428v` (vues 88-93, p. 84-94, Tableau n° 4 « Développement des
+  recettes ») : détail complet des chapitres II à XI saisi dans `docs/notes/budget-local-ci/recettes-1937.csv`
+  (113 lignes ajoutées) ; `.md` homonyme mis à jour (structure, contrôles somme = total, doutes). Enregistrement
+  (chap. II art.1er) : recouvrement 1 527 003,73 F (prévu 1 306 000) ; Timbre (art. 2) : 1 253 872,12 F (prévu
+  1 050 000). Tous les totaux de chapitre recoupent le récapitulatif p. 74, sauf deux écarts internes signalés non
+  résolus.
+- [ ] Écart de 300 000,00 F sur le recouvrement de l'art. 4 « Forêts » (chap. II) : somme des 10 lignes = 2 464 822,63
+  contre total imprimé 2 164 822,63 (propagé au total du chapitre II).
+  Relu à l'image (vue 88, session principale) : les dix lignes ont la même valeur en droits acquis et en recouvrements,
+  et le total des droits acquis est imprimé 2 464 822,63 = somme ; l'écart est donc **dans le document** (coquille d'un
+  chiffre au total des recouvrements ou d'une ligne), lecture confirmée. Écart de 10 000,00 F sur les droits de l'art. 3
+  « Revenus de la colonie » (chap. IV, probablement la ligne « Formations sanitaires ») et sur le total du chapitre.
+  Piste non suivie faute de temps : lire la page de droite (p. 85, 89…, restes à recouvrer/observations) et le renvoi
+  « (1) » aux totaux de la récapitulation finale (vue 93/p. 94), qui pourraient expliquer ces deux écarts.
+- [ ] Coquille probable à la récapitulation finale des recettes (vue 93/p. 94) : recouvrement du chapitre IV imprimé
+  7 120 743,48, contre 7 120 638,53 partout ailleurs (récapitulatif p. 74, récapitulation interne p. 90) ; non
+  corrigée, à confirmer si besoin par une seconde lecture.
+- [ ] Vues 94-95 (p. 96-97) non consultées (probablement début du tableau des dépenses) : hors sujet de cette saisie
+  des recettes.
