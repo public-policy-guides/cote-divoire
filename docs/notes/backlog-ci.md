@@ -1060,3 +1060,26 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   (régime par cercle avant 1909 ?) ; « produit de l'impôt de capitation dans le cercle » (sommaires 1911) ; taux du
   district de Tombougou (JOCI 30/06/1912, p. 347) ; arrêté du 22/10/1915 sur les exemptions (mod. 24/02/1917) et
   n° 506 I A du 31/07/1918 ; visas « 14 mai » / « 14 mars 1901 » discordants.
+- [x] PR #39 (lot capitation 1910-1919 + ligne #38) fusionnée (9d48ec2, accord de l'utilisateur ; dépôt sans CI de PR,
+  vérification locale) ; déploiement lancé (run 51161977696).
+- [x] Taux 1916 : l'arrêté du 14/08/1915 est **local** (n° 624 G.P.), non GG ; le taux 1916 est fixé par l'arrêté local
+  n° 802 G.P. du 22/10/1915 (maintenu pour 1917). Titres lus à l'image dans la table annuelle du JOCI 1915
+  (`bd6t53589452`, vue 19, p. XV) ; textes p. 453-454 du JOCI du 31/12/1915, **non numérisé** (Gallica). Note
+  `capitation-taux-1913.md` corrigée. Guide inchangé (pas de taux lu).
+- [ ] Capitation, sources hors ligne : JOCI du 31/12/1915 p. 453-454 (tarifs 1916-1917) et JOAOF fin 1908 (arrêté GG
+  n° 1311 du 30/12/1908 ; JOAOF non numérisé sur Gallica, JOCI janv.-mars 1909 absents) → ANOM (BIB AOM 50108) ou BnF
+  (FOL-LC12-341, microfilm M-5696). Pistes en ligne non suivies : tables annuelles du JOCI 1908 et 1909 ; BOMC 1909.
+
+## 2026-12-22 (suite 30) — enregistrement colonial : mise en vigueur 1916, tarif de 1917, permis miniers
+
+- [x] (non commité, sur main) Mise en vigueur au 1/10/1916 : **fédérale** (sauf Niger, 1/06/1917), rapport du 4/09/1917,
+  BOMC 1917 n° 304 p. 919-920 (`bpt6k62043281`, image). Doublement des tarifs 1917 : **arrêté GG du 14/05/1917**, approuvé
+  par décret du 4/09/1917 (p. 920-934) : immeubles 1 → 2 %, meubles 0,50 → 1 % (image p. 198-199 de 1915 et 926-927 de
+  1917). Permis miniers 1910 : décret du 6/07/1899, art. 25 et 33 (≤ 5 % du prix de cession), JOCI 15/01/1900 p. 4-5.
+  Versé : deux phrases dans `#sec-enr-mise-en-place`, réf. `aof-arrete-taxe-actes-1917`, `aof-decret-mines-1899`, pages
+  de `aof-arrete-taxe-actes-1915` portées à 181-206. Note `enregistrement-colonial.md` § Passe 3. Golden identique,
+  verify-all OK. **À livrer en PR (accord requis)**, avec les deux notes de la suite 29.
+- [ ] Enregistrement colonial, reste : arrêtés locaux des droits fixes avant 1915 ; arrêté de 1904 « chargeant le Receveur
+  de l'Enregistrement du recouvrement des … » (table JOCI 1904, `bd6t53615577`, à lire) ; arrêté local de promulgation
+  1916 (non numérisé) ; textes JOCI 1917 p. 271 et 542 (non numérisés) ; texte post-indépendance. À signaler à la session
+  Sénégal : arrêté GG 14/05/1917 + décret 4/09/1917, arrêté GG 16/03/1917, décret 6/07/1899 (mines).

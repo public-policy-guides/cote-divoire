@@ -799,9 +799,9 @@
      ]
     ]
    },
-   "page": "181-186",
+   "page": "181-206",
    "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k6471699m/f45.item",
-   "note": "Bulletin officiel du Ministère des colonies, 30e année, 1916, p. 181 et suiv. (Gallica bpt6k6471699m, vues 45-50) : rapport au Président de la République, décret du 7 septembre 1915 et arrêté annexé. Rectifié par décret du 23 décembre 1915 (même bulletin, p. 219-220, OCR). Pages 181 (bas), 182 et 184 lues à l'image."
+   "note": "Bulletin officiel du Ministère des colonies, 30e année, 1916, p. 181 et suiv. (Gallica bpt6k6471699m, vues 45-70) : rapport au Président de la République, décret du 7 septembre 1915 et arrêté annexé. Rectifié par décret du 23 décembre 1915 (même bulletin, p. 219-220, OCR). Pages 181 (bas), 182 et 184 lues à l'image ; tarif (chap. X) p. 198-199, lu à l'image."
   },
   {
    "id": "ci-compte-definitif-1917-1921",
@@ -809,6 +809,50 @@
    "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercices 1917 à 1921",
    "publisher": "Imprimerie du gouvernement",
    "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k14221049"
+  },
+  {
+   "id": "aof-arrete-taxe-actes-1917",
+   "type": "legislation",
+   "title": "Décret du 4 septembre 1917 approuvant l'arrêté du gouverneur général de l'Afrique occidentale française du 14 mai 1917 modifiant celui du 8 mai 1915 établissant une taxe de timbre sur les actes et conventions, et rapport au Président de la République",
+   "author": [
+    {
+     "literal": "Président de la République française"
+    }
+   ],
+   "container-title": "Bulletin officiel du Ministère des colonies",
+   "issued": {
+    "date-parts": [
+     [
+      1917
+     ]
+    ]
+   },
+   "page": "919-934",
+   "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k62043281/f1063.item",
+   "note": "Bulletin officiel du Ministère des colonies, 31e année, 1917, n° 304, p. 919-934 (Gallica bpt6k62043281, vues 1063-1078). Rapport (p. 919-920 : entrée en application du timbre-taxe le 1er octobre 1916, sauf au Niger, 1er juin 1917), décret et arrêté du 14 mai 1917 (Dakar) refondant le tarif (chap. X, p. 926-927). Pages 919, 926 et 927 lues à l'image. Promulgué en AOF par arrêté du 2 octobre 1917 (table du JOCI 1917)."
+  },
+  {
+   "id": "aof-decret-mines-1899",
+   "type": "legislation",
+   "title": "Décret du 6 juillet 1899 portant réglementation sur la recherche et l'exploitation des mines dans les colonies ou pays de protectorat de l'Afrique continentale autres que l'Algérie et la Tunisie, promulgué en Côte d'Ivoire par arrêté du 2 janvier 1900",
+   "author": [
+    {
+     "literal": "Président de la République française"
+    }
+   ],
+   "container-title": "Journal officiel de la Côte d'Ivoire",
+   "issued": {
+    "date-parts": [
+     [
+      1900,
+      1,
+      15
+     ]
+    ]
+   },
+   "page": "2-5",
+   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5360823b/f4.item",
+   "note": "JOCI du 15 janvier 1900, p. 2-5 (Gallica bd6t5360823b, vues 2-5). Art. 25 (p. 4, lu à l'image) et art. 33 (p. 5, OCR) : la cession d'un permis de recherches ou d'exploitation donne lieu à un droit d'enregistrement ne pouvant dépasser 5 p. 100 du prix, perçu « conformément aux règles en vigueur dans la colonie »."
   }
  ]
 }
