@@ -1133,19 +1133,40 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   (chap. II art.1er) : recouvrement 1 527 003,73 F (prévu 1 306 000) ; Timbre (art. 2) : 1 253 872,12 F (prévu
   1 050 000). Tous les totaux de chapitre recoupent le récapitulatif p. 74, sauf deux écarts internes signalés non
   résolus.
-- [ ] Écart de 300 000,00 F sur le recouvrement de l'art. 4 « Forêts » (chap. II) : somme des 10 lignes = 2 464 822,63
-  contre total imprimé 2 164 822,63 (propagé au total du chapitre II).
-  Relu à l'image (vue 88, session principale) : les dix lignes ont la même valeur en droits acquis et en recouvrements,
-  et le total des droits acquis est imprimé 2 464 822,63 = somme ; l'écart est donc **dans le document** (coquille d'un
-  chiffre au total des recouvrements ou d'une ligne), lecture confirmée. Écart de 10 000,00 F sur les droits de l'art. 3
-  « Revenus de la colonie » (chap. IV, probablement la ligne « Formations sanitaires ») et sur le total du chapitre.
-  Piste non suivie faute de temps : lire la page de droite (p. 85, 89…, restes à recouvrer/observations) et le renvoi
-  « (1) » aux totaux de la récapitulation finale (vue 93/p. 94), qui pourraient expliquer ces deux écarts.
-- [ ] Coquille probable à la récapitulation finale des recettes (vue 93/p. 94) : recouvrement du chapitre IV imprimé
-  7 120 743,48, contre 7 120 638,53 partout ailleurs (récapitulatif p. 74, récapitulation interne p. 90) ; non
-  corrigée, à confirmer si besoin par une seconde lecture.
-- [ ] Vues 94-95 (p. 96-97) non consultées (probablement début du tableau des dépenses) : hors sujet de cette saisie
-  des recettes.
+- [x] **Résolu le 2026-12-23** : écart de 300 000,00 F sur le total de l'art. 4 « Forêts » (chap. II) et écart de
+  10 000,00 F sur les droits de l'art. 3 « Revenus de la colonie » (chap. IV) — lecture des pages de droite (p. 85,
+  89, restes à recouvrer/observations) et du renvoi « (1) » (vue 93, p. 95) : les deux totaux d'article imprimés
+  (2 164 822,63 et 1 474 109,12) sont des **coquilles du document**, contredites chacune par une seconde occurrence
+  imprimée ailleurs (récapitulation de chapitre, vues 89 et 91, qui donnent les valeurs correctes 2 464 822,63 et
+  1 464 109,12, cohérentes avec la somme des lignes). Les totaux de chapitre (II et IV) étaient déjà justes. Renvoi
+  « (1) » lu : « dont 1.159.020 fr. 40 d'excédents de recouvrement au chapitre Ier », n'explique aucun des écarts.
+  Détail dans `docs/notes/budget-local-ci/recettes-1937.md` (sondage du 2026-12-23, « pages de droite et renvoi
+  (1) »). CSV non modifié (valeurs lignées restées justes, seuls les totaux d'article en cause).
+- [x] **Résolu le 2026-12-23** : coquille confirmée à la récapitulation finale des recettes (vue 93/p. 94) :
+  recouvrement du chapitre IV imprimé 7 120 743,48 contre 7 120 638,53 partout ailleurs ; confirmé par la colonne
+  plus-values de la même ligne (p. 95), cohérente seulement avec 7 120 638,53.
+- [ ] Lecture de l'observation p. 83 (sens des « Dégrèvements » dans la colonne recouvrements, chapitre Ier) :
+  toujours non faite, report maintenu.
+- [x] Vues 94-95 (p. 96-97) : **pas le début du tableau des dépenses** — vue 94/p. 96 est une page blanche (verso) ;
+  le Tableau n° 5 « Développement des dépenses » commence vue 95/p. 97. Voir entrée ci-dessous.
+
+## 2026-12-23 (suite 36) — budget local 1937, dépenses : amorce du Tableau n° 5
+
+- [x] Localisé et début de saisie : Tableau n° 5 « Développement des dépenses », `bpt6k1189428v`, vues 95 à 127
+  (p. 97 à ≈ 160 ; Tableau n° 6 à partir de la vue 128/p. 161). Chapitre Ier « Dettes exigibles » saisi intégralement
+  dans `docs/notes/budget-local-ci/depenses-1937.csv` (10 lignes) et `.md` homonyme (structure des colonnes : crédits,
+  mandats émis, paiements rubrique, effectués par article/chapitre, différences en plus/en moins ; chaque vue = page
+  de gauche + page de droite). Contrôles somme = total : crédits et mandats du chapitre Ier ✓, sauf un écart de
+  500 F signé non résolu (colonne « effectués par chapitre » imprime 316 691,69 contre 316 191,69 = somme des
+  articles et colonne mandats).
+- [ ] **Statut : partiel.** Reste à saisir : chapitres II à XX (vues 96-127, ~19 chapitres repérés par leurs titres OCR
+  seulement — Gouvernement, Services d'administration générale, Travaux publics, Services d'intérêt social, Dépenses
+  diverses…, non confirmés à l'image), puis les totaux par section et la récapitulation (vue ≈ 126-127), puis le
+  rapprochement avec la colonne dépenses du récapitulatif général (Tableau n° 2, vue 81/p. 74, non saisie côté
+  dépenses). Chantier de même ampleur que celui des recettes (voire plus grand : 19 chapitres contre 11). À reprendre
+  en lots comme les recettes, en suivant le format posé dans `depenses-1937.md`.
+- [ ] Écart de 500 F au total du chapitre Ier (ci-dessus), non résolu faute de piste (pas de page de droite
+  supplémentaire à consulter, contrairement aux recettes) : à confirmer par une seconde lecture à l'image si besoin.
 - [x] Versé dans `#sec-enr-mise-en-place` : recettes 1937 de l'enregistrement (art. 1er, 1 527 003,73 F, dont actes
   1 520 739,93) et du timbre (art. 2, 1 253 872,12 F, dont timbre-taxe 1 192 182,90), prévisions 1 306 000 et 1 050 000
   (vue 88, p. 84, relu à l'image par la session principale) ; réf. `ci-compte-definitif-1937-1940`. verify-all OK.
