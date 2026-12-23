@@ -148,3 +148,11 @@ capitation population flottante » (rôle, non lu).
 - Taux 1909 (JOCI 1908, sommaires sans arrêté de taux) et 1912 (JOCI 1911) ; taux 1916, 1917, 1920 ; arrêtés du
   n° 624 G.P. du 14/08/1915 et n° 802 G.P. du 22/10/1915 (JOCI 31/12/1915, p. 453-454, non numérisé) ; arrêté GG n° 1311 du
   30/12/1908 (texte, plafond) ; capitation du district de Tombougou (JOCI 30/06/1912, p. 347).
+
+## Tarif publié de 1908 (2026-12-23)
+
+Le « Tarif des contributions et taxes locales » en supplément au JOCI du 31/12/1908 (`bd6t5361731w`, vue 29, p. [I],
+**lu à l'image**) reproduit l'arrêté du **14 mai 1901** (visa sans discordance) : capitation due « pour chaque habitant
+indigène, homme, femme, enfant âgé de plus de dix ans ; cette contribution est fixée à 2 fr. 50 par an ». Le taux
+uniforme est donc encore celui du tarif publié à la fin de 1908, la veille de l'arrêté GG n° 1311 du 30/12/1908, dont
+le texte reste non vu. Versé : une phrase dans `#sec-ir-colonial`, réf. `ci-tarif-contributions-1908`.

@@ -222,3 +222,14 @@ Versé : `#sec-enr-mise-en-place` (deux phrases), réf. `ci-arrete-enregistremen
   n° 70-483, 71-683, 72-833 ; renvois aux lois civiles n° 64-378 à 64-380 du 7/10/1964.
 - Non versé (pas de source primaire). Reports : JORCI fin 1963-début 1964 (abonnement SGG ; Juriscope derrière
   Cloudflare) ; British Library (JO 1959-1976), ANOM, revue Penant 1964 — accès manuels.
+
+## Passe 5 (2026-12-23) — tarif des contributions et taxes locales de 1908
+
+Supplément « Tarif des contributions et taxes locales » relié après le JOCI du 31/12/1908 (`bd6t5361731w`, vues 29-35,
+p. [I]-VII ; repéré par la pagination en chiffres romains de la liste des vues). P. V (vue 33, **lu à l'image**) :
+droits d'enregistrement « un franc cinquante centimes par acte (Arrêtés des 3 avril 1891 et 28 février 1906) » ;
+mutations de permis miniers 0,10 F/ha (recherches), 0,50 F/ha (exploitation) (arrêté du 28/02/1906) ; **droits de
+greffe : arrêté du 27 août 1894** (texte reproduit : quatre classes de droits fixes, I 0 F 75, II [non relevé],
+III 7 F 50 [et 4 F], IV 12 F). Versé : une phrase dans `#sec-enr-mise-en-place`, réf. `ci-tarif-contributions-1908`.
+Reports : texte de l'arrêté du 27/08/1894 au JOCI 1894 (non numérisé : la série Gallica commence en 1899) ; aucun
+autre supplément de tarif trouvé dans les derniers fascicules de 1902-1920 (aucune pagination romaine).
