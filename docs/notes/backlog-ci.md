@@ -1205,11 +1205,12 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 
 - [x] Écart de 10 F sur l'excédent 1937 : tranché. Tableau n° 7 (vue 130, p. 163) imprime 16.764.359,11 en chiffres et en lettres ; le …369,11 de la vue 81 est une coquille.
 - [x] Tableaux n° 6 (mandats impayés « Néant »), n° 7 (comparaison générale) et n° 8 (caisse de réserve, vues 132-134, p. 165-167) saisis : `docs/notes/budget-local-ci/tableaux-6-8-1937.csv` (40 lignes). Caisse de réserve : 29.239.034,24 F au 1er juin 1937, 34.668.798,71 F au 30 juin 1938.
-- [x] Règle de saisie (décision 2026-12-25) : une colonne porte la valeur imprimée ; une coquille de l'original est signalée en note, jamais corrigée dans la colonne `montant_F`.
+- [x] Règle de saisie (décision 2026-12-25, confirmée par l'utilisateur) : une colonne porte la valeur imprimée ; une coquille de l'original est signalée en note, jamais corrigée dans la colonne `montant_F`.
 - [x] Relecture des 27 lignes `incertain` du Tableau n° 5 : 9 corrigées (coquilles de l'original, valeur imprimée conservée), 18 confirmées (`relecture-incertain-1937.csv`).
 - [ ] Prélèvement sur la caisse de réserve : 13.713.797,10 F au chapitre 10 des recettes contre 7.713.797,10 F au relevé de la caisse (20 mai 1938) : 6.000.000 F non expliqués (prélèvement antérieur au 1er juin 1937 possible, non établi).
 - [x] Tableau n° 9 « Procès-verbal de concordance » (vue 136) saisi (3 lignes) : recettes, dépenses et excédent identiques au Tableau n° 7 ; confirme 16.764.359,11.
-- [ ] Lignes encore `incertain` : 221 et 557 de `depenses-1937.csv` ; contrôles non refaits : total art. 10 chap. XIII (134.849,19), mandat art. 5 chap. X, total chap. VIII.
+- [x] Lignes 221 et 557 de `depenses-1937.csv` : valeur imprimée conservée (378,61 ; 14.052,50), statut `lu`, coquille probable en note (2026-12-25).
+- [ ] Contrôles non refaits : total art. 10 chap. XIII (134.849,19), mandat art. 5 chap. X, total chap. VIII.
 - [ ] Normaliser, si un outil strict relit `depenses-1937.csv`, les guillemets des notes contenant « ; » (lecture `csv` standard déjà correcte).
 - [ ] Textes des arrêtés locaux cités en observations : toujours absents du corpus.
 - Piège d'outil : lancer `Read` dans le même bloc que la commande qui crée l'image échoue ; nommer les fichiers de façon unique.
