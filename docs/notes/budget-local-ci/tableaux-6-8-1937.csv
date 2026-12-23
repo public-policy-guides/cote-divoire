@@ -1,0 +1,41 @@
+exercice;tableau;rubrique;libelle;montant_F;ark;vue;page_imprimee;statut;note
+1937;6;Mandats impayés;État détaillé des mandats impayés : NÉANT;;bpt6k1189428v;128;161;lu;Page unique, sans chiffre. La vue 129 (p. 162) est blanche.
+1937;7;Comparaison générale;Recettes;123607816.39;bpt6k1189428v;130;163;lu;
+1937;7;Comparaison générale;Dépenses;106843457.28;bpt6k1189428v;130;163;lu;
+1937;7;Comparaison générale;Excédent des recettes;16764359.11;bpt6k1189428v;130;163;lu;Répété en toutes lettres (« seize millions sept cent soixante-quatre mille trois cent cinquante-neuf francs onze centimes ») dans l'arrêté provisoire du Conseil d'administration (Abidjan, 26 septembre 1938, le Gouverneur p. i. Bressolle) et dans l'arrêté de la Commission permanente du Conseil de Gouvernement (Dakar, 26 juillet 1939). Certificat du Trésorier-Payeur Rey (par procuration de M. Garnier). La vue 131 (p. 164) est blanche.
+1937;8;Caisse de réserve (1er juin 1937);Minimum des fonds disponibles;2000000;bpt6k1189428v;133;166;lu;"Titre de page : « Situation de la caisse de réserve du service local arrêtée au 31 mai 1938 » (vue 132, p. 165) ;  « Relevé des comptes de la caisse de réserve » (vue 133)."
+1937;8;Caisse de réserve (1er juin 1937);Fonds disponibles;25717124.60;bpt6k1189428v;133;166;lu;
+1937;8;Caisse de réserve (1er juin 1937);Portefeuille;1521909.64;bpt6k1189428v;133;166;lu;
+1937;8;Caisse de réserve (1er juin 1937);Total existant au 1er juin 1937;29239034.24;bpt6k1189428v;133;166;lu;Somme des trois lignes vérifiée.
+1937;8;À ajouter : recettes;4 sept. 1937 : reversement de 16 obligations des Emprunts de l'AOF (1903-1907) sorties au tirage du 3 mars 1937;7260;bpt6k1189428v;133;166;lu;
+1937;8;À ajouter : recettes;1er déc. 1937 : reversement de 21 obligations des Emprunts de l'AOF (1907) sorties au tirage du 2 sept. 1937;9411.91;bpt6k1189428v;133;166;lu;
+1937;8;À ajouter : recettes;14 déc. 1937 : versement de l'excédent des recettes sur les dépenses du budget local, exercice 1936;11843561.57;bpt6k1189428v;133;166;lu;
+1937;8;À ajouter : recettes;4 févr. 1938 : remboursement des avances consenties aux comptes sisal et café (intérêts compris);1427951.10;bpt6k1189428v;133;166;lu;
+1937;8;À ajouter : recettes;14 mai 1938 : reversement de 10 obligations de l'Emprunt de l'AOF (1907) sorties au tirage du 27 mars 1938;4438.10;bpt6k1189428v;133;166;lu;
+1937;8;À ajouter : recettes;Sous-total imprimé;13272622.68;bpt6k1189428v;133;166;incertain;ÉCART : les cinq lignes somment à 13.292.622,68 (20.000 F de plus). Chiffre relu à pleine résolution : « 13.272.622 68 ». Le total suivant (42.531.656,92 = 29.239.034,24 + 13.292.622,68) suppose 13.292.622,68 : coquille d'impression du sous-total.
+1937;8;Après recettes;Total imprimé;42531656.92;bpt6k1189428v;133;166;lu;Cohérent avec la somme des lignes (13.292.622,68), non avec le sous-total imprimé.
+1937;8;À déduire : dépenses;4 sept. 1937 : 16 obligations (1903-1907) sorties au tirage du 3 mars 1937;7260;bpt6k1189428v;133;166;lu;
+1937;8;À déduire : dépenses;1er déc. 1937 : 21 obligations (1907) sorties au tirage du 2 sept. 1937;9411.91;bpt6k1189428v;133;166;lu;
+1937;8;À déduire : dépenses;31 mars 1938 : reversement au budget local des intérêts réalisés en 1937 sur le reliquat des avances aux comptes sisal et café, versés à tort à la caisse de réserve le 4 févr. 1938;127951.10;bpt6k1189428v;133;166;lu;
+1937;8;À déduire : dépenses;14 mai 1938 : 10 obligations (1907) sorties au tirage du 17 mars 1938;4438.10;bpt6k1189428v;133;166;lu;Le tirage est daté du 27 mars 1938 dans les recettes et du 17 mars 1938 dans les dépenses, tel qu'imprimé.
+1937;8;À déduire : dépenses;20 mai 1938 : prélèvement exceptionnel sur les fonds disponibles pour faire face aux dépenses extraordinaires du budget local, exercice 1937;7713797.10;bpt6k1189428v;133;166;lu;"Le chapitre 10 « Prélèvements exceptionnels sur la caisse de réserve » du Tableau n° 3 (recettes) est à 13.713.797,10, soit 6.000.000 F de plus ;  l'écart n'est pas expliqué par la page (la période de la caisse commence le 1er juin 1937 ;  un prélèvement antérieur est possible mais non établi)."
+1937;8;À déduire : dépenses;Sous-total imprimé;7862858.21;bpt6k1189428v;133;166;lu;Somme des cinq lignes vérifiée.
+1937;8;Existant au 30 juin 1938;Minimum des fonds disponibles;2000000;bpt6k1189428v;133;166;lu;
+1937;8;Existant au 30 juin 1938;Fonds disponibles;31167999.08;bpt6k1189428v;133;166;lu;
+1937;8;Existant au 30 juin 1938;Portefeuille;1500799.63;bpt6k1189428v;133;166;lu;
+1937;8;Existant au 30 juin 1938;Total (1);34668798.71;bpt6k1189428v;133;166;lu;= 42.531.656,92 − 7.862.858,21 ✓ et somme des trois lignes ✓. Note (1) : « À majorer de l'excédent des recettes sur les dépenses de l'exercice 1937 (16.764.359 fr. 11) qui ne sera comptabilisé en écritures qu'après approbation du compte définitif. » Certifié par le Trésorier-Payeur p. p. Rey et l'ordonnateur-délégué Villot, Abidjan, 30 juin 1938.
+1937;8;Portefeuille, prix d'achat;Titre de rente de 278 F (Emprunt 4 % 1918), 1 titre;3500;bpt6k1189428v;134;167;lu;N° 01.041, section 9.
+1937;8;Portefeuille, prix d'achat;Titre de rente de 9.481 F (Emprunt 3 %), 1 titre;299982.05;bpt6k1189428v;134;167;lu;N° 121.098, section 9.
+1937;8;Portefeuille, prix d'achat;Titre de rente de 6.237 F (Emprunt 3 %), 1 titre;199994.20;bpt6k1189428v;134;167;lu;N° 141.210, section 9.
+1937;8;Portefeuille, prix d'achat;Titre de rente de 13.500 F (Emprunt 4 1/2 % 1932), 1 titre;300000;bpt6k1189428v;134;167;lu;N° 0.002.374, volume 1.
+1937;8;Portefeuille, prix d'achat;Titre de rente de 895,50 F (Emprunt 4 1/2 % 1932), 1 titre;13316.62;bpt6k1189428v;134;167;lu;N° 0.005.563, volume 9.
+1937;8;Portefeuille, prix d'achat;Titre de rente de 20.664 F (Emprunt 4 1/2 % 1932), 1 titre;399993.30;bpt6k1189428v;134;167;lu;N° 0.000.763, volume 10.
+1937;8;Portefeuille, prix d'achat;Obligations AOF, emprunt 1903 à 455 F, 81 titres;35855;bpt6k1189428v;134;167;incertain;"Lu « 35.855 » à pleine résolution (coupon 7,50 F). 81 × 455 = 36.855 ;  le total imprimé 1.500.799,63 suppose 36.855 (somme des lignes lues = 1.499.799,63, soit 1.000 F de moins). Coquille d'impression ou glyphe 5/6 ;  valeur imprimée conservée."
+1937;8;Portefeuille, prix d'achat;Obligations AOF, emprunt 1907 à 443,81 F, 266 titres;118053.46;bpt6k1189428v;134;167;lu;266 × 443,81 = 118.053,46 ✓.
+1937;8;Portefeuille, prix d'achat;Obligations AOF, emprunt 1907 à 453 F, 285 titres;129105;bpt6k1189428v;134;167;lu;285 × 453 = 129.105 ✓.
+1937;8;Portefeuille, prix d'achat;Valeur d'achat totale imprimée;1500799.63;bpt6k1189428v;134;167;lu;Égale la ligne « Portefeuille » au 30 juin 1938 (vue 133).
+1937;8;Portefeuille, cours du 30 juin 1938;Titres de rente 3 % au cours de 74,60;390834.26;bpt6k1189428v;134;167;lu;
+1937;8;Portefeuille, cours du 30 juin 1938;Titres de rente 4 % au cours de 71,50;4969.25;bpt6k1189428v;134;167;lu;
+1937;8;Portefeuille, cours du 30 juin 1938;Titres de rente 4 1/2 % au cours de 80,20;624838.20;bpt6k1189428v;134;167;lu;
+1937;8;Portefeuille, cours du 30 juin 1938;632 obligations AOF au cours de 348 F;219936;bpt6k1189428v;134;167;lu;"632 × 348 = 219.936 ✓ ;  81 + 266 + 285 = 632 titres ✓."
+1937;8;Portefeuille, cours du 30 juin 1938;Total imprimé;1240597.71;bpt6k1189428v;134;167;incertain;ÉCART : les quatre lignes somment à 1.240.577,71 (20 F de moins que le total imprimé). Total relu à pleine résolution : « 1.240.597 71 ».
