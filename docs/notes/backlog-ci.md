@@ -1165,8 +1165,38 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   rapprochement avec la colonne dépenses du récapitulatif général (Tableau n° 2, vue 81/p. 74, non saisie côté
   dépenses). Chantier de même ampleur que celui des recettes (voire plus grand : 19 chapitres contre 11). À reprendre
   en lots comme les recettes, en suivant le format posé dans `depenses-1937.md`.
-- [ ] Écart de 500 F au total du chapitre Ier (ci-dessus), non résolu faute de piste (pas de page de droite
-  supplémentaire à consulter, contrairement aux recettes) : à confirmer par une seconde lecture à l'image si besoin.
+- [x] **Résolu le 2026-12-25** : écart de 500 F au total du chapitre Ier des dépenses — confirmé coquille/mauvaise
+  lecture par DEUX recoupements indépendants (récapitulation générale du Tableau n° 5, vue 126, et colonne dépenses
+  du Tableau n° 2, vue 81/p. 75) qui impriment toutes deux 316 191,69 pour ce chapitre, contre 316 691,69 à la p. 99.
+  Ligne du CSV conservée telle que lue (consigne : valeur lue, pas corrigée).
+
+## 2026-12-25 (suite 37) — budget local 1937, dépenses : Tableau n° 5 complet (21 chapitres) + rapprochement
+
+- [x] Saisie complète du Tableau n° 5 « Développement des dépenses » (`bpt6k1189428v`, vues 96-126, p. 98-159) en
+  4 lots délégués bornés (I-IV, V-VIII, IX-XIII, XIV-XXI + récapitulation générale) : `depenses-1937.csv`
+  (720 lignes, 18 champs vérifiés par script à chaque lot) et `depenses-1937.md` (localisation, structure des
+  colonnes, contrôles somme = total par chapitre et par section, doutes). Totaux généraux imprimés : crédits
+  primitifs 97 357 000 F ; crédits définitifs 144 036 953,51 F ; mandats = paiements effectués 106 843 457,28 F ;
+  différence en moins 37 193 496,23 F. Tous les contrôles somme = total concordent (21 chapitres, 3 sections, total
+  général), sauf quelques coquilles mineures signées non corrigées (chap. XV art. 10, 10 000 F ; deux lectures
+  `incertain` chap. XX).
+- [x] Rapprochement avec le récapitulatif général (Tableau n° 2, vue 81, p. 74-75) : la colonne dépenses de ce
+  tableau (jamais lue avant) recoupe exactement les totaux de chapitre et de section du Tableau n° 5 (prévisions =
+  crédits primitifs, paiements = mandats), y compris une **troisième confirmation** que le chapitre Ier est à
+  316 191,69 F (coquille p. 99 définitivement close). Excédent définitif de l'exercice imprimé à la vue 81
+  (recouvrements 123 607 816,39 − paiements 106 843 457,28) : **16 764 369,11 F imprimé contre 16 764 359,11 F
+  calculé, écart de 10 F non tranché** (chiffre des dizaines, cache local à 1500 px de large insuffisant).
+- [ ] Écart de 10 F sur l'excédent définitif de l'exercice 1937 (vue 81) : à confirmer sur un scan haute résolution.
+- [ ] Lectures `incertain` à revoir sur un second scan (tous lots) : chap. III art. 1er § 5 (crédit 4.100/1.100,
+  glyphe ambigu) ; chap. IV art. 4 (4 F) ; chap. XIII (en moins 653 940,27 F, report de l'art. 9) ; chap. XV
+  art. 10 (10 000 F) ; chap. XX art. 5 § 9 et art. 6 § 1 (glyphes 4/1).
+- [ ] Tableau n° 6 (« État détaillé des mandats impayés : Néant », vue 128/p. 161) et suivants (Tableau n° 7 vue 130,
+  Tableau n° 8 vue 132) non dépouillés, hors périmètre de cette saisie.
+- [ ] Normaliser si besoin les guillemets des notes CSV contenant des « ; » (la lecture par `csv` standard passe
+  déjà, testé).
+- [ ] Textes des arrêtés locaux cités en observations (n° 177 F.1 du 14/06/1937, n° 204 F.1 du 27/05/1938, n° 467
+  F.1 du 19/11/1937, n° 3961 F.3 du 28/12/1936, n° 62 F.3 du 03/02/1937) : absents du corpus examiné, non cherchés.
+- Branche `benjello/depenses-1937`, 5 commits (recettes résolus + 4 lots dépenses + rapprochement), PR à ouvrir.
 - [x] Versé dans `#sec-enr-mise-en-place` : recettes 1937 de l'enregistrement (art. 1er, 1 527 003,73 F, dont actes
   1 520 739,93) et du timbre (art. 2, 1 253 872,12 F, dont timbre-taxe 1 192 182,90), prévisions 1 306 000 et 1 050 000
   (vue 88, p. 84, relu à l'image par la session principale) ; réf. `ci-compte-definitif-1937-1940`. verify-all OK.
