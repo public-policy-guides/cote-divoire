@@ -1210,7 +1210,7 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - [ ] Prélèvement sur la caisse de réserve : 13.713.797,10 F au chapitre 10 des recettes contre 7.713.797,10 F au relevé de la caisse (20 mai 1938) : 6.000.000 F non expliqués (prélèvement antérieur au 1er juin 1937 possible, non établi).
 - [x] Tableau n° 9 « Procès-verbal de concordance » (vue 136) saisi (3 lignes) : recettes, dépenses et excédent identiques au Tableau n° 7 ; confirme 16.764.359,11.
 - [x] Lignes 221 et 557 de `depenses-1937.csv` : valeur imprimée conservée (378,61 ; 14.052,50), statut `lu`, coquille probable en note (2026-12-25).
-- [ ] Contrôles non refaits : total art. 10 chap. XIII (134.849,19), mandat art. 5 chap. X, total chap. VIII.
+- [x] Quatre contrôles refaits (2026-12-25) : art. 10 chap. XIII, art. 5 chap. X, chap. VIII, art. 4 chap. VII ; résultats dans `depenses-1937.md` (fin) et notes du CSV (lignes 221, 227, 557).
 - [ ] Normaliser, si un outil strict relit `depenses-1937.csv`, les guillemets des notes contenant « ; » (lecture `csv` standard déjà correcte).
 - [ ] Textes des arrêtés locaux cités en observations : toujours absents du corpus.
 - Piège d'outil : lancer `Read` dans le même bloc que la commande qui crée l'image échoue ; nommer les fichiers de façon unique.
