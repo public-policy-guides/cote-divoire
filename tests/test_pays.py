@@ -10,6 +10,6 @@ def test_constantes_pays():
 
 def test_modele_openfisca_absent():
     # Pas de modèle voisin pour l'instant : le garde-fou conditionnel du socle doit le voir absent.
-    from socle import openfisca_params as ofp
+    from ppg_core import openfisca_params as ofp
 
     assert ofp.modele_present(pays.MODELE_OPENFISCA) is False

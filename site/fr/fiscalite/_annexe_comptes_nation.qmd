@@ -17,9 +17,9 @@ Le PIB nominal ci-dessous est celui diffusé par la base EDEN de la BCEAO [@bcea
 #| output: asis
 import sys; sys.path.insert(0, ".")
 import pandas as pd
-from socle import cache, quarto
-from socle import figtools_riche as fr
-from socle.quarto import racine
+from ppg_core import cache, quarto
+from ppg_core import figtools_riche as fr
+from ppg_core.quarto import racine
 from IPython.display import Markdown
 
 fr.set_cache_dir(".figcache")  # cache local des vues riches (figdata, liens de base législative)
@@ -56,7 +56,7 @@ fr.figure_tabs(
 ```{python}
 #| echo: false
 #| output: asis
-from socle import dispositif
+from ppg_core import dispositif
 disp = dispositif.charger(racine() / "dispositifs" / "pib.yml")
 Markdown(dispositif.chronologie_md(disp))
 ```
@@ -109,8 +109,8 @@ deux séries manque.
 ```{python}
 #| echo: false
 #| output: asis
-from socle import cache as _cache, quarto as _q2
-from socle.quarto import racine as _racine
+from ppg_core import cache as _cache, quarto as _q2
+from ppg_core.quarto import racine as _racine
 from IPython.display import Markdown as _Markdown
 
 def _n(cell):
@@ -127,7 +127,7 @@ _pib = {l["periode"]: _n(l["valeur"]) for l in _cache.lire("ci-pib-nominal", _ba
 _rf = {l["periode"]: _n(l["valeur"]) for l in _cache.lire("ci-recettes-fiscales", _base)}
 
 import pandas as _pd
-from socle import figtools_riche as _fr
+from ppg_core import figtools_riche as _fr
 _fr.charger_catalogue(_racine() / "catalog.yml")
 _annees, _ratios, _lignes = [], [], []
 for a in sorted(set(_pib) & set(_rf)):
@@ -160,7 +160,7 @@ Pour mémoire, le même rapport établi sur la ligne « Recettes totales et dons
 ```{python}
 #| echo: false
 #| output: asis
-from socle import cache, quarto
+from ppg_core import cache, quarto
 
 def _num2(cell):
     c = str(cell or "").strip().replace(" ", "").replace("\u202f", "").replace(",", ".")

@@ -12,13 +12,13 @@ tranche.
 # article 119 bis du CGI), dans dispositifs/impot-revenu.yml. Mensuel, en FCFA.
 import sys; sys.path.insert(0, ".")
 import pandas as pd
-from socle import bareme as bar
-from socle import figtools_riche as fr
+from ppg_core import bareme as bar
+from ppg_core import figtools_riche as fr
 
 fr.set_cache_dir(".figcache")  # cache local des vues riches (figdata, liens de base législative)
 
-from socle import dispositif as _disp
-from socle.quarto import racine as _racine
+from ppg_core import dispositif as _disp
+from ppg_core.quarto import racine as _racine
 
 # Barème saisi une seule fois, dans le dispositif (paramètre ``bareme_its``, valeurs datées).
 _ir = _disp.charger(_racine() / "dispositifs" / "impot-revenu.yml")
@@ -177,7 +177,7 @@ def _fcfa(x):
 def _pct(x):
     return f"{x * 100:,.1f}".replace(".", ",").replace(",0", "") + " %"
 
-from socle import instantanes as _instantanes, repere as _repere
+from ppg_core import instantanes as _instantanes, repere as _repere
 
 # Chiffres du modèle OpenFisca Côte d'Ivoire (instantané data/instantanes.yml) quand il les a,
 # saisie du dispositif en repli : règle « modèle d'abord » ([parametres] source du socle.toml).
@@ -237,7 +237,7 @@ la dérive : la fin de la tranche à taux nul perd un cinquième de sa valeur r�
 #| label: fig-ir-igr-annuel
 #| echo: false
 #| output: asis
-from socle import bareme_reel, cache
+from ppg_core import bareme_reel, cache
 fr.charger_catalogue(_racine() / "catalog.yml")
 # Libellés du barème année par année en francs CFA (socle.bareme_reel, clés rr_*).
 fr.set_ui(
@@ -395,9 +395,9 @@ base 2015.
 ```{python}
 #| echo: false
 #| output: asis
-from socle import plan as socle_plan
-from socle import figtools_riche as fr
-from socle.quarto import racine as _racine
+from ppg_core import plan as socle_plan
+from ppg_core import figtools_riche as fr
+from ppg_core.quarto import racine as _racine
 fr.charger_catalogue(_racine() / "catalog.yml")
 print(socle_plan.rendement_onglets(
     socle_plan.charger(_racine() / "plan-macro.yml"), "impot-revenu",
@@ -416,8 +416,8 @@ règlement, qui pourraient l'isoler, ne sont pas exploités ici.
 
 ```{python}
 #| output: asis
-from socle import dispositif
-from socle.quarto import racine
+from ppg_core import dispositif
+from ppg_core.quarto import racine
 disp = dispositif.charger(racine() / "dispositifs" / "impot-revenu.yml")
 Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01") + "\n\n"
          + dispositif.registre_md(disp, "L'impôt sur le revenu : les textes, date par date", ancres="all"))
