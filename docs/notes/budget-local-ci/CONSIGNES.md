@@ -3,7 +3,7 @@
 Contexte : dépôt `~/projets/public-policy-guides/cote-divoire` (guide « repères socio-fiscaux » de la Côte d'Ivoire),
 chantier « période coloniale ». Lire d'abord `docs/notes/inventaire-sources-coloniales-ci.md` (arks des volumes, vues
 repérées) et `docs/notes/periode-coloniale-plan.md`. L'AOF (fédération) est traitée par une autre session (Sénégal) : ne
-travailler que sur ce qui est PROPRE à la colonie de Côte d'Ivoire ; ne jamais toucher à `~/projets/socle-uemoa` ni au
+travailler que sur ce qui est PROPRE à la colonie de Côte d'Ivoire ; ne jamais toucher à `~/projets/public-policy-guides/core-uemoa` ni au
 dépôt `senegal`.
 
 ## Outil Gallica
