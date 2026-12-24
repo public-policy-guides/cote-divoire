@@ -57,7 +57,7 @@
       url: https://edenpub.bceao.int/
       consulte_le: 2026-11-27
   caveats:
-    - 'Snapshot : data/seriescache/ci-tofe-depenses.csv (1960-2024), écrit par socle.connecteurs.interface.vers_cache avec socle_uemoa.dbnomics_bceao.connecteur("2") (EDEN en 404 depuis le 2026-12-03). Identique à la capture EDEN directe sur 2018-2022 (à 0,1 Md près : 9 666,4 contre 9 666,3 en 2022).'
+    - 'Snapshot : data/seriescache/ci-tofe-depenses.csv (1960-2024), écrit par socle.connecteurs.interface.vers_cache avec ppg_core_uemoa.dbnomics_bceao.connector("2") (EDEN en 404 depuis le 2026-12-03). Identique à la capture EDEN directe sur 2018-2022 (à 0,1 Md près : 9 666,4 contre 9 666,3 en 2022).'
     - 'Dénominateur depenses_etat de plan-macro.yml. Même périmètre large que ci.tofe_recettes (TOFE EDEN) : à rapprocher des recettes totales et dons, pas de la GFS du FMI. Les millésimes EDEN antérieurs n''ont pas été comparés (ruptures de format du TOFE non recherchées avant 2018) ; 2023-2024 provisoires dans ce millésime.'
 
 - id: ci.recettes_fiscales
