@@ -133,8 +133,8 @@ française, dont la Côte d'Ivoire faisait partie.
 ```{python}
 #| echo: false
 #| output: asis
-from socle_uemoa.aof import finances_aof
-print(finances_aof("de la Côte d'Ivoire"))
+from ppg_core_uemoa.aof import aof_finances
+print(aof_finances("de la Côte d'Ivoire"))
 ```
 
 ## Avant la réforme : trois impôts cédulaires superposés
