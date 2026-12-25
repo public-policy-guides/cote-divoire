@@ -26,6 +26,13 @@
   rien à corriger côté guide sans source antérieure. Option retenue par l'utilisateur (25/12), en coordination
   avec la roadmap : proposition au backlog du socle (core #84) et à la session roadmap (wt_k4a27e4g4tol) ; ici,
   relever `agreement.lock.yml` après la montée du socle.
+- Droits de douane datés par les textes UEMOA (2026-12-25, guide PR suivante, modèle #116/#117 = 2.3.5/2.3.6) :
+  étape 2000 `verifie` (règlement n° 02/97 art. 7, 8, 14 ; acte additionnel n° 07/99 ; règlement n° 02/2000),
+  nouvelle étape PCS 0,8 % au 2017-07-01 (actes additionnels n° 03/2017, 01/2018, 01/2019), textes relus
+  (pdftotext, OCR pour 03/2017). Modèle : bandes 0-3, RS et PCS au 2000-01-01, PCS 0,8 % au 2017-07-01.
+  Accord : valeur 105/120, date 85/100, texte 63/63 ; les 15 écarts restants sont les valeurs
+  conventionnelles à `attestee_le` (correctif du socle attendu). Reste : PCC 0,5 % (protocole CEDEAO
+  A/P1/7/96, date d'entrée en vigueur non lue) non saisi avant 2015 ; circulaire ivoirienne de 2000 non retrouvée.
 
 ## Lacunes / à reconstituer (sources non trouvées en ligne)
 

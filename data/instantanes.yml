@@ -166,6 +166,9 @@ _metadonnees:
     - Circulaire n° 1883/SEPMBPE/DGD du 12 décembre 2017, Direction générale des Douanes,
       TEC de la CEDEAO basé sur le SH 2017 au 1er janvier 2018, p. 1-2 du PDF - https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
     - http://www.dgi.cgici.com/indexs.htm
+    - Règlement n° 02/97/CM/UEMOA du 28 novembre 1997 portant adoption du tarif extérieur
+      commun de l'UEMOA, art. 7 (catégories 0 à 3, 0 %, 5 %, 10 %, 20 %), art. 8 (RS
+      1 %), art. 14 (art. 7 et 8 en vigueur le 1er janvier 2000) - https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l'UEMOA.PDF
   droits-douane.pcc:
     reference:
     - Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 des Douanes ivoiriennes (entrée
@@ -176,7 +179,6 @@ _metadonnees:
     - Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 des Douanes ivoiriennes (TEC
       CEDEAO base SH 2022 au 8 août 2023 ; mêmes taux), p. 2 - https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf
   droits-douane.pcs:
-    attestee_le: '2018-01-01'
     reference:
     - Circulaire n° 1883 du 12 décembre 2017 des Douanes ivoiriennes (TEC CEDEAO base
       SH 2017 ; RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %), p. 1-2 - https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
@@ -185,6 +187,17 @@ _metadonnees:
     - Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 des Douanes ivoiriennes (entrée
       en vigueur du TEC CEDEAO au 1er janvier 2015), p. 1-2 (RST 1 %, PCC 0,5 %, PCS
       1 % transitoire) - https://www.douanes.ci/sites/default/files/tec/circulaires/2488.pdf
+    - Acte additionnel n° 07/99 du 8 décembre 1999, art. 1er (PCS porté à 1 %) et
+      art. 2 (en vigueur le 1er janvier 2000) - https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B0%2007-%2099%20portant%20pr%C3%A9levement...pdf
+    - Acte additionnel n° 03/2017/CCEG/UEMOA du 10 avril 2017 portant réduction du
+      prélèvement communautaire de solidarité, art. 1er (0,8 % à compter du 1er juillet
+      2017) - https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B003-2017--CCEG-UEMOA%20portant%20r%C3%A9duction%20du%20pr%C3%A9l%C3%A8vement%20communautaire%20de%20solidarit%C3%A9%20(PCS).pdf
+    - Acte additionnel n° 01/2018/CCEG/UEMOA fixant le taux du prélèvement communautaire
+      de solidarité, art. 1er (maintenu à 0,8 % à compter du 1er janvier 2019, pour
+      un an) - https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B001-2018-CCEG-Uemoa%20fixant%20le%20taux%20du%20pr%C3%A9l%C3%A8vement%20communautaire%20(Pcs)..pdf
+    - Acte additionnel n° 01/2019/CCEG/UEMOA du 12 juillet 2019 fixant le taux du
+      prélèvement communautaire de solidarité, art. 1er (maintenu à 0,80 % à compter
+      du 1er janvier 2020), Bulletin officiel de l'UEMOA n° 105 - https://www.uemoa.int/sites/default/files/bibliotheque/bulletin_officiel_ndeg105.pdf
   droits-douane.pua:
     attestee_le: '2018-01-01'
     reference:
@@ -201,6 +214,11 @@ _metadonnees:
       SH 2017 ; RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %), p. 1-2 - https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
     - Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 des Douanes ivoiriennes (TEC
       CEDEAO base SH 2022 au 8 août 2023 ; mêmes taux), p. 2 - https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf
+    - Règlement n° 02/97/CM/UEMOA du 28 novembre 1997 portant adoption du tarif extérieur
+      commun de l'UEMOA, art. 7 (catégories 0 à 3, 0 %, 5 %, 10 %, 20 %), art. 8 (RS
+      1 %), art. 14 (art. 7 et 8 en vigueur le 1er janvier 2000) - https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l'UEMOA.PDF
+    - Règlement n° 02/2000/CM/UEMOA du 29 juin 2000 modifiant et complétant le règlement
+      n° 02/97/CM/UEMOA, art. 8 nouveau (RS 1 %) - https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/REGLEMENT/R%C3%A8glement%20n%C2%B0%2002-%202000-CM-UEMOA%20modifiant%20et%20compl%C3%A9tant%20le%20r%C3%A8glement%2002-97-CM-UEMOA.pdf
   droits-enregistrement.abattement_succession:
     attestee_le: '2011-12-31'
     reference:
@@ -829,22 +847,24 @@ droits-douane.bandes:
   biens_specifiques:
     '2015-01-01': 0.35
   consommation_finale:
-    '2007-01-01': 0.2
+    '2000-01-01': 0.2
   consommation_intermediaire:
-    '2007-01-01': 0.1
+    '2000-01-01': 0.1
   equipements:
-    '2007-01-01': 0.05
+    '2000-01-01': 0.05
   exonere:
-    '2007-01-01': 0
+    '2000-01-01': 0
   prelevement_communautaire_de_solidarite:
-    '2007-01-01': 0.01
+    '2000-01-01': 0.01
 droits-douane.pcc:
   '2015-01-01': 0.005
 droits-douane.pcs:
-  '2018-01-01': 0.008
+  '2000-01-01': 0.01
+  '2017-07-01': 0.008
 droits-douane.pua:
   '2018-01-01': 0.002
 droits-douane.rs:
+  '2000-01-01': 0.01
   '2015-01-01': 0.01
 droits-enregistrement.abattement_succession:
   '1950-01-01': 20000000
