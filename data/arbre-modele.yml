@@ -106,6 +106,8 @@ prelevements_obligatoires.prelevements_sociaux.cmu_obligatoire: valeur
 prelevements_obligatoires.prelevements_sociaux.prestations_familiales: bareme
 prelevements_obligatoires.prelevements_sociaux.retraite.employeur: bareme
 prelevements_obligatoires.prelevements_sociaux.retraite.salarie: bareme
+prestations.bourses_scolaires.bourse_entiere: valeur
+prestations.bourses_scolaires.demi_bourse: valeur
 prestations.filets_sociaux_productifs.forfait_sortie: valeur
 prestations.filets_sociaux_productifs.transfert_trimestriel: valeur
 prestations.prestations_familiales.allocations_familiales: valeur
