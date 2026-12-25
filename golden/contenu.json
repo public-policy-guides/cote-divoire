@@ -192,11 +192,11 @@
    ]
   },
   "fr/fiscalite/_glossaire.html": {
-   "empreinte": "3147039da742913a496be6fed83009a577e98d68",
+   "empreinte": "e5b70abf58a94c0dd70ac02692156d983a4545c8",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "7195f20b5f8c6e78830f837834ffc8532355db77",
+   "empreinte_titres": "dcb322160af53173c438e10908a231d10daa2471",
    "figures": 0,
-   "mots_prose": 1190,
+   "mots_prose": 1243,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -207,6 +207,7 @@
     "Crédit-bail immobilier",
     "Droit de mutation",
     "Droit fixe d'enregistrement",
+    "Droits constatés",
     "Droits d'enregistrement",
     "Impôt cédulaire",
     "Impôt de capitation",
@@ -229,7 +230,7 @@
    "empreinte_cellules": "e007e383d9df8ad5b20c5564ac53327ab518f8d6",
    "empreinte_titres": "95bf8c0231255f54da22ead36820adf68752ef84",
    "figures": 4,
-   "mots_prose": 4740,
+   "mots_prose": 4889,
    "n_cellules": 1126,
    "titres": [
     "Table des matières",
