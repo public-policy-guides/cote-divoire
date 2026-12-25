@@ -1,20 +1,20 @@
 # Relevé documentaire (socle.releves) : PIB nominal lu à la main dans des rapports du FMI.
-# Cache : `ppg-manual-series refresh` écrit data/seriescache/ci-pib-fmi-1986-1992.csv.
+# Cache : `ppg-manual-series refresh` écrit data/seriescache/ci-pib-fmi-1986-1996.csv.
 # Sert de `serie_pib` au rattachement tva (plan-macro.yml) : pour chaque segment des recettes de TVA,
-# le PIB du même document (1986-1988 : SM/89/230 tabl. 13 ; 1989-1992 : SM/96/276 tabl. 21), comme
+# le PIB du même document (1986-1988 : SM/89/230 tabl. 13 ; 1989-1992 : SM/96/276 tabl. 21 ; 1993 : SM/95/301 tabl. 2 ; 1994-1996 : CR/98/46 tabl. 21), comme
 # pour l'impôt sur le revenu (décision de l'utilisateur du 25/12/2026 : PIB du document de période).
 # Les deux documents donnent des PIB très différents pour 1989-1991 (SM/96/276 : 3 112,8 / 2 939,3 /
 # 2 960,0 ; SM/92/224 : 2 985 / 2 693 / 2 690) : d'où un relevé propre à la TVA.
 # PDF : sources-afrique-ouest/corpus/cote_ivoire/historique/fmi-sm-89-230-red-1989.pdf et
 # fmi-sm-96-276-annexe-stat-1996.pdf.
-serie: ci-pib-fmi-1986-1992
-titre: PIB nominal d'époque (FMI, SM/89/230 tabl. 13 ; SM/96/276 tabl. 21)
+serie: ci-pib-fmi-1986-1996
+titre: PIB nominal d'époque (FMI, SM/89/230 ; SM/96/276 ; SM/95/301 ; CR/98/46)
 unite: Md FCFA
 perimetre: >-
   Côte d'Ivoire, produit intérieur brut aux prix courants, ancienne base des comptes nationaux
   (avant le rebasage 2015), tel que publié par le FMI à l'époque : ligne « GDP » des « Memorandum
   items » du tableau des recettes fiscales (1986-1988, SM/89/230 ; 1988 : colonne « Outturn ») et du
-  tableau des recettes de l'administration centrale (1989-1992, SM/96/276).
+  tableau des recettes de l'administration centrale (1989-1992, SM/96/276 ; 1994-1996, CR/98/46) ; 1993 : ligne « GDP » du tableau 2 des comptes nationaux de SM/95/301 (pas de PIB dans son tableau des recettes).
 valeurs:
   - {periode: 1986, valeur: 3244, document: "FMI, SM/89/230, Côte d'Ivoire : Recent Economic Developments, 1989",
      url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/89538.PDF",
@@ -44,3 +44,19 @@ valeurs:
      url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/1404.PDF",
      page: 28, tableau: tabl. 21, lecture: image, releve_le: 2026-12-25,
      note: "ligne « GDP » des « Memorandum items », lu sur l'image (pdftoppm -r 130) ; page imprimée 26 ; recettes totales/PIB imprimé concordant"}
+  - {periode: 1993, valeur: 2921.3, document: "FMI, SM/95/301, Côte d'Ivoire : Recent Economic Developments, 1995",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/4891.PDF",
+     page: 43, tableau: tabl. 2, lecture: image, releve_le: 2026-12-25,
+     note: "ligne « Gross domestic product (GDP) » du tableau 2 (GDP by Origin, 1988-94), lu sur l'image (pdftoppm -r 150) ; page imprimée 31 ; tabl. 3 (p. 44 du PDF) : 2921 ; CR/98/46 révise à 2 946,2 (non retenu : un document par segment)"}
+  - {periode: 1994, valeur: 4256.0, document: "FMI, CR/98/46, Côte d'Ivoire : Selected Issues and Statistical Appendix, 1998",
+     url: "https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf",
+     page: 73, tableau: tabl. 21, lecture: image, releve_le: 2026-12-25,
+     note: "ligne « GDP » des « Memorandum items », lu sur l'image (pdftoppm -r 150) ; page imprimée 71 ; recettes totales/PIB imprimé concordant"}
+  - {periode: 1995, valeur: 4987.7, document: "FMI, CR/98/46, Côte d'Ivoire : Selected Issues and Statistical Appendix, 1998",
+     url: "https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf",
+     page: 73, tableau: tabl. 21, lecture: image, releve_le: 2026-12-25,
+     note: "ligne « GDP » des « Memorandum items », lu sur l'image (pdftoppm -r 150) ; page imprimée 71 ; recettes totales/PIB imprimé concordant"}
+  - {periode: 1996, valeur: 5473.6, document: "FMI, CR/98/46, Côte d'Ivoire : Selected Issues and Statistical Appendix, 1998",
+     url: "https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf",
+     page: 73, tableau: tabl. 21, lecture: image, releve_le: 2026-12-25,
+     note: "ligne « GDP » des « Memorandum items », lu sur l'image (pdftoppm -r 150) ; page imprimée 71 ; recettes totales/PIB imprimé concordant"}

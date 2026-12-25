@@ -22,14 +22,17 @@ rattachements:
     ligne_tofe: Impots directs
     # a_reconstituer : la ligne « Impots directs » est nulle (0,000) dans le TOFE BCEAO EDEN
     # 2018-2022 ; le rendement de l'ITS n'y est pas isolé.
-    # 1981-1991 : deux relevés documentaires du FMI (data/releves/, ppg-manual-series), de périmètres
-    # différents, mis bout à bout (segments ; rupture marquée d'office en 1987, 1986 manque).
+    # 1981-2001 : relevés documentaires du FMI (data/releves/, ppg-manual-series), un document par segment,
+    # mis bout à bout : 1981-85 « Individual » (SM/86/128), 1987-91 « Personal income (ITS/CNS/IGR) »
+    # (SM/92/224) ; 1992 SM/96/276, 1993 SM/95/301, 1994-96 CR/98/46, 1997-2001 « Individual income taxes »
+    # (CR/04/157). Ruptures : 1987 (périmètre), 1992 (SM/95-96 révisent 1990-91 : 60,5 et 53,9 contre 64,2
+    # et 58,5), 1997 (PIB révisé, 6 842 contre 5 984,4) ; 1986 manque ; 2002 « Est. » non retenue, après non cherché.
     # Exige un socle qui accepte une liste (serie_rendement en segments).
-    serie_rendement: [ci-ir-personnes-1981-1985, ci-its-cns-igr-1987-1991]
+    serie_rendement: [ci-ir-personnes-1981-1985, ci-its-cns-igr-1987-1991, ci-ir-personnes-1992, ci-ir-personnes-1993, ci-ir-personnes-1994-1996, ci-ir-personnes-1997-2001]
     # PIB du document de période de chaque segment (décision du 25/12/2026) : 1981-1985, SM/86/128
-    # tabl. II ; 1987-1991, SM/92/224 tabl. 20. Le PIB base 2015 du plan (+38 % en 1990) ne cadre pas
+    # tabl. II ; 1987-1991, SM/92/224 tabl. 20 ; 1992-2001, document du segment (voir le relevé du PIB). Le PIB base 2015 du plan (+38 % en 1990) ne cadre pas
     # avec les recettes publiées à l'époque.
-    serie_pib: ci-pib-fmi-1981-1991
+    serie_pib: ci-pib-fmi-1981-2001
     libelles: {rendement: Impôts sur le revenu des personnes}
 
   - ref: tva
@@ -37,13 +40,15 @@ rattachements:
     libelle: Taxe sur la valeur ajoutée
     ligne_tofe: Recettes fiscales
     # Le TOFE BCEAO EDEN 2018-2022 n'isole pas de ligne TVA (seul l'agrégat « Recettes fiscales »).
-    # 1986-1992 : relevés documentaires du FMI (data/releves/), TVA totale (intérieure + importations,
+    # 1986-1996 : relevés documentaires du FMI (data/releves/), TVA totale (intérieure + importations,
     # TPS exclue), un document par segment, sans recouvrement : 1986-1988 SM/89/230 tabl. 13 (1987-1988
     # identiques à SM/92/224) ; 1989-1992 SM/96/276 tabl. 21 (le plus récent ; 1990-1991 révisés par
-    # rapport à SM/92/224, relevé de contrôle ci-tva-1987-1991, non tracé). Rupture marquée en 1989.
-    serie_rendement: [ci-tva-1986-1988, ci-tva-1989-1992]
+    # rapport à SM/92/224, relevé de contrôle ci-tva-1987-1991, non tracé) ; 1993 SM/95/301 tabl. 21 ; 1994-1996
+    # CR/98/46 tabl. 21. Rupture marquée en 1989. Série arrêtée en 1996 : dès CR/99/70 la TVA intérieure est
+    # fusionnée avec l'ASDI (« VAT and withholding tax »), non isolable ; 1997 « Est. » non retenue.
+    serie_rendement: [ci-tva-1986-1988, ci-tva-1989-1992, ci-tva-1993, ci-tva-1994-1996]
     # PIB du document de chaque segment (même règle que l'impôt sur le revenu, décision du 25/12/2026).
-    serie_pib: ci-pib-fmi-1986-1992
+    serie_pib: ci-pib-fmi-1986-1996
     libelles: {rendement: Taxe sur la valeur ajoutée}
 
   - ref: droits-douane

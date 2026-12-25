@@ -1,9 +1,9 @@
 # Figure-data — généré le 2026-12-25
-# séries : ci-ir-personnes-1981-1985, ci-its-cns-igr-1987-1991, ci-recettes-fiscales, ci-tofe-recettes, ci-tofe-depenses, ci-pib-fmi-1981-1991
+# séries : ci-ir-personnes-1981-1985, ci-its-cns-igr-1987-1991, ci-ir-personnes-1992, ci-ir-personnes-1993, ci-ir-personnes-1994-1996, ci-ir-personnes-1997-2001, ci-recettes-fiscales, ci-tofe-recettes, ci-tofe-depenses, ci-pib-fmi-1981-2001
 # sources (citation) : 
 # fiches : 
 # méthode/hypothèses : 
-# note : Impôts sur le revenu des personnes en Côte d'Ivoire, 1981-1991 : en % des dépenses totales et prêts nets, et du PIB (ancienne base, publié dans le même rapport du FMI), rupture de périmètre en 1987
+# note : Impôts sur le revenu des personnes en Côte d'Ivoire, 1981-2001 : en % des dépenses totales et prêts nets, et du PIB (ancienne base, publié dans le même rapport du FMI), ruptures en 1987 et 1992
 Année,"Impôts sur le revenu des personnes, prix courants (Md FCFA)",En % des dépenses totales et prêts nets,En % du PIB
 1981,38.9,4.4,1.7
 1982,46.2,4.6,1.9
@@ -15,3 +15,13 @@ Année,"Impôts sur le revenu des personnes, prix courants (Md FCFA)",En % des d
 1989,55.2,4.6,1.8
 1990,64.2,6.5,2.4
 1991,58.5,6.0,2.2
+1992,56.4,6.0,1.9
+1993,49.7,5.6,1.7
+1994,58.0,5.0,1.4
+1995,68.8,5.2,1.4
+1996,77.0,5.6,1.4
+1997,97.8,6.5,1.4
+1998,104.8,6.7,1.4
+1999,115.8,7.6,1.5
+2000,128.2,9.4,1.7
+2001,133.5,10.2,1.7

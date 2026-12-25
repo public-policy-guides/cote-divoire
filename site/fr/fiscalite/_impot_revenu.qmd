@@ -394,10 +394,14 @@ les [prélèvements obligatoires](#g-prelevements-obligatoires) ; leur poids dan
 présenté dans l'[annexe comptes nationaux](_annexe_comptes_nation.html).
 
 Les rapports du Fonds monétaire international donnent le produit des impôts sur le revenu des
-personnes pour 1981-1985 (ligne « Individual » du résumé des recettes) et pour 1987-1991 (ligne
-« Personal income (ITS/CNS/IGR) » des impôts directs). Les deux lignes n'ont pas le même
-périmètre : elles sont présentées bout à bout, sans raccord, avec une rupture en 1987 ; 1986
-manque. Le ratio au PIB rapporte chaque segment au PIB publié par le FMI dans le même rapport
+personnes pour 1981-1985 (ligne « Individual » du résumé des recettes) pour 1987-1991 (ligne
+« Personal income (ITS/CNS/IGR) » des impôts directs) et pour 1992-2001 (ligne « Individual income
+taxes », lue dans quatre rapports successifs : annexe statistique de 1996 pour 1992, rapport de 1995
+pour 1993, annexes de 1998 pour 1994-1996 et de 2004 pour 1997-2001). Ces lignes n'ont pas
+forcément le même périmètre : elles sont présentées bout à bout, sans raccord, avec des ruptures en
+1987 et en 1992 (l'annexe de 1996 révise 1990 et 1991 en baisse de 4 à 5 milliards) ; 1986 manque.
+Pour 1997, le PIB publié en 2004 (6 842 milliards) dépasse de 14 % celui publié en 1999 (5 984
+milliards). Le ratio au PIB rapporte chaque segment au PIB publié par le FMI dans le même rapport
 (ancienne base des comptes nationaux ; pour 1981-1985, tableau des ressources et emplois, 1983
 provisoire et 1984-1985 estimés) : le PIB rebasé en 2015, supérieur de 38 % en 1990, ne cadre pas
 avec des recettes publiées à l'époque.
@@ -412,7 +416,7 @@ fr.charger_catalogue(_racine() / "catalog.yml")
 print(socle_plan.rendement_onglets(
     socle_plan.charger(_racine() / "plan-macro.yml"), "impot-revenu",
     dossier=_racine() / "data" / "seriescache", slug="rendement-ir",
-    caption="Impôts sur le revenu des personnes en Côte d'Ivoire, 1981-1991 : en % des dépenses totales et prêts nets, et du PIB (ancienne base, publié dans le même rapport du FMI), rupture de périmètre en 1987",
+    caption="Impôts sur le revenu des personnes en Côte d'Ivoire, 1981-2001 : en % des dépenses totales et prêts nets, et du PIB (ancienne base, publié dans le même rapport du FMI), ruptures en 1987 et 1992",
     generated="{{< meta date >}}"))
 ```
 
