@@ -165,9 +165,16 @@ Ces deux séries débloqueront `ratios_prelevements_md` et `structure_recettes_m
   ligne « Individual income taxes » ; PIB du même document dans `ci-pib-fmi-1981-2001`. Contrôle : 1989-1991 de SM/96/276 = 55,2 / 60,5 / 53,9
   contre 55,2 / 64,2 / 58,5 dans `ci-its-cns-igr-1987-1991` (SM/92/224) : rupture en 1992 (1990 −3,7, 1991 −4,6 ; le relevé 1987-1991 n'est pas
   révisé : à arbitrer). Ruptures de PIB en 1997 (CR/04/157 : 6 842 contre 5 984,4 dans CR/99/70).
-- [ ] Impôt sur le revenu, reports : 2002 (« Est. » dans CR/04/157) et après non cherchés (statistical appendix postérieurs à 2004 ; TOFE
-  BCEAO/DGI) ; 1986 manque ; question ouverte : « Individual income taxes » ≠ « ITS » stricto sensu (inclut IGR et autres impôts sur
-  les personnes, hors contributions patronales).
+- [ ] Impôt sur le revenu, reports : **2002 et après cherchés le 2026-12-25, rien de sûr trouvé** (aucun relevé écrit). Rapports FMI
+  postérieurs à 2004 lus en texte natif (tableaux des opérations de l'administration centrale) : CR/07/312 (tabl. 4a, 2004-07), CR/08/142,
+  CR/09/326, CR/10/228, CR/11/194, CR/11/328, CR/12/117, 12/170, 12/183, CR/13/172, CR/14/84, CR/15/147, 15/341, CR/16/147, 16/383, CR/17/372,
+  CR/18/95, 18/182, CR/19/366, CR/22/206, CR/25/91 : tous ne donnent que « Direct taxes » (agrégat, impôt sur les sociétés compris), jamais une
+  ligne « Individual income taxes » / ITS ; CR/22/206 (Selected Issues) décrit l'impôt sur le revenu (PIT) sans série. Pas de statistical
+  appendix FMI postérieur à CR/04/157 repéré (CR/05-06 non ivoiriens ou sans détail). TOFE BCEAO (DBnomics) : « Impots directs » seul. Pistes
+  non suivies (hors FMI, à instruire) : rapports d'activités de la DGI (p. ex. 2017) et DGTCP/DGBF (lois de règlement), Banque mondiale
+  « Relever le défi de la mobilisation fiscale » (2019, sous réserve), annuaires INS ; 2002 : seul CR/04/157 (« Est. », non retenue).
+  1986 manque ; question ouverte : « Individual income taxes » ≠ « ITS » stricto sensu (inclut IGR et autres impôts sur les personnes,
+  hors contributions patronales).
 - [ ] Piste socle (core) : relevé « composé » (valeur = somme de composantes lues, chacune avec sa ligne) pour ne plus calculer
   la somme à la main ; avec la piste `serie_pib` en segments, éviterait les relevés de PIB propres à un rattachement.
 
