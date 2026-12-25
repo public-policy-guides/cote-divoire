@@ -1,0 +1,28 @@
+# Relevé documentaire (socle.releves) : impôt sur le revenu des personnes lu à la main dans un rapport du FMI.
+# Cache : `ppg-manual-series refresh` écrit data/seriescache/ci-ir-personnes-1989-1992.csv.
+# PDF : sources-afrique-ouest/corpus/cote_ivoire/historique/fmi-sm-96-276-annexe-stat-1996.pdf.
+# Rattachement `impot-revenu` du plan. Décision de l'utilisateur du 25/12/2026 : le document le plus récent
+# prime (même règle que la TVA) ; 1989-1991 remplacent les valeurs de SM/92/224 (relevé de contrôle
+# ci-its-cns-igr-1987-1991, non tracé). 1993-95 « Est. » non retenues dans ce document.
+serie: ci-ir-personnes-1989-1992
+titre: Impôts sur le revenu des personnes (FMI, SM/96/276 tabl. 21)
+unite: Md FCFA
+perimetre: >-
+  Côte d'Ivoire, recettes fiscales de l'administration centrale ; ligne « Individual income taxes » des « Direct taxes » (impôt sur les revenus des personnes physiques : ITS, IGR, etc.). Rupture en 1989 avec ci-its-cns-igr-1987-1988 (ligne « Personal income (ITS/CNS/IGR) » de SM/92/224) : le FMI change d'intitulé et révise 1990-1991 (60,5 et 53,9 contre 64,2 et 58,5 dans SM/92/224) ; 1989 est identique (55,2) dans les deux documents ; les lignes sont probablement les mêmes impôts, révisées, mais cela n'est pas démontré.
+valeurs:
+  - {periode: 1989, valeur: 55.2, document: "FMI, SM/96/276, Côte d'Ivoire : Statistical Annex, 1996",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/1404.PDF",
+     page: 28, tableau: tabl. 21, lecture: image, releve_le: 2026-12-25,
+     note: "lu sur l'image (pdftoppm -r 130) : « Individual income taxes » (Direct taxes) 55.2 ; page imprimée 26 ; = SM/92/224 (55,2)"}
+  - {periode: 1990, valeur: 60.5, document: "FMI, SM/96/276, Côte d'Ivoire : Statistical Annex, 1996",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/1404.PDF",
+     page: 28, tableau: tabl. 21, lecture: image, releve_le: 2026-12-25,
+     note: "lu sur l'image (pdftoppm -r 130) : « Individual income taxes » 60.5 ; = SM/95/301 (60,5) ; SM/92/224 : 64,2"}
+  - {periode: 1991, valeur: 53.9, document: "FMI, SM/96/276, Côte d'Ivoire : Statistical Annex, 1996",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/1404.PDF",
+     page: 28, tableau: tabl. 21, lecture: image, releve_le: 2026-12-25,
+     note: "lu sur l'image (pdftoppm -r 130) : « Individual income taxes » 53.9 ; = SM/95/301 (53,9) ; SM/92/224 : 58,5"}
+  - {periode: 1992, valeur: 56.4, document: "FMI, SM/96/276, Côte d'Ivoire : Statistical Annex, 1996",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/1404.PDF",
+     page: 28, tableau: tabl. 21, lecture: image, releve_le: 2026-12-25,
+     note: "lu sur l'image : « Individual income taxes » (Direct taxes) 56.4 ; page imprimée 26 ; = SM/95/301 tabl. 21, CR/98/46 et CR/99/70 (56,4)"}

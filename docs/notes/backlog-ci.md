@@ -4,11 +4,10 @@
 
 Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont ceux d'avant l'insertion de cet index : ajouter 19 ; la section citée donne le détail.
 
-- **Décision attendue (25/12)** — impôt sur le revenu 1989-1991 : (A) garder SM/92/224 (état actuel, rupture en 1992) ;
-  (B) appliquer la règle de la TVA (« le document le plus récent prime ») : 1987-1988 SM/92/224, 1989-1992 SM/96/276 (55,2 / 60,5 /
-  53,9 / 56,4) avec le PIB de SM/96/276, rupture déplacée en 1989. Recommandé : B (cohérence avec la TVA ; 1989 identique dans les
-  deux documents) ; A seulement si l'on tient à la ligne « ITS/CNS/IGR », au libellé plus précis.
-- **Décision attendue (25/12)** — relevés DGI 2015-2019 (PR #86 : `ci-its-dgi-2015-2019`, `ci-tva-dgi-2015-2019`, `ci-airsi-dgi-2015-2019`,
+- [x] **Fait (25/12, décision B de l'utilisateur)** — impôt sur le revenu 1989-1992 tiré de SM/96/276 (`ci-ir-personnes-1989-1992` :
+  55,2 / 60,5 / 53,9 / 56,4, PIB du même document 3 112,8 / 2 939,3 / 2 960,0 / 2 952,1), 1987-1988 de SM/92/224
+  (`ci-its-cns-igr-1987-1988`) ; `ci-its-cns-igr-1987-1991` gardé en contrôle (non tracé) ; rupture déplacée en 1989.
+- **Tranché (25/12) : A pour l'ITS, B pour la TVA — à faire** — relevés DGI 2015-2019 (PR #86 : `ci-its-dgi-2015-2019`, `ci-tva-dgi-2015-2019`, `ci-airsi-dgi-2015-2019`,
   `ci-recettes-dgi-2015-2020`), non rattachés : les rapports ne donnent pas de PIB et ne définissent pas la ligne « Tva » (TVA à
   l'importation de la douane probablement exclue). (A) rattacher l'ITS en segment 2015-2019 avec le PIB des comptes nationaux base
   2015 (exception à la règle « PIB du même document », rupture marquée) ; (B) relevés cités dans le texte seulement. Recommandé : A
@@ -18,6 +17,8 @@ Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont 
   référence (fichier alimentation absent). Ne pas commencer avant le feu vert.
 - Impôt sur le revenu après 2001 : non isolable dans 21 rapports du FMI de 2007 à 2025 ni dans le TOFE BCEAO (PR #84) ; pistes : DGI, DGTCP.
 - TVA après 1996 : TVA intérieure fusionnée avec l'ASDI dans CR/99/70 et CR/04/157 (voir « Rendement par impôt »).
+  **Tranché (25/12) : chercher** une source qui sépare TVA et ASDI (DGI, DGTCP, rapports FMI « Selected Issues ») avant
+  d'accepter l'agrégat.
 - l. 634 / 1273 : modèle, doublon `prelevement_communautaire_de_solidarite` (décision du 25/12 : attendre une rupture majeure).
 - l. 609-611 : prolonger `ci-tofe-recettes` / `ci-recettes-fiscales` à 2024 (miroir 2025-03-19) quand une page l'emploie.
 - l. 111-121 : rendement de l'ITS après 1991 et de la TVA hors 1986-1992 (DGI, FMI) ; TVA 1986-1992 faite le 25/12.
