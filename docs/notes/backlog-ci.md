@@ -1244,7 +1244,7 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - Piège d'outil : lancer `Read` dans le même bloc que la commande qui crée l'image échoue ; nommer les fichiers de façon unique.
 
 ## Relais core-uemoa (roadmap, 25/12 ; détail : core-uemoa docs/notes/backlog.md, tec-uemoa-cedeao.md)
-- Sourcer la transposition ivoirienne du taux réduit de TVA de 9 % (pas de taux réduit avant la directive 02/2009/CM/UEMOA).
+- ~~Sourcer le taux réduit de TVA de 9 %~~ fait (25/12) : annexe fiscale 2009 (ord. n° 2008-381, art. 2, p. 5, copie Droit-Afrique du JO), 9 % au 2009-01-01 (date déduite) ; étape ajoutée à `tva.yml`, modèle 2.3.8 (PR #119). Restent : ordonnances 2008-219 et 2008-283 (9 % temporaire 2008, non lues) ; annexe 2011 art. 4 (extension à tous les laits, non lue) ; origine du 9 % pour produits pétroliers, viande et riz de luxe ; lien éventuel avec la directive 02/2009 (non citée par l'annexe 2009) ; annexe 2010 non lue.
 - Citer l'acte national si TAI/TCP appliqués.
 - Tabacs : ne plus citer la directive 03/98 après 2019 (directive 01/2017, 50-150 %, depuis le 31/12/2019) — vérifier les dispositifs.
 - Pression fiscale : dire si le taux suit la définition de 2022 (décision 01/2022) ; dater tout critère de convergence (pacte suspendu en 2020 : pas de « non-respect ») ; ratio masse salariale/recettes fiscales après 2022 non comparable sans le dire.

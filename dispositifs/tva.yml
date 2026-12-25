@@ -77,7 +77,7 @@ etapes:
       Le Code général des impôts fixe un taux normal de 18 % (cas général) et un taux réduit de 9 %
       limitativement applicable à certains produits (lait et lait infantile, pâtes alimentaires à
       base de semoule de blé dur à 100 %, produits pétroliers, viande et riz de luxe). Le taux
-      réduit de 9 % existait avant 2012 : l'annexe fiscale pour 2012 en étend le champ aux
+      réduit de 9 % date de 2009 (étape suivante) ; l'annexe fiscale pour 2012 en étend le champ aux
       matériels de production de l'énergie solaire ; l'annexe fiscale pour 2025 limite la viande
       soumise au taux réduit à la seule « viande de luxe ». Le champ de la TVA (livraisons de
       biens et prestations de services d'un assujetti au régime réel, au-delà de 200 M FCFA de
@@ -103,6 +103,28 @@ etapes:
         article: TVA, art. 339, 355 et 359 du CGI (taux 18 % et 9 % ; p. 48-49 du PDF)
         url: https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
 
+  - periode: à partir de 2009 (taux réduit de 9 %)
+    nature: >
+      Pour lutter contre la cherté de la vie, deux ordonnances de 2008 avaient appliqué un taux réduit
+      temporaire de 9 % au lait, à l'huile de palme raffinée et au sucre (ordonnance n° 2008-219 du
+      16 juillet 2008), puis aux pâtes alimentaires (ordonnance n° 2008-283 du 22 octobre 2008) ;
+      ces mesures expirent le 31 décembre 2008. L'annexe fiscale pour 2009 (article 2) en fait une
+      mesure permanente : elle complète l'article 359 du CGI par un taux réduit de 9 % pour le lait
+      et les pâtes alimentaires à base de semoule de blé dur à 100 %, et autorise le remboursement des
+      crédits de TVA que ce taux crée (article 382). Le texte ne porte pas de formule d'entrée en
+      vigueur : la date du 1er janvier 2009 est déduite du budget de la gestion 2009 et de
+      l'expiration des mesures de 2008. Le champ est étendu ensuite à toutes les catégories de lait
+      (annexe fiscale pour 2011, article 4, non lue).
+    date_effet: "2009-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Annexe fiscale à l'ordonnance n° 2008-381 du 18 décembre 2008 portant Budget de l'État pour la gestion 2009 (JORCI numéro spécial du 16 avril 2009 ; copie Droit-Afrique)
+        article: art. 2, exposé des motifs et texte (art. 359 et 382 du CGI complétés ; p. 5 du PDF)
+        url: https://www.fichier-pdf.fr/2015/09/08/rci-annexe-fiscale-2009/
+      - loi: Ordonnances n° 2008-219 du 16 juillet 2008 et n° 2008-283 du 22 octobre 2008 (taux réduit temporaire de 9 %)
+        lecture: textes non consultés ; cités par l'exposé des motifs de l'annexe fiscale pour 2009
+
   - periode: à partir de 2026
     nature: >
       L'annexe fiscale à la loi de finances pour 2026 (article 6) supprime plusieurs exonérations de
@@ -126,11 +148,12 @@ etapes:
 
 # Paramètres chiffrés (socle.repere) : valeurs saisies d'après les textes des étapes (elles font
 # foi), datées par la date_effet de l'étape qui les porte (2003 : régime codifié au CGI, art. 359 ;
-# 2026 : champ du taux réduit étendu par l'ordonnance n° 2026-03). Taux normal antérieur : 1982,
+# 2009 : taux réduit de 9 %, annexe fiscale 2009 ; 2026 : champ du taux réduit étendu par
+# l'ordonnance n° 2026-03). Taux normal antérieur : 1982,
 # 20 % TTC saisi en équivalent hors taxe (25 %, DRD-227 tableau 6 ; 1er janvier conventionnel) ;
 # 1994, 20 % (BM 13115-CI). Le taux réduit d'avant 2003 (moitié du taux normal TTC, 11 % HT au
-# 31/12/1997) n'est pas saisi : sa date de suppression (taux unique de 2001) et de
-# rétablissement à 9 % ne sont pas connues. Chemin : paramètre du modèle, pour une capture éventuelle et le
+# 31/12/1997) n'est pas saisi : sa date de suppression (taux unique de 2001) n'est pas connue ;
+# le 9 % temporaire de 2008 (ordonnances non lues) non plus. Chemin : paramètre du modèle, pour une capture éventuelle et le
 # repérage des écarts (non capturé à ce jour).
 parametres:
   - id: taux_normal
@@ -148,9 +171,8 @@ parametres:
       pétroliers, viande et riz de luxe
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.tva.taux_reduit
-    # Date d'effet du taux de 9 % inconnue (texte de rétablissement non retrouvé) : 2003-01-01 est la
-    # date conventionnelle de l'étape. Attesté en vigueur au 28/12/2011 (date de l'ordonnance
-    # n° 2011-480, annexe fiscale pour 2012, art. 2, p. 34-35) : date de RÉFÉRENCE, pas date d'effet.
+    # 2009-01-01 : annexe fiscale pour 2009 (ord. n° 2008-381, art. 2, p. 5) ; date déduite (budget de
+    # la gestion 2009, mesures temporaires de 2008 expirées au 31/12/2008), le texte n'en porte pas.
     # 2026-01-17 : date d'EFFET (ordonnance n° 2026-03 signée le 07/01, publiée le 16/01, « en vigueur à
     # compter du samedi 17 janvier 2026 », communiqué DGI du 16/01/2026) : taux inchangé, champ étendu.
-    valeurs: {"2003-01-01": 0.09, "2026-01-17": 0.09}
+    valeurs: {"2009-01-01": 0.09, "2026-01-17": 0.09}
