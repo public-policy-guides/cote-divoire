@@ -20,6 +20,12 @@ sections:
     titre: La taxe sur la valeur ajoutée
     blocs:
       - {type: historique, id: tva-historique}
+      # Taux normal en escalier (valeurs datées du dispositif, depuis 1982). Le taux réduit n'est
+      # tracé qu'à partir de 2009 dans le dispositif (taux réduits antérieurs non saisis) : on ne
+      # le met pas dans la frise pour ne pas laisser croire à son absence avant 2009.
+      - {type: tableau_valeurs, id: tva-taux-escalier, ids: [taux_normal], escalier: true,
+         label: fig-tva-escalier, echelle: 100, unite: "%", fin: 2026,
+         legende: "Taux normal de la TVA de la Côte d'Ivoire, hors taxe, depuis 1982"}
       - {type: chronologie, id: tva-chronologie}
   - id: douane
     titre: Les droits de douane

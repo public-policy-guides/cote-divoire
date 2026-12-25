@@ -93,6 +93,12 @@ l'**ordonnance n° 2026-03 du 7 janvier 2026** leur applique le taux réduit de 
 compter du 17 janvier 2026 [@cidgi2026tauxreduit].
 :::
 
+Depuis 1982, le taux normal, exprimé hors taxe, est passé de 25 % à 20 % avec la réforme de
+janvier 1994, puis à 18 % en 2003 (figure ci-dessous). Avant 1994, les taux étaient exprimés
+taxe comprise : le taux de 20 % appliqué à partir de 1982 correspond à 25 % hors taxe.
+
+{{< include _gen/indirects-tva-taux-escalier.md >}}
+
 {{< include _gen/indirects-tva-historique.md >}}
 
 ### Continuités et ruptures
@@ -100,9 +106,14 @@ compter du 17 janvier 2026 [@cidgi2026tauxreduit].
 {{< include _gen/indirects-tva-chronologie.md >}}
 
 ::: {.callout-note title="À confirmer"}
-Les quotités de TVA **antérieures à 2003** et les textes d'origine (passage au taux de 20 %, puis
-historique des taux réduits) ne sont pas identifiés ici (versions anciennes du Code général des
-impôts, Journaux officiels).
+Les taux antérieurs à 2003 viennent d'études de la Banque mondiale et du FMI ; parmi les textes
+ivoiriens de cette période, seule l'annexe fiscale pour 2001 (taux unique de 20 %, Journal officiel
+du 28 juin 2001) est citée ici. Le texte ivoirien de la
+réforme de janvier 1994 et celui de la loi de finances pour 2003 (passage à 18 %) ne sont pas
+disponibles en accès libre : la date de 2003 reste celle qu'annoncent les études, et le taux de
+18 % n'est attesté par un texte national qu'à partir de l'annexe fiscale pour 2012. Les taux
+réduits antérieurs à 2009 (11 % au 31 décembre 1997, selon le FMI) ne sont pas datés et ne
+figurent pas dans la figure.
 :::
 
 ### Le rendement

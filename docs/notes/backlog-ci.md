@@ -1,5 +1,19 @@
 # Backlog — repères socio-fiscaux Côte d'Ivoire
 
+## Points ouverts (index, 2026-12-25)
+
+Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont ceux d'avant l'insertion de cet index : ajouter 19 ; la section citée donne le détail.
+
+- l. 634 / 1273 : modèle, doublon `prelevement_communautaire_de_solidarite` (décision du 25/12 : attendre une rupture majeure).
+- l. 609-611 : prolonger `ci-tofe-recettes` / `ci-recettes-fiscales` à 2024 (miroir 2025-03-19) quand une page l'emploie.
+- l. 111-121 : rendement de l'ITS et de la TVA (`plan-macro.yml`, `serie_rendement` vide pour la TVA) à reconstituer (DGI).
+- l. 81-103 : reports accises (frise de la TVA faite le 25/12) (directives 03/2009 et 01/2017 absentes de `dispositifs/droits-accises.yml`).
+- l. 637 : taux AT avant 1999 ; l. 912 : partage 50/50 CMU et date des premiers prélèvements (modèle).
+- l. 953-954 : branchement CEQ / `bourses-scolaires` au modèle (reporté).
+- l. 707-731, 781 : coûts unitaires de soin, effectifs de boursiers (RAP 2021).
+- l. 1218 : relecture `incertain` du budget 1937 sur un second scan ; l. 1238 : 6 000 000 F de la caisse de réserve.
+- Sources hors ligne (JOCI, JOAOF, JORCI, arrêtés coloniaux, textes juriafrica) : voir l. 790, 926, 987-1150, 1243.
+
 > **Datation.** Les dates 2026-12-06 à 2026-12-08 écrites ici sont une dérive des agents : elles désignent le 2026-12-05 (horloge système, commits). Gardées telles quelles pour l'ordre des étapes.
 
 État au démarrage du dépôt (preuve que le socle sert un pays neuf). FR seulement.
@@ -93,6 +107,9 @@ Le socle fournit `socle.frise` (figures en escalier de valeurs datées), mais **
   l'annexe fiscale de la loi n° 2001-338 du 14 juin 2001, art. 6 (JORCI n° 26 du 28 juin 2001,
   vérifié). Avec 2003 (18 %), la frise a désormais ≥ 2 dates d'effet sourcées. Détail et fichiers :
   `sources-afrique-ouest/docs/notes/uemoa-droit-derive.md` (§ TVA).
+  **Fait (2026-12-25)** : frise du taux normal `fig-tva-escalier` (bloc `tableau_valeurs` + `escalier: true` du plan
+  `fiscalite-impots-indirects-plan.yml`, valeurs 1982/1994/2003 du dispositif) ; callout « À confirmer » de la page réécrit
+  (textes de 1994 et 2003 absents ; taux réduits avant 2009 non datés, 11 % fin 1997 selon le FMI, hors figure).
 - **Accises** (`dispositifs/droits-accises.yml`, vers les l. 174 et 307) : directive 03/98/CM/UEMOA
   modifiée par 03/2009/CM/UEMOA (vérifiée) ; parfumerie et cosmétiques 5-15 %, assiette au prix
   sortie-usine hors TVA (art. 4). Tabacs : directive 01/2017/CM/UEMOA, fourchette 50-150 %
@@ -104,9 +121,9 @@ Le socle fournit `socle.frise` (figures en escalier de valeurs datées), mais **
 
 ## À faire ensuite
 
-- Registre des sources (`sources/registre.yml`) et catalogue de séries (`catalog.yml`) — non montés
-  dans cette première preuve.
-- Pages suivantes : TVA et droits de douane (TEC CEDEAO), séries macro (PIB, TOFE) via EDEN.
+- [x] Catalogue de séries (`catalog.yml`) monté (vérifié 2026-12-25 : `catalog.yml`, séries `ci.*`). Registre : pas de `sources/registre.yml` local, le registre commun est `west-africa` (voir l. 971) ; `corpus.yml` et `sources/textes-officiels.yml` existent.
+  *(montage vérifié ci-dessus)*
+- [x] Pages TVA et droits de douane, séries macro (vérifié 2026-12-25 : `site/fr/fiscalite/_impots_indirects.qmd`, `_annexe_comptes_nation.qmd`, séries TOFE au `catalog.yml`).
 
 ## Rendement par impôt : ITS et TVA à reconstituer (2026-12-01)
 Le plan comptes nationaux (`plan-macro.yml`) relie désormais les dispositifs au TOFE détaillé BCEAO
@@ -120,14 +137,13 @@ rattaché à `droits-douane`). **Non isolables** dans cette source, donc `serie_
   Rendement à reconstituer (DGI).
 Ces deux séries débloqueront `ratios_prelevements_md` et `structure_recettes_md` de `socle.plan`.
 
-## Modèle openfisca-cote-d-ivoire en retard sur la loi (2026-11-30)
-La page IR utilise le barème ITS 2024 (ordonnance 2023-719, 6 tranches mensuelles 0/16/21/24/28/32 %).
-Le modèle `openfisca-cote-d-ivoire` porte encore l'ancien **IGR** (paramètre `impot_revenu.bareme`,
-date 1950-01-01, 8 tranches 0/9/13/16,7/20/26/31/37,5 %, seuils annuels 300 000→10 106 000) : il
-**ne reflète pas la réforme 2024**. À faire (modéliste) : dater/sourcer le nouveau barème ITS dans
-le modèle (année de revenu 2024, ordonnance 2023-719, J.O. CI). Modèle non ajouté en dépendance ici
-(obsolète + openfisca-core<35). La page reste la source à jour, d'après la loi.
-
+## Modèle openfisca-cote-d-ivoire en retard sur la loi (2026-11-30) — *périmé (vérifié 2026-12-25 : le modèle porte `impot_revenu/bareme_its.yaml` daté du 2024-01-01 avec la note DGI 00026 ; modèle en 2.3.8, `CHANGELOG.md`)*
+~~La page IR utilise le barème ITS 2024 (ordonnance 2023-719, 6 tranches mensuelles 0/16/21/24/28/32 %).~~
+~~Le modèle `openfisca-cote-d-ivoire` porte encore l'ancien **IGR** (paramètre `impot_revenu.bareme`,~~
+~~date 1950-01-01, 8 tranches 0/9/13/16,7/20/26/31/37,5 %, seuils annuels 300 000→10 106 000) : il~~
+~~**ne reflète pas la réforme 2024**. À faire (modéliste) : dater/sourcer le nouveau barème ITS dans~~
+~~le modèle (année de revenu 2024, ordonnance 2023-719, J.O. CI). Modèle non ajouté en dépendance ici~~
+~~(obsolète + openfisca-core<35). La page reste la source à jour, d'après la loi.~~
 ## Corpus JO : le SGG ne le permet pas (2026-12-03)
 Sondage détaillé : `docs/notes/corpus-jo-sgg.md`. `web.sgg.gouv.ci/journal-officiel` n'offre qu'un
 fascicule (n° 18 du 2 mai 2002, scan, téléversé 5 fois) ; le JO complet est derrière
@@ -1214,16 +1230,16 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   316 191,69 F (coquille p. 99 définitivement close). Excédent définitif de l'exercice imprimé à la vue 81
   (recouvrements 123 607 816,39 − paiements 106 843 457,28) : **16 764 369,11 F imprimé contre 16 764 359,11 F
   calculé, écart de 10 F non tranché** (chiffre des dizaines, cache local à 1500 px de large insuffisant).
-- [ ] Écart de 10 F sur l'excédent définitif de l'exercice 1937 (vue 81) : à confirmer sur un scan haute résolution.
+- [x] Écart de 10 F sur l'excédent définitif de l'exercice 1937 (vue 81) : à confirmer sur un scan haute résolution. (vérifié 2026-12-25 : tranché en suite 38, l. 1234 : coquille de l'original, 16.764.359,11 au Tableau n° 7)
 - [ ] Lectures `incertain` à revoir sur un second scan (tous lots) : chap. III art. 1er § 5 (crédit 4.100/1.100,
   glyphe ambigu) ; chap. IV art. 4 (4 F) ; chap. XIII (en moins 653 940,27 F, report de l'art. 9) ; chap. XV
   art. 10 (10 000 F) ; chap. XX art. 5 § 9 et art. 6 § 1 (glyphes 4/1).
-- [ ] Tableau n° 6 (« État détaillé des mandats impayés : Néant », vue 128/p. 161) et suivants (Tableau n° 7 vue 130,
-  Tableau n° 8 vue 132) non dépouillés, hors périmètre de cette saisie.
-- [ ] Normaliser si besoin les guillemets des notes CSV contenant des « ; » (la lecture par `csv` standard passe
-  déjà, testé).
-- [ ] Textes des arrêtés locaux cités en observations (n° 177 F.1 du 14/06/1937, n° 204 F.1 du 27/05/1938, n° 467
-  F.1 du 19/11/1937, n° 3961 F.3 du 28/12/1936, n° 62 F.3 du 03/02/1937) : absents du corpus examiné, non cherchés.
+- [x] Tableau n° 6 (« État détaillé des mandats impayés : Néant », vue 128/p. 161) et suivants (Tableau n° 7 vue 130,
+  Tableau n° 8 vue 132) non dépouillés, hors périmètre de cette saisie. (vérifié 2026-12-25 : Tableaux 6-9 saisis, `docs/notes/budget-local-ci/tableaux-6-8-1937.csv`, l. 1235)
+- [x] Normaliser si besoin les guillemets des notes CSV contenant des « ; » (la lecture par `csv` standard passe
+  déjà, testé). (vérifié 2026-12-25 : fichiers réécrits en quoting `csv` standard, l. 1241)
+- ~~[ ] Textes des arrêtés locaux cités en observations (n° 177 F.1 du 14/06/1937, n° 204 F.1 du 27/05/1938, n° 467~~
+  ~~F.1 du 19/11/1937, n° 3961 F.3 du 28/12/1936, n° 62 F.3 du 03/02/1937) : absents du corpus examiné, non cherchés.~~ *(doublon périmé, vérifié 2026-12-25 : repris et à jour l. 1243)*
 - Branche `benjello/depenses-1937`, 5 commits (recettes résolus + 4 lots dépenses + rapprochement), PR à ouvrir.
 - [x] Versé dans `#sec-enr-mise-en-place` : recettes 1937 de l'enregistrement (art. 1er, 1 527 003,73 F, dont actes
   1 520 739,93) et du timbre (art. 2, 1 253 872,12 F, dont timbre-taxe 1 192 182,90), prévisions 1 306 000 et 1 050 000
