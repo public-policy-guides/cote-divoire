@@ -1272,3 +1272,8 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - 26/12 : CI des PR activée (workflow régénéré par `ppg-deploy install`, PR #72) ; droits constatés 1924 au guide (PR #73).
 - [ ] Modèle : doublon `prelevement_communautaire_de_solidarite` : décision du 26/12 = attendre une autre rupture majeure pour grouper.
 - [x] (26/12 : passent, 6/6, avec les extras ; rien à corriger) `tests/` échouent à la collecte sans `uv sync --extra site --extra dev` (module `reperes_cote_ivoire` non installé) ; la CI ne tourne que sur main (pas de contrôle des PR) : ajouter `pull_request` au workflow ? (petit gain, coût CI).
+
+## 2026-12-27 — relais core (via roadmap)
+- ppg-core b0c3045 (PR #74) ; formes courtes `title-short` (PR #75 ; 2 à la main : ci-tarif-contributions-1908, uemoa2020declpacte).
+- [ ] `serie_pib` sur les rattachements 1990-1991 de la vue `rendement` (geste pays demandé par core).
+- [ ] Adoption SOC-11 (statuts de vérification par chapitre ; core `docs/conventions/verification.md`).
