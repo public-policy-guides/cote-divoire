@@ -1,9 +1,9 @@
 {
  "#resultats": {
-  "_salaire_minimum.qmd": "0a7c0510c7b2e6e481703b620628aafb110f359c"
+  "_salaire_minimum.qmd": "fbb37a6a1263e8830ff56165ff8e644c442cc6aa"
  },
  "_salaire_minimum.qmd": {
-  "catalog.yml": "384f470121bcc50e0a4176b68138bbf44a31bac6",
+  "catalog.yml": "cba0c91105a9b2afabed7938d73f50c2a23ef216",
   "data/seriescache/ci-ipc.csv": "07689c780cb4486d857a375f212dd81d7032d839",
   "data/smig.csv": "e0966df3b11ce71c158fd34e9915ad0209d5980f",
   "dispositifs/smig.yml": "69e7b7cdeebd4e77f0e28353108ed26d757711bd",
