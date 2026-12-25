@@ -121,7 +121,29 @@ figurent pas dans la figure.
 Dans le cadre macro-économique, la TVA est une **recette fiscale** du [TOFE](#g-tofe), comprise
 dans l'agrégat **« Recettes fiscales »**.
 
-::: {.callout-note title="Rendement non isolable"}
+Les rapports du Fonds monétaire international donnent le produit de la TVA de 1986 à 1992 : TVA
+intérieure et TVA à l'importation additionnées, hors taxe sur les prestations de services. Deux
+rapports sont mis bout à bout, sans recouvrement : celui de 1989 pour 1986-1988 (TVA intérieure
+nette des remboursements) et l'annexe statistique de 1996 pour 1989-1992 (TVA sur les produits
+pétroliers isolée à partir de 1990 et ajoutée ici). Le rapport de 1992 donnait pour 1991 un
+produit supérieur de 19,6 milliards, à peu près le montant du prélèvement d'acompte sur divers
+impôts que l'annexe de 1996 range hors de la TVA ; on retient l'annexe, plus récente. Comme pour
+l'impôt sur le revenu, le ratio au PIB rapporte chaque année au PIB publié dans le même rapport
+(ancienne base des comptes nationaux).
+
+```{python}
+#| echo: false
+#| output: asis
+from ppg_core import plan as socle_plan
+fr.charger_catalogue(racine() / "catalog.yml")
+print(socle_plan.rendement_onglets(
+    socle_plan.charger(racine() / "plan-macro.yml"), "tva",
+    dossier=racine() / "data" / "seriescache", slug="rendement-tva",
+    caption="Taxe sur la valeur ajoutée en Côte d'Ivoire, 1986-1992 : en % des dépenses totales et prêts nets, et du PIB (ancienne base, publié dans le même rapport du FMI), changement de document en 1989",
+    generated="{{< meta date >}}"))
+```
+
+::: {.callout-note title="Rendement récent non isolable"}
 Le TOFE détaillé de la BCEAO (base EDEN) 2018-2022 n'isole **aucune ligne TVA** : seul l'agrégat
 « Recettes fiscales » est disponible (non spécifique à la TVA)
 [@bceaoeden]. Les annuaires de la DGI et les lois de règlement, qui pourraient isoler

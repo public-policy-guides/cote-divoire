@@ -1,0 +1,24 @@
+# Relevé documentaire (socle.releves) : TVA totale lue à la main dans un rapport du FMI.
+# Cache : `ppg-manual-series refresh` écrit data/seriescache/ci-tva-1986-1988.csv.
+# PDF : sources-afrique-ouest/corpus/cote_ivoire/historique/ (capture.txt). Rattachement `tva` du plan.
+serie: ci-tva-1986-1988
+titre: TVA totale, recettes de l'État (FMI, SM/89/230 tabl. 13)
+unite: Md FCFA
+perimetre: >-
+  Côte d'Ivoire, recettes fiscales de l'État ; TVA totale = « Value-added tax (minus refunds) »
+  (TVA intérieure, nette des remboursements) + « Value-added tax on imports » ; TPS (« Tax on
+  services ») non incluse. 1988 : colonne « Outturn » (réalisation, pas le budget). Seul document
+  donnant 1986.
+valeurs:
+  - {periode: 1986, valeur: 147.1, document: "FMI, SM/89/230, Côte d'Ivoire : Recent Economic Developments, 1989",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/89538.PDF",
+     page: 65, tableau: tabl. 13, lecture: image, releve_le: 2026-12-25,
+     note: "lu sur l'image (pdftoppm -r 130) : « Value-added tax (minus refunds) » 45,5 + « Value-added tax on imports » 101,6 ; somme des deux lignes = 147,1"}
+  - {periode: 1987, valeur: 134.2, document: "FMI, SM/89/230, Côte d'Ivoire : Recent Economic Developments, 1989",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/89538.PDF",
+     page: 65, tableau: tabl. 13, lecture: image, releve_le: 2026-12-25,
+     note: "lu sur l'image (pdftoppm -r 130) : « Value-added tax (minus refunds) » 40,5 + « Value-added tax on imports » 93,7 ; somme des deux lignes = 134,2 ; même somme que SM/92/224 (134,2)"}
+  - {periode: 1988, valeur: 125.3, document: "FMI, SM/89/230, Côte d'Ivoire : Recent Economic Developments, 1989",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/89538.PDF",
+     page: 65, tableau: tabl. 13, lecture: image, releve_le: 2026-12-25,
+     note: "lu sur l'image (pdftoppm -r 130) : « Value-added tax (minus refunds) » 41,1 + « Value-added tax on imports » 84,2 ; somme des deux lignes = 125,3 ; colonne Outturn ; même somme que SM/92/224 (125,3)"}
