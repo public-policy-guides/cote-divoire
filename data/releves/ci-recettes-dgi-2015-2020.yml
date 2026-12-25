@@ -1,0 +1,34 @@
+# Relevé documentaire (socle.releves) : les recettes totales de la DGI lu à la main dans les rapports d'activités de la DGI (Côte d'Ivoire).
+# Cache : `ppg-manual-series refresh` écrit data/seriescache/ci-recettes-dgi-2015-2020.csv
+# Un document par année réalisée : le rapport le plus récent qui la donne en réalisé. PDF téléchargés en /tmp (non versionnés).
+# Montants en millions de FCFA tels qu'imprimés (aucune conversion). Lecture sur l'image de la page, pdftoppm.
+serie: ci-recettes-dgi-2015-2020
+titre: Recettes brutes totales recouvrées par la DGI (« Total général »), 2015-2020, rapports d'activités de la DGI
+unite: M FCFA
+perimetre: >-
+  Côte d'Ivoire, « Total général » des recettes brutes de la DGI (tous impôts, pétrole-gaz compris) ; 2020 : « recette globale » du texte du rapport 2020. Pas de PIB dans ces rapports : aucun relevé de PIB.
+valeurs:
+  - {periode: 2015, valeur: 1658345, document: "DGI, Rapport d'activités 2016",
+     url: "https://www.dgi.gouv.ci/assets/documents/rapports/rapport_activites_2016.pdf",
+     page: 52, tableau: "Annexe 3 (suite) « Comparaison des recettes brutes aux prévisions 2016/2015 par nature d'impôts »", lecture: image, releve_le: 2026-12-25,
+     note: "lu sur l'image : ligne « Total général », colonne Année 2015 réal. 1 658 345 ; page imprimée 52"}
+  - {periode: 2016, valeur: 1821355, document: "DGI, Rapport d'activités 2016",
+     url: "https://www.dgi.gouv.ci/assets/documents/rapports/rapport_activites_2016.pdf",
+     page: 52, tableau: "Annexe 3 (suite) « Comparaison des recettes brutes aux prévisions 2016/2015 par nature d'impôts »", lecture: image, releve_le: 2026-12-25,
+     note: "lu sur l'image : ligne « Total général », colonne Année 2016 réal. 1 821 355 ; page imprimée 52"}
+  - {periode: 2017, valeur: 1963429, document: "DGI, Rapport d'activités 2017",
+     url: "https://www.dgi.gouv.ci/assets/documents/rapports/rapport_activites_2017.pdf",
+     page: 80, tableau: "Annexe 12 « Comparaison des réalisations aux prévisions de l'année 2017 »", lecture: image, releve_le: 2026-12-25,
+     note: "lu sur l'image : ligne « Total général », colonne ANNEE 2017 Réal. 1 963 429 ; page imprimée 84 ; le rapport 2018 ne donne pas le total 2017 en tableau lu"}
+  - {periode: 2018, valeur: 2149378, document: "DGI, Rapport d'activités 2019",
+     url: "https://www.dgi.gouv.ci/assets/documents/rapports/rapport_activites_2019.pdf",
+     page: 32, tableau: "Tableau 1 « Tableau comparatif des objectifs et réalisations de la DGI »", lecture: image, releve_le: 2026-12-25,
+     note: "lu sur l'image : ligne « Total général », colonne 2018 réal. 2 149 378 ; page imprimée 30 ; contrôle : le rapport 2018 écrit « 2 146,9 milliards » (p. 24 du PDF, texte natif non relu sur l'image) : écart de 2 478 M, révision"}
+  - {periode: 2019, valeur: 2306662, document: "DGI, Rapport d'activités 2019",
+     url: "https://www.dgi.gouv.ci/assets/documents/rapports/rapport_activites_2019.pdf",
+     page: 32, tableau: "Tableau 1 « Tableau comparatif des objectifs et réalisations de la DGI »", lecture: image, releve_le: 2026-12-25,
+     note: "lu sur l'image : ligne « Total général », colonne 2019 réal. 2 306 662 ; page imprimée 30 ; contrôle : le rapport 2020 donne 2 352,135 Md et une hausse de 49,267 Md, soit 2 302,868 Md pour 2019 (écart de 3 794 M avec 2 306 662 ; recalcul, non retenu)"}
+  - {periode: 2020, valeur: 2352135, document: "DGI, Rapport d'activités 2020",
+     url: "https://www.dgi.gouv.ci/assets/documents/rapports/rapport_activites_2020.pdf",
+     page: 40, tableau: "Conclusion (texte, p. 40 ; recette globale, aussi p. 8)", lecture: image, releve_le: 2026-12-25,
+     note: "lu sur l'image : « la DGI a mobilisé 2 352,135 milliards de FCFA » ; converti en M FCFA par multiplication par 1 000 (unité de la série) ; pas de tableau par impôt dans ce rapport ; le périmètre de la « recette globale » 2020 n'est pas démontré identique à « Total général » des rapports précédents"}

@@ -1,7 +1,7 @@
 # Catalogue des séries macro de la Côte d'Ivoire. Validé par socle.serie.charger_catalogue().
 # Chaque série pointe vers sa source et porte ses réserves. Couvre toutes les séries en cache
 # (data/seriescache/ : ci-pib-nominal.csv, ci-pib-nominal-{eden-long,wdi,weo}.csv, ci-recettes-fiscales.csv, ci-tofe-recettes.csv, ci-tofe-depenses.csv, ci-commerce-exterieur.csv, ci-ipc.csv ;
-# relevés documentaires data/releves/ → ci-ir-personnes-1981-1985.csv, ci-its-cns-igr-1987-1991.csv, ci-ir-personnes-1992.csv, ci-ir-personnes-1993.csv, ci-ir-personnes-1994-1996.csv, ci-ir-personnes-1997-2001.csv, ci-pib-fmi-1981-2001.csv, ci-pib-fmi-1986-1996.csv, ci-tva-1986-1988.csv, ci-tva-1987-1991.csv, ci-tva-1989-1992.csv, ci-tva-1993.csv, ci-tva-1994-1996.csv).
+# relevés documentaires data/releves/ → ci-ir-personnes-1981-1985.csv, ci-its-cns-igr-1987-1991.csv, ci-ir-personnes-1992.csv, ci-ir-personnes-1993.csv, ci-ir-personnes-1994-1996.csv, ci-ir-personnes-1997-2001.csv, ci-pib-fmi-1981-2001.csv, ci-pib-fmi-1986-1996.csv, ci-tva-1986-1988.csv, ci-tva-1987-1991.csv, ci-tva-1989-1992.csv, ci-tva-1993.csv, ci-tva-1994-1996.csv, ci-its-dgi-2015-2019.csv, ci-tva-dgi-2015-2019.csv, ci-airsi-dgi-2015-2019.csv, ci-recettes-dgi-2015-2020.csv).
 
 - id: ci.pib_nominal
   titre: PIB nominal (base 2015)
@@ -321,6 +321,64 @@
     - 'Relevé documentaire : data/releves/ci-ir-personnes-1997-2001.yml (ppg-manual-series), cache data/seriescache/ci-ir-personnes-1997-2001.csv. Valeurs lues sur l''image de la page (2026-12-25).'
     - "1997 97,8 ; 1998 104,8 ; 1999 115,8 ; 2000 128,2 ; 2001 133,5 ; 1997-98 identiques dans CR/99/70 (PIB, lui, révisé). 2002 « Est. » non retenue. PDF téléchargé dans /tmp."
     - Rattachement impot-revenu du plan (segment) ; non raccordé à ci.its_cns_igr_1987_1991 (intitulé et révision de 1990-1991).
+
+- id: ci.its_dgi_2015_2019
+  titre: Produit de l'ITS recouvré par la DGI (ligne « tot. ITS »), 2015-2019
+  unite: millions FCFA
+  perimetre: "Côte d'Ivoire, recettes brutes de la DGI, ligne « tot. ITS » (impôt sur revenus et salaires + solde ITS) ; pas le PIB ni le périmètre du FMI"
+  frequence: A
+  sources:
+    - nom: "Rapports d'activités de la DGI 2016, 2017, 2018 et 2019 (chaque année dans le rapport le plus récent qui la donne en réalisé) ; tableau comparatif des objectifs et réalisations (2019 : tabl. 1, p. 32 du PDF, imprimée 30) et annexes « Comparaison des recettes brutes aux prévisions »"
+      url: https://www.dgi.gouv.ci/assets/documents/rapports/rapport_activites_2019.pdf
+      consulte_le: 2026-12-25
+  caveats:
+    - 'Relevé documentaire : data/releves/ci-its-dgi-2015-2019.yml (ppg-manual-series), cache data/seriescache/ci-its-dgi-2015-2019.csv. Valeurs lues sur l''image des pages (2026-12-25). PDF téléchargés en /tmp.'
+    - "2015 353 553 ; 2016 403 044 (rapport 2016, p. 51) ; 2017 430 301 (rapport 2018, tabl. 7, p. 25 du PDF ; identique rapport 2017) ; 2018 475 764 ; 2019 503 211 (rapport 2019, tabl. 1, p. 32)."
+    - "2018 : le rapport 2018 donnait 474 449 (-1 315) ; l'écart imprimé du rapport 2019 (-17 366) correspond à 474 449 : incohérence interne du rapport 2019, valeur révisée retenue."
+    - "2020 non relevé : le rapport 2020 n'a pas de tableau des recettes par impôt ; 2015 ne sort que du rapport 2016 (rapport 2015 en 404). Rattachement au plan-macro non décidé (périmètre DGI et PIB différents du FMI) : plan-macro.yml non modifié."
+
+- id: ci.tva_dgi_2015_2019
+  titre: TVA recouvrée par la DGI (ligne « Tva »), 2015-2019
+  unite: millions FCFA
+  perimetre: "Côte d'Ivoire, ligne « Tva » des recettes brutes de la DGI ; périmètre (TVA intérieure, hors importation douanière) non établi par les rapports"
+  frequence: A
+  sources:
+    - nom: "Rapports d'activités de la DGI 2016, 2017, 2018 et 2019 (chaque année dans le rapport le plus récent qui la donne en réalisé) ; tableau comparatif des objectifs et réalisations (2019 : tabl. 1, p. 32 du PDF, imprimée 30) et annexes « Comparaison des recettes brutes aux prévisions »"
+      url: https://www.dgi.gouv.ci/assets/documents/rapports/rapport_activites_2019.pdf
+      consulte_le: 2026-12-25
+  caveats:
+    - 'Relevé documentaire : data/releves/ci-tva-dgi-2015-2019.yml (ppg-manual-series), cache data/seriescache/ci-tva-dgi-2015-2019.csv. Valeurs lues sur l''image des pages (2026-12-25).'
+    - "2015 327 995 ; 2016 361 225 (rapport 2016, p. 51) ; 2017 422 679 (rapport 2018, tabl. 8, p. 26 du PDF ; identique rapport 2017) ; 2018 471 327 (rapport 2018 : 471 328, arrondi) ; 2019 516 274 (rapport 2019, p. 32)."
+    - "Périmètre à vérifier : aucune ligne « TVA à l'importation » dans les tableaux de la DGI, mais aucun rapport ne définit la ligne. AIRSI en ligne distincte (ci.airsi_dgi_2015_2019). 2020 non relevé (rapport 2020 sans tableau)."
+    - "Rattachement au plan-macro non décidé ; à ne pas raccorder aux séries FMI ci-tva-1986-1992 (TVA intérieure + importations)."
+
+- id: ci.airsi_dgi_2015_2019
+  titre: Prélèvement AIRSI recouvré par la DGI, 2015-2019
+  unite: millions FCFA
+  perimetre: "Côte d'Ivoire, ligne « Prélèv. AIRSI » des recettes brutes de la DGI (ligne distincte de « Tva » et de « tot. ITS »)"
+  frequence: A
+  sources:
+    - nom: "Rapports d'activités de la DGI 2016, 2017, 2018 et 2019 (chaque année dans le rapport le plus récent qui la donne en réalisé) ; tableau comparatif des objectifs et réalisations (2019 : tabl. 1, p. 32 du PDF, imprimée 30) et annexes « Comparaison des recettes brutes aux prévisions »"
+      url: https://www.dgi.gouv.ci/assets/documents/rapports/rapport_activites_2019.pdf
+      consulte_le: 2026-12-25
+  caveats:
+    - 'Relevé documentaire : data/releves/ci-airsi-dgi-2015-2019.yml (ppg-manual-series), cache data/seriescache/ci-airsi-dgi-2015-2019.csv. Valeurs lues sur l''image des pages (2026-12-25).'
+    - "2015 14 637 ; 2016 16 381 (rapport 2016, p. 51) ; 2017 18 567 (rapport 2017, annexe 12, p. 80 du PDF) ; 2018 15 845 ; 2019 16 023 (rapport 2019, annexe 3, p. 52 du PDF). Ligne absente du tableau comparatif 2019 (annexes seulement)."
+    - "2017 : un seul rapport (pas de contrôle). 2020 non relevé."
+
+- id: ci.recettes_dgi_2015_2020
+  titre: Recettes brutes totales de la DGI (« Total général »), 2015-2020
+  unite: millions FCFA
+  perimetre: "Côte d'Ivoire, recettes brutes de la DGI, tous impôts (pétrole-gaz compris) ; 2020 : « recette globale » du texte"
+  frequence: A
+  sources:
+    - nom: "Rapports d'activités de la DGI 2016, 2017, 2018 et 2019 (chaque année dans le rapport le plus récent qui la donne en réalisé) ; tableau comparatif des objectifs et réalisations (2019 : tabl. 1, p. 32 du PDF, imprimée 30) et annexes « Comparaison des recettes brutes aux prévisions »"
+      url: https://www.dgi.gouv.ci/assets/documents/rapports/rapport_activites_2019.pdf
+      consulte_le: 2026-12-25
+  caveats:
+    - 'Relevé documentaire : data/releves/ci-recettes-dgi-2015-2020.yml (ppg-manual-series), cache data/seriescache/ci-recettes-dgi-2015-2020.csv. Valeurs lues sur l''image des pages (2026-12-25).'
+    - "1 658 345 ; 1 821 355 ; 1 963 429 ; 2 149 378 (rapport 2018 : 2 146,9 Md) ; 2 306 662 (rapport 2020 : 2 302,868 Md par différence) ; 2020 : 2 352,135 Md (texte, p. 40). Ruptures possibles de périmètre à vérifier."
+    - "Ces rapports ne donnent pas de PIB : aucun relevé de PIB créé ; le ratio à un PIB (EDEN base 2015 ou FMI) reste à décider avec le rattachement au plan-macro."
 
 - id: ci.pib_fmi_1981_2001
   titre: PIB nominal d'époque (FMI, SM/86/128, SM/92/224, SM/96/276, SM/95/301, CR/98/46, CR/04/157), 1981-2001
