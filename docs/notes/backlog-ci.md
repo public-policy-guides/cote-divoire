@@ -18,9 +18,28 @@ Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont 
   ~/data/cote_d_ivoire/env/2015/ (SHA256SUMS, PROVENANCE.md) ; Q36 (défaut le 30/12) : comparer les lots et proposer le lot de
   référence (fichier alimentation absent). Ne pas commencer avant le feu vert.
 - Impôt sur le revenu après 2001 : non isolable dans 21 rapports du FMI de 2007 à 2025 ni dans le TOFE BCEAO (PR #84) ; pistes : DGI, DGTCP.
-- TVA après 1996 : TVA intérieure fusionnée avec l'ASDI dans CR/99/70 et CR/04/157 (voir « Rendement par impôt »).
-  **Tranché (25/12) : chercher** une source qui sépare TVA et ASDI (DGI, DGTCP, rapports FMI « Selected Issues ») avant
-  d'accepter l'agrégat.
+- TVA après 1996 : **source trouvée le 25/12** (agent documentaliste, valeurs revérifiées sur le CSV) : OCDE/ATAF/CUA, *Revenue
+  Statistics in Africa* ; tabl. 5.8 « Côte d'Ivoire » p. 219-220 de l'édition 2022 (PDF :
+  https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/11/revenue-statistics-in-africa-2022_fdf56bd7/ea66fbde-en-fr.pdf ;
+  années 1995, 2000, 2005, 2010, 2015-2020) et flux SDMX annuel 1990-2025 `OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVCIV`, catégorie
+  `T_5111`, secteur `S13`, M XOF (https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVCIV/all?format=csvfilewithlabels).
+  Périmètre : TVA totale = DGI (intérieure) + DGD (importation), **ASDI exclue** (catégorie 1300) ; nette des remboursements de
+  crédits à partir de 2005 (0 avant : brut). Valeurs (M FCFA) : 1995 206 914 ; 1996 235 167 ; 1997 251 446 ; 2000 255 297 ; 2005
+  267 107 ; 2010 473 712 ; 2015 680 081 ; 2019 963 541 ; 2024 1 531 767. Contrôle FMI : 1995 201,4 et 1996 248,6 Md (CR/98/46), écart
+  ≈ ±5 %. **Constat** : TVA DGI brute OCDE 2015 = 327 995 = ligne « Tva » des rapports DGI (`ci-tva-dgi-2015-2019`) : cette ligne est
+  la TVA intérieure brute seule (importation exclue), le périmètre est établi. Lacunes : creux DGI 2003 (113 593 contre 147 004 en
+  2002) et DGD 2000 (148 500 contre 171 100 en 1999) non expliqués ; éditions RSA 2025/2026 non lues (HTML 403).
+  **Décision attendue (25/12)** — intégrer la TVA OCDE au rattachement `tva` :
+  (A) segment 1997-2025 tiré du flux SDMX (commande du socle à écrire : lecture SDMX OCDE → cache `ci-tva-ocde-rsa`, provenance
+  et date du millésime), PIB base 2015 (`ci-pib-nominal`) par `pib_segments`, ruptures 1997 (changement de source) et 2005 (net
+  des remboursements) ; les 6 années du PDF 2022 en relevé de contrôle. Avantages : série annuelle complète, édition la plus
+  récente, ratio cohérent avec celui que publie l'OCDE (PIB rebasé). Inconvénients : développement du socle ; base de données et
+  non document paginé ; exception à « PIB du même document ».
+  (B) relevé du PDF 2022 seulement (1995 en contrôle ; 2000, 2005, 2010, 2015-2020), PIB base 2015. Avantages : document cité à la
+  page, aucun développement. Inconvénients : série clairsemée avant 2015.
+  (C) source citée dans le texte, figure arrêtée en 1996.
+  **Recommandé : A** (B si l'on refuse une série sans page imprimée) ; ce qui ferait changer : une édition RSA PDF annuelle
+  lisible couvrant 1997-2014.
 - l. 634 / 1273 : modèle, doublon `prelevement_communautaire_de_solidarite` (décision du 25/12 : attendre une rupture majeure).
 - l. 609-611 : prolonger `ci-tofe-recettes` / `ci-recettes-fiscales` à 2024 (miroir 2025-03-19) quand une page l'emploie.
 - l. 111-121 : rendement de l'ITS après 1991 et de la TVA hors 1986-1992 (DGI, FMI) ; TVA 1986-1992 faite le 25/12.
