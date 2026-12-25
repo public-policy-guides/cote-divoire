@@ -26,7 +26,7 @@ rattachements:
     # mis bout à bout : 1981-85 « Individual » (SM/86/128), 1987-91 « Personal income (ITS/CNS/IGR) »
     # (SM/92/224) ; 1992 SM/96/276, 1993 SM/95/301, 1994-96 CR/98/46, 1997-2001 « Individual income taxes »
     # (CR/04/157). Ruptures : 1987 (périmètre), 1992 (SM/95-96 révisent 1990-91 : 60,5 et 53,9 contre 64,2
-    # et 58,5), 1997 (PIB révisé, 6 842 contre 5 984,4) ; 1986 manque ; 2002 « Est. » non retenue, après non cherché.
+    # et 58,5), 1997 (PIB révisé, 6 842 contre 5 984,4) ; 1986 manque ; 2002 « Est. » non retenue ; après 2002 cherché (FMI 2007-2025, TOFE BCEAO) : seul « Direct taxes » agrégé, aucun segment possible.
     # Exige un socle qui accepte une liste (serie_rendement en segments).
     serie_rendement: [ci-ir-personnes-1981-1985, ci-its-cns-igr-1987-1991, ci-ir-personnes-1992, ci-ir-personnes-1993, ci-ir-personnes-1994-1996, ci-ir-personnes-1997-2001]
     # PIB du document de période de chaque segment (décision du 25/12/2026) : 1981-1985, SM/86/128
