@@ -1,7 +1,7 @@
 # Catalogue des séries macro de la Côte d'Ivoire. Validé par socle.serie.charger_catalogue().
 # Chaque série pointe vers sa source et porte ses réserves. Couvre toutes les séries en cache
 # (data/seriescache/ : ci-pib-nominal.csv, ci-pib-nominal-{eden-long,wdi,weo}.csv, ci-recettes-fiscales.csv, ci-tofe-recettes.csv, ci-tofe-depenses.csv, ci-commerce-exterieur.csv, ci-ipc.csv ;
-# relevés documentaires data/releves/ → ci-ir-personnes-1981-1985.csv, ci-its-cns-igr-1987-1991.csv).
+# relevés documentaires data/releves/ → ci-ir-personnes-1981-1985.csv, ci-its-cns-igr-1987-1991.csv, ci-pib-fmi-1981-1991.csv).
 
 - id: ci.pib_nominal
   titre: PIB nominal (base 2015)
@@ -183,6 +183,9 @@
   perimetre: Côte d'Ivoire, recettes fiscales de l'administration centrale (ligne « Personal income (ITS/CNS/IGR) » des impôts directs)
   frequence: A
   sources:
+    - nom: FMI, SM/86/128, Côte d'Ivoire - Recent Economic Developments, 1986, tabl. II « Supply and Use of Resources, 1981-85 », ligne « Gross domestic product », p. 93 du PDF (page imprimée 74)
+      url: https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/96460.PDF
+      consulte_le: 2026-12-27
     - nom: FMI, SM/92/224, Côte d'Ivoire - Recent Economic Developments, 23/12/1992, tabl. 20 « Central Government Tax Revenue, 1987-91 », p. 77 du PDF (fiche 125104102)
       url: https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/79975.PDF
       consulte_le: 2026-12-09
@@ -193,18 +196,22 @@
     - 'Relevé documentaire : data/releves/ci-its-cns-igr-1987-1991.yml (ppg-manual-series), cache data/seriescache/ci-its-cns-igr-1987-1991.csv. Valeurs lues sur l''image de la page (2026-12-09), couche texte concordante.'
     - 'Périmètre distinct de ci.ir_personnes_1981_1985 ; le plan (plan-macro.yml) les met bout à bout avec une rupture marquée en 1987.'
 
-- id: ci.pib_fmi_1987_1991
-  titre: PIB nominal (FMI, SM/92/224, mémorandum du tabl. 20), 1987-1991
+- id: ci.pib_fmi_1981_1991
+  titre: PIB nominal d'époque (FMI, SM/86/128 tabl. II et SM/92/224 tabl. 20), 1981-1991
   unite: milliards FCFA
   perimetre: Côte d'Ivoire, produit intérieur brut aux prix courants, ancienne base des comptes nationaux (avant le rebasage 2015)
   frequence: A
   sources:
+    - nom: FMI, SM/86/128, Côte d'Ivoire - Recent Economic Developments, 1986, tabl. II « Supply and Use of Resources, 1981-85 », ligne « Gross domestic product », p. 93 du PDF (page imprimée 74)
+      url: https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/96460.PDF
+      consulte_le: 2026-12-27
     - nom: FMI, SM/92/224, Côte d'Ivoire - Recent Economic Developments, 23/12/1992, tabl. 20 « Central Government Tax Revenue, 1987-91 », ligne « GDP » des « Memorandum items », p. 77 du PDF (fiche 125104102)
       url: https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/79975.PDF
       consulte_le: 2026-12-27
   caveats:
-    - 'Relevé documentaire : data/releves/ci-pib-fmi-1987-1991.yml (ppg-manual-series), cache data/seriescache/ci-pib-fmi-1987-1991.csv. Valeurs lues sur l''image de la page (2026-12-27), couche texte concordante ; 1988-1991 identiques au tabl. 1 (comptes nationaux), p. 58 du PDF.'
-    - 'PIB du rattachement impot-revenu (plan-macro.yml, serie_pib) : ratios des recettes 1987-1991 au PIB du même document (décision du 26/12/2026), non au PIB rebasé 2015 (+38 % en 1990).'
+    - 'Relevé documentaire : data/releves/ci-pib-fmi-1981-1991.yml (ppg-manual-series), cache data/seriescache/ci-pib-fmi-1981-1991.csv. Valeurs lues sur l''image des pages (2026-12-27), couche texte concordante ; 1988-1991 identiques au tabl. 1 (comptes nationaux) de SM/92/224, p. 58 du PDF.'
+    - 'Deux documents mis bout à bout, sans recouvrement ; 1986 manque. 1983 provisoire, 1984-1985 estimés (SM/86/128). Au tabl. II de SM/86/128, le total des ressources 1983 (3 549,9) excède de 18,0 la somme de ses composantes ; le PIB 1983 concorde avec la croissance nominale publiée (3,8 %).'
+    - 'PIB du rattachement impot-revenu (plan-macro.yml, serie_pib) : ratios de chaque segment des recettes au PIB du document de période (décision du 26/12/2026), non au PIB rebasé 2015 (+38 % en 1990).'
 
 - id: ci.bdsm_ere_agregats
   titre: Équilibre ressources-emplois et agrégats des comptes nationaux annuels, à prix courants (BDSM UEMOA, fiche SFCN11-01)
