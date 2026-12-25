@@ -25,9 +25,11 @@ site:
   pages_generales:
   - index
   - comment-constitue
+  - {id: verification, menu: true}
   number_depth: 4
   toc_depth: 4
   freeze: true
+  verification: true  # bandeau de statut de vérification (SOC-11, socle:verification)
 parties:
 - titre: III. Les revenus du travail et de l'activité
   compte: revenus_primaires

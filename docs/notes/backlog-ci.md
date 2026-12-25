@@ -1275,5 +1275,5 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 
 ## 2026-12-27 — relais core (via roadmap)
 - ppg-core b0c3045 (PR #74) ; formes courtes `title-short` (PR #75 ; 2 à la main : ci-tarif-contributions-1908, uemoa2020declpacte).
-- [ ] `serie_pib` sur les rattachements 1990-1991 de la vue `rendement` (geste pays demandé par core).
-- [ ] Adoption SOC-11 (statuts de vérification par chapitre ; core `docs/conventions/verification.md`).
+- [x] `serie_pib` sur les rattachements 1990-1991 de la vue `rendement` (fait 27/12 : relevé `ci-pib-fmi-1987-1991`, ligne « GDP » du mémorandum de SM/92/224 tabl. 20 p. 77, lu sur l'image ; ratios 1987-1991 : 1,9 / 1,9 / 1,8 / 2,4 / 2,2 %). Lacune : 1981-1985 sans ratio (SM/86/128 tabl. XXVIII sans PIB ; un PIB d'époque serait à relever ailleurs dans SM/86/128).
+- [x] Adoption SOC-11 (fait 27/12 : `verification.yml` vide, `site.verification: true`, page « Comment ce guide est vérifié » au menu ; 21 chapitres en premier jet ; golden recapturé). Reste à l'auteur : déclarer les chapitres contrôlés contre les textes (`checked_against_texts`) quand il le jugera.

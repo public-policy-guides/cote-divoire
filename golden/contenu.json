@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 32,
+ "n_pages": 33,
  "pages": {
   "fr/comment-constitue.html": {
    "empreinte": "b4b09bd2c22a0c84dd4a1446f239d4c64e171bb7",
@@ -21,7 +21,7 @@
    "empreinte_cellules": "2101ed267ede66493f6666d809b80cc4c8a911fc",
    "empreinte_titres": "63c5b046a7e44371f5fddc45ce277d223c887bb2",
    "figures": 0,
-   "mots_prose": 131,
+   "mots_prose": 156,
    "n_cellules": 18,
    "titres": [
     "Table des matières",
@@ -35,7 +35,7 @@
    "empreinte_cellules": "06e6aa6a63cf3709380b1ff8c9a01f3253d0a469",
    "empreinte_titres": "b97a2689513b02a5bc4fd19320b11486aee4f992",
    "figures": 0,
-   "mots_prose": 141,
+   "mots_prose": 166,
    "n_cellules": 14,
    "titres": [
     "Table des matières",
@@ -49,7 +49,7 @@
    "empreinte_cellules": "dbb3e200b1c9bcfc4ec3f27968e2ea174d829147",
    "empreinte_titres": "3f590e30f5fe110629e9ea5f08849bb5165f19ca",
    "figures": 0,
-   "mots_prose": 404,
+   "mots_prose": 429,
    "n_cellules": 40,
    "titres": [
     "Table des matières",
@@ -63,7 +63,7 @@
    "empreinte_cellules": "077209758c33aeda486e68577601768997aba561",
    "empreinte_titres": "3c92109a91c23c5ba865f8dbabf5dd0e994c3815",
    "figures": 0,
-   "mots_prose": 293,
+   "mots_prose": 318,
    "n_cellules": 33,
    "titres": [
     "Table des matières",
@@ -90,7 +90,7 @@
    "empreinte_cellules": "e736e25f42fb680e5c777e6e383340970d905548",
    "empreinte_titres": "462f42d1800c06e5cb8f5ea6134c061892580447",
    "figures": 0,
-   "mots_prose": 423,
+   "mots_prose": 448,
    "n_cellules": 35,
    "titres": [
     "Table des matières",
@@ -105,7 +105,7 @@
    "empreinte_cellules": "f1ab7fb2758554809e9abd920ef0cb00f924c90f",
    "empreinte_titres": "66d78c0e70e29e82e00c9f8a7a47f7cdd11144e8",
    "figures": 0,
-   "mots_prose": 985,
+   "mots_prose": 1010,
    "n_cellules": 39,
    "titres": [
     "Table des matières",
@@ -136,7 +136,7 @@
    "empreinte_cellules": "8e588a33ee8ca2198250c07e4c3533344d2a932f",
    "empreinte_titres": "bdc980139937a4fa83d04d92f25a092b17927960",
    "figures": 4,
-   "mots_prose": 1584,
+   "mots_prose": 1609,
    "n_cellules": 467,
    "titres": [
     "Table des matières",
@@ -154,7 +154,7 @@
    "empreinte_cellules": "48d219e6e0ce48207ea04ebcaeb8c0f55eb794ab",
    "empreinte_titres": "f55530e3e1f2167d1ff8b25cd124fe6bd5110b14",
    "figures": 0,
-   "mots_prose": 1432,
+   "mots_prose": 1457,
    "n_cellules": 272,
    "titres": [
     "Table des matières",
@@ -168,7 +168,7 @@
    "empreinte_cellules": "ff6fa2b2887ee9a263691805caab4dd68e827c98",
    "empreinte_titres": "a2093db90d355ea5809770d15271cf36cdae5aa8",
    "figures": 0,
-   "mots_prose": 6081,
+   "mots_prose": 6106,
    "n_cellules": 358,
    "titres": [
     "Table des matières",
@@ -226,11 +226,11 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "40baeaaef3299320e8471a87a71fc4c10cf84fb8",
-   "empreinte_cellules": "e007e383d9df8ad5b20c5564ac53327ab518f8d6",
+   "empreinte": "886cda0def705e1293cc85b30a40f7dcef516642",
+   "empreinte_cellules": "c67244757e7f840928d4cc185f439e7d157af92c",
    "empreinte_titres": "95bf8c0231255f54da22ead36820adf68752ef84",
    "figures": 4,
-   "mots_prose": 4871,
+   "mots_prose": 4974,
    "n_cellules": 1126,
    "titres": [
     "Table des matières",
@@ -252,7 +252,7 @@
    "empreinte_cellules": "892460f550ee46608a769917ab44db64cdd6b87e",
    "empreinte_titres": "0541afd1f711cd2010034735c56699ab8ff204a3",
    "figures": 3,
-   "mots_prose": 2225,
+   "mots_prose": 2250,
    "n_cellules": 148,
    "titres": [
     "Table des matières",
@@ -271,7 +271,7 @@
    "empreinte_cellules": "6ab94a3cb0dbf416db3bb115b3dd4c8f8e984c52",
    "empreinte_titres": "a9105337d3e48b6df81c19df4c97970e98dd985d",
    "figures": 0,
-   "mots_prose": 679,
+   "mots_prose": 704,
    "n_cellules": 144,
    "titres": [
     "Table des matières",
@@ -294,18 +294,19 @@
    ]
   },
   "fr/index.html": {
-   "empreinte": "fb382da3b05e4ba4f60916f1354cf590ade75bf6",
+   "empreinte": "ddacc8a6ad33f01ab5d0caf3a0ddbc3944f86ed9",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "70d8d461a0c98e0ae3ab6542d68e79b439944aa3",
+   "empreinte_titres": "c53e6973abef17520ab93b6cc1420038d9038d1a",
    "figures": 0,
-   "mots_prose": 361,
+   "mots_prose": 366,
    "n_cellules": 0,
    "titres": [
     "Guide des politiques publiques — Côte d'Ivoire",
     "Les parties",
     "III. Les revenus du travail et de l'activité",
     "IV. Impôts, cotisations et prestations",
-    "V. Santé et éducation"
+    "V. Santé et éducation",
+    "Autres pages"
    ]
   },
   "fr/marche-travail/_salaire_minimum.html": {
@@ -313,7 +314,7 @@
    "empreinte_cellules": "758034236df1a9341d21b2762043e6047454f031",
    "empreinte_titres": "9f3b69abbdee0a66139bbb9d88dcb714404a03d6",
    "figures": 1,
-   "mots_prose": 337,
+   "mots_prose": 362,
    "n_cellules": 82,
    "titres": [
     "Table des matières",
@@ -341,7 +342,7 @@
    "empreinte_cellules": "f2914095b65e0da6e0440e2da0481b32598ff7cf",
    "empreinte_titres": "cd13aaa8b410e1fd704704299f0f6e13b62b2100",
    "figures": 0,
-   "mots_prose": 672,
+   "mots_prose": 697,
    "n_cellules": 28,
    "titres": [
     "Table des matières",
@@ -356,7 +357,7 @@
    "empreinte_cellules": "8fa82a77e4bf7148f8865522538fe3415c394dd0",
    "empreinte_titres": "5a15d4bc1cecbf41071e178a44e1a69ac9481165",
    "figures": 0,
-   "mots_prose": 378,
+   "mots_prose": 403,
    "n_cellules": 28,
    "titres": [
     "Table des matières",
@@ -371,7 +372,7 @@
    "empreinte_cellules": "7e1af1c1c1044ca6f4e8b403dd329fa1fa20fec3",
    "empreinte_titres": "275b55a9773b08c967a4fd42677b1bf53f3dc622",
    "figures": 0,
-   "mots_prose": 390,
+   "mots_prose": 415,
    "n_cellules": 28,
    "titres": [
     "Table des matières",
@@ -402,7 +403,7 @@
    "empreinte_cellules": "04600ac26a8aa7f1be3d3726b7ad40b6c46384d6",
    "empreinte_titres": "f42382a74a0d057c5bd15ecfa4f869cb4926a638",
    "figures": 0,
-   "mots_prose": 209,
+   "mots_prose": 234,
    "n_cellules": 25,
    "titres": [
     "Table des matières",
@@ -416,7 +417,7 @@
    "empreinte_cellules": "e390e07646a22f66584b0f44b510763ce4e91f79",
    "empreinte_titres": "cfd1ff07a11dcb26de2a9a0efb6ae8d8c1745448",
    "figures": 0,
-   "mots_prose": 311,
+   "mots_prose": 336,
    "n_cellules": 26,
    "titres": [
     "Table des matières",
@@ -443,7 +444,7 @@
    "empreinte_cellules": "57c94a54fd5d3ca064358904c6c069bb534fc191",
    "empreinte_titres": "77a5bc9a19fd9482b453e0266a5b395df6eab120",
    "figures": 0,
-   "mots_prose": 773,
+   "mots_prose": 798,
    "n_cellules": 39,
    "titres": [
     "Table des matières",
@@ -458,7 +459,7 @@
    "empreinte_cellules": "3d12f7f8da9796dbeeb6815ee4a28a9e5514b689",
    "empreinte_titres": "54406eed73e3d85d707e6edb1d2e41f30dce5463",
    "figures": 0,
-   "mots_prose": 765,
+   "mots_prose": 790,
    "n_cellules": 39,
    "titres": [
     "Table des matières",
@@ -473,7 +474,7 @@
    "empreinte_cellules": "eb30e2fce1177646e3b3c105bbac7f1146271fce",
    "empreinte_titres": "41401cd29289f7b1fcc338bfcde223c664135477",
    "figures": 0,
-   "mots_prose": 347,
+   "mots_prose": 372,
    "n_cellules": 25,
    "titres": [
     "Table des matières",
@@ -497,6 +498,17 @@
     "Ce que couvre ce guide",
     "Périmètre",
     "En savoir plus"
+   ]
+  },
+  "fr/verification.html": {
+   "empreinte": "43f7c42a75d99d8b9eac565e7902cc89fad24659",
+   "empreinte_cellules": "1f2e46c3f41b7532a4abf1a439d131d4a8640638",
+   "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
+   "figures": 0,
+   "mots_prose": 0,
+   "n_cellules": 66,
+   "titres": [
+    "Comment ce guide est vérifié"
    ]
   },
   "index.html": {
