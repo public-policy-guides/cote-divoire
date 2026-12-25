@@ -1268,4 +1268,6 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 ## 2026-12-26 — accord guide ↔ modèle rétabli
 - ppg-core monté à 2a9a6f2 : accord valeur 105/105, date 85/100, texte 63/63 ; `agreement.lock.yml` réécrit (PR #70).
 - 26/12 : golden recapturé (cellule TVA 2009), gel rafraîchi ; pression fiscale UEMOA (PR #71).
+- 26/12 : CI des PR activée (workflow régénéré par `ppg-deploy install`, PR #72) ; droits constatés 1924 au guide (PR #73).
+- [ ] Modèle : doublon `prelevement_communautaire_de_solidarite` : décision du 26/12 = attendre une autre rupture majeure pour grouper.
 - [ ] `tests/` (test_ipc, test_jo_corpus, test_pays) échouent à la collecte sans `uv sync --extra site --extra dev` (module `reperes_cote_ivoire` non installé) ; la CI ne tourne que sur main (pas de contrôle des PR) : ajouter `pull_request` au workflow ? (petit gain, coût CI).
