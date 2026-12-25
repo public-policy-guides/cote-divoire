@@ -3,7 +3,7 @@
   "_annexe_comptes_nation.qmd": "752be0432b871a4f9836275f6e078bdfc8bf6fd3",
   "_droits_enregistrement.qmd": "c4b716aef7a5ab425fc85021422588198b579c80",
   "_impot_revenu.qmd": "73d99d83a8c6c62945414bcb6f0f20c8468fb7fb",
-  "_impots_indirects.qmd": "1c381a2a2fcba369e4e794920a82aa40d166ee57"
+  "_impots_indirects.qmd": "2e802b599b1e926006b3704204e16f836913bd0d"
  },
  "_annexe_comptes_nation.qmd": {
   "catalog.yml": "e6b45fb666a4046b8ba793afa0a31fbff0181e04",
@@ -43,6 +43,7 @@
   "site/fr/fiscalite/_gen/indirects-douane-rendement.md": "8623ceb200fc487d5164dce9bc9be40a241c906d",
   "site/fr/fiscalite/_gen/indirects-tva-chronologie.md": "11ffdb90c23e426b30c2fd5d20ec2e916a59e694",
   "site/fr/fiscalite/_gen/indirects-tva-historique.md": "ba9ba2284621918d4cb7c65d9966eac346676549",
+  "site/fr/fiscalite/_gen/indirects-tva-taux-escalier.md": "4f942fcbd3da5b5f77f147fd1ad9909acc1a96c0",
   "site/fr/fiscalite/figdata/tec-bandes.csv": "s1:a37b0d8e536745c3c1ebbc9ab29a38a0a866a8dd",
   "site/fr/fiscalite/figdata/tec-bandes.csv.yml": "s1:bed97ba846f41f0bdbbaf71191ad5636729d83d4",
   "site/fr/fiscalite/figdata/tva-taux.csv": "s1:0c9a47937a19927f00faaef063b3c43aa0c6e342",
