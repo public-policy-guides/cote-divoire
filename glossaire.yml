@@ -15,6 +15,19 @@ entries:
         les comptes du budget local le désignent comme « impôt personnel ».
       synonymes: [capitation, impôt personnel]
 
+  - id: droits-constates
+    acronyme: null
+    statut: valide
+    references: [ci-compte-definitif-1924]
+    voir_aussi: [budget-local]
+    fr:
+      terme: Droits constatés
+      definition: >
+        Dans les comptes définitifs du budget local, montant des droits que la colonie a acquis au
+        cours de l'exercice, qu'ils aient été encaissés ou non. Les droits constatés, diminués des
+        recouvrements effectués, donnent les titres restant à recouvrer.
+      synonymes: [droits constatés au profit de la colonie]
+
   - id: budget-local
     acronyme: null
     statut: valide

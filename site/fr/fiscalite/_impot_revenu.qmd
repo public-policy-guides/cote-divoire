@@ -117,7 +117,15 @@ Trois réserves s'attachent à ces chiffres. En 1924, le compte n'enregistre que
 constatées au Trésor à Bingerville, soit 6 083 209 francs [@ci-compte-definitif-1924, p. 8] ;
 l'exposé des motifs estime les
 recouvrements effectifs à 20 913 000 francs, et ce sont ces estimations que le tableau reprend
-[@ci-compte-definitif-1924, p. XI et XIII]. En 1954, les recettes comprennent une avance du Trésor
+[@ci-compte-definitif-1924, p. XI et XIII]. Le même compte permet de mesurer l'écart entre ce que
+la colonie était en droit de percevoir et ce qu'elle a encaissé : son tableau de développement des
+recettes distingue les [droits constatés](#g-droits-constates) au profit de la colonie, les
+recouvrements effectués et les titres restant à recouvrer. Les droits constatés s'élèvent à
+19 191 299 francs, dont 13 204 091 francs d'impôts perçus sur rôles et, parmi eux, 11 723 888 francs
+d'impôt personnel ; les recouvrements constatés à Bingerville n'atteignent que 6 083 209 francs, dont
+763 472 francs d'impôt personnel, et 13 108 090 francs restent à recouvrer à la clôture
+[@ci-compte-definitif-1924, p. 12-13 et 18-19]. Un droit constaté n'est pas une recette encaissée :
+pour 1924, c'est pourtant la meilleure mesure, dans ce compte, du produit de l'impôt personnel. En 1954, les recettes comprennent une avance du Trésor
 de 489 522 278 francs, qui couvre le déficit de l'exercice [@ci-compte-definitif-1954, p. 18 et
 58]. Enfin, les comptes rangent
 l'impôt personnel sous des noms successifs (capitation, impôt personnel, cote personnelle ou minimum
