@@ -36,3 +36,7 @@ Sommes par paragraphe recalculées et égales au total d'article : Domaine, Post
 - Les « situations annexes » (« tableaux ci-annexés » des opérations restant à imputer, par chapitre) permettraient de reconstituer les recouvrements hors Bingerville par article : non dépouillées (vues 36-103, notamment 38-54 pp. 12-32, 57-65 pp. 36-52, 68-88 pp. 56-76 : à vérifier ce qu'elles contiennent). Seules les grandeurs de l'exposé citées en note sont lues.
 - Aucun exercice 1925 en ligne (BnF : 1923-24 puis 1928).
 - Pas de déflateur ni de reconstruction de total « réel » : les 20.913.000 F de l'exposé sont une estimation de l'ordonnateur, à contrôler par les annexes.
+
+
+## Droits constatés (ajout 2026-12-25)
+Le « Tableau n° 3 » (vues 38-41) porte en plus les **droits constatés** et les restes à recouvrer : saisis dans `recettes-1924-droits-constates.csv` (+ `.md`). Total général : droits constatés **19.191.299,41 F** (section I 18.907.274,86 ; section II 284.024,55), recouvré 6.083.209,18 (identique au présent fichier), reste à recouvrer 13.108.090,23. Somme des chapitres = total de section vérifiée (2026-12-25). La vraie mesure du produit fiscal 1924 est donc les droits constatés (impôt personnel : 11,7 MF constatés contre 0,76 MF recouvré à Bingerville).
