@@ -33,6 +33,10 @@
   Accord : valeur 105/120, date 85/100, texte 63/63 ; les 15 écarts restants sont les valeurs
   conventionnelles à `attestee_le` (correctif du socle attendu). Reste : PCC 0,5 % (protocole CEDEAO
   A/P1/7/96, date d'entrée en vigueur non lue) non saisi avant 2015 ; circulaire ivoirienne de 2000 non retrouvée.
+- Suite (25/12, PR #65, #66 ; modèle 2.3.7 #118) : ppg-core monté à 59f6be7, arbre du modèle recapturé
+  (`ppg-verify-all --no-render` OK) ; rattachement `tva-cgi#2` retiré (il amputait la table publiée des taux de
+  TVA du CGI et des synoptiques DGI) : le modèle cite à la place l'annexe fiscale 2025 (art. 359 du CGI).
+  Leçon : un rattachement `#n` restreint aussi les citations affichées ; vérifier les pages `_gen` après usage.
 
 ## Lacunes / à reconstituer (sources non trouvées en ligne)
 
