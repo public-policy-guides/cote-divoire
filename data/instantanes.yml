@@ -750,8 +750,11 @@ _metadonnees:
       2, champ du taux réduit limité à la viande de luxe ; taux de 18 % et 9 % inchangés),
       p. 48 du PDF - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
   tva.taux_reduit:
-    attestee_le: '2011-12-28'
     reference:
+    - Annexe fiscale à l'ordonnance n° 2008-381 du 18 décembre 2008 portant Budget
+      de l'État pour la gestion 2009, art. 2 (art. 359 du CGI complété, taux réduit
+      de 9 %), JORCI numéro spécial du 16 avril 2009, p. 5 du PDF (copie Droit-Afrique)
+      - https://www.fichier-pdf.fr/2015/09/08/rci-annexe-fiscale-2009/
     - Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (Budget 2012),
       art. 2, p. 34-35 du PDF - https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
     - Ministère du Budget, DGI, Impôts et taxes en Côte d'Ivoire (tableau synoptique),
@@ -1054,4 +1057,4 @@ tva.taux_normal:
   '1994-01-01': 0.2
   '2003-01-01': 0.18
 tva.taux_reduit:
-  '2003-01-01': 0.09
+  '2009-01-01': 0.09
