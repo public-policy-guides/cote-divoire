@@ -1,1001 +1,1033 @@
 {
- "items": [
-  {
-   "id": "ci2023ord719",
-   "type": "legislation",
-   "title": "Ordonnance n° 2023-719 du 13 septembre 2023 portant réforme des impôts sur les traitements et salaires",
-   "issued": {
-    "date-parts": [
-     [
-      2023,
-      9,
-      13
-     ]
-    ]
-   },
-   "jurisdiction": "Côte d'Ivoire",
-   "URL": "https://cotedivoirepaie.ci/wp-content/uploads/2023/10/ORDONNANCE-2023-719-DU-13-09-23-REFORME-DES-IMPOTS.pdf"
-  },
-  {
-   "id": "ci2023lf2024",
-   "type": "legislation",
-   "title": "Loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l'État pour l'année 2024 (et son annexe fiscale)",
-   "issued": {
-    "date-parts": [
-     [
-      2023,
-      12,
-      18
-     ]
-    ]
-   },
-   "jurisdiction": "Côte d'Ivoire",
-   "URL": "https://www.dgbf.ci/wp-content/uploads/2024/03/Loi-de-Finances-Portant-Budget-de-lEtat-pour-lannee-2024.pdf"
-  },
-  {
-   "id": "dgi2024impotstaxes",
-   "type": "report",
-   "author": [
+  "items": [
     {
-     "literal": "Direction générale des impôts"
-    }
-   ],
-   "title": "Impôts et taxes en Côte d'Ivoire : tableau synoptique du dispositif fiscal ivoirien",
-   "publisher": "DGI, République de Côte d'Ivoire",
-   "URL": "https://www.dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf"
-  },
-  {
-   "id": "dgi2024doctrineits",
-   "type": "report",
-   "author": [
+      "id": "ci2023ord719",
+      "type": "legislation",
+      "title": "Ordonnance n° 2023-719 du 13 septembre 2023 portant réforme des impôts sur les traitements et salaires",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            9,
+            13
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://cotedivoirepaie.ci/wp-content/uploads/2023/10/ORDONNANCE-2023-719-DU-13-09-23-REFORME-DES-IMPOTS.pdf",
+      "title-short": "Ordonnance n° 2023-719 du 13 septembre 2023"
+    },
     {
-     "literal": "Ministère des Finances et du Budget, DGI"
-    }
-   ],
-   "title": "Précisions relatives aux aménagements des impôts sur les traitements, salaires, pensions et rentes viagères à la charge des salariés (n° 00026 MFB/DGI/DLCD du 3 janvier 2024)",
-   "issued": {
-    "date-parts": [
-     [
-      2024,
-      1,
-      3
-     ]
-    ]
-   },
-   "publisher": "Direction générale des impôts, Côte d'Ivoire",
-   "URL": "https://www.dgi.gouv.ci/assets/documents/DOCTRINE%20FISCALE%202024/IMPOTS%20DIRECTS/IMPOT%20SUR%20LES%20TRAITEMENTS,%20SALAIRES,%20PENSIONS%20ET%20RENTES%20VIAGERES/N%C2%B0%2000026%20MFB%20DGI%20DLCD%20DU%2003%20JAN%202024%20Pr%C3%A9cisions%20relatives%20aux%20am%C3%A9nagements%20...%20des%20salari%C3%A9s.pdf"
-  },
-  {
-   "id": "civoirejuriste2025tva",
-   "type": "webpage",
-   "author": [
+      "id": "ci2023lf2024",
+      "type": "legislation",
+      "title": "Loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l'État pour l'année 2024 (et son annexe fiscale)",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            12,
+            18
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://www.dgbf.ci/wp-content/uploads/2024/03/Loi-de-Finances-Portant-Budget-de-lEtat-pour-lannee-2024.pdf",
+      "title-short": "Loi de finances n° 2023-1000 du 18 décembre 2023"
+    },
     {
-     "literal": "Ivoire-Juriste"
-    }
-   ],
-   "title": "TVA en Côte d'Ivoire : qui doit payer, quand et comment ? Le guide complet (taux, champ et exonérations du Code général des impôts)",
-   "container-title": "Ivoire-Juriste",
-   "issued": {
-    "date-parts": [
-     [
-      2025,
-      11
-     ]
-    ]
-   },
-   "URL": "https://blog.ivoire-juriste.com/2025/11/tva-en-cote-divoire-qui-doit-payer-quand-et-comment.html"
-  },
-  {
-   "id": "ciocde2016ci",
-   "type": "report",
-   "author": [
+      "id": "dgi2024impotstaxes",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Direction générale des impôts"
+        }
+      ],
+      "title": "Impôts et taxes en Côte d'Ivoire : tableau synoptique du dispositif fiscal ivoirien",
+      "publisher": "DGI, République de Côte d'Ivoire",
+      "URL": "https://www.dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf"
+    },
     {
-     "literal": "OCDE"
-    }
-   ],
-   "title": "De l'économie en développement à l'économie de marché émergente : les défis de la politique fiscale en Côte d'Ivoire",
-   "issued": {
-    "date-parts": [
-     [
-      2016
-     ]
-    ]
-   },
-   "publisher": "OCDE",
-   "URL": "https://www.oecd.org/content/dam/oecd/fr/publications/reports/2016/07/from-a-developing-to-an-emerging-economy-cote-d-ivoire-s-tax-policy-challenges_g17a282d/5jlwj0564cxt-fr.pdf"
-  },
-  {
-   "id": "cidgi2026tauxreduit",
-   "type": "report",
-   "author": [
+      "id": "dgi2024doctrineits",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère des Finances et du Budget, DGI"
+        }
+      ],
+      "title": "Précisions relatives aux aménagements des impôts sur les traitements, salaires, pensions et rentes viagères à la charge des salariés (n° 00026 MFB/DGI/DLCD du 3 janvier 2024)",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            3
+          ]
+        ]
+      },
+      "publisher": "Direction générale des impôts, Côte d'Ivoire",
+      "URL": "https://www.dgi.gouv.ci/assets/documents/DOCTRINE%20FISCALE%202024/IMPOTS%20DIRECTS/IMPOT%20SUR%20LES%20TRAITEMENTS,%20SALAIRES,%20PENSIONS%20ET%20RENTES%20VIAGERES/N%C2%B0%2000026%20MFB%20DGI%20DLCD%20DU%2003%20JAN%202024%20Pr%C3%A9cisions%20relatives%20aux%20am%C3%A9nagements%20...%20des%20salari%C3%A9s.pdf"
+    },
     {
-     "literal": "Direction générale des impôts"
-    }
-   ],
-   "title": "Communiqué relatif à l'entrée en vigueur du taux réduit de TVA de 9 % (ordonnance n° 2026-03 du 7 janvier 2026)",
-   "issued": {
-    "date-parts": [
-     [
-      2026,
-      1,
-      16
-     ]
-    ]
-   },
-   "publisher": "Ministère des Finances et du Budget, DGI, Côte d'Ivoire",
-   "URL": "https://www.fne.dgi.gouv.ci/uploads/communiques/pdf_696e12da46ae5_COMMUNIQUE_TAUX_REDUIT.pdf"
-  },
-  {
-   "id": "cidouanes2017tec",
-   "type": "legislation",
-   "author": [
+      "id": "civoirejuriste2025tva",
+      "type": "webpage",
+      "author": [
+        {
+          "literal": "Ivoire-Juriste"
+        }
+      ],
+      "title": "TVA en Côte d'Ivoire : qui doit payer, quand et comment ? Le guide complet (taux, champ et exonérations du Code général des impôts)",
+      "container-title": "Ivoire-Juriste",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            11
+          ]
+        ]
+      },
+      "URL": "https://blog.ivoire-juriste.com/2025/11/tva-en-cote-divoire-qui-doit-payer-quand-et-comment.html"
+    },
     {
-     "literal": "Direction générale des douanes"
-    }
-   ],
-   "title": "Circulaire n° 1883 du 12 décembre 2017 : application du tarif extérieur commun de la CEDEAO (version 2017 du Système harmonisé ; taux RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %)",
-   "issued": {
-    "date-parts": [
-     [
-      2017,
-      12,
-      12
-     ]
-    ]
-   },
-   "jurisdiction": "Côte d'Ivoire",
-   "URL": "https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf"
-  },
-  {
-   "id": "cicedeao2006tec",
-   "type": "legislation",
-   "title": "Décision A/DEC.17/01/06 du 12 janvier 2006 portant adoption du tarif extérieur commun de la CEDEAO (cinquième bande ajoutée par l'Acte additionnel A/SA.1/06/09 du 22 juin 2009)",
-   "issued": {
-    "date-parts": [
-     [
-      2006,
-      1,
-      12
-     ]
-    ]
-   },
-   "jurisdiction": "CEDEAO",
-   "URL": "https://www.douanes.ci/info/tec"
-  },
-  {
-   "id": "deloitte2024ci",
-   "type": "webpage",
-   "author": [
+      "id": "ciocde2016ci",
+      "type": "report",
+      "author": [
+        {
+          "literal": "OCDE"
+        }
+      ],
+      "title": "De l'économie en développement à l'économie de marché émergente : les défis de la politique fiscale en Côte d'Ivoire",
+      "issued": {
+        "date-parts": [
+          [
+            2016
+          ]
+        ]
+      },
+      "publisher": "OCDE",
+      "URL": "https://www.oecd.org/content/dam/oecd/fr/publications/reports/2016/07/from-a-developing-to-an-emerging-economy-cote-d-ivoire-s-tax-policy-challenges_g17a282d/5jlwj0564cxt-fr.pdf"
+    },
     {
-     "family": "Dutauziet",
-     "given": "Ursula"
-    }
-   ],
-   "title": "Côte d'Ivoire : quelles sont les nouveautés apportées par l'ordonnance n°2023-719 et par la loi de finances pour 2024 ?",
-   "container-title": "Blog Deloitte Société d'Avocats",
-   "issued": {
-    "date-parts": [
-     [
-      2024,
-      3,
-      28
-     ]
-    ]
-   },
-   "URL": "https://blog.avocats.deloitte.fr/cote-divoire-quelles-sont-les-nouveautes-apportees-par-lordonnance-n2023-719-et-par-la-loi-de-finances-pour-2024/"
-  },
-  {
-   "id": "bceaoeden",
-   "type": "dataset",
-   "author": [
+      "id": "cidgi2026tauxreduit",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Direction générale des impôts"
+        }
+      ],
+      "title": "Communiqué relatif à l'entrée en vigueur du taux réduit de TVA de 9 % (ordonnance n° 2026-03 du 7 janvier 2026)",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            16
+          ]
+        ]
+      },
+      "publisher": "Ministère des Finances et du Budget, DGI, Côte d'Ivoire",
+      "URL": "https://www.fne.dgi.gouv.ci/uploads/communiques/pdf_696e12da46ae5_COMMUNIQUE_TAUX_REDUIT.pdf"
+    },
     {
-     "literal": "BCEAO"
-    }
-   ],
-   "title": "Base de données économiques et financières (EDEN) — Comptes nationaux",
-   "URL": "https://edenpub.bceao.int/"
-  },
-  {
-   "id": "anstat2025rebasage",
-   "type": "report",
-   "author": [
+      "id": "cidouanes2017tec",
+      "type": "legislation",
+      "author": [
+        {
+          "literal": "Direction générale des douanes"
+        }
+      ],
+      "title": "Circulaire n° 1883 du 12 décembre 2017 : application du tarif extérieur commun de la CEDEAO (version 2017 du Système harmonisé ; taux RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %)",
+      "issued": {
+        "date-parts": [
+          [
+            2017,
+            12,
+            12
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf",
+      "title-short": "Circulaire n° 1883 du 12 décembre 2017"
+    },
     {
-     "literal": "ANStat"
-    }
-   ],
-   "title": "Changement de l'année de base des comptes nationaux avec le SCN 2008 (base 2015)",
-   "issued": {
-    "date-parts": [
-     [
-      2025,
-      1
-     ]
-    ]
-   },
-   "publisher": "Agence nationale de la statistique (ANStat), Côte d'Ivoire",
-   "URL": "https://www.anstat.ci/publication-details/d00dfecf740f3493b1ace3647f5b08c4513be1062802bc92148114306a6d29db85188d23b5b57ba939d259d86a200fd07d23782414d4d8f6c5264a78c0caac98"
-  },
-  {
-   "id": "anstat2025retropolation",
-   "type": "webpage",
-   "author": [
+      "id": "cicedeao2006tec",
+      "type": "legislation",
+      "title": "Décision A/DEC.17/01/06 du 12 janvier 2006 portant adoption du tarif extérieur commun de la CEDEAO (cinquième bande ajoutée par l'Acte additionnel A/SA.1/06/09 du 22 juin 2009)",
+      "issued": {
+        "date-parts": [
+          [
+            2006,
+            1,
+            12
+          ]
+        ]
+      },
+      "jurisdiction": "CEDEAO",
+      "URL": "https://www.douanes.ci/info/tec",
+      "title-short": "Décision A/DEC.17/01/06 du 12 janvier 2006"
+    },
     {
-     "literal": "ANStat"
-    }
-   ],
-   "title": "Rétropolation des comptes nationaux (base 1996 SCN 1993 non comparable à la base 2015 SCN 2008)",
-   "container-title": "Agence nationale de la statistique (ANStat), Côte d'Ivoire",
-   "URL": "https://www.anstat.ci/methodologie-details/8240069d7ed14fe5d6d2fea50b89903a4c5ea2250ff93fe908ad4967f311860e4118a53568008b22781dc133db06302b3cdda7ffb9b3487cfdd77629c73dfb4f"
-  },
-  {
-   "id": "ecofin2020pib",
-   "type": "article-newspaper",
-   "author": [
+      "id": "deloitte2024ci",
+      "type": "webpage",
+      "author": [
+        {
+          "family": "Dutauziet",
+          "given": "Ursula"
+        }
+      ],
+      "title": "Côte d'Ivoire : quelles sont les nouveautés apportées par l'ordonnance n°2023-719 et par la loi de finances pour 2024 ?",
+      "container-title": "Blog Deloitte Société d'Avocats",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            3,
+            28
+          ]
+        ]
+      },
+      "URL": "https://blog.avocats.deloitte.fr/cote-divoire-quelles-sont-les-nouveautes-apportees-par-lordonnance-n2023-719-et-par-la-loi-de-finances-pour-2024/"
+    },
     {
-     "literal": "Agence Ecofin"
-    }
-   ],
-   "title": "Côte d'Ivoire : le PIB a bondi de 38 % suite à une révision de la méthodologie de calcul",
-   "issued": {
-    "date-parts": [
-     [
-      2020,
-      3,
-      12
-     ]
-    ]
-   },
-   "URL": "https://www.agenceecofin.com/economie/1203-74730-cote-d-ivoire-le-pib-a-bondi-de-38-suite-a-une-revision-de-la-methodologie-de-calcul"
-  },
-  {
-   "id": "cidouanes2014tec",
-   "type": "legislation",
-   "author": [
+      "id": "bceaoeden",
+      "type": "dataset",
+      "author": [
+        {
+          "literal": "BCEAO"
+        }
+      ],
+      "title": "Base de données économiques et financières (EDEN) — Comptes nationaux",
+      "URL": "https://edenpub.bceao.int/"
+    },
     {
-     "literal": "Direction générale des douanes"
-    }
-   ],
-   "title": "Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 : entrée en vigueur du tarif extérieur commun de la CEDEAO au 1er janvier 2015 (RST 1 %, PCC 0,5 %, PCS 1 % à titre transitoire)",
-   "issued": {
-    "date-parts": [
-     [
-      2014,
-      12,
-      29
-     ]
-    ]
-   },
-   "jurisdiction": "Côte d'Ivoire",
-   "URL": "https://www.douanes.ci/sites/default/files/tec/circulaires/2488.pdf"
-  },
-  {
-   "id": "cidouanes2023tec",
-   "type": "legislation",
-   "author": [
+      "id": "anstat2025rebasage",
+      "type": "report",
+      "author": [
+        {
+          "literal": "ANStat"
+        }
+      ],
+      "title": "Changement de l'année de base des comptes nationaux avec le SCN 2008 (base 2015)",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            1
+          ]
+        ]
+      },
+      "publisher": "Agence nationale de la statistique (ANStat), Côte d'Ivoire",
+      "URL": "https://www.anstat.ci/publication-details/d00dfecf740f3493b1ace3647f5b08c4513be1062802bc92148114306a6d29db85188d23b5b57ba939d259d86a200fd07d23782414d4d8f6c5264a78c0caac98"
+    },
     {
-     "literal": "Direction générale des douanes"
-    }
-   ],
-   "title": "Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 : application du tarif extérieur commun de la CEDEAO (version 2022 du Système harmonisé ; taux RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %)",
-   "issued": {
-    "date-parts": [
-     [
-      2023,
-      7,
-      31
-     ]
-    ]
-   },
-   "jurisdiction": "Côte d'Ivoire",
-   "URL": "https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf"
-  },
-  {
-   "id": "ci2011af2012",
-   "type": "legislation",
-   "title": "Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 portant Budget de l'État pour l'année 2012",
-   "issued": {
-    "date-parts": [
-     [
-      2011,
-      12,
-      28
-     ]
-    ]
-   },
-   "jurisdiction": "Côte d'Ivoire",
-   "URL": "https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf"
-  },
-  {
-   "id": "ci2016af2017",
-   "type": "legislation",
-   "title": "Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l'État pour l'année 2017",
-   "issued": {
-    "date-parts": [
-     [
-      2016,
-      12,
-      8
-     ]
-    ]
-   },
-   "jurisdiction": "Côte d'Ivoire",
-   "URL": "https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf"
-  },
-  {
-   "id": "ci2018af2019",
-   "type": "legislation",
-   "title": "Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 portant Budget de l'État pour l'année 2019",
-   "issued": {
-    "date-parts": [
-     [
-      2018,
-      12,
-      28
-     ]
-    ]
-   },
-   "jurisdiction": "Côte d'Ivoire",
-   "URL": "https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf"
-  },
-  {
-   "id": "ci2023af2024",
-   "type": "legislation",
-   "title": "Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l'État pour l'année 2024",
-   "issued": {
-    "date-parts": [
-     [
-      2023,
-      12,
-      18
-     ]
-    ]
-   },
-   "jurisdiction": "Côte d'Ivoire",
-   "URL": "https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf"
-  },
-  {
-   "id": "cigouv2015ccm",
-   "type": "report",
-   "author": [
+      "id": "anstat2025retropolation",
+      "type": "webpage",
+      "author": [
+        {
+          "literal": "ANStat"
+        }
+      ],
+      "title": "Rétropolation des comptes nationaux (base 1996 SCN 1993 non comparable à la base 2015 SCN 2008)",
+      "container-title": "Agence nationale de la statistique (ANStat), Côte d'Ivoire",
+      "URL": "https://www.anstat.ci/methodologie-details/8240069d7ed14fe5d6d2fea50b89903a4c5ea2250ff93fe908ad4967f311860e4118a53568008b22781dc133db06302b3cdda7ffb9b3487cfdd77629c73dfb4f"
+    },
     {
-     "literal": "Gouvernement de Côte d'Ivoire"
-    }
-   ],
-   "title": "Communiqué du Conseil des ministres du mercredi 22 avril 2015",
-   "issued": {
-    "date-parts": [
-     [
-      2015,
-      4,
-      22
-     ]
-    ]
-   },
-   "publisher": "Gouvernement de Côte d'Ivoire",
-   "URL": "https://www.gouv.ci/uploads/publications/1429777206CCM_220415_Vf.pdf"
-  },
-  {
-   "id": "dgi2020baremeenregistrement",
-   "type": "report",
-   "author": [
+      "id": "ecofin2020pib",
+      "type": "article-newspaper",
+      "author": [
+        {
+          "literal": "Agence Ecofin"
+        }
+      ],
+      "title": "Côte d'Ivoire : le PIB a bondi de 38 % suite à une révision de la méthodologie de calcul",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            3,
+            12
+          ]
+        ]
+      },
+      "URL": "https://www.agenceecofin.com/economie/1203-74730-cote-d-ivoire-le-pib-a-bondi-de-38-suite-a-une-revision-de-la-methodologie-de-calcul"
+    },
     {
-     "literal": "Direction générale des impôts"
-    }
-   ],
-   "title": "Barème de coûts en matière d'enregistrement (actes ou opérations)",
-   "issued": {
-    "date-parts": [
-     [
-      2020,
-      5,
-      15
-     ]
-    ]
-   },
-   "publisher": "DGI, République de Côte d'Ivoire",
-   "URL": "https://www.dgi.gouv.ci/assets/documents/muation%20immobiliere/Bareme_couts_matiere_enregistrement_actes.pdf"
-  },
-  {
-   "id": "dgi2022doctrine",
-   "type": "report",
-   "author": [
+      "id": "cidouanes2014tec",
+      "type": "legislation",
+      "author": [
+        {
+          "literal": "Direction générale des douanes"
+        }
+      ],
+      "title": "Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 : entrée en vigueur du tarif extérieur commun de la CEDEAO au 1er janvier 2015 (RST 1 %, PCC 0,5 %, PCS 1 % à titre transitoire)",
+      "issued": {
+        "date-parts": [
+          [
+            2014,
+            12,
+            29
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://www.douanes.ci/sites/default/files/tec/circulaires/2488.pdf",
+      "title-short": "Circulaire n° 1687/MPMB/DGD du 29 décembre 2014"
+    },
     {
-     "literal": "Direction générale des impôts"
-    }
-   ],
-   "title": "Doctrine fiscale 2022",
-   "issued": {
-    "date-parts": [
-     [
-      2022
-     ]
-    ]
-   },
-   "publisher": "DGI, République de Côte d'Ivoire",
-   "URL": "https://dgi.gouv.ci/assets/documents/pdf/DOCTRINE_FISCALE_2022.pdf"
-  },
-  {
-   "id": "dgi2024systemefiscal",
-   "type": "report",
-   "author": [
+      "id": "cidouanes2023tec",
+      "type": "legislation",
+      "author": [
+        {
+          "literal": "Direction générale des douanes"
+        }
+      ],
+      "title": "Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 : application du tarif extérieur commun de la CEDEAO (version 2022 du Système harmonisé ; taux RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %)",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            7,
+            31
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf",
+      "title-short": "Circulaire n° 2258/MBPE/DGD du 31 juillet 2023"
+    },
     {
-     "literal": "Direction générale des impôts"
-    }
-   ],
-   "title": "Le système fiscal ivoirien",
-   "issued": {
-    "date-parts": [
-     [
-      2024
-     ]
-    ]
-   },
-   "publisher": "DGI, République de Côte d'Ivoire",
-   "URL": "https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf"
-  },
-  {
-   "id": "cicgi2026",
-   "type": "report",
-   "author": [
+      "id": "ci2011af2012",
+      "type": "legislation",
+      "title": "Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 portant Budget de l'État pour l'année 2012",
+      "issued": {
+        "date-parts": [
+          [
+            2011,
+            12,
+            28
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf",
+      "title-short": "Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011"
+    },
     {
-     "literal": "Direction générale des impôts"
-    }
-   ],
-   "title": "Code général des impôts, édition 2026 (version en ligne), Livre des droits d'enregistrement",
-   "issued": {
-    "date-parts": [
-     [
-      2026
-     ]
-    ]
-   },
-   "publisher": "DGI, République de Côte d'Ivoire",
-   "URL": "https://dgi.cgici.com/V2026/page-177.html",
-   "accessed": {
-    "date-parts": [
-     [
-      2026,
-      12,
-      3
-     ]
-    ]
-   }
-  },
-  {
-   "id": "ci-arrete-capitation-1901",
-   "type": "legislation",
-   "title": "Arrêté du 14 mai 1901 établissant un impôt de capitation sur les indigènes à la Côte d'Ivoire",
-   "container-title": "Journal officiel de la Côte d'Ivoire",
-   "issue": "13",
-   "page": "1-2",
-   "issued": {
-    "date-parts": [
-     [
-      1901,
-      7,
-      15
-     ]
-    ]
-   },
-   "jurisdiction": "Colonie de la Côte d'Ivoire",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5360859n"
-  },
-  {
-   "id": "ci-compte-definitif-1937-1940",
-   "type": "report",
-   "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercices 1937 à 1940",
-   "publisher": "Imprimerie du gouvernement",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1189428v"
-  },
-  {
-   "id": "ci-compte-definitif-1929-1932",
-   "type": "report",
-   "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercices 1929 à 1932",
-   "publisher": "Imprimerie du gouvernement",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1422108z"
-  },
-  {
-   "id": "ci-compte-definitif-1933-1936",
-   "type": "report",
-   "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercices 1933 à 1936",
-   "publisher": "Imprimerie du gouvernement",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1422109c"
-  },
-  {
-   "id": "ci-compte-definitif-1913",
-   "type": "report",
-   "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercices 1912, 1913 et 1914",
-   "publisher": "Imprimerie du gouvernement",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1422102g"
-  },
-  {
-   "id": "ci-compte-definitif-1924",
-   "type": "report",
-   "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercice 1924",
-   "publisher": "Imprimerie du gouvernement",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k14221064"
-  },
-  {
-   "id": "ci-compte-definitif-1949",
-   "type": "report",
-   "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercice 1949",
-   "publisher": "Imprimerie du gouvernement",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1189430x"
-  },
-  {
-   "id": "ci-compte-definitif-1954",
-   "type": "report",
-   "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercice 1954",
-   "publisher": "Imprimerie du gouvernement",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1189431b"
-  },
-  {
-   "id": "ci-arrete-capitation-1909",
-   "type": "legislation",
-   "title": "Arrêté n° 598 du 18 septembre 1909 fixant le taux de l'impôt de capitation par cercle pour l'année 1910",
-   "author": [
+      "id": "ci2016af2017",
+      "type": "legislation",
+      "title": "Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l'État pour l'année 2017",
+      "issued": {
+        "date-parts": [
+          [
+            2016,
+            12,
+            8
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf",
+      "title-short": "Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016"
+    },
     {
-     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
-    }
-   ],
-   "container-title": "Journal officiel de la Côte d'Ivoire",
-   "issued": {
-    "date-parts": [
-     [
-      1909,
-      9,
-      30
-     ]
-    ]
-   },
-   "page": "419",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358637j/f7.item",
-   "note": "Signé Angoulvant, Bingerville, 18 septembre 1909. JOCI du 30 septembre 1909, p. 419 (Gallica, vue 7 ; série cb32802066f). Taux de 1 F 50 à 4 F 50. L'article 1er imprime « 1909 », corrigé à la main en « 1910 » sur l'exemplaire numérisé. Lu à l'image."
-  },
-  {
-   "id": "ci-arrete-capitation-1910",
-   "type": "legislation",
-   "title": "Arrêté n° 518 du 14 septembre 1910 fixant le taux de l'impôt de capitation par cercle pour l'année 1911",
-   "author": [
+      "id": "ci2018af2019",
+      "type": "legislation",
+      "title": "Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 portant Budget de l'État pour l'année 2019",
+      "issued": {
+        "date-parts": [
+          [
+            2018,
+            12,
+            28
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf",
+      "title-short": "Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018"
+    },
     {
-     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
-    }
-   ],
-   "container-title": "Journal officiel de la Côte d'Ivoire",
-   "issued": {
-    "date-parts": [
-     [
-      1910,
-      9,
-      15
-     ]
-    ]
-   },
-   "page": "407",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358510w/f15.item",
-   "note": "Signé Angoulvant, Bingerville, 14 septembre 1910. JOCI du 15 septembre 1910, p. 407 (Gallica, vue 15 ; série cb32802066f). Taux de 1 F 50 à 4 F 50. Lu à l'image."
-  },
-  {
-   "id": "ci-arrete-capitation-1912-avril",
-   "type": "legislation",
-   "title": "Arrêté n° 322 du 23 avril 1912 fixant le taux de l'impôt de capitation, par cercle, pour l'année 1913",
-   "author": [
+      "id": "ci2023af2024",
+      "type": "legislation",
+      "title": "Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 portant Budget de l'État pour l'année 2024",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            12,
+            18
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf",
+      "title-short": "Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023"
+    },
     {
-     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
-    }
-   ],
-   "container-title": "Journal officiel de la Côte d'Ivoire",
-   "issued": {
-    "date-parts": [
-     [
-      1912,
-      4,
-      30
-     ]
-    ]
-   },
-   "page": "226-227",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t53608719/f14.item",
-   "note": "Signé Angoulvant, Bingerville, 23 avril 1912. JOCI du 30 avril 1912, p. 226-227 (Gallica, vues 14-15 ; série cb32802066f). Vise l'arrêté du GG de l'AOF du 30 décembre 1908 approuvé par dépêche ministérielle du 24 février 1909. Rapporté par l'arrêté n° 1009 bis du 26 novembre 1912. Lu à l'image."
-  },
-  {
-   "id": "aof-arrete-capitation-1912",
-   "type": "legislation",
-   "title": "Arrêté n° 1711 (2) du 21 novembre 1912 portant modification du taux de l'impôt de capitation à la Côte d'Ivoire",
-   "author": [
+      "id": "cigouv2015ccm",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Gouvernement de Côte d'Ivoire"
+        }
+      ],
+      "title": "Communiqué du Conseil des ministres du mercredi 22 avril 2015",
+      "issued": {
+        "date-parts": [
+          [
+            2015,
+            4,
+            22
+          ]
+        ]
+      },
+      "publisher": "Gouvernement de Côte d'Ivoire",
+      "URL": "https://www.gouv.ci/uploads/publications/1429777206CCM_220415_Vf.pdf"
+    },
     {
-     "literal": "Gouverneur général de l'Afrique occidentale française"
-    }
-   ],
-   "container-title": "Journal officiel de la Côte d'Ivoire",
-   "issued": {
-    "date-parts": [
-     [
-      1913,
-      2,
-      15
-     ]
-    ]
-   },
-   "page": "35",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t53616866/f3.item",
-   "note": "Signé W. Ponty, Dakar, 21 novembre 1912. Reproduit au JOCI du 15 février 1913, p. 35 (Gallica, vue 3 ; série cb32802066f). Rapporte l'arrêté n° 1311 du 30 décembre 1908 ; taux de 1 F 50 à 5 F. Numéro imprimé « 1711 » suivi d'un exposant 2. Lu à l'image."
-  },
-  {
-   "id": "ci-arrete-capitation-1912-novembre",
-   "type": "legislation",
-   "title": "Arrêté n° 1009 bis du 26 novembre 1912 fixant le taux de l'impôt de capitation pour l'année 1913",
-   "author": [
+      "id": "dgi2020baremeenregistrement",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Direction générale des impôts"
+        }
+      ],
+      "title": "Barème de coûts en matière d'enregistrement (actes ou opérations)",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            5,
+            15
+          ]
+        ]
+      },
+      "publisher": "DGI, République de Côte d'Ivoire",
+      "URL": "https://www.dgi.gouv.ci/assets/documents/muation%20immobiliere/Bareme_couts_matiere_enregistrement_actes.pdf"
+    },
     {
-     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
-    }
-   ],
-   "container-title": "Journal officiel de la Côte d'Ivoire",
-   "issued": {
-    "date-parts": [
-     [
-      1913,
-      2,
-      28
-     ]
-    ]
-   },
-   "page": "107",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5361721j/f35.item",
-   "note": "Signé Angoulvant, Dakar, 26 novembre 1912. JOCI du 28 février 1913, p. 107 (Gallica, vue 35 ; série cb32802066f). Rapporte l'arrêté local n° 322 du 23 avril 1912. Le sommaire OCR lit « 1099 bis », la page imprime « 1009 bis ». Lu à l'image."
-  },
-  {
-   "id": "ci-arrete-capitation-1913",
-   "type": "legislation",
-   "title": "Arrêté n° 581 du 14 juin 1913 fixant le taux de l'impôt de capitation pour l'année 1914",
-   "author": [
+      "id": "dgi2022doctrine",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Direction générale des impôts"
+        }
+      ],
+      "title": "Doctrine fiscale 2022",
+      "issued": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "publisher": "DGI, République de Côte d'Ivoire",
+      "URL": "https://dgi.gouv.ci/assets/documents/pdf/DOCTRINE_FISCALE_2022.pdf"
+    },
     {
-     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
-    }
-   ],
-   "container-title": "Journal officiel de la Côte d'Ivoire",
-   "issued": {
-    "date-parts": [
-     [
-      1913,
-      6,
-      15
-     ]
-    ]
-   },
-   "page": "337-338",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5360883d/f21.item",
-   "note": "Signé Angoulvant, Bingerville, 14 juin 1913. JOCI du 15 juin 1913, p. 337-338 (Gallica, vues 21-22 ; série cb32802066f). Erratum au JOCI du 30 juin 1913, p. 355 (bd6t5360884s, vue 15) : District de Boundiali 3 F 25 et non 2 F 25. Lu à l'image."
-  },
-  {
-   "id": "ci-arrete-capitation-1914",
-   "type": "legislation",
-   "title": "Arrêté n° 1222 du 12 novembre 1914 fixant le taux de l'impôt de capitation pour l'année 1915",
-   "author": [
+      "id": "dgi2024systemefiscal",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Direction générale des impôts"
+        }
+      ],
+      "title": "Le système fiscal ivoirien",
+      "issued": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "publisher": "DGI, République de Côte d'Ivoire",
+      "URL": "https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf"
+    },
     {
-     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
-    }
-   ],
-   "container-title": "Journal officiel de la Côte d'Ivoire",
-   "issued": {
-    "date-parts": [
-     [
-      1914,
-      11,
-      15
-     ]
-    ]
-   },
-   "page": "489-490",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t53607956/f27.item",
-   "note": "Signé Angoulvant, Bingerville, 12 novembre 1914. JOCI du 15 novembre 1914, p. 489-490 (Gallica, vues 27-28 ; série cb32802066f). Lu à l'image."
-  },
-  {
-   "id": "ci-arrete-impot-personnel-europeens-1917",
-   "type": "legislation",
-   "title": "Arrêté n° 910 A du 30 novembre 1917 portant création d'un impôt personnel sur les Européens",
-   "author": [
+      "id": "cicgi2026",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Direction générale des impôts"
+        }
+      ],
+      "title": "Code général des impôts, édition 2026 (version en ligne), Livre des droits d'enregistrement",
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "publisher": "DGI, République de Côte d'Ivoire",
+      "URL": "https://dgi.cgici.com/V2026/page-177.html",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            3
+          ]
+        ]
+      }
+    },
     {
-     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
-    }
-   ],
-   "container-title": "Journal officiel de la Côte d'Ivoire",
-   "issued": {
-    "date-parts": [
-     [
-      1918,
-      1,
-      31
-     ]
-    ]
-   },
-   "page": "18",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358647w/f6.item",
-   "note": "Signé M. Lapalud (lieutenant-gouverneur p. i.), Bassam, 30 novembre 1917. JOCI du 31 janvier 1918, p. 18 (Gallica, vue 6 ; série cb32802066f). 10 francs par an, à compter du 1er janvier 1918. Approuvé par arrêté du GG de l'AOF du 31 décembre 1917 rendu en Conseil du Gouvernement. Lu à l'image."
-  },
-  {
-   "id": "ci-arrete-impot-personnel-1917",
-   "type": "legislation",
-   "title": "Arrêté n° 911 A du 30 novembre 1917 fixant le taux de l'impôt personnel indigène pour l'année 1918",
-   "author": [
+      "id": "ci-arrete-capitation-1901",
+      "type": "legislation",
+      "title": "Arrêté du 14 mai 1901 établissant un impôt de capitation sur les indigènes à la Côte d'Ivoire",
+      "container-title": "Journal officiel de la Côte d'Ivoire",
+      "issue": "13",
+      "page": "1-2",
+      "issued": {
+        "date-parts": [
+          [
+            1901,
+            7,
+            15
+          ]
+        ]
+      },
+      "jurisdiction": "Colonie de la Côte d'Ivoire",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5360859n",
+      "title-short": "Arrêté du 14 mai 1901"
+    },
     {
-     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
-    }
-   ],
-   "container-title": "Journal officiel de la Côte d'Ivoire",
-   "issued": {
-    "date-parts": [
-     [
-      1918,
-      1,
-      31
-     ]
-    ]
-   },
-   "page": "18-19",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358647w/f6.item",
-   "note": "Signé M. Lapalud (lieutenant-gouverneur p. i.), Bassam, 30 novembre 1917. JOCI du 31 janvier 1918, p. 18-19 (Gallica, vues 6-7 ; série cb32802066f). Abroge l'arrêté du 14 août 1915 portant modification du taux de l'impôt de capitation. Taux de 2 F à 10 F ; population flottante 10 F. Approuvé par arrêté du GG de l'AOF du 31 décembre 1917. Lu à l'image."
-  },
-  {
-   "id": "ci-arrete-impot-personnel-1918",
-   "type": "legislation",
-   "title": "Arrêté n° 698 A du 31 octobre 1918 fixant le taux de l'impôt personnel indigène pour 1919",
-   "author": [
+      "id": "ci-compte-definitif-1937-1940",
+      "type": "report",
+      "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercices 1937 à 1940",
+      "publisher": "Imprimerie du gouvernement",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1189428v"
+    },
     {
-     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
-    }
-   ],
-   "container-title": "Journal officiel de la Côte d'Ivoire",
-   "issued": {
-    "date-parts": [
-     [
-      1918,
-      12,
-      31
-     ]
-    ]
-   },
-   "page": "477",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358658m/f11.item",
-   "note": "Signé R. Antonetti, Bingerville, 31 octobre 1918. JOCI du 31 décembre 1918, p. 477 (Gallica, vue 11 ; série cb32802066f). Maintient pour 1919 le tarif de l'arrêté n° 911 A. Approuvé par arrêté du GG du 18 décembre 1918. Lu à l'image."
-  },
-  {
-   "id": "ci-arrete-roles-capitation-1914",
-   "type": "legislation",
-   "title": "Arrêté n° 1226 du 12 novembre 1914 portant approbation de 49 rôles de l'impôt de capitation, exercice 1914",
-   "author": [
+      "id": "ci-compte-definitif-1929-1932",
+      "type": "report",
+      "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercices 1929 à 1932",
+      "publisher": "Imprimerie du gouvernement",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1422108z"
+    },
     {
-     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
-    }
-   ],
-   "container-title": "Journal officiel de la Côte d'Ivoire",
-   "issued": {
-    "date-parts": [
-     [
-      1914,
-      11,
-      15
-     ]
-    ]
-   },
-   "page": "490-491",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t53607956/f28.item",
-   "note": "JOCI du 15 novembre 1914, p. 490-491 (Gallica, vues 28-29). Vise l'arrêté du 14 mai 1901 modifié par l'arrêté du GG du 30 décembre 1908 et l'arrêté du 25 juin 1913 fixant le taux pour 1914."
-  },
-  {
-   "id": "aof-arrete-taxe-actes-1915",
-   "type": "legislation",
-   "title": "Arrêté du 8 mai 1915 établissant dans les colonies et territoires relevant du Gouvernement général de l'Afrique occidentale française, à l'exception des territoires d'administration directe du Sénégal, une taxe sur les actes et conventions, approuvé par décret du 7 septembre 1915",
-   "author": [
+      "id": "ci-compte-definitif-1933-1936",
+      "type": "report",
+      "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercices 1933 à 1936",
+      "publisher": "Imprimerie du gouvernement",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1422109c"
+    },
     {
-     "literal": "Gouverneur général de l'Afrique occidentale française"
-    }
-   ],
-   "container-title": "Bulletin officiel du Ministère des colonies",
-   "issued": {
-    "date-parts": [
-     [
-      1916
-     ]
-    ]
-   },
-   "page": "181-206",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k6471699m/f45.item",
-   "note": "Bulletin officiel du Ministère des colonies, 30e année, 1916, p. 181 et suiv. (Gallica bpt6k6471699m, vues 45-70) : rapport au Président de la République, décret du 7 septembre 1915 et arrêté annexé. Rectifié par décret du 23 décembre 1915 (même bulletin, p. 219-220, OCR). Pages 181 (bas), 182 et 184 lues à l'image ; tarif (chap. X) p. 198-199, lu à l'image."
-  },
-  {
-   "id": "ci-compte-definitif-1917-1921",
-   "type": "report",
-   "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercices 1917 à 1921",
-   "publisher": "Imprimerie du gouvernement",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k14221049"
-  },
-  {
-   "id": "aof-arrete-taxe-actes-1917",
-   "type": "legislation",
-   "title": "Décret du 4 septembre 1917 approuvant l'arrêté du gouverneur général de l'Afrique occidentale française du 14 mai 1917 modifiant celui du 8 mai 1915 établissant une taxe de timbre sur les actes et conventions, et rapport au Président de la République",
-   "author": [
+      "id": "ci-compte-definitif-1913",
+      "type": "report",
+      "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercices 1912, 1913 et 1914",
+      "publisher": "Imprimerie du gouvernement",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1422102g"
+    },
     {
-     "literal": "Président de la République française"
-    }
-   ],
-   "container-title": "Bulletin officiel du Ministère des colonies",
-   "issued": {
-    "date-parts": [
-     [
-      1917
-     ]
-    ]
-   },
-   "page": "919-934",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k62043281/f1063.item",
-   "note": "Bulletin officiel du Ministère des colonies, 31e année, 1917, n° 304, p. 919-934 (Gallica bpt6k62043281, vues 1063-1078). Rapport (p. 919-920 : entrée en application du timbre-taxe le 1er octobre 1916, sauf au Niger, 1er juin 1917), décret et arrêté du 14 mai 1917 (Dakar) refondant le tarif (chap. X, p. 926-927). Pages 919, 926 et 927 lues à l'image. Promulgué en AOF par arrêté du 2 octobre 1917 (table du JOCI 1917)."
-  },
-  {
-   "id": "aof-decret-mines-1899",
-   "type": "legislation",
-   "title": "Décret du 6 juillet 1899 portant réglementation sur la recherche et l'exploitation des mines dans les colonies ou pays de protectorat de l'Afrique continentale autres que l'Algérie et la Tunisie, promulgué en Côte d'Ivoire par arrêté du 2 janvier 1900",
-   "author": [
+      "id": "ci-compte-definitif-1924",
+      "type": "report",
+      "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercice 1924",
+      "publisher": "Imprimerie du gouvernement",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k14221064"
+    },
     {
-     "literal": "Président de la République française"
-    }
-   ],
-   "container-title": "Journal officiel de la Côte d'Ivoire",
-   "issued": {
-    "date-parts": [
-     [
-      1900,
-      1,
-      15
-     ]
-    ]
-   },
-   "page": "2-5",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5360823b/f4.item",
-   "note": "JOCI du 15 janvier 1900, p. 2-5 (Gallica bd6t5360823b, vues 2-5). Art. 25 (p. 4, lu à l'image) et art. 33 (p. 5, OCR) : la cession d'un permis de recherches ou d'exploitation donne lieu à un droit d'enregistrement ne pouvant dépasser 5 p. 100 du prix, perçu « conformément aux règles en vigueur dans la colonie »."
-  },
-  {
-   "id": "ci-arrete-enregistrement-permis-1902",
-   "type": "legislation",
-   "title": "Arrêté du 1er juillet 1902 fixant le droit d'enregistrement à percevoir sur les cessions de permis de recherches et d'exploitation",
-   "author": [
+      "id": "ci-compte-definitif-1949",
+      "type": "report",
+      "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercice 1949",
+      "publisher": "Imprimerie du gouvernement",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1189430x"
+    },
     {
-     "literal": "Gouverneur de la Côte d'Ivoire"
-    }
-   ],
-   "container-title": "Journal officiel de la Côte d'Ivoire",
-   "issued": {
-    "date-parts": [
-     [
-      1902,
-      7,
-      15
-     ]
-    ]
-   },
-   "page": "9",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t53618062/f11.item",
-   "note": "Signé Roberdeau, Bingerville, 1er juillet 1902. JOCI du 15 juillet 1902, p. 9 (Gallica bd6t53618062, vue 11 ; série cb32802066f). Vise le décret du 6 juillet 1899 sur les mines et l'arrêté du 3 avril 1891 portant création du service de l'enregistrement dans les Rivières du Sud et dépendances. Art. 1er : droit fixé à 5 % du prix de cession. Abrogé par l'arrêté du 28 février 1906. Lu à l'image."
-  },
-  {
-   "id": "ci-arrete-enregistrement-1906",
-   "type": "legislation",
-   "title": "Arrêté du 28 février 1906 modifiant l'arrêté du 3 avril 1891 sur le Service de l'Enregistrement",
-   "author": [
+      "id": "ci-compte-definitif-1954",
+      "type": "report",
+      "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercice 1954",
+      "publisher": "Imprimerie du gouvernement",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1189431b"
+    },
     {
-     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
-    }
-   ],
-   "container-title": "Journal officiel de la Côte d'Ivoire",
-   "issued": {
-    "date-parts": [
-     [
-      1906,
-      3,
-      15
-     ]
-    ]
-   },
-   "page": "106",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358674s/f10.item",
-   "note": "Signé A. Nebout (lieutenant-gouverneur p. i.), Bingerville, 28 février 1906. JOCI du 15 mars 1906, p. 106 (Gallica bd6t5358674s, vue 10). Vise l'arrêté du gouverneur de la Guinée française du 3 avril 1891 « portant création de l'enregistrement dans les Rivières du Sud et Dépendances », l'arrêté local du 1er juillet 1902 et l'arrêté du 3 juin 1905. Art. 1er : droit fixe de 1 F 50 par acte ; mutations de permis miniers : droit proportionnel à la surface, 0 F 10 par hectare (recherches) et 0 F 50 par hectare (exploitation). Abroge l'art. 6 de l'arrêté de 1891 et les arrêtés de 1902 et 1905. Lu à l'image."
-  },
-  {
-   "id": "ci-arrete-enregistrement-1905",
-   "type": "legislation",
-   "title": "Arrêté du 3 juin 1905 modifiant celui du 3 avril 1891, sur le Service de l'Enregistrement",
-   "author": [
+      "id": "ci-arrete-capitation-1909",
+      "type": "legislation",
+      "title": "Arrêté n° 598 du 18 septembre 1909 fixant le taux de l'impôt de capitation par cercle pour l'année 1910",
+      "author": [
+        {
+          "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+        }
+      ],
+      "container-title": "Journal officiel de la Côte d'Ivoire",
+      "issued": {
+        "date-parts": [
+          [
+            1909,
+            9,
+            30
+          ]
+        ]
+      },
+      "page": "419",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358637j/f7.item",
+      "note": "Signé Angoulvant, Bingerville, 18 septembre 1909. JOCI du 30 septembre 1909, p. 419 (Gallica, vue 7 ; série cb32802066f). Taux de 1 F 50 à 4 F 50. L'article 1er imprime « 1909 », corrigé à la main en « 1910 » sur l'exemplaire numérisé. Lu à l'image.",
+      "title-short": "Arrêté n° 598 du 18 septembre 1909"
+    },
     {
-     "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
-    }
-   ],
-   "container-title": "Journal officiel de la Côte d'Ivoire",
-   "issued": {
-    "date-parts": [
-     [
-      1905,
-      7,
-      15
-     ]
-    ]
-   },
-   "page": "200-201",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358665t/f4.item",
-   "note": "Signé Clozel, Bingerville, 3 juin 1905. JOCI du 15 juillet 1905, p. 200-201 (Gallica bd6t5358665t, vues 4-5 ; série cb32802066f). Vise l'arrêté du gouverneur de la Guinée française du 3 avril 1891 et l'arrêté local du 1er juillet 1902 ; Conseil d'administration entendu. Art. 1er : remplace l'art. 5 de l'arrêté de 1891 (actes notariés, jugements, actes de greffe et exploits d'huissier enregistrés par analyse sur un registre spécial ; autres actes transcrits in extenso sur un second registre). Art. 2 : droits sur les cessions de permis perçus selon l'arrêté de 1902. Art. 3 : enregistrement au fur et à mesure de la présentation, récépissé si la formalité ne peut être donnée séance tenante. Aucun tarif. Abrogé par l'arrêté du 28 février 1906. Lu à l'image (vues 4-5)."
-  },
-  {
-   "id": "ci-tarif-contributions-1908",
-   "type": "legislation",
-   "title": "Tarif des contributions et taxes locales (supplément au Journal officiel de la Côte d'Ivoire)",
-   "author": [
+      "id": "ci-arrete-capitation-1910",
+      "type": "legislation",
+      "title": "Arrêté n° 518 du 14 septembre 1910 fixant le taux de l'impôt de capitation par cercle pour l'année 1911",
+      "author": [
+        {
+          "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+        }
+      ],
+      "container-title": "Journal officiel de la Côte d'Ivoire",
+      "issued": {
+        "date-parts": [
+          [
+            1910,
+            9,
+            15
+          ]
+        ]
+      },
+      "page": "407",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358510w/f15.item",
+      "note": "Signé Angoulvant, Bingerville, 14 septembre 1910. JOCI du 15 septembre 1910, p. 407 (Gallica, vue 15 ; série cb32802066f). Taux de 1 F 50 à 4 F 50. Lu à l'image.",
+      "title-short": "Arrêté n° 518 du 14 septembre 1910"
+    },
     {
-     "literal": "Colonie de la Côte d'Ivoire"
+      "id": "ci-arrete-capitation-1912-avril",
+      "type": "legislation",
+      "title": "Arrêté n° 322 du 23 avril 1912 fixant le taux de l'impôt de capitation, par cercle, pour l'année 1913",
+      "author": [
+        {
+          "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+        }
+      ],
+      "container-title": "Journal officiel de la Côte d'Ivoire",
+      "issued": {
+        "date-parts": [
+          [
+            1912,
+            4,
+            30
+          ]
+        ]
+      },
+      "page": "226-227",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bd6t53608719/f14.item",
+      "note": "Signé Angoulvant, Bingerville, 23 avril 1912. JOCI du 30 avril 1912, p. 226-227 (Gallica, vues 14-15 ; série cb32802066f). Vise l'arrêté du GG de l'AOF du 30 décembre 1908 approuvé par dépêche ministérielle du 24 février 1909. Rapporté par l'arrêté n° 1009 bis du 26 novembre 1912. Lu à l'image.",
+      "title-short": "Arrêté n° 322 du 23 avril 1912"
+    },
+    {
+      "id": "aof-arrete-capitation-1912",
+      "type": "legislation",
+      "title": "Arrêté n° 1711 (2) du 21 novembre 1912 portant modification du taux de l'impôt de capitation à la Côte d'Ivoire",
+      "author": [
+        {
+          "literal": "Gouverneur général de l'Afrique occidentale française"
+        }
+      ],
+      "container-title": "Journal officiel de la Côte d'Ivoire",
+      "issued": {
+        "date-parts": [
+          [
+            1913,
+            2,
+            15
+          ]
+        ]
+      },
+      "page": "35",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bd6t53616866/f3.item",
+      "note": "Signé W. Ponty, Dakar, 21 novembre 1912. Reproduit au JOCI du 15 février 1913, p. 35 (Gallica, vue 3 ; série cb32802066f). Rapporte l'arrêté n° 1311 du 30 décembre 1908 ; taux de 1 F 50 à 5 F. Numéro imprimé « 1711 » suivi d'un exposant 2. Lu à l'image.",
+      "title-short": "Arrêté n° 1711 (2) du 21 novembre 1912"
+    },
+    {
+      "id": "ci-arrete-capitation-1912-novembre",
+      "type": "legislation",
+      "title": "Arrêté n° 1009 bis du 26 novembre 1912 fixant le taux de l'impôt de capitation pour l'année 1913",
+      "author": [
+        {
+          "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+        }
+      ],
+      "container-title": "Journal officiel de la Côte d'Ivoire",
+      "issued": {
+        "date-parts": [
+          [
+            1913,
+            2,
+            28
+          ]
+        ]
+      },
+      "page": "107",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5361721j/f35.item",
+      "note": "Signé Angoulvant, Dakar, 26 novembre 1912. JOCI du 28 février 1913, p. 107 (Gallica, vue 35 ; série cb32802066f). Rapporte l'arrêté local n° 322 du 23 avril 1912. Le sommaire OCR lit « 1099 bis », la page imprime « 1009 bis ». Lu à l'image.",
+      "title-short": "Arrêté n° 1009 bis du 26 novembre 1912"
+    },
+    {
+      "id": "ci-arrete-capitation-1913",
+      "type": "legislation",
+      "title": "Arrêté n° 581 du 14 juin 1913 fixant le taux de l'impôt de capitation pour l'année 1914",
+      "author": [
+        {
+          "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+        }
+      ],
+      "container-title": "Journal officiel de la Côte d'Ivoire",
+      "issued": {
+        "date-parts": [
+          [
+            1913,
+            6,
+            15
+          ]
+        ]
+      },
+      "page": "337-338",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5360883d/f21.item",
+      "note": "Signé Angoulvant, Bingerville, 14 juin 1913. JOCI du 15 juin 1913, p. 337-338 (Gallica, vues 21-22 ; série cb32802066f). Erratum au JOCI du 30 juin 1913, p. 355 (bd6t5360884s, vue 15) : District de Boundiali 3 F 25 et non 2 F 25. Lu à l'image.",
+      "title-short": "Arrêté n° 581 du 14 juin 1913"
+    },
+    {
+      "id": "ci-arrete-capitation-1914",
+      "type": "legislation",
+      "title": "Arrêté n° 1222 du 12 novembre 1914 fixant le taux de l'impôt de capitation pour l'année 1915",
+      "author": [
+        {
+          "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+        }
+      ],
+      "container-title": "Journal officiel de la Côte d'Ivoire",
+      "issued": {
+        "date-parts": [
+          [
+            1914,
+            11,
+            15
+          ]
+        ]
+      },
+      "page": "489-490",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bd6t53607956/f27.item",
+      "note": "Signé Angoulvant, Bingerville, 12 novembre 1914. JOCI du 15 novembre 1914, p. 489-490 (Gallica, vues 27-28 ; série cb32802066f). Lu à l'image.",
+      "title-short": "Arrêté n° 1222 du 12 novembre 1914"
+    },
+    {
+      "id": "ci-arrete-impot-personnel-europeens-1917",
+      "type": "legislation",
+      "title": "Arrêté n° 910 A du 30 novembre 1917 portant création d'un impôt personnel sur les Européens",
+      "author": [
+        {
+          "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+        }
+      ],
+      "container-title": "Journal officiel de la Côte d'Ivoire",
+      "issued": {
+        "date-parts": [
+          [
+            1918,
+            1,
+            31
+          ]
+        ]
+      },
+      "page": "18",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358647w/f6.item",
+      "note": "Signé M. Lapalud (lieutenant-gouverneur p. i.), Bassam, 30 novembre 1917. JOCI du 31 janvier 1918, p. 18 (Gallica, vue 6 ; série cb32802066f). 10 francs par an, à compter du 1er janvier 1918. Approuvé par arrêté du GG de l'AOF du 31 décembre 1917 rendu en Conseil du Gouvernement. Lu à l'image.",
+      "title-short": "Arrêté n° 910 A du 30 novembre 1917"
+    },
+    {
+      "id": "ci-arrete-impot-personnel-1917",
+      "type": "legislation",
+      "title": "Arrêté n° 911 A du 30 novembre 1917 fixant le taux de l'impôt personnel indigène pour l'année 1918",
+      "author": [
+        {
+          "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+        }
+      ],
+      "container-title": "Journal officiel de la Côte d'Ivoire",
+      "issued": {
+        "date-parts": [
+          [
+            1918,
+            1,
+            31
+          ]
+        ]
+      },
+      "page": "18-19",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358647w/f6.item",
+      "note": "Signé M. Lapalud (lieutenant-gouverneur p. i.), Bassam, 30 novembre 1917. JOCI du 31 janvier 1918, p. 18-19 (Gallica, vues 6-7 ; série cb32802066f). Abroge l'arrêté du 14 août 1915 portant modification du taux de l'impôt de capitation. Taux de 2 F à 10 F ; population flottante 10 F. Approuvé par arrêté du GG de l'AOF du 31 décembre 1917. Lu à l'image.",
+      "title-short": "Arrêté n° 911 A du 30 novembre 1917"
+    },
+    {
+      "id": "ci-arrete-impot-personnel-1918",
+      "type": "legislation",
+      "title": "Arrêté n° 698 A du 31 octobre 1918 fixant le taux de l'impôt personnel indigène pour 1919",
+      "author": [
+        {
+          "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+        }
+      ],
+      "container-title": "Journal officiel de la Côte d'Ivoire",
+      "issued": {
+        "date-parts": [
+          [
+            1918,
+            12,
+            31
+          ]
+        ]
+      },
+      "page": "477",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358658m/f11.item",
+      "note": "Signé R. Antonetti, Bingerville, 31 octobre 1918. JOCI du 31 décembre 1918, p. 477 (Gallica, vue 11 ; série cb32802066f). Maintient pour 1919 le tarif de l'arrêté n° 911 A. Approuvé par arrêté du GG du 18 décembre 1918. Lu à l'image.",
+      "title-short": "Arrêté n° 698 A du 31 octobre 1918"
+    },
+    {
+      "id": "ci-arrete-roles-capitation-1914",
+      "type": "legislation",
+      "title": "Arrêté n° 1226 du 12 novembre 1914 portant approbation de 49 rôles de l'impôt de capitation, exercice 1914",
+      "author": [
+        {
+          "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+        }
+      ],
+      "container-title": "Journal officiel de la Côte d'Ivoire",
+      "issued": {
+        "date-parts": [
+          [
+            1914,
+            11,
+            15
+          ]
+        ]
+      },
+      "page": "490-491",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bd6t53607956/f28.item",
+      "note": "JOCI du 15 novembre 1914, p. 490-491 (Gallica, vues 28-29). Vise l'arrêté du 14 mai 1901 modifié par l'arrêté du GG du 30 décembre 1908 et l'arrêté du 25 juin 1913 fixant le taux pour 1914.",
+      "title-short": "Arrêté n° 1226 du 12 novembre 1914"
+    },
+    {
+      "id": "aof-arrete-taxe-actes-1915",
+      "type": "legislation",
+      "title": "Arrêté du 8 mai 1915 établissant dans les colonies et territoires relevant du Gouvernement général de l'Afrique occidentale française, à l'exception des territoires d'administration directe du Sénégal, une taxe sur les actes et conventions, approuvé par décret du 7 septembre 1915",
+      "author": [
+        {
+          "literal": "Gouverneur général de l'Afrique occidentale française"
+        }
+      ],
+      "container-title": "Bulletin officiel du Ministère des colonies",
+      "issued": {
+        "date-parts": [
+          [
+            1916
+          ]
+        ]
+      },
+      "page": "181-206",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k6471699m/f45.item",
+      "note": "Bulletin officiel du Ministère des colonies, 30e année, 1916, p. 181 et suiv. (Gallica bpt6k6471699m, vues 45-70) : rapport au Président de la République, décret du 7 septembre 1915 et arrêté annexé. Rectifié par décret du 23 décembre 1915 (même bulletin, p. 219-220, OCR). Pages 181 (bas), 182 et 184 lues à l'image ; tarif (chap. X) p. 198-199, lu à l'image.",
+      "title-short": "Arrêté du 8 mai 1915"
+    },
+    {
+      "id": "ci-compte-definitif-1917-1921",
+      "type": "report",
+      "title": "Compte définitif des recettes et des dépenses du budget local de la Côte d'Ivoire, exercices 1917 à 1921",
+      "publisher": "Imprimerie du gouvernement",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k14221049"
+    },
+    {
+      "id": "aof-arrete-taxe-actes-1917",
+      "type": "legislation",
+      "title": "Décret du 4 septembre 1917 approuvant l'arrêté du gouverneur général de l'Afrique occidentale française du 14 mai 1917 modifiant celui du 8 mai 1915 établissant une taxe de timbre sur les actes et conventions, et rapport au Président de la République",
+      "author": [
+        {
+          "literal": "Président de la République française"
+        }
+      ],
+      "container-title": "Bulletin officiel du Ministère des colonies",
+      "issued": {
+        "date-parts": [
+          [
+            1917
+          ]
+        ]
+      },
+      "page": "919-934",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k62043281/f1063.item",
+      "note": "Bulletin officiel du Ministère des colonies, 31e année, 1917, n° 304, p. 919-934 (Gallica bpt6k62043281, vues 1063-1078). Rapport (p. 919-920 : entrée en application du timbre-taxe le 1er octobre 1916, sauf au Niger, 1er juin 1917), décret et arrêté du 14 mai 1917 (Dakar) refondant le tarif (chap. X, p. 926-927). Pages 919, 926 et 927 lues à l'image. Promulgué en AOF par arrêté du 2 octobre 1917 (table du JOCI 1917).",
+      "title-short": "Décret du 4 septembre 1917"
+    },
+    {
+      "id": "aof-decret-mines-1899",
+      "type": "legislation",
+      "title": "Décret du 6 juillet 1899 portant réglementation sur la recherche et l'exploitation des mines dans les colonies ou pays de protectorat de l'Afrique continentale autres que l'Algérie et la Tunisie, promulgué en Côte d'Ivoire par arrêté du 2 janvier 1900",
+      "author": [
+        {
+          "literal": "Président de la République française"
+        }
+      ],
+      "container-title": "Journal officiel de la Côte d'Ivoire",
+      "issued": {
+        "date-parts": [
+          [
+            1900,
+            1,
+            15
+          ]
+        ]
+      },
+      "page": "2-5",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5360823b/f4.item",
+      "note": "JOCI du 15 janvier 1900, p. 2-5 (Gallica bd6t5360823b, vues 2-5). Art. 25 (p. 4, lu à l'image) et art. 33 (p. 5, OCR) : la cession d'un permis de recherches ou d'exploitation donne lieu à un droit d'enregistrement ne pouvant dépasser 5 p. 100 du prix, perçu « conformément aux règles en vigueur dans la colonie ».",
+      "title-short": "Décret du 6 juillet 1899"
+    },
+    {
+      "id": "ci-arrete-enregistrement-permis-1902",
+      "type": "legislation",
+      "title": "Arrêté du 1er juillet 1902 fixant le droit d'enregistrement à percevoir sur les cessions de permis de recherches et d'exploitation",
+      "author": [
+        {
+          "literal": "Gouverneur de la Côte d'Ivoire"
+        }
+      ],
+      "container-title": "Journal officiel de la Côte d'Ivoire",
+      "issued": {
+        "date-parts": [
+          [
+            1902,
+            7,
+            15
+          ]
+        ]
+      },
+      "page": "9",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bd6t53618062/f11.item",
+      "note": "Signé Roberdeau, Bingerville, 1er juillet 1902. JOCI du 15 juillet 1902, p. 9 (Gallica bd6t53618062, vue 11 ; série cb32802066f). Vise le décret du 6 juillet 1899 sur les mines et l'arrêté du 3 avril 1891 portant création du service de l'enregistrement dans les Rivières du Sud et dépendances. Art. 1er : droit fixé à 5 % du prix de cession. Abrogé par l'arrêté du 28 février 1906. Lu à l'image.",
+      "title-short": "Arrêté du 1er juillet 1902"
+    },
+    {
+      "id": "ci-arrete-enregistrement-1906",
+      "type": "legislation",
+      "title": "Arrêté du 28 février 1906 modifiant l'arrêté du 3 avril 1891 sur le Service de l'Enregistrement",
+      "author": [
+        {
+          "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+        }
+      ],
+      "container-title": "Journal officiel de la Côte d'Ivoire",
+      "issued": {
+        "date-parts": [
+          [
+            1906,
+            3,
+            15
+          ]
+        ]
+      },
+      "page": "106",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358674s/f10.item",
+      "note": "Signé A. Nebout (lieutenant-gouverneur p. i.), Bingerville, 28 février 1906. JOCI du 15 mars 1906, p. 106 (Gallica bd6t5358674s, vue 10). Vise l'arrêté du gouverneur de la Guinée française du 3 avril 1891 « portant création de l'enregistrement dans les Rivières du Sud et Dépendances », l'arrêté local du 1er juillet 1902 et l'arrêté du 3 juin 1905. Art. 1er : droit fixe de 1 F 50 par acte ; mutations de permis miniers : droit proportionnel à la surface, 0 F 10 par hectare (recherches) et 0 F 50 par hectare (exploitation). Abroge l'art. 6 de l'arrêté de 1891 et les arrêtés de 1902 et 1905. Lu à l'image.",
+      "title-short": "Arrêté du 28 février 1906"
+    },
+    {
+      "id": "ci-arrete-enregistrement-1905",
+      "type": "legislation",
+      "title": "Arrêté du 3 juin 1905 modifiant celui du 3 avril 1891, sur le Service de l'Enregistrement",
+      "author": [
+        {
+          "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+        }
+      ],
+      "container-title": "Journal officiel de la Côte d'Ivoire",
+      "issued": {
+        "date-parts": [
+          [
+            1905,
+            7,
+            15
+          ]
+        ]
+      },
+      "page": "200-201",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358665t/f4.item",
+      "note": "Signé Clozel, Bingerville, 3 juin 1905. JOCI du 15 juillet 1905, p. 200-201 (Gallica bd6t5358665t, vues 4-5 ; série cb32802066f). Vise l'arrêté du gouverneur de la Guinée française du 3 avril 1891 et l'arrêté local du 1er juillet 1902 ; Conseil d'administration entendu. Art. 1er : remplace l'art. 5 de l'arrêté de 1891 (actes notariés, jugements, actes de greffe et exploits d'huissier enregistrés par analyse sur un registre spécial ; autres actes transcrits in extenso sur un second registre). Art. 2 : droits sur les cessions de permis perçus selon l'arrêté de 1902. Art. 3 : enregistrement au fur et à mesure de la présentation, récépissé si la formalité ne peut être donnée séance tenante. Aucun tarif. Abrogé par l'arrêté du 28 février 1906. Lu à l'image (vues 4-5).",
+      "title-short": "Arrêté du 3 juin 1905"
+    },
+    {
+      "id": "ci-tarif-contributions-1908",
+      "type": "legislation",
+      "title": "Tarif des contributions et taxes locales (supplément au Journal officiel de la Côte d'Ivoire)",
+      "author": [
+        {
+          "literal": "Colonie de la Côte d'Ivoire"
+        }
+      ],
+      "container-title": "Journal officiel de la Côte d'Ivoire",
+      "issued": {
+        "date-parts": [
+          [
+            1908,
+            12,
+            31
+          ]
+        ]
+      },
+      "page": "I-VII",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5361731w/f29.item",
+      "note": "Supplément relié à la suite du JOCI du 31 décembre 1908 (Gallica bd6t5361731w, vues 29-35, p. [I]-VII ; série cb32802066f). P. [I] : impôt de capitation (arrêté du 14 mai 1901), dû pour chaque habitant indigène de plus de dix ans, « fixée à 2 fr. 50 par an » ; patentes (arrêtés des 26/02/1904 et 3/07/1906), licences. P. V : droits d'enregistrement, « un franc cinquante centimes par acte (arrêtés des 3 avril 1891 et 28 février 1906) », mutations de permis miniers 0,10 F/ha (recherches) et 0,50 F/ha (exploitation) (arrêté du 28/02/1906) ; droits de greffe (arrêté du 27 août 1894), droits fixes par acte de 0 F 75 (I) à 12 F (IV). Lu à l'image (vues 29 et 33).",
+      "title-short": "Tarif des contributions et taxes locales (1908)"
+    },
+    {
+      "id": "uemoa2015aa01",
+      "type": "legislation",
+      "title": "Acte additionnel n° 01/2015/CCEG/UEMOA du 19 janvier 2015 instituant un Pacte de convergence, de stabilité, de croissance et de solidarité entre les États membres de l'UEMOA",
+      "issued": {
+        "date-parts": [
+          [
+            2015,
+            1,
+            19
+          ]
+        ]
+      },
+      "jurisdiction": "UEMOA",
+      "URL": "https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20Additionnel%20n%C2%B0%2001-2015%20instutuant%20un%20pacte%20de%20convegeance....pdf",
+      "note": "art. 8 (pression fiscale, critère de second rang, norme de 20 %)",
+      "title-short": "Acte additionnel n° 01/2015/CCEG/UEMOA du 19 janvier 2015"
+    },
+    {
+      "id": "uemoa2022dec01",
+      "type": "legislation",
+      "title": "Décision n° 01/2022/CM/UEMOA du 24 juin 2022 portant harmonisation du contenu de l'agrégat recettes fiscales des critères de convergence (Bulletin officiel de l'UEMOA n° 113)",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            6,
+            24
+          ]
+        ]
+      },
+      "jurisdiction": "UEMOA",
+      "URL": "https://www.uemoa.int/sites/default/files/bibliotheque/bulletin-officiel-ndeg113-de-luemoa-deuxieme-trimestre-2022.pdf",
+      "note": "annexe, section III (règles de calcul)",
+      "title-short": "Décision n° 01/2022/CM/UEMOA du 24 juin 2022"
+    },
+    {
+      "id": "uemoa2020declpacte",
+      "type": "legislation",
+      "title": "Déclaration de la Conférence des chefs d'État et de gouvernement de l'UEMOA sur le Pacte de convergence, de stabilité, de croissance et de solidarité, Abidjan, 27 avril 2020",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            4,
+            27
+          ]
+        ]
+      },
+      "jurisdiction": "UEMOA",
+      "URL": "https://www.tralac.org/documents/resources/covid-19/regional/3436-declaration-of-the-waemu-conference-of-heads-of-state-and-government-on-the-convergence-stability-growth-and-solidarity-pact-27-april-2020/file.html",
+      "note": "« suspend temporairement l'application » du Pacte (copie tralac)",
+      "title-short": "Déclaration de la Conférence des chefs d'État de l'UEMOA du 27 avril 2020"
     }
-   ],
-   "container-title": "Journal officiel de la Côte d'Ivoire",
-   "issued": {
-    "date-parts": [
-     [
-      1908,
-      12,
-      31
-     ]
-    ]
-   },
-   "page": "I-VII",
-   "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5361731w/f29.item",
-   "note": "Supplément relié à la suite du JOCI du 31 décembre 1908 (Gallica bd6t5361731w, vues 29-35, p. [I]-VII ; série cb32802066f). P. [I] : impôt de capitation (arrêté du 14 mai 1901), dû pour chaque habitant indigène de plus de dix ans, « fixée à 2 fr. 50 par an » ; patentes (arrêtés des 26/02/1904 et 3/07/1906), licences. P. V : droits d'enregistrement, « un franc cinquante centimes par acte (arrêtés des 3 avril 1891 et 28 février 1906) », mutations de permis miniers 0,10 F/ha (recherches) et 0,50 F/ha (exploitation) (arrêté du 28/02/1906) ; droits de greffe (arrêté du 27 août 1894), droits fixes par acte de 0 F 75 (I) à 12 F (IV). Lu à l'image (vues 29 et 33)."
-  },
-  {
-   "id": "uemoa2015aa01",
-   "type": "legislation",
-   "title": "Acte additionnel n° 01/2015/CCEG/UEMOA du 19 janvier 2015 instituant un Pacte de convergence, de stabilité, de croissance et de solidarité entre les États membres de l'UEMOA",
-   "issued": {
-    "date-parts": [
-     [
-      2015,
-      1,
-      19
-     ]
-    ]
-   },
-   "jurisdiction": "UEMOA",
-   "URL": "https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20Additionnel%20n%C2%B0%2001-2015%20instutuant%20un%20pacte%20de%20convegeance....pdf",
-   "note": "art. 8 (pression fiscale, critère de second rang, norme de 20 %)"
-  },
-  {
-   "id": "uemoa2022dec01",
-   "type": "legislation",
-   "title": "Décision n° 01/2022/CM/UEMOA du 24 juin 2022 portant harmonisation du contenu de l'agrégat recettes fiscales des critères de convergence (Bulletin officiel de l'UEMOA n° 113)",
-   "issued": {
-    "date-parts": [
-     [
-      2022,
-      6,
-      24
-     ]
-    ]
-   },
-   "jurisdiction": "UEMOA",
-   "URL": "https://www.uemoa.int/sites/default/files/bibliotheque/bulletin-officiel-ndeg113-de-luemoa-deuxieme-trimestre-2022.pdf",
-   "note": "annexe, section III (règles de calcul)"
-  },
-  {
-   "id": "uemoa2020declpacte",
-   "type": "legislation",
-   "title": "Déclaration de la Conférence des chefs d'État et de gouvernement de l'UEMOA sur le Pacte de convergence, de stabilité, de croissance et de solidarité, Abidjan, 27 avril 2020",
-   "issued": {
-    "date-parts": [
-     [
-      2020,
-      4,
-      27
-     ]
-    ]
-   },
-   "jurisdiction": "UEMOA",
-   "URL": "https://www.tralac.org/documents/resources/covid-19/regional/3436-declaration-of-the-waemu-conference-of-heads-of-state-and-government-on-the-convergence-stability-growth-and-solidarity-pact-27-april-2020/file.html",
-   "note": "« suspend temporairement l'application » du Pacte (copie tralac)"
-  }
- ]
+  ]
 }
