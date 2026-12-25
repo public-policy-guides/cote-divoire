@@ -24,7 +24,7 @@ Licence : code sous AGPL v3 ou ultérieure, contenu sous CC BY-SA 4.0.
 
 Guide des politiques publiques — dépôt de la **Côte d'Ivoire** : registre des sources, fiscalité (impôt sur le
 revenu), Journal officiel. Bâti sur le cœur réutilisable
-`socle-socio-fiscal` (shared core, private) — ce dépôt ne contient que le
+`ppg-core` (dépôt `public-policy-guides/core`, ex-socle-socio-fiscal) — ce dépôt ne contient que le
 spécifique ivoirien.
 
 Ce dépôt est né pour **éprouver le socle sur un pays neuf** : il importe le cœur générique sans le
@@ -41,7 +41,7 @@ modifier et monte une première page (l'impôt sur le revenu).
 ### Installation
 
 ```bash
-uv sync            # tire le cœur socle-socio-fiscal (dépôt privé, via git SSH)
+uv sync            # tire le cœur ppg-core et ppg-core-uemoa
 ```
 
 ### Build du site
