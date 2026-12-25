@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "id": "95fNmzYYw6",
+      "name": "Surveiller correctif ppg-agreement core",
+      "description": "Surveiller correctif ppg-agreement core",
+      "schedule": "30m",
+      "scheduleType": "interval",
+      "intervalMs": 1800000,
+      "subagent_type": "general-purpose",
+      "prompt": "Tâche récurrente (toutes les 30 min), dépôt /home/benjello/projets/public-policy-guides/cote-divoire. Budget : 20 min par passage.\n\n0. Si le fichier /home/benjello/projets/public-policy-guides/cote-divoire/.claude/agreement-attestee.done existe : réponds « déjà fait » et arrête-toi immédiatement.\n\n1. Vérifier si le correctif de `ppg-agreement` qui tient compte de `attestee_le` (valeur conventionnelle du modèle antérieure à la première saisie du guide ; backlog core SOC-10) est publié sur core main :\n   `cd /home/benjello/projets/public-policy-guides/core && git fetch -q && git log origin/main --oneline | head -15`\n   Référence : au 25/12, main était à d4fe508 (#97) ; la seule mention attestee était #84 (simple proposition au backlog, PAS le correctif). Cherche un commit postérieur à d4fe508 qui modifie le code de ppg-agreement (`git log d4fe508..origin/main --stat | grep -i agreement`, et `git log d4fe508..origin/main -i --grep=attestee`). Si absent : réponds en une ligne « pas encore publié (main = <sha>) » et arrête-toi.\n\n2. S'il est publié, dans cote-divoire (toujours `uv run`) :\n   - `git checkout main && git pull -q`, branche `agreement-attestee`.\n   - `uv lock --upgrade-package ppg-core`\n   - `uv run ppg-agreement` — attendu : valeur 105/105 (texte 63/63 ; date ≥ 85). Si le résultat diffère de l'attendu, NE PAS committer : décris l'écart, crée quand même le fichier .done avec le constat, et arrête-toi.\n   - `uv run ppg-agreement --write-lock`\n   - commit des seuls `uv.lock` et `agreement.lock.yml` (message : « ppg-core : accord valeur avec attestee_le (planchers relevés) »), push, `gh pr create`, attendre la CI (`gh pr checks --watch`), fusionner (`gh pr merge --merge --delete-branch`, `--admin` si relecture requise) si verte ou si les seuls échecs sont identiques sur main (à constater).\n   - Mettre à jour `.claude/reprise.md` (section « Décisions attendues » : fait, n° de PR, chiffres) et `docs/notes/backlog-ci.md` si le point y figure.\n   - Créer le fichier .done (contenu : date, PR, chiffres) pour arrêter les passages suivants.\n\nNe touche à rien d'autre. Signale reports et lacunes dans ton compte rendu.",
+      "max_turns": 40,
+      "isolated": false,
+      "enabled": true,
+      "createdAt": "2026-12-25T09:17:17.003Z",
+      "runCount": 2,
+      "lastStatus": "success",
+      "lastRun": "2026-12-25T10:17:29.410Z",
+      "nextRun": "2026-12-25T10:17:34.408Z"
+    }
+  ]
+}

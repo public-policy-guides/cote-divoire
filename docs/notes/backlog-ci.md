@@ -984,7 +984,7 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   1913 (55 articles, total 8 947 144,52 F = somme ; sondé à l'image vue 143), 1924 (attention : recouvrements de Bingerville
   seulement, ~20,9 MF réels selon l'exposé), 1937 (récapitulatif + ch. I ; partiel), 1949 et 1954 (récapitulatifs ; unité
   « francs », CFA non imprimé). Sondages restant à faire : 1937, 1949, 1954.
-- [ ] Saisies : détail 1937 ch. II-XI (vues 88-95) ; annexes 1924 (opérations hors Bingerville, vues 36-103) ; détail 1954.
+- [ ] Saisies : détail 1937 ch. II-XI **fait (dépenses complètes ch. I-XXI + Tableaux 6-9, 25/12)** ; annexes 1924 (opérations hors Bingerville, vues 36-103) ; détail 1954.
 - [ ] Enregistrement colonial (`docs/notes/budget-local-ci/enregistrement-colonial.md`, partiel) : « Droits d'enregistrement et
   de greffe » au budget local dès 1904 (OCR) ; lus : 1909 4 230,05 F, 1910 6 785,32, 1911 2 559,28, 1912 2 664,27, 1913
   2 369,50 F (droits fixes ; passage aux droits proportionnels « à l'étude » en 1912). Texte fondateur (décret AOF ou arrêté
@@ -1028,7 +1028,7 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - [ ] Capitation, suite (`capitation-taux-1915.md` § Reports) : arrêté GG du 21/11/1912 (taux extrêmes) et GG du 30/09/1908 ;
   discordance de visas 30 sept. / 30 déc. 1908 ; arrêté du 25/06/1913 (taux 1914) ; série annuelle 1909-1920 ; total 8 542,50 F
   de l'arrêté n° 1226 (vue 29, OCR). Mise en garde : `gallica_openapi.py chercher` muet alors que l'OCR contient le mot.
-- [ ] Détail 1937 ch. II-XI.
+- [x] Détail 1937 ch. II-XI (fait, 25/12 ; voir `depenses-1937.md`).
 
 ## 2026-12-22 (suite 26) — capitation 1914
 
@@ -1186,7 +1186,7 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   de gauche + page de droite). Contrôles somme = total : crédits et mandats du chapitre Ier ✓, sauf un écart de
   500 F signé non résolu (colonne « effectués par chapitre » imprime 316 691,69 contre 316 191,69 = somme des
   articles et colonne mandats).
-- [ ] **Statut : partiel.** Reste à saisir : chapitres II à XX (vues 96-127, ~19 chapitres repérés par leurs titres OCR
+- [x] *(périmé : saisie complète le 2026-12-25, Tableaux 6-9 compris)* Reste à saisir : chapitres II à XX (vues 96-127, ~19 chapitres repérés par leurs titres OCR
   seulement — Gouvernement, Services d'administration générale, Travaux publics, Services d'intérêt social, Dépenses
   diverses…, non confirmés à l'image), puis les totaux par section et la récapitulation (vue ≈ 126-127), puis le
   rapprochement avec la colonne dépenses du récapitulatif général (Tableau n° 2, vue 81/p. 74, non saisie côté
