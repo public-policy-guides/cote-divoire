@@ -7,7 +7,6 @@ Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont 
 - l. 634 / 1273 : modèle, doublon `prelevement_communautaire_de_solidarite` (décision du 25/12 : attendre une rupture majeure).
 - l. 609-611 : prolonger `ci-tofe-recettes` / `ci-recettes-fiscales` à 2024 (miroir 2025-03-19) quand une page l'emploie.
 - l. 111-121 : rendement de l'ITS et de la TVA (`plan-macro.yml`, `serie_rendement` vide pour la TVA) à reconstituer (DGI).
-- l. 81-103 : reports accises (frise de la TVA faite le 25/12) (directives 03/2009 et 01/2017 absentes de `dispositifs/droits-accises.yml`).
 - l. 637 : taux AT avant 1999 ; l. 912 : partage 50/50 CMU et date des premiers prélèvements (modèle).
 - l. 953-954 : branchement CEQ / `bourses-scolaires` au modèle (reporté).
 - l. 707-731, 781 : coûts unitaires de soin, effectifs de boursiers (RAP 2021).
@@ -115,6 +114,9 @@ Le socle fournit `socle.frise` (figures en escalier de valeurs datées), mais **
   sortie-usine hors TVA (art. 4). Tabacs : directive 01/2017/CM/UEMOA, fourchette 50-150 %
   (art. 6), transposition au 31 décembre 2019 ; abroge 03/98 pour les tabacs (vérifiée). Même note ;
   à reporter dans le dispositif.
+  **Fait (2026-12-25)** : section « Le cadre communautaire » de `_droits_accises.qmd` (directives 03/98, 03/2009, 01/2017 ;
+  intitulés et articles relus sur les PDF : 03/2009 pdftotext, 01/2017 OCR) ; références `uemoa1998dir03`, `uemoa2009dir03`,
+  `uemoa2017dir01`. Le dispositif garde les seuls textes nationaux (une directive ne s'applique pas directement).
 - **Barème de l'IR** : un seul état daté disponible (ITS 2024). Les barèmes antérieurs (IS, CN, IGR
   avant 2024) ne sont pas retrouvés (cf. lacunes ci-dessus) → pas de frise IGR→ITS possible pour
   l'instant. À reconstituer via les JO pour permettre une frise du taux marginal supérieur.

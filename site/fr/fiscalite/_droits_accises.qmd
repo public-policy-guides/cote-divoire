@@ -2,6 +2,20 @@
 
 Les **droits d'accises** sont des taxes spécifiques qui frappent certains produits : tabacs, boissons, produits pétroliers et d'autres biens désignés par la loi. Taux et produits visés sont rattachés aux textes qui les fixent.
 
+## Le cadre communautaire {#sec-accises-uemoa}
+
+Les droits d'accises de la Côte d'Ivoire s'inscrivent dans un cadre harmonisé par l'UEMOA. La
+directive de 1998 fixe l'assiette commune, le prix de vente sortie-usine hors taxe sur la valeur
+ajoutée [@uemoa1998dir03]. Modifiée en 2009, elle impose de taxer les boissons (hors eau) et les
+tabacs, permet de taxer au plus six autres produits d'une liste communautaire (café, cola, farines
+de blé, huiles, thé, armes, parfumerie et cosmétiques, sachets plastiques, marbres, or, pierres
+précieuses, véhicules de 13 chevaux et plus) et encadre chaque taux par une fourchette : de 15 à
+50 % pour les boissons alcoolisées, de 5 à 15 % pour la parfumerie et les cosmétiques, par
+exemple [@uemoa2009dir03]. Pour les tabacs, une directive de 2017 abroge ces dispositions et fixe le
+droit ad valorem entre 50 % et 150 %, à transposer au plus tard le 31 décembre 2019
+[@uemoa2017dir01]. Une directive ne s'applique pas directement : les taux en vigueur sont ceux que
+fixent le Code général des impôts et les lois de finances ivoiriennes, présentés ci-dessous.
+
 ## Les taux et tarifs en vigueur {#sec-accises-taux}
 
 Les taux et tarifs ci-dessous sont ceux en vigueur au 1^er^ janvier 2026, avec le texte qui les a fixés.
