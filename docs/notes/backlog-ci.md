@@ -1263,3 +1263,4 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - 1924 : « Subvention de l'État en compensation des dégrèvements (décret du 14 janv. 1918, tirailleurs) » : ligne présente, **vide aux deux colonnes** (prévu et recouvré), aussi dans les droits constatés.
 - 1913 : seule la subvention du Gouvernement général (1.900.000 F), sans compensation.
 - Conclusion : pas de série de compensation ; la ligne 1924 est vide. Absence d'une ligne dans un CSV ≠ absence au compte (détail article par article de 1954, vues 458-468, non saisi). Report : si besoin, lire ces vues pour 1954/1949.
+- 2026-12-25 : comparaison Cogneau faite à l'échelle de l'AOF (aucune série CI) : `budget-local-ci/comparaison-cogneau.md` (part CI 13,5 % en 1913, 19,6 % en 1937 ; 1949/1954 : unité FF/F CFA à établir). Report : lire l'unité dans l'annexe HAL hal-03105552 ; PSE 2021-62 si accord de diffusion.
