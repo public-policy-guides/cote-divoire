@@ -1249,13 +1249,13 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - Tabacs : ne plus citer la directive 03/98 après 2019 (directive 01/2017, 50-150 %, depuis le 31/12/2019) — vérifier les dispositifs.
 - Pression fiscale : dire si le taux suit la définition de 2022 (décision 01/2022) ; dater tout critère de convergence (pacte suspendu en 2020 : pas de « non-respect ») ; ratio masse salariale/recettes fiscales après 2022 non comparable sans le dire.
 - ~~Retirer les entrées `socle-socio-fiscal` de `.claude/settings.local.json`~~ fait (25/12, local).
-- Accord guide ↔ modèle : attend le correctif ppg-agreement (attestee_le) sur core main ; vérification automatique toutes les 30 min (tâche programmée), roadmap prévenue (wt_qt4k2ru85qs4).
+- ~~Accord guide ↔ modèle : attend le correctif ppg-agreement (attestee_le)~~ fait (26/12, PR #70) : ppg-core 2a9a6f2, valeur 105/105 (15 valeurs conventionnelles attestées non comptées), texte 63/63 (taux réduit 2009 rattaché à l'annexe fiscale 2009 : `etapes: tva-2009#1`), seuils réécrits ; tâche programmée arrêtée.
 
 ## 2026-12-25 (soir) — budget local 1937 clos, 1924 : droits constatés
 
 - Budget 1937 : dépenses (ch. I-XXI), Tableaux 6-9 saisis/lus ; il ne reste que deux points sans source (6.000.000 F de la caisse de réserve ; textes des arrêtés locaux, payants/papier). Poussé sur main.
 - **Découverte** : le « Tableau n° 3 » de 1924 (vues 38-41, `bpt6k14221064`) porte une colonne « droits constatés » (et restes à recouvrer, comparaisons) absente de `recettes-1924.csv` (impôt personnel : droits constatés 11.723.887,50 contre 763.472 recouvrés à Bingerville). **Fait** : `recettes-1924-droits-constates.csv` (118 lignes ; droits constatés 19.191.299,41 F, recouvré 6.083.209,18 = CSV existant, sommes vérifiées). Reports : écart non élucidé de 62.909,07 F entre droits constatés ch. I (13.204.090,93) et recouvrement de l'exposé (13.267.000, tableau n° 1) ; en moins de 259.000 imprimé pour 250.000 (ch. II art. 4 §1, incertain) ; ch. VII art. 1 §3 « Agences spéciales » 27.081,19 F de droits sans sens précisé ; tableaux « restes à recouvrer par exercice » (1915-1922) seulement en notes ; intégrer les droits constatés au guide (page recettes coloniales) à décider. Les vues 42-103 (relevés annexes) restent non dépouillées (utilité faible).
-- Correctif `attestee_le` de `ppg-agreement` : toujours absent de core main (3012742) ; tâche programmée 30 min (`.pi/subagent-schedules/`), arrêt par `.claude/agreement-attestee.done`.
+- ~~Correctif `attestee_le` de `ppg-agreement`~~ monté le 26/12 (PR #70).
 
 ## 2026-12-25 (nuit) — « compensation » remontée de 1954 à 1913 (dans les CSV saisis, sans nouvelle lecture d'image)
 - 1954, 1949 : aucune ligne « compensation » ni « dégrèvement » ; seules des contributions/subventions du budget général (1954 : 1.036.514.008 F ch. 26 ; 1949 : ch. 6, 736.856.000 F) — nature différente, non assimilable.
@@ -1264,3 +1264,7 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - 1913 : seule la subvention du Gouvernement général (1.900.000 F), sans compensation.
 - Conclusion : pas de série de compensation ; la ligne 1924 est vide. Absence d'une ligne dans un CSV ≠ absence au compte (détail article par article de 1954, vues 458-468, non saisi). Report : si besoin, lire ces vues pour 1954/1949.
 - 2026-12-25 : comparaison Cogneau faite à l'échelle de l'AOF (aucune série CI) : `budget-local-ci/comparaison-cogneau.md` (part CI 13,5 % en 1913, 19,6 % en 1937 ; 1949/1954 : unité lue : F CFA après 1945 (part 9,6 % en 1949, 11,1 % en 1954/55), à confirmer sur le classeur). Report : lire l'unité dans l'annexe HAL hal-03105552 ; PSE 2021-62 si accord de diffusion.
+
+## 2026-12-26 — accord guide ↔ modèle rétabli
+- ppg-core monté à 2a9a6f2 : accord valeur 105/105, date 85/100, texte 63/63 ; `agreement.lock.yml` réécrit (PR #70).
+- [ ] `tests/` (test_ipc, test_jo_corpus, test_pays) échouent à la collecte sans `uv sync --extra site --extra dev` (module `reperes_cote_ivoire` non installé) ; la CI ne tourne que sur main (pas de contrôle des PR) : ajouter `pull_request` au workflow ? (petit gain, coût CI).
