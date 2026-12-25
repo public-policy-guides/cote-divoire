@@ -133,6 +133,13 @@ impôts que l'annexe de 1996 range hors de la TVA ; on retient l'annexe, plus r�
 l'impôt sur le revenu, le ratio au PIB rapporte chaque année au PIB publié dans le même rapport
 (ancienne base des comptes nationaux).
 
+Avant 1986, les rapports du FMI ne donnent que l'agrégat des « taxes générales » sur les biens et
+services, sans isoler la TVA. Une étude de la Banque mondiale de 1987 en donne seulement la part dans les
+recettes fiscales, d'après le Centre ivoirien de recherches économiques et sociales : la TVA à l'importation
+en représente 14,4 % en 1975, 14,3 % en 1980 et 11,7 % en 1982 ; la TVA intérieure, 8,9 %, 8,8 % et
+12,1 % ; la taxe sur les prestations de services, 5,0 %, 5,9 % et 6,9 % [@bm1987drd227, tabl. 4, p. 24 du PDF].
+En 1982, la part de la TVA intérieure dépasse pour la première fois celle de la TVA à l'importation.
+
 ```{python}
 #| echo: false
 #| output: asis

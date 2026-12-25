@@ -1082,6 +1082,33 @@
       "URL": "https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/DIRECTIVE/Directive%20n%C2%B0%2001-2017-CM-UEMOA%20portant%20harmonisation%20l%C3%A9gislations%20des%20Etats%20membre%20en%20mati%C3%A8re%20droits%20d'accise.pdf",
       "note": "art. 6 (taux de 50 % à 150 %), 7 (abrogation pour les tabacs) et 8 (transposition au 31 décembre 2019)",
       "title-short": "Directive n° 01/2017/CM/UEMOA du 22 décembre 2017"
+    },
+    {
+      "id": "bm1987drd227",
+      "type": "report",
+      "author": [
+        {
+          "family": "Heian",
+          "given": "R."
+        },
+        {
+          "family": "Monson",
+          "given": "T."
+        }
+      ],
+      "title": "The Value-Added Tax in the Côte d'Ivoire",
+      "collection-title": "Development Research Department Discussion Paper",
+      "number": "DRD-227",
+      "publisher": "Banque mondiale",
+      "issued": {
+        "date-parts": [
+          [
+            1987,
+            2
+          ]
+        ]
+      },
+      "URL": "https://documents1.worldbank.org/curated/en/632961468770351612/pdf/multi-page.pdf"
     }
   ]
 }
