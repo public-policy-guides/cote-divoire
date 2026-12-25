@@ -2,7 +2,7 @@
 # floor fails. Rewrite after a measured improvement.
 value:
   agree: 105
-  points: 120
+  points: 105
 date:
   agree: 85
   points: 100

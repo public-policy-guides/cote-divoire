@@ -104,6 +104,7 @@ etapes:
         url: https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
 
   - periode: à partir de 2009 (taux réduit de 9 %)
+    id: tva-2009
     nature: >
       Pour lutter contre la cherté de la vie, deux ordonnances de 2008 avaient appliqué un taux réduit
       temporaire de 9 % au lait, à l'huile de palme raffinée et au sucre (ordonnance n° 2008-219 du
@@ -178,4 +179,7 @@ parametres:
     # la gestion 2009, mesures temporaires de 2008 expirées au 31/12/2008), le texte n'en porte pas.
     # 2026-01-17 : date d'EFFET (ordonnance n° 2026-03 signée le 07/01, publiée le 16/01, « en vigueur à
     # compter du samedi 17 janvier 2026 », communiqué DGI du 16/01/2026) : taux inchangé, champ étendu.
+    # Rattachement : le taux de 2009 est fixé par l'annexe fiscale pour 2009 (1er texte de l'étape) ;
+    # l'annexe fiscale pour 2011 (art. 4) n'en étend que le champ.
+    etapes: {"2009-01-01": tva-2009#1}
     valeurs: {"2009-01-01": 0.09, "2026-01-17": 0.09}
