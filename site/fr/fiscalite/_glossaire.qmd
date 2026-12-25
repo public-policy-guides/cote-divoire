@@ -44,6 +44,14 @@ Droit d'enregistrement d'un montant forfaitaire, indépendant de la valeur de l'
 
 *Voir aussi :* [Droits d'enregistrement](#g-droits-enregistrement).
 
+## Droits constatés {#g-droits-constates}
+
+Dans les comptes définitifs du budget local, montant des droits que la colonie a acquis au cours de l'exercice, qu'ils aient été encaissés ou non. Les droits constatés, diminués des recouvrements effectués, donnent les titres restant à recouvrer.
+
+*Synonymes :* droits constatés au profit de la colonie.
+
+*Voir aussi :* [Budget local](#g-budget-local).
+
 ## Droits d'enregistrement {#g-droits-enregistrement}
 
 Impôt perçu par l'administration de l'Enregistrement lorsqu'un acte ou une opération est présenté à la formalité de l'enregistrement : ventes et échanges d'immeubles, baux, cessions de fonds de commerce, actes de sociétés, successions et donations. Il est proportionnel, progressif ou fixe selon la nature de l'acte (Code général des impôts, Livre des droits d'enregistrement).
