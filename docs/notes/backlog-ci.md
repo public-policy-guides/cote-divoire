@@ -8,6 +8,11 @@ Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont 
   (B) appliquer la règle de la TVA (« le document le plus récent prime ») : 1987-1988 SM/92/224, 1989-1992 SM/96/276 (55,2 / 60,5 /
   53,9 / 56,4) avec le PIB de SM/96/276, rupture déplacée en 1989. Recommandé : B (cohérence avec la TVA ; 1989 identique dans les
   deux documents) ; A seulement si l'on tient à la ligne « ITS/CNS/IGR », au libellé plus précis.
+- **Décision attendue (25/12)** — relevés DGI 2015-2019 (PR #86 : `ci-its-dgi-2015-2019`, `ci-tva-dgi-2015-2019`, `ci-airsi-dgi-2015-2019`,
+  `ci-recettes-dgi-2015-2020`), non rattachés : les rapports ne donnent pas de PIB et ne définissent pas la ligne « Tva » (TVA à
+  l'importation de la douane probablement exclue). (A) rattacher l'ITS en segment 2015-2019 avec le PIB des comptes nationaux base
+  2015 (exception à la règle « PIB du même document », rupture marquée) ; (B) relevés cités dans le texte seulement. Recommandé : A
+  pour l'ITS, B pour la TVA tant que son périmètre n'est pas établi.
 - **EN ATTENTE du feu vert de roadmap** (message du 25/12) : ENV 2015, lots bruts AFD, LIS et WB copiés en lecture seule dans
   ~/data/cote_d_ivoire/env/2015/ (SHA256SUMS, PROVENANCE.md) ; Q36 (défaut le 30/12) : comparer les lots et proposer le lot de
   référence (fichier alimentation absent). Ne pas commencer avant le feu vert.
