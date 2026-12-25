@@ -26,6 +26,10 @@ rattachements:
     # différents, mis bout à bout (segments ; rupture marquée d'office en 1987, 1986 manque).
     # Exige un socle qui accepte une liste (serie_rendement en segments).
     serie_rendement: [ci-ir-personnes-1981-1985, ci-its-cns-igr-1987-1991]
+    # PIB du même tableau FMI que les recettes 1987-1991 (décision du 26/12/2026) : le PIB base 2015
+    # du plan (+38 % en 1990) ne cadre pas avec les recettes publiées à l'époque. 1981-1985 : pas de PIB
+    # dans le tableau source (SM/86/128, tabl. XXVIII), pas de ratio.
+    serie_pib: ci-pib-fmi-1987-1991
     libelles: {rendement: Impôts sur le revenu des personnes}
 
   - ref: tva

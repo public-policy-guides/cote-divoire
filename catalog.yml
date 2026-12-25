@@ -193,6 +193,19 @@
     - 'Relevé documentaire : data/releves/ci-its-cns-igr-1987-1991.yml (ppg-manual-series), cache data/seriescache/ci-its-cns-igr-1987-1991.csv. Valeurs lues sur l''image de la page (2026-12-09), couche texte concordante.'
     - 'Périmètre distinct de ci.ir_personnes_1981_1985 ; le plan (plan-macro.yml) les met bout à bout avec une rupture marquée en 1987.'
 
+- id: ci.pib_fmi_1987_1991
+  titre: PIB nominal (FMI, SM/92/224, mémorandum du tabl. 20), 1987-1991
+  unite: milliards FCFA
+  perimetre: Côte d'Ivoire, produit intérieur brut aux prix courants, ancienne base des comptes nationaux (avant le rebasage 2015)
+  frequence: A
+  sources:
+    - nom: FMI, SM/92/224, Côte d'Ivoire - Recent Economic Developments, 23/12/1992, tabl. 20 « Central Government Tax Revenue, 1987-91 », ligne « GDP » des « Memorandum items », p. 77 du PDF (fiche 125104102)
+      url: https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/79975.PDF
+      consulte_le: 2026-12-27
+  caveats:
+    - 'Relevé documentaire : data/releves/ci-pib-fmi-1987-1991.yml (ppg-manual-series), cache data/seriescache/ci-pib-fmi-1987-1991.csv. Valeurs lues sur l''image de la page (2026-12-27), couche texte concordante ; 1988-1991 identiques au tabl. 1 (comptes nationaux), p. 58 du PDF.'
+    - 'PIB du rattachement impot-revenu (plan-macro.yml, serie_pib) : ratios des recettes 1987-1991 au PIB du même document (décision du 26/12/2026), non au PIB rebasé 2015 (+38 % en 1990).'
+
 - id: ci.bdsm_ere_agregats
   titre: Équilibre ressources-emplois et agrégats des comptes nationaux annuels, à prix courants (BDSM UEMOA, fiche SFCN11-01)
   unite: "milliards FCFA (population et emploi, en personnes)"

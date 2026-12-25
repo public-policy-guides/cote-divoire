@@ -1,0 +1,34 @@
+# Relevé documentaire (socle.releves) : PIB nominal lu à la main dans un rapport du FMI.
+# Cache : `ppg-manual-series refresh` écrit data/seriescache/ci-pib-fmi-1987-1991.csv.
+# Sert de `serie_pib` au rattachement impot-revenu (plan-macro.yml) : PIB du même tableau que les
+# recettes 1987-1991 (décision de l'utilisateur du 26/12/2026 : PIB du document de période, pas le PIB
+# rebasé 2015 ; le ratio publié dans le tableau n'est pas repris).
+# PDF : sources-afrique-ouest/corpus/cote_ivoire/historique/fmi-sm-92-224-red-1992.pdf.
+serie: ci-pib-fmi-1987-1991
+titre: PIB nominal (FMI, SM/92/224, tabl. 20, « Memorandum items »)
+unite: Md FCFA
+perimetre: >-
+  Côte d'Ivoire, produit intérieur brut aux prix courants, ancienne base des comptes nationaux
+  (avant le rebasage 2015), tel que publié en mémorandum du tableau des recettes fiscales de
+  l'administration centrale ; mêmes valeurs (1988-1991) au tableau 1 des comptes nationaux, p. 58.
+valeurs:
+  - {periode: 1987, valeur: 3118, document: "FMI, SM/92/224, Côte d'Ivoire : Recent Economic Developments, 1992",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/79975.PDF",
+     page: 77, tableau: tabl. 20, lecture: image, releve_le: 2026-12-27,
+     note: "ligne « GDP » des « Memorandum items », lu sur l'image (pdftoppm), couche texte concordante ; page imprimée 65"}
+  - {periode: 1988, valeur: 3069, document: "FMI, SM/92/224, Côte d'Ivoire : Recent Economic Developments, 1992",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/79975.PDF",
+     page: 77, tableau: tabl. 20, lecture: image, releve_le: 2026-12-27,
+     note: "ligne « GDP » des « Memorandum items », lu sur l'image (pdftoppm), couche texte concordante ; page imprimée 65"}
+  - {periode: 1989, valeur: 2985, document: "FMI, SM/92/224, Côte d'Ivoire : Recent Economic Developments, 1992",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/79975.PDF",
+     page: 77, tableau: tabl. 20, lecture: image, releve_le: 2026-12-27,
+     note: "ligne « GDP » des « Memorandum items », lu sur l'image (pdftoppm), couche texte concordante ; page imprimée 65"}
+  - {periode: 1990, valeur: 2693, document: "FMI, SM/92/224, Côte d'Ivoire : Recent Economic Developments, 1992",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/79975.PDF",
+     page: 77, tableau: tabl. 20, lecture: image, releve_le: 2026-12-27,
+     note: "ligne « GDP » des « Memorandum items », lu sur l'image (pdftoppm), couche texte concordante ; page imprimée 65"}
+  - {periode: 1991, valeur: 2690, document: "FMI, SM/92/224, Côte d'Ivoire : Recent Economic Developments, 1992",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/79975.PDF",
+     page: 77, tableau: tabl. 20, lecture: image, releve_le: 2026-12-27,
+     note: "ligne « GDP » des « Memorandum items », lu sur l'image (pdftoppm), couche texte concordante ; page imprimée 65"}
