@@ -1,30 +1,31 @@
 # Relevé documentaire (socle.releves) : l'impôt sur les traitements et salaires (ligne « tot. ITS ») lu à la main dans les rapports d'activités de la DGI (Côte d'Ivoire).
 # Cache : `ppg-manual-series refresh` écrit data/seriescache/ci-its-dgi-2015-2019.csv
 # Un document par année réalisée : le rapport le plus récent qui la donne en réalisé. PDF téléchargés en /tmp (non versionnés).
-# Montants en millions de FCFA tels qu'imprimés (aucune conversion). Lecture sur l'image de la page, pdftoppm.
+# Montants imprimés en millions de FCFA, convertis en milliards (÷ 1 000, aucun arrondi) pour le segment
+# 2015-2019 du rattachement impot-revenu (décision A du 25/12/2026, PIB base 2015 : pib_segments du plan) ; la note garde la valeur imprimée. Lecture sur l'image de la page, pdftoppm.
 serie: ci-its-dgi-2015-2019
 titre: Produit de l'impôt sur les traitements et salaires recouvré par la DGI (ligne « tot. ITS »), 2015-2019, rapports d'activités de la DGI
-unite: M FCFA
+unite: Md FCFA
 perimetre: >-
-  Côte d'Ivoire, recettes brutes recouvrées par la Direction générale des impôts ; ligne « tot. ITS » (= « Imp. sur rev. et sal. » + « Its solde ») du tableau comparatif des objectifs et réalisations, colonne réalisations. Hors recettes douanières. Le rapport 2020 ne donne pas la ligne : 2020 non relevé.
+  Côte d'Ivoire, recettes brutes recouvrées par la Direction générale des impôts ; ligne « tot. ITS » (= « Imp. sur rev. et sal. » + « Its solde ») du tableau comparatif des objectifs et réalisations, colonne réalisations. Hors recettes douanières. Le rapport 2020 ne donne pas la ligne : 2020 non relevé. Périmètre plus étroit que la ligne « Individual income taxes » du FMI (1989-2001 : ITS, IGR, etc.) : ITS seul ; rupture en 2015.
 valeurs:
-  - {periode: 2015, valeur: 353553, document: "DGI, Rapport d'activités 2016",
+  - {periode: 2015, valeur: 353.553, document: "DGI, Rapport d'activités 2016",
      url: "https://www.dgi.gouv.ci/assets/documents/rapports/rapport_activites_2016.pdf",
      page: 51, tableau: "Annexe 3 « Comparaison des recettes brutes aux prévisions 2016/2015 par nature d'impôts »", lecture: image, releve_le: 2026-12-25,
      note: "lu sur l'image : ligne « tot. Its », colonne Année 2015 réal. 353 553 ; page imprimée 51 ; = Imp. sur rev. et sal. 277 857 + Its solde 75 696 ; seul rapport lu qui donne 2015 en réalisé (le rapport 2015 est en 404)"}
-  - {periode: 2016, valeur: 403044, document: "DGI, Rapport d'activités 2016",
+  - {periode: 2016, valeur: 403.044, document: "DGI, Rapport d'activités 2016",
      url: "https://www.dgi.gouv.ci/assets/documents/rapports/rapport_activites_2016.pdf",
      page: 51, tableau: "Annexe 3 « Comparaison des recettes brutes aux prévisions 2016/2015 par nature d'impôts »", lecture: image, releve_le: 2026-12-25,
      note: "lu sur l'image : ligne « tot. Its », colonne Année 2016 réal. 403 044 ; page imprimée 51 ; = 318 891 + 84 153 ; le rapport 2017 ne donne 2016 qu'en paiements spontanés (402 503, annexe 14, p. 85 imprimée) : autre périmètre, non comparé"}
-  - {periode: 2017, valeur: 430301, document: "DGI, Rapport d'activités 2018",
+  - {periode: 2017, valeur: 430.301, document: "DGI, Rapport d'activités 2018",
      url: "https://www.dgi.gouv.ci/assets/documents/rapports/rapport_activites_2018.pdf",
      page: 25, tableau: "Tableau 7 « Les Impôts sur les Traitements et Salaires (ITS) 2018/2017 »", lecture: image, releve_le: 2026-12-25,
      note: "lu sur l'image : ligne « Total », colonne Recettes 2017 430 301 ; page imprimée 23 ; pas de ligne « tot. ITS » ici, intitulé « Total » (Imp. sur rev. et sal. + Its solde) ; contrôle : 430 301 identique dans le rapport 2017, annexe 12, p. 80 du PDF (imprimée 84) = 339 133 + 91 168"}
-  - {periode: 2018, valeur: 475764, document: "DGI, Rapport d'activités 2019",
+  - {periode: 2018, valeur: 475.764, document: "DGI, Rapport d'activités 2019",
      url: "https://www.dgi.gouv.ci/assets/documents/rapports/rapport_activites_2019.pdf",
      page: 32, tableau: "Tableau 1 « Tableau comparatif des objectifs et réalisations de la DGI »", lecture: image, releve_le: 2026-12-25,
      note: "lu sur l'image : ligne « tot. ITS », colonne 2018 réal. 475 764 ; page imprimée 30 ; = annexe 3 (p. 52 du PDF) 377 756 + 98 008. Contrôle : le rapport 2018 (Tableau 7, p. 25 du PDF, imprimée 23) donne 474 449, soit 1 315 de moins ; l'écart imprimé du rapport 2019 (-17 366) correspond à 474 449 (491 815 - 17 366), non à 475 764 : valeur révisée, incohérence interne du rapport 2019 signalée, valeur retenue = le plus récent (règle)"}
-  - {periode: 2019, valeur: 503211, document: "DGI, Rapport d'activités 2019",
+  - {periode: 2019, valeur: 503.211, document: "DGI, Rapport d'activités 2019",
      url: "https://www.dgi.gouv.ci/assets/documents/rapports/rapport_activites_2019.pdf",
      page: 32, tableau: "Tableau 1 « Tableau comparatif des objectifs et réalisations de la DGI »", lecture: image, releve_le: 2026-12-25,
      note: "lu sur l'image : ligne « tot. ITS », colonne 2019 réal. 503 211 ; page imprimée 30 ; = annexe 3 (p. 52 du PDF) 403 657 + 99 554 ; le rapport 2020 ne donne pas la ligne ITS (annexes statistiques sans tableau des recettes par impôt)"}

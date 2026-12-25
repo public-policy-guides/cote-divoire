@@ -7,11 +7,13 @@ Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont 
 - [x] **Fait (25/12, décision B de l'utilisateur)** — impôt sur le revenu 1989-1992 tiré de SM/96/276 (`ci-ir-personnes-1989-1992` :
   55,2 / 60,5 / 53,9 / 56,4, PIB du même document 3 112,8 / 2 939,3 / 2 960,0 / 2 952,1), 1987-1988 de SM/92/224
   (`ci-its-cns-igr-1987-1988`) ; `ci-its-cns-igr-1987-1991` gardé en contrôle (non tracé) ; rupture déplacée en 1989.
-- **Tranché (25/12) : A pour l'ITS, B pour la TVA — à faire** — relevés DGI 2015-2019 (PR #86 : `ci-its-dgi-2015-2019`, `ci-tva-dgi-2015-2019`, `ci-airsi-dgi-2015-2019`,
-  `ci-recettes-dgi-2015-2020`), non rattachés : les rapports ne donnent pas de PIB et ne définissent pas la ligne « Tva » (TVA à
-  l'importation de la douane probablement exclue). (A) rattacher l'ITS en segment 2015-2019 avec le PIB des comptes nationaux base
-  2015 (exception à la règle « PIB du même document », rupture marquée) ; (B) relevés cités dans le texte seulement. Recommandé : A
-  pour l'ITS, B pour la TVA tant que son périmètre n'est pas établi.
+- [x] **Fait (25/12, décision A pour l'ITS)** — `ci-its-dgi-2015-2019` (converti en Md) rattaché en segment 2015-2019 de
+  `impot-revenu`, PIB base 2015 (`ci-pib-nominal`) par `pib_segments` (socle core #168), rupture 2015 annotée, dénominateur
+  limité aux dépenses ; 1,31-1,46 % du PIB. **B pour la TVA** : `ci-tva-dgi-2015-2019` reste hors plan tant que le périmètre de
+  la ligne « Tva » n'est pas établi (à citer dans le texte si une page en a besoin).
+- Socle (signalé, pas ce dépôt) : sur la figure `rendement-ir`, les étiquettes de rupture 1993 et 1994 se chevauchent.
+- Piste (facultatif) : relevés TVA 1986-1996, sommes de lignes, à réécrire en `composantes:` (relevé composé, core #169,
+  convention core/docs/conventions/catalogue-et-series.md § 4) pour tracer chaque ligne lue.
 - **EN ATTENTE du feu vert de roadmap** (message du 25/12) : ENV 2015, lots bruts AFD, LIS et WB copiés en lecture seule dans
   ~/data/cote_d_ivoire/env/2015/ (SHA256SUMS, PROVENANCE.md) ; Q36 (défaut le 30/12) : comparer les lots et proposer le lot de
   référence (fichier alimentation absent). Ne pas commencer avant le feu vert.
