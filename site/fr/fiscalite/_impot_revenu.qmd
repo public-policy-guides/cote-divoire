@@ -397,8 +397,9 @@ Les rapports du Fonds monétaire international donnent le produit des impôts su
 personnes pour 1981-1985 (ligne « Individual » du résumé des recettes) et pour 1987-1991 (ligne
 « Personal income (ITS/CNS/IGR) » des impôts directs). Les deux lignes n'ont pas le même
 périmètre : elles sont présentées bout à bout, sans raccord, avec une rupture en 1987 ; 1986
-manque. Le ratio au PIB n'est donné que pour 1990-1991, années où commence la série du PIB en
-base 2015.
+manque. Le ratio au PIB n'est donné que pour 1987-1991, sur le PIB publié dans le même tableau
+du FMI (ancienne base des comptes nationaux) : le PIB rebasé en 2015, supérieur de 38 % en 1990,
+ne cadre pas avec des recettes publiées à l'époque. Le tableau de 1981-1985 ne donne pas de PIB.
 
 ```{python}
 #| echo: false
@@ -410,7 +411,7 @@ fr.charger_catalogue(_racine() / "catalog.yml")
 print(socle_plan.rendement_onglets(
     socle_plan.charger(_racine() / "plan-macro.yml"), "impot-revenu",
     dossier=_racine() / "data" / "seriescache", slug="rendement-ir",
-    caption="Impôts sur le revenu des personnes en Côte d'Ivoire, 1981-1991 : en % des dépenses totales et prêts nets, et du PIB (base 2015), rupture de périmètre en 1987",
+    caption="Impôts sur le revenu des personnes en Côte d'Ivoire, 1981-1991 : en % des dépenses totales et prêts nets, et du PIB (ancienne base, même tableau du FMI pour 1987-1991), rupture de périmètre en 1987",
     generated="{{< meta date >}}"))
 ```
 
