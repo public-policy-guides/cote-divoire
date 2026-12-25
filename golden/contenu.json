@@ -150,16 +150,17 @@
    ]
   },
   "fr/fiscalite/_droits_accises.html": {
-   "empreinte": "00661513d73265ffec16e9b3f264dbaacf04f5c8",
+   "empreinte": "3160d4ba8c6178334f79c4b7920d4da0d69844a6",
    "empreinte_cellules": "48d219e6e0ce48207ea04ebcaeb8c0f55eb794ab",
-   "empreinte_titres": "f55530e3e1f2167d1ff8b25cd124fe6bd5110b14",
+   "empreinte_titres": "2ba8ac889a6537b7e138f8de4544cd619aad7aa2",
    "figures": 0,
-   "mots_prose": 1457,
+   "mots_prose": 1656,
    "n_cellules": 272,
    "titres": [
     "Table des matières",
     "5 Les droits d'accises",
-    "5.1 Les taux et tarifs en vigueur",
+    "5.1 Le cadre communautaire",
+    "5.2 Les taux et tarifs en vigueur",
     "Base législative"
    ]
   },

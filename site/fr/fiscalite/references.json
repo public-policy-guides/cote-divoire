@@ -1028,6 +1028,60 @@
       "URL": "https://www.tralac.org/documents/resources/covid-19/regional/3436-declaration-of-the-waemu-conference-of-heads-of-state-and-government-on-the-convergence-stability-growth-and-solidarity-pact-27-april-2020/file.html",
       "note": "« suspend temporairement l'application » du Pacte (copie tralac)",
       "title-short": "Déclaration de la Conférence des chefs d'État de l'UEMOA du 27 avril 2020"
+    },
+    {
+      "id": "uemoa1998dir03",
+      "type": "legislation",
+      "title": "Directive n° 03/98/CM/UEMOA du 22 décembre 1998 portant harmonisation des législations des États membres en matière de droits d'accises (version consolidée de 2009)",
+      "issued": {
+        "date-parts": [
+          [
+            1998,
+            12,
+            22
+          ]
+        ]
+      },
+      "jurisdiction": "UEMOA",
+      "URL": "https://extranet.who.int/fctcapps/sites/default/files/2023-04/senegal_annex3_uemoa_tax_directive.pdf",
+      "note": "art. 4 (assiette)",
+      "title-short": "Directive n° 03/98/CM/UEMOA du 22 décembre 1998"
+    },
+    {
+      "id": "uemoa2009dir03",
+      "type": "legislation",
+      "title": "Directive n° 03/2009/CM/UEMOA du 27 mars 2009 portant modification de la directive n° 03/98/CM/UEMOA du 22 décembre 1998 portant harmonisation des législations des États membres en matière de droits d'accises",
+      "issued": {
+        "date-parts": [
+          [
+            2009,
+            3,
+            27
+          ]
+        ]
+      },
+      "jurisdiction": "UEMOA",
+      "URL": "https://tresor.gouv.ml/wp-content/uploads/2023/03/directive_03_2009_CM_UEMOA.pdf",
+      "note": "art. 1 et 6 nouveaux (produits taxables, fourchettes de taux)",
+      "title-short": "Directive n° 03/2009/CM/UEMOA du 27 mars 2009"
+    },
+    {
+      "id": "uemoa2017dir01",
+      "type": "legislation",
+      "title": "Directive n° 01/2017/CM/UEMOA du 22 décembre 2017 portant harmonisation des législations des États membres en matière de droits d'accise applicables aux tabacs",
+      "issued": {
+        "date-parts": [
+          [
+            2017,
+            12,
+            22
+          ]
+        ]
+      },
+      "jurisdiction": "UEMOA",
+      "URL": "https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/DIRECTIVE/Directive%20n%C2%B0%2001-2017-CM-UEMOA%20portant%20harmonisation%20l%C3%A9gislations%20des%20Etats%20membre%20en%20mati%C3%A8re%20droits%20d'accise.pdf",
+      "note": "art. 6 (taux de 50 % à 150 %), 7 (abrogation pour les tabacs) et 8 (transposition au 31 décembre 2019)",
+      "title-short": "Directive n° 01/2017/CM/UEMOA du 22 décembre 2017"
     }
   ]
 }
