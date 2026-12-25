@@ -1245,7 +1245,7 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 
 ## Relais core-uemoa (roadmap, 25/12 ; détail : core-uemoa docs/notes/backlog.md, tec-uemoa-cedeao.md)
 - ~~Sourcer le taux réduit de TVA de 9 %~~ fait (25/12) : annexe fiscale 2009 (ord. n° 2008-381, art. 2, p. 5, copie Droit-Afrique du JO), 9 % au 2009-01-01 (date déduite) ; étape ajoutée à `tva.yml`, modèle 2.3.8 (PR #119). Restent : ordonnances 2008-219 et 2008-283 (9 % temporaire 2008, non lues) ; annexe 2011 art. 4 (extension à tous les laits, non lue) ; origine du 9 % pour produits pétroliers, viande et riz de luxe ; lien avec la directive 02/2009 : l'annexe 2011 (art. 4) étend le 9 % « conformément à la directive 02/98 modifiée par la directive 02/2009 » (DGI citée par le Trésor), l'annexe 2009 ne la cite pas ; annexe 2010 non lue. CI main en échec depuis #67 (jargon « n'a pas été retrouvée » dans droits-douane.yml) : corrigé ici.
-- Citer l'acte national si TAI/TCP appliqués.
+- ~~Citer l'acte national si TAI/TCP appliqués~~ sans objet (26/12) : `droits-douane.yml` ne mentionne ni TCI, ni TAI, ni mesure de sauvegarde ; à reprendre seulement si le guide les documente.
 - ~~Tabacs~~ vérifié (26/12) : aucun dispositif ni page ne cite la directive 03/98 ni 01/2017. Énoncé : ne plus citer la directive 03/98 après 2019 (directive 01/2017, 50-150 %, depuis le 31/12/2019) — vérifier les dispositifs.
 - ~~Pression fiscale~~ fait (26/12, annexe comptes nationaux : Pacte 2015 art. 8, suspension du 27/04/2020, décision 01/2022 ; série BCEAO de définition inconnue, dit) — reste : ratio masse salariale non publié dans le guide (sans objet). Énoncé initial : dire si le taux suit la définition de 2022 (décision 01/2022) ; dater tout critère de convergence (pacte suspendu en 2020 : pas de « non-respect ») ; ratio masse salariale/recettes fiscales après 2022 non comparable sans le dire.
 - ~~Retirer les entrées `socle-socio-fiscal` de `.claude/settings.local.json`~~ fait (25/12, local).
@@ -1267,4 +1267,5 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 
 ## 2026-12-26 — accord guide ↔ modèle rétabli
 - ppg-core monté à 2a9a6f2 : accord valeur 105/105, date 85/100, texte 63/63 ; `agreement.lock.yml` réécrit (PR #70).
+- 26/12 : golden recapturé (cellule TVA 2009), gel rafraîchi ; pression fiscale UEMOA (PR #71).
 - [ ] `tests/` (test_ipc, test_jo_corpus, test_pays) échouent à la collecte sans `uv sync --extra site --extra dev` (module `reperes_cote_ivoire` non installé) ; la CI ne tourne que sur main (pas de contrôle des PR) : ajouter `pull_request` au workflow ? (petit gain, coût CI).
