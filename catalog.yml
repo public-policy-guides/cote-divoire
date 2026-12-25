@@ -1,7 +1,7 @@
 # Catalogue des séries macro de la Côte d'Ivoire. Validé par socle.serie.charger_catalogue().
 # Chaque série pointe vers sa source et porte ses réserves. Couvre toutes les séries en cache
 # (data/seriescache/ : ci-pib-nominal.csv, ci-pib-nominal-{eden-long,wdi,weo}.csv, ci-recettes-fiscales.csv, ci-tofe-recettes.csv, ci-tofe-depenses.csv, ci-commerce-exterieur.csv, ci-ipc.csv ;
-# relevés documentaires data/releves/ → ci-ir-personnes-1981-1985.csv, ci-its-cns-igr-1987-1991.csv, ci-pib-fmi-1981-1991.csv, ci-tva-1986-1988.csv, ci-tva-1987-1991.csv, ci-tva-1989-1992.csv).
+# relevés documentaires data/releves/ → ci-ir-personnes-1981-1985.csv, ci-its-cns-igr-1987-1991.csv, ci-pib-fmi-1981-1991.csv, ci-pib-fmi-1986-1992.csv, ci-tva-1986-1988.csv, ci-tva-1987-1991.csv, ci-tva-1989-1992.csv).
 
 - id: ci.pib_nominal
   titre: PIB nominal (base 2015)
@@ -253,7 +253,23 @@
   caveats:
     - 'Relevé documentaire : data/releves/ci-pib-fmi-1981-1991.yml (ppg-manual-series), cache data/seriescache/ci-pib-fmi-1981-1991.csv. Valeurs lues sur l''image des pages (2026-12-25), couche texte concordante ; 1988-1991 identiques au tabl. 1 (comptes nationaux) de SM/92/224, p. 58 du PDF.'
     - 'Deux documents mis bout à bout, sans recouvrement ; 1986 manque. 1983 provisoire, 1984-1985 estimés (SM/86/128). Au tabl. II de SM/86/128, le total des ressources 1983 (3 549,9) excède de 18,0 la somme de ses composantes ; le PIB 1983 concorde avec la croissance nominale publiée (3,8 %).'
-    - 'PIB du rattachement impot-revenu (plan-macro.yml, serie_pib) : ratios de chaque segment des recettes au PIB du document de période (décision du 26/12/2026), non au PIB rebasé 2015 (+38 % en 1990).'
+    - 'PIB du rattachement impot-revenu (plan-macro.yml, serie_pib) : ratios de chaque segment des recettes au PIB du document de période (décision du 25/12/2026), non au PIB rebasé 2015 (+38 % en 1990).'
+
+- id: ci.pib_fmi_1986_1992
+  titre: PIB nominal d'époque (FMI, SM/89/230 tabl. 13 et SM/96/276 tabl. 21), 1986-1992
+  unite: milliards FCFA
+  perimetre: Côte d'Ivoire, produit intérieur brut aux prix courants, ancienne base des comptes nationaux (avant le rebasage 2015)
+  frequence: A
+  sources:
+    - nom: FMI, SM/89/230, Côte d'Ivoire - Recent Economic Developments, 1989, tabl. 13 « Tax Revenue, 1986-88 », ligne « GDP » des « Memorandum items », p. 65 du PDF (page imprimée 52)
+      url: https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/89538.PDF
+      consulte_le: 2026-12-25
+    - nom: FMI, SM/96/276, Côte d'Ivoire - Statistical Annex, 1996, tabl. 21 « Central Government Revenue, 1989-95 », ligne « GDP » des « Memorandum items », p. 28 du PDF (page imprimée 26)
+      url: https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/1404.PDF
+      consulte_le: 2026-12-25
+  caveats:
+    - 'Relevé documentaire : data/releves/ci-pib-fmi-1986-1992.yml (ppg-manual-series), cache data/seriescache/ci-pib-fmi-1986-1992.csv. Valeurs lues sur l''image des pages (2026-12-25) ; ratios imprimés (recettes/PIB) concordants.'
+    - 'PIB du rattachement tva (plan-macro.yml, serie_pib) : PIB du document de chaque segment des recettes de TVA. SM/96/276 révise fortement le PIB 1989-1991 par rapport à SM/92/224 (3 112,8 contre 2 985 en 1989 ; 2 960,0 contre 2 690 en 1991).'
 
 - id: ci.bdsm_ere_agregats
   titre: Équilibre ressources-emplois et agrégats des comptes nationaux annuels, à prix courants (BDSM UEMOA, fiche SFCN11-01)

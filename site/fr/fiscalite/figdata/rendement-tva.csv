@@ -1,0 +1,14 @@
+# Figure-data — généré le 2026-12-25
+# séries : ci-tva-1986-1988, ci-tva-1989-1992, ci-recettes-fiscales, ci-tofe-recettes, ci-tofe-depenses, ci-pib-fmi-1986-1992
+# sources (citation) : 
+# fiches : 
+# méthode/hypothèses : 
+# note : Taxe sur la valeur ajoutée en Côte d'Ivoire, 1986-1992 : en % des dépenses totales et prêts nets, et du PIB (ancienne base, publié dans le même rapport du FMI), changement de document en 1989
+Année,"Taxe sur la valeur ajoutée, prix courants (Md FCFA)",En % des dépenses totales et prêts nets,En % du PIB
+1986,147.1,14.2,4.5
+1987,134.2,12.8,4.3
+1988,125.3,10.1,4.1
+1989,133.4,11.1,4.3
+1990,122.4,12.5,4.2
+1991,134.4,13.8,4.5
+1992,148.5,15.8,5.0

@@ -36,9 +36,15 @@ rattachements:
     categorie: recette_fiscale
     libelle: Taxe sur la valeur ajoutée
     ligne_tofe: Recettes fiscales
-    # a_reconstituer : le TOFE BCEAO EDEN 2018-2022 n'isole pas de ligne TVA ; seul l'agrégat
-    # « Recettes fiscales » est disponible (série ci-recettes-fiscales, non spécifique à la TVA).
-    serie_rendement:
+    # Le TOFE BCEAO EDEN 2018-2022 n'isole pas de ligne TVA (seul l'agrégat « Recettes fiscales »).
+    # 1986-1992 : relevés documentaires du FMI (data/releves/), TVA totale (intérieure + importations,
+    # TPS exclue), un document par segment, sans recouvrement : 1986-1988 SM/89/230 tabl. 13 (1987-1988
+    # identiques à SM/92/224) ; 1989-1992 SM/96/276 tabl. 21 (le plus récent ; 1990-1991 révisés par
+    # rapport à SM/92/224, relevé de contrôle ci-tva-1987-1991, non tracé). Rupture marquée en 1989.
+    serie_rendement: [ci-tva-1986-1988, ci-tva-1989-1992]
+    # PIB du document de chaque segment (même règle que l'impôt sur le revenu, décision du 25/12/2026).
+    serie_pib: ci-pib-fmi-1986-1992
+    libelles: {rendement: Taxe sur la valeur ajoutée}
 
   - ref: droits-douane
     categorie: recette_fiscale

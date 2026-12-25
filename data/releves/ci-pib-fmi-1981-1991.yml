@@ -1,7 +1,7 @@
 # Relevé documentaire (socle.releves) : PIB nominal lu à la main dans un rapport du FMI.
 # Cache : `ppg-manual-series refresh` écrit data/seriescache/ci-pib-fmi-1981-1991.csv.
 # Sert de `serie_pib` au rattachement impot-revenu (plan-macro.yml) : pour chaque segment des
-# recettes, le PIB du même document (1981-1985 : SM/86/128 ; 1987-1991 : SM/92/224) (décision de l'utilisateur du 26/12/2026 : PIB du document de période, pas le PIB
+# recettes, le PIB du même document (1981-1985 : SM/86/128 ; 1987-1991 : SM/92/224) (décision de l'utilisateur du 25/12/2026 : PIB du document de période, pas le PIB
 # rebasé 2015 ; le ratio publié dans le tableau n'est pas repris).
 # PDF : sources-afrique-ouest/corpus/cote_ivoire/historique/fmi-sm-86-128-red-1986.pdf et fmi-sm-92-224-red-1992.pdf.
 # Deux documents, sans recouvrement ; 1986 manque (comme dans les recettes).

@@ -6,7 +6,7 @@ Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont 
 
 - l. 634 / 1273 : modèle, doublon `prelevement_communautaire_de_solidarite` (décision du 25/12 : attendre une rupture majeure).
 - l. 609-611 : prolonger `ci-tofe-recettes` / `ci-recettes-fiscales` à 2024 (miroir 2025-03-19) quand une page l'emploie.
-- l. 111-121 : rendement de l'ITS et de la TVA (`plan-macro.yml`, `serie_rendement` vide pour la TVA) à reconstituer (DGI).
+- l. 111-121 : rendement de l'ITS après 1991 et de la TVA hors 1986-1992 (DGI, FMI) ; TVA 1986-1992 faite le 25/12.
 - l. 637 : taux AT avant 1999 ; l. 912 : partage 50/50 CMU et date des premiers prélèvements (modèle).
 - l. 953-954 : branchement CEQ / `bourses-scolaires` au modèle (reporté).
 - l. 707-731, 781 : coûts unitaires de soin, effectifs de boursiers (RAP 2021).
@@ -138,6 +138,18 @@ rattaché à `droits-douane`). **Non isolables** dans cette source, donc `serie_
 - **TVA** : aucune ligne TVA n'est isolée dans ce TOFE (seul l'agrégat « Recettes fiscales »).
   Rendement à reconstituer (DGI).
 Ces deux séries débloqueront `ratios_prelevements_md` et `structure_recettes_md` de `socle.plan`.
+- [x] **TVA 1986-1992 (fait 2026-12-25)** : relevés FMI `ci-tva-1986-1988` (SM/89/230 tabl. 13 p. 65) et `ci-tva-1989-1992`
+  (SM/96/276 tabl. 21 p. 28), TVA intérieure + importations (+ pétrole à partir de 1990), TPS exclue ; PIB du même document
+  (`ci-pib-fmi-1986-1992`) ; rattachement `tva` de plan-macro.yml ; figure `rendement-tva` dans `_impots_indirects.qmd`.
+  Relevé de contrôle `ci-tva-1987-1991` (SM/92/224 tabl. 20, non tracé) : 1987-1989 identiques, 1990 −1,6, **1991 −19,6** dans
+  SM/96/276 (≈ ASDI, 19,7, rangé hors TVA en 1996 : rapprochement arithmétique, non documenté). Valeur du relevé = somme
+  de lignes lues (aucun total TVA imprimé), composantes dans la `note`.
+- [ ] TVA, reports : 1981-1985 non isolée (SM/86/128 tabl. XXVIII, SM/85/146, SM/84/81, SM/83/93 : « General taxes » seulement ;
+  SM/81/45 et SM/82/85 non relus ; lignes « VAT and customs duty » des opérations du Trésor non exploitées) ; 1993 (SM/95/301
+  p. 62, 133,1, non marqué « Est. ») et 1994 (estimé) non relevés ; après 1995 non cherché ; Banque mondiale DRD-227
+  (`bm-1987-drd227-vat-cote-ivoire.pdf`) non consulté pour 1975-1985.
+- [ ] Piste socle (core) : relevé « composé » (valeur = somme de composantes lues, chacune avec sa ligne) pour ne plus calculer
+  la somme à la main ; avec la piste `serie_pib` en segments, éviterait les relevés de PIB propres à un rattachement.
 
 ## Modèle openfisca-cote-d-ivoire en retard sur la loi (2026-11-30) — *périmé (vérifié 2026-12-25 : le modèle porte `impot_revenu/bareme_its.yaml` daté du 2024-01-01 avec la note DGI 00026 ; modèle en 2.3.8, `CHANGELOG.md`)*
 ~~La page IR utilise le barème ITS 2024 (ordonnance 2023-719, 6 tranches mensuelles 0/16/21/24/28/32 %).~~
