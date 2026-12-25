@@ -1172,8 +1172,9 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - [x] **Résolu le 2026-12-23** : coquille confirmée à la récapitulation finale des recettes (vue 93/p. 94) :
   recouvrement du chapitre IV imprimé 7 120 743,48 contre 7 120 638,53 partout ailleurs ; confirmé par la colonne
   plus-values de la même ligne (p. 95), cohérente seulement avec 7 120 638,53.
-- [ ] Lecture de l'observation p. 83 (sens des « Dégrèvements » dans la colonne recouvrements, chapitre Ier) :
-  toujours non faite, report maintenu.
+- [x] Observation p. 83 lue (26/12) : elle traite des écarts avec le Trésor et des excédents de recouvrements
+  (1.159.020,40 F, arrêté local 177 F. 1), **pas des dégrèvements** ; sens des lignes « Dégrèvements » non établi par le
+  document (détail : `recettes-1937.md`).
 - [x] Vues 94-95 (p. 96-97) : **pas le début du tableau des dépenses** — vue 94/p. 96 est une page blanche (verso) ;
   le Tableau n° 5 « Développement des dépenses » commence vue 95/p. 97. Voir entrée ci-dessous.
 
@@ -1270,4 +1271,4 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - 26/12 : golden recapturé (cellule TVA 2009), gel rafraîchi ; pression fiscale UEMOA (PR #71).
 - 26/12 : CI des PR activée (workflow régénéré par `ppg-deploy install`, PR #72) ; droits constatés 1924 au guide (PR #73).
 - [ ] Modèle : doublon `prelevement_communautaire_de_solidarite` : décision du 26/12 = attendre une autre rupture majeure pour grouper.
-- [ ] `tests/` (test_ipc, test_jo_corpus, test_pays) échouent à la collecte sans `uv sync --extra site --extra dev` (module `reperes_cote_ivoire` non installé) ; la CI ne tourne que sur main (pas de contrôle des PR) : ajouter `pull_request` au workflow ? (petit gain, coût CI).
+- [x] (26/12 : passent, 6/6, avec les extras ; rien à corriger) `tests/` échouent à la collecte sans `uv sync --extra site --extra dev` (module `reperes_cote_ivoire` non installé) ; la CI ne tourne que sur main (pas de contrôle des PR) : ajouter `pull_request` au workflow ? (petit gain, coût CI).
