@@ -113,8 +113,8 @@ etapes:
       et les pâtes alimentaires à base de semoule de blé dur à 100 %, et autorise le remboursement des
       crédits de TVA que ce taux crée (article 382). Le texte ne porte pas de formule d'entrée en
       vigueur : la date du 1er janvier 2009 est déduite du budget de la gestion 2009 et de
-      l'expiration des mesures de 2008. Le champ est étendu ensuite à toutes les catégories de lait
-      (annexe fiscale pour 2011, article 4, non lue).
+      l'expiration des mesures de 2008. L'annexe fiscale pour 2011 (article 4) étend ensuite le taux réduit à
+      toutes les catégories de lait.
     date_effet: "2009-01-01"
     rupture: true
     statut: verifie
@@ -124,6 +124,9 @@ etapes:
         url: https://www.fichier-pdf.fr/2015/09/08/rci-annexe-fiscale-2009/
       - loi: Ordonnances n° 2008-219 du 16 juillet 2008 et n° 2008-283 du 22 octobre 2008 (taux réduit temporaire de 9 %)
         lecture: textes non consultés ; cités par l'exposé des motifs de l'annexe fiscale pour 2009
+      - loi: Annexe fiscale à l'ordonnance n° 2011-121 du 22 juin 2011 portant Budget de l'État pour 2011, art. 4 (taux réduit étendu à toutes les catégories de lait)
+        lecture: texte non consulté ; cité par le Trésor public (annexe fiscale 2021, droit d'accises sur le lait infantile)
+        url: https://tresor.gouv.ci/tres/annexe-fiscale-2021-le-droit-dassise-sur-le-lait-infantile/
 
   - periode: à partir de 2026
     nature: >
