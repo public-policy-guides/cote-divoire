@@ -23,7 +23,9 @@
   date conventionnelle antérieure à la première saisie du guide (1950-01-01 : 11 droits d'enregistrement,
   IS/CN/IGR, TVA ; droits de douane 2007-01-01). `ppg-agreement` les compte « guide absent » au lieu de les
   rapprocher de `attestee_le` comme le fait `socle.repere`. À verser au backlog du socle (autre session) ;
-  rien à corriger côté guide sans source antérieure.
+  rien à corriger côté guide sans source antérieure. Option retenue par l'utilisateur (25/12), en coordination
+  avec la roadmap : proposition au backlog du socle (core #84) et à la session roadmap (wt_k4a27e4g4tol) ; ici,
+  relever `agreement.lock.yml` après la montée du socle.
 
 ## Lacunes / à reconstituer (sources non trouvées en ligne)
 
