@@ -1,0 +1,13 @@
+# Relevé documentaire (socle.releves) : TVA totale lue à la main dans un rapport du FMI.
+# Cache : `ppg-manual-series refresh` écrit data/seriescache/ci-tva-1993.csv.
+# Rattachement `tva` du plan. 1993 réalisé (non « Est. ») dans SM/95/301 ; marqué « Est. » dans SM/96/276.
+serie: ci-tva-1993
+titre: TVA totale, recettes de l'État (FMI, SM/95/301 tabl. 21)
+unite: Md FCFA
+perimetre: >-
+  Côte d'Ivoire, recettes de l'administration centrale ; TVA totale = trois lignes : « Value-added tax » des impôts indirects hors produits pétroliers (intérieure) + « VAT » des produits pétroliers + « VAT » des impôts sur les importations hors produits pétroliers. TPS (« Turnover tax on services ») et ASDI (prélèvement d'acompte) non inclus. Même périmètre que ci-tva-1989-1992. Colonne 1994 « Est. » non retenue.
+valeurs:
+  - {periode: 1993, valeur: 133.1, document: "FMI, SM/95/301, Côte d'Ivoire : Recent Economic Developments, 1995",
+     url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/4891.PDF",
+     page: 62, tableau: tabl. 21, lecture: image, releve_le: 2026-12-25,
+     note: "lu sur l'image (pdftoppm -r 130), page imprimée 50 : « Value-added tax » (indirect, excl. petroleum) 53.1 + « VAT » (petroleum products) 23.3 + « VAT » (imports, excl. petroleum) 56.7 ; somme des trois lignes = 133.1 ; = SM/96/276 (colonne « Est. ») et CR/98/46 tabl. 21 (53,1 + 23,3 + 56,7 = 133,1) : écart 0,0"}

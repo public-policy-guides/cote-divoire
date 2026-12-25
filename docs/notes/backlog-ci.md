@@ -144,10 +144,25 @@ Ces deux séries débloqueront `ratios_prelevements_md` et `structure_recettes_m
   Relevé de contrôle `ci-tva-1987-1991` (SM/92/224 tabl. 20, non tracé) : 1987-1989 identiques, 1990 −1,6, **1991 −19,6** dans
   SM/96/276 (≈ ASDI, 19,7, rangé hors TVA en 1996 : rapprochement arithmétique, non documenté). Valeur du relevé = somme
   de lignes lues (aucun total TVA imprimé), composantes dans la `note`.
-- [ ] TVA, reports : 1981-1985 non isolée (SM/86/128 tabl. XXVIII, SM/85/146, SM/84/81, SM/83/93 : « General taxes » seulement ;
-  SM/81/45 et SM/82/85 non relus ; lignes « VAT and customs duty » des opérations du Trésor non exploitées) ; 1993 (SM/95/301
-  p. 62, 133,1, non marqué « Est. ») et 1994 (estimé) non relevés ; après 1995 non cherché ; Banque mondiale DRD-227
-  (`bm-1987-drd227-vat-cote-ivoire.pdf`) non consulté pour 1975-1985.
+- [x] **TVA 1993-1996 (fait 2026-12-25)** : `ci-tva-1993` (SM/95/301 tabl. 21 p. 62 du PDF, 133,1) et `ci-tva-1994-1996`
+  (CR/98/46 tabl. 21 p. 73 du PDF : 163,6 / 201,4 / 248,6) ; PIB du même document dans `ci-pib-fmi-1986-1996`
+  (1993 SM/95/301 tabl. 2 : 2 921,3, car son tableau des recettes n'a pas de ligne PIB ; CR/98/46 : 4 256,0 / 4 987,7 / 5 473,6).
+  1993 identique dans CR/98/46 (PIB 2 946,2 : révisé). CR/98/46 : PDF téléchargé en /tmp (scan, OCR pour repérer la page).
+- [ ] TVA, reports : **après 1996, TVA intérieure non isolable** (CR/99/70 tabl. 20 et CR/04/157 tabl. 20 fusionnent
+  « VAT and withholding tax (ASDI) » ; TVA pétrole et importations séparées) : voir si un document postérieur (CR/00/..,
+  rapports 2005-2012, SM/ annexes de programme, DGI) redonne la TVA intérieure seule, ou accepter un agrégat TVA + ASDI
+  (rupture de périmètre, à décider). 1997 « Est. » dans CR/98/46 ; 1994 « Est. » dans SM/95/301 et SM/96/276 (réalisé dans CR/98/46).
+  CR/08/142 et CR/09/33 sans détail fiscal. 1981-1985 non isolée (SM/86/128 tabl. XXVIII, SM/85/146, SM/84/81, SM/83/93 : « General taxes »
+  seulement ; SM/81/45 et SM/82/85 non relus ; lignes « VAT and customs duty » des opérations du Trésor non exploitées) ; Banque mondiale
+  DRD-227 (`bm-1987-drd227-vat-cote-ivoire.pdf`) non consulté pour 1975-1985.
+- [x] **Impôt sur le revenu des personnes 1992-2001 (fait 2026-12-25)** : `ci-ir-personnes-1992` (SM/96/276, 56,4), `-1993` (SM/95/301, 49,7),
+  `-1994-1996` (CR/98/46 : 58,0 / 68,8 / 77,0), `-1997-2001` (CR/04/157 tabl. 20 p. 24 : 97,8 / 104,8 / 115,8 / 128,2 / 133,5) ;
+  ligne « Individual income taxes » ; PIB du même document dans `ci-pib-fmi-1981-2001`. Contrôle : 1989-1991 de SM/96/276 = 55,2 / 60,5 / 53,9
+  contre 55,2 / 64,2 / 58,5 dans `ci-its-cns-igr-1987-1991` (SM/92/224) : rupture en 1992 (1990 −3,7, 1991 −4,6 ; le relevé 1987-1991 n'est pas
+  révisé : à arbitrer). Ruptures de PIB en 1997 (CR/04/157 : 6 842 contre 5 984,4 dans CR/99/70).
+- [ ] Impôt sur le revenu, reports : 2002 (« Est. » dans CR/04/157) et après non cherchés (statistical appendix postérieurs à 2004 ; TOFE
+  BCEAO/DGI) ; 1986 manque ; question ouverte : « Individual income taxes » ≠ « ITS » stricto sensu (inclut IGR et autres impôts sur
+  les personnes, hors contributions patronales).
 - [ ] Piste socle (core) : relevé « composé » (valeur = somme de composantes lues, chacune avec sa ligne) pour ne plus calculer
   la somme à la main ; avec la piste `serie_pib` en segments, éviterait les relevés de PIB propres à un rattachement.
 

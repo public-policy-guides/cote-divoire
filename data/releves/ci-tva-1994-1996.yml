@@ -1,0 +1,21 @@
+# Relevé documentaire (socle.releves) : TVA totale lue à la main dans un rapport du FMI.
+# Cache : `ppg-manual-series refresh` écrit data/seriescache/ci-tva-1994-1996.csv.
+# Rattachement `tva` du plan. PDF téléchargé en /tmp (non versionné) : https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf
+serie: ci-tva-1994-1996
+titre: TVA totale, recettes de l'État (FMI, CR/98/46 tabl. 21)
+unite: Md FCFA
+perimetre: >-
+  Côte d'Ivoire, recettes de l'administration centrale ; TVA totale = trois lignes : « Value-added tax » des impôts indirects hors produits pétroliers (intérieure) + « VAT » des produits pétroliers + « VAT » des impôts sur les importations hors produits pétroliers. TPS (« Turnover tax on services ») et ASDI (prélèvement d'acompte) non inclus. Même périmètre que ci-tva-1989-1992. Colonne 1997 « Est. » non retenue. À partir de CR/99/70 (1997-98) la TVA intérieure est fusionnée avec l'ASDI : non isolable, série arrêtée en 1996.
+valeurs:
+  - {periode: 1994, valeur: 163.6, document: "FMI, CR/98/46, Côte d'Ivoire : Selected Issues and Statistical Appendix, 1998",
+     url: "https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf",
+     page: 73, tableau: tabl. 21, lecture: image, releve_le: 2026-12-25,
+     note: "lu sur l'image (pdftoppm -r 150), page imprimée 71 : « Value-added tax » (indirect, excl. petroleum) 53.3 + « VAT » (petroleum products) 23.5 + « VAT » (imports, excl. petroleum) 86.8 ; somme des trois lignes = 163.6 ; contrôle SM/95/301 (« Est. ») et SM/96/276 (« Est. ») : mêmes trois lignes, écart 0,0"}
+  - {periode: 1995, valeur: 201.4, document: "FMI, CR/98/46, Côte d'Ivoire : Selected Issues and Statistical Appendix, 1998",
+     url: "https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf",
+     page: 73, tableau: tabl. 21, lecture: image, releve_le: 2026-12-25,
+     note: "lu sur l'image (pdftoppm -r 150), page imprimée 71 : « Value-added tax » (indirect, excl. petroleum) 62.0 + « VAT » (petroleum products) 26.1 + « VAT » (imports, excl. petroleum) 113.3 ; somme des trois lignes = 201.4 ; contrôle SM/96/276 (« Est. ») : mêmes trois lignes, écart 0,0"}
+  - {periode: 1996, valeur: 248.6, document: "FMI, CR/98/46, Côte d'Ivoire : Selected Issues and Statistical Appendix, 1998",
+     url: "https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf",
+     page: 73, tableau: tabl. 21, lecture: image, releve_le: 2026-12-25,
+     note: "lu sur l'image (pdftoppm -r 150), page imprimée 71 : « Value-added tax » (indirect, excl. petroleum) 89.3 + « VAT » (petroleum products) 28.8 + « VAT » (imports, excl. petroleum) 130.5 ; somme des trois lignes = 248.6 ; contrôle CR/99/70 tabl. 20 (p. 25 du PDF) : lignes domestique + ASDI fusionnées (136,8 = 89,3 + 47,5), pétrole 28,8 et importations 130,5 identiques"}

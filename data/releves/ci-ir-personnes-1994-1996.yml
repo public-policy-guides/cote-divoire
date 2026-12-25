@@ -1,0 +1,21 @@
+# Relevé documentaire (socle.releves) : impôt sur le revenu des personnes lu à la main dans un rapport du FMI.
+# Cache : `ppg-manual-series refresh` écrit data/seriescache/ci-ir-personnes-1994-1996.csv.
+# Rattachement `impot-revenu` du plan. 1997 « Est. » non retenue. PDF téléchargé en /tmp : https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf
+serie: ci-ir-personnes-1994-1996
+titre: Impôts sur le revenu des personnes (FMI, CR/98/46 tabl. 21)
+unite: Md FCFA
+perimetre: >-
+  Côte d'Ivoire, recettes fiscales de l'administration centrale ; ligne « Individual income taxes » des « Direct taxes » (impôt sur les revenus des personnes physiques : ITS, IGR, etc.). Rupture en 1992 avec ci-its-cns-igr-1987-1991 (ligne « Personal income (ITS/CNS/IGR) » de SM/92/224) : le FMI change d'intitulé et les rapports de 1995-96 donnent pour 1990-1991 60,5 et 53,9 au lieu de 64,2 et 58,5 ; les lignes sont probablement les mêmes impôts, révisées, mais cela n'est pas démontré.
+valeurs:
+  - {periode: 1994, valeur: 58.0, document: "FMI, CR/98/46, Côte d'Ivoire : Selected Issues and Statistical Appendix, 1998",
+     url: "https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf",
+     page: 73, tableau: tabl. 21, lecture: image, releve_le: 2026-12-25,
+     note: "lu sur l'image : « Individual income taxes » (Direct taxes) 58.0 ; page imprimée 71 ; = CR/99/70 tabl. 20 (même valeur) ; = SM/95/301 et SM/96/276 (« Est. »)"}
+  - {periode: 1995, valeur: 68.8, document: "FMI, CR/98/46, Côte d'Ivoire : Selected Issues and Statistical Appendix, 1998",
+     url: "https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf",
+     page: 73, tableau: tabl. 21, lecture: image, releve_le: 2026-12-25,
+     note: "lu sur l'image : « Individual income taxes » (Direct taxes) 68.8 ; page imprimée 71 ; = CR/99/70 tabl. 20 (même valeur) ; = SM/95/301 et SM/96/276 (« Est. »)"}
+  - {periode: 1996, valeur: 77.0, document: "FMI, CR/98/46, Côte d'Ivoire : Selected Issues and Statistical Appendix, 1998",
+     url: "https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf",
+     page: 73, tableau: tabl. 21, lecture: image, releve_le: 2026-12-25,
+     note: "lu sur l'image : « Individual income taxes » (Direct taxes) 77.0 ; page imprimée 71 ; = CR/99/70 tabl. 20 (même valeur)"}
