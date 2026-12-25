@@ -16,7 +16,7 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 
 | Période | Valeur | Texte |
 |---|---|---|
-| à partir de 2009 (taux réduit de 9 %) | 9 % | [Annexe fiscale à l'ordonnance n° 2008-381 du 18 décembre 2008 portant Budget de l'État pour la gestion 2009 (JORCI numéro spécial du 16 avril 2009 ; copie Droit-Afrique), art. 2, exposé des motifs et texte (art. 359 et 382 du CGI complétés ; p. 5)](https://www.fichier-pdf.fr/2015/09/08/rci-annexe-fiscale-2009/) ; Ordonnances n° 2008-219 du 16 juillet 2008 et n° 2008-283 du 22 octobre 2008 (taux réduit temporaire de 9 %) ; [Annexe fiscale à l'ordonnance n° 2011-121 du 22 juin 2011 portant Budget de l'État pour 2011, art. 4 (taux réduit étendu à toutes les catégories de lait)](https://tresor.gouv.ci/tres/annexe-fiscale-2021-le-droit-dassise-sur-le-lait-infantile/) |
+| à partir de 2009 (taux réduit de 9 %) | 9 % | [Annexe fiscale à l'ordonnance n° 2008-381 du 18 décembre 2008 portant Budget de l'État pour la gestion 2009 (JORCI numéro spécial du 16 avril 2009 ; copie Droit-Afrique), art. 2, exposé des motifs et texte (art. 359 et 382 du CGI complétés ; p. 5)](https://www.fichier-pdf.fr/2015/09/08/rci-annexe-fiscale-2009/) |
 | à partir de 2026 | 9 % | [Annexe fiscale à la loi de finances n° 2025-987 du 19 décembre 2025 portant Budget de l'État pour l'année 2026, art. 6 (suppression d'exonérations de TVA ; p. 51)](https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf) ; [Ordonnance n° 2026-03 du 7 janvier 2026 instituant un taux réduit de TVA de 9 % (communiqué DGI du 16 janvier 2026)](https://www.fne.dgi.gouv.ci/uploads/communiques/pdf_696e12da46ae5_COMMUNIQUE_TAUX_REDUIT.pdf) |
 
 :::
