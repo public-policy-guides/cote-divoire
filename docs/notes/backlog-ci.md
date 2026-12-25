@@ -828,6 +828,11 @@ Lacunes (recherche web ouverte, aucun corpus JO local pour ce thème, budget de 
       2021 / 899 401 × 18, non publiable). Reste : rapport final de l'étude coût-bénéfice
       PAM/Harvard (wfp.org, site DCS en JavaScript ; l'article medRxiv 2026 ne couvre pas la Côte d'Ivoire),
       seule source possible d'un coût unitaire officiel.
+      Passe du 2026-12-25 (recherche brève) : Verghese et al., *Frontiers in Public Health* 2020 (10.3389/fpubh.2020.587046),
+      analyse coût-bénéfice sur 14 pays dont la Côte d'Ivoire : seul « 265 000 élèves nourris par an » au tableau 1 (champ
+      PAM, sans rapport avec les 888 000 de l'État), aucun coût par pays dans le texte (annexes non ouvertes) ;
+      WFP-0000038422 (conseil d'administration, « School Meals Investment Case ») : multi-pays. Coût unitaire toujours
+      **indécidable** en ligne.
 - [ ] (effectif du secondaire absent du RAP 2021, voir ci-dessous) **Bourses** : effectifs de boursiers par niveau non recherchés ; seuils d'éligibilité (points, moyenne
   d'orientation) non traduits en règle simulable.
       Passe du 2026-12-22 (fiche `bourses-secondaire-effectif-2021`) : **indécidable** pour 2021. Seule
