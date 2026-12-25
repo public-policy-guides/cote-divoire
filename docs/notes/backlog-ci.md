@@ -12,8 +12,9 @@ Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont 
   limité aux dépenses ; 1,31-1,46 % du PIB. **B pour la TVA** : `ci-tva-dgi-2015-2019` reste hors plan tant que le périmètre de
   la ligne « Tva » n'est pas établi (à citer dans le texte si une page en a besoin).
 - Socle (signalé, pas ce dépôt) : sur la figure `rendement-ir`, les étiquettes de rupture 1993 et 1994 se chevauchent.
-- Piste (facultatif) : relevés TVA 1986-1996, sommes de lignes, à réécrire en `composantes:` (relevé composé, core #169,
-  convention core/docs/conventions/catalogue-et-series.md § 4) pour tracer chaque ligne lue.
+- [x] **Fait (25/12)** : relevés TVA 1986-1996 (`ci-tva-1986-1988`, `-1987-1991`, `-1989-1992`, `-1993`, `-1994-1996`) réécrits en
+  `composantes:` (core #169, socle monté à 3065b4a) ; `valeur` gardée en contrôle de la somme ; valeurs et golden inchangés,
+  colonne `source` du cache complétée par « somme de : … ».
 - **EN ATTENTE du feu vert de roadmap** (message du 25/12) : ENV 2015, lots bruts AFD, LIS et WB copiés en lecture seule dans
   ~/data/cote_d_ivoire/env/2015/ (SHA256SUMS, PROVENANCE.md) ; Q36 (défaut le 30/12) : comparer les lots et proposer le lot de
   référence (fichier alimentation absent). Ne pas commencer avant le feu vert.
