@@ -343,7 +343,7 @@
 
 - id: ci.its_dgi_2015_2019
   titre: Produit de l'ITS recouvré par la DGI (ligne « tot. ITS »), 2015-2019
-  unite: millions FCFA
+  unite: milliards FCFA
   perimetre: "Côte d'Ivoire, recettes brutes de la DGI, ligne « tot. ITS » (impôt sur revenus et salaires + solde ITS) ; pas le PIB ni le périmètre du FMI"
   frequence: A
   sources:
@@ -352,9 +352,10 @@
       consulte_le: 2026-12-25
   caveats:
     - 'Relevé documentaire : data/releves/ci-its-dgi-2015-2019.yml (ppg-manual-series), cache data/seriescache/ci-its-dgi-2015-2019.csv. Valeurs lues sur l''image des pages (2026-12-25). PDF téléchargés en /tmp.'
-    - "2015 353 553 ; 2016 403 044 (rapport 2016, p. 51) ; 2017 430 301 (rapport 2018, tabl. 7, p. 25 du PDF ; identique rapport 2017) ; 2018 475 764 ; 2019 503 211 (rapport 2019, tabl. 1, p. 32)."
+    - "Imprimé en millions de FCFA, converti en milliards (÷ 1 000) dans le relevé : 2015 353 553 ; 2016 403 044 (rapport 2016, p. 51) ; 2017 430 301 (rapport 2018, tabl. 7, p. 25 du PDF ; identique rapport 2017) ; 2018 475 764 ; 2019 503 211 (rapport 2019, tabl. 1, p. 32)."
     - "2018 : le rapport 2018 donnait 474 449 (-1 315) ; l'écart imprimé du rapport 2019 (-17 366) correspond à 474 449 : incohérence interne du rapport 2019, valeur révisée retenue."
-    - "2020 non relevé : le rapport 2020 n'a pas de tableau des recettes par impôt ; 2015 ne sort que du rapport 2016 (rapport 2015 en 404). Rattachement au plan-macro non décidé (périmètre DGI et PIB différents du FMI) : plan-macro.yml non modifié."
+    - "2020 non relevé : le rapport 2020 n'a pas de tableau des recettes par impôt ; 2015 ne sort que du rapport 2016 (rapport 2015 en 404). "
+    - "Rattachement impot-revenu du plan, segment 2015-2019 (décision A du 25/12/2026) : ratio au PIB des comptes nationaux base 2015 (ci.pib_nominal, pib_segments), exception à la règle du PIB du même document ; ITS seul, périmètre plus étroit que « Individual income taxes » du FMI : rupture en 2015, non raccordée."
 
 - id: ci.tva_dgi_2015_2019
   titre: TVA recouvrée par la DGI (ligne « Tva »), 2015-2019
