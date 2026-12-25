@@ -227,12 +227,12 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "eb0bc6ce2e230aa7c20b94f0a65ad95d8b8fd840",
-   "empreinte_cellules": "1db5372f03fa0ef8bb7ccb7e155d283ec8cf96e0",
+   "empreinte": "027a93b196266685148bc15c68d54dd331832fb0",
+   "empreinte_cellules": "42e1e6850fc6c0ed9de4e3978764b5220698cc95",
    "empreinte_titres": "95bf8c0231255f54da22ead36820adf68752ef84",
    "figures": 4,
-   "mots_prose": 5104,
-   "n_cellules": 1126,
+   "mots_prose": 5734,
+   "n_cellules": 1166,
    "titres": [
     "Table des matières",
     "1 L'impôt sur le revenu",
@@ -249,12 +249,12 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "9c1e97450b83bfcea903afa1d206d4f22579b39a",
-   "empreinte_cellules": "c54daa1ae7388b37cfad8c4696c945886d0ffecc",
+   "empreinte": "e4b70c363c378f28987836b30ad9aeaa75a26e64",
+   "empreinte_cellules": "d53ff04ce5e042c9e7f41fc6dbdd716af514fd69",
    "empreinte_titres": "0541afd1f711cd2010034735c56699ab8ff204a3",
    "figures": 4,
-   "mots_prose": 3488,
-   "n_cellules": 204,
+   "mots_prose": 3842,
+   "n_cellules": 220,
    "titres": [
     "Table des matières",
     "2 Les impôts indirects",

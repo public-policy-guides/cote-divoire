@@ -4,6 +4,11 @@
 
 Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont ceux d'avant l'insertion de cet index : ajouter 19 ; la section citée donne le détail.
 
+- **Décision attendue (25/12)** — impôt sur le revenu 1989-1991 : (A) garder SM/92/224 (état actuel, rupture en 1992) ;
+  (B) appliquer la règle de la TVA (« le document le plus récent prime ») : 1987-1988 SM/92/224, 1989-1992 SM/96/276 (55,2 / 60,5 /
+  53,9 / 56,4) avec le PIB de SM/96/276, rupture déplacée en 1989. Recommandé : B (cohérence avec la TVA ; 1989 identique dans les
+  deux documents) ; A seulement si l'on tient à la ligne « ITS/CNS/IGR », au libellé plus précis.
+- TVA après 1996 : TVA intérieure fusionnée avec l'ASDI dans CR/99/70 et CR/04/157 (voir « Rendement par impôt »).
 - l. 634 / 1273 : modèle, doublon `prelevement_communautaire_de_solidarite` (décision du 25/12 : attendre une rupture majeure).
 - l. 609-611 : prolonger `ci-tofe-recettes` / `ci-recettes-fiscales` à 2024 (miroir 2025-03-19) quand une page l'emploie.
 - l. 111-121 : rendement de l'ITS après 1991 et de la TVA hors 1986-1992 (DGI, FMI) ; TVA 1986-1992 faite le 25/12.
