@@ -14,20 +14,25 @@ valeurs:
   - {periode: 1987, valeur: 134.2, document: "FMI, SM/92/224, Côte d'Ivoire : Recent Economic Developments, 1992",
      url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/79975.PDF",
      page: 77, tableau: tabl. 20, lecture: image, releve_le: 2026-12-25,
+     composantes: [{libelle: "VAT, taxation of informal sector", valeur: 40.5}, {libelle: "VAT on imports", valeur: 93.7}],
      note: "lu sur l'image (pdftoppm -r 130) : « VAT, taxation of informal sector » 40,5 + « VAT on imports » 93,7 ; somme des deux lignes = 134,2"}
   - {periode: 1988, valeur: 125.3, document: "FMI, SM/92/224, Côte d'Ivoire : Recent Economic Developments, 1992",
      url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/79975.PDF",
      page: 77, tableau: tabl. 20, lecture: image, releve_le: 2026-12-25,
+     composantes: [{libelle: "VAT, taxation of informal sector", valeur: 41.1}, {libelle: "VAT on imports", valeur: 84.2}],
      note: "lu sur l'image (pdftoppm -r 130) : « VAT, taxation of informal sector » 41,1 + « VAT on imports » 84,2 ; somme des deux lignes = 125,3 ; 1988-1990 des deux lignes identiques dans EBS/91/133 tabl. 7 p. 22 (texte : 41,1/84,2 ; 50,7/82,7 ; 58,2/65,8)"}
   - {periode: 1989, valeur: 133.4, document: "FMI, SM/92/224, Côte d'Ivoire : Recent Economic Developments, 1992",
      url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/79975.PDF",
      page: 77, tableau: tabl. 20, lecture: image, releve_le: 2026-12-25,
+     composantes: [{libelle: "VAT, taxation of informal sector", valeur: 50.7}, {libelle: "VAT on imports", valeur: 82.7}],
      note: "lu sur l'image (pdftoppm -r 130) : « VAT, taxation of informal sector » 50,7 + « VAT on imports » 82,7 ; somme des deux lignes = 133,4 ; idem EBS/91/133"}
   - {periode: 1990, valeur: 124.0, document: "FMI, SM/92/224, Côte d'Ivoire : Recent Economic Developments, 1992",
      url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/79975.PDF",
      page: 77, tableau: tabl. 20, lecture: image, releve_le: 2026-12-25,
+     composantes: [{libelle: "VAT, taxation of informal sector", valeur: 58.2}, {libelle: "VAT on imports", valeur: 65.8}],
      note: "lu sur l'image (pdftoppm -r 130) : « VAT, taxation of informal sector » 58,2 + « VAT on imports » 65,8 ; somme des deux lignes = 124,0 ; idem EBS/91/133 (Actual)"}
   - {periode: 1991, valeur: 154.0, document: "FMI, SM/92/224, Côte d'Ivoire : Recent Economic Developments, 1992",
      url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/79975.PDF",
      page: 77, tableau: tabl. 20, lecture: image, releve_le: 2026-12-25,
+     composantes: [{libelle: "VAT, taxation of informal sector", valeur: 71.9}, {libelle: "VAT on imports", valeur: 82.1}],
      note: "lu sur l'image (pdftoppm -r 130) : « VAT, taxation of informal sector » 71,9 + « VAT on imports » 82,1 ; somme des deux lignes = 154,0 ; EBS/91/133 donnait en programme 67,0 + 82,8, non retenu ; SM/96/276 donne 134,4 (écart -19,6 : voir ci-tva-1989-1992)"}

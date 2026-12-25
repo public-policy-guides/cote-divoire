@@ -15,16 +15,20 @@ valeurs:
   - {periode: 1989, valeur: 133.4, document: "FMI, SM/96/276, Côte d'Ivoire : Statistical Annex, 1996",
      url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/1404.PDF",
      page: 28, tableau: tabl. 21, lecture: image, releve_le: 2026-12-25,
+     composantes: [{libelle: "Value-added tax (indirect, excl. petroleum)", valeur: 50.7}, {libelle: "Value-added tax (VAT) (petroleum)", valeur: 0.0}, {libelle: "Value-added tax (imports, excl. petroleum)", valeur: 82.7}],
      note: "lu sur l'image (pdftoppm -r 130) : « Value-added tax (indirect, excl. petroleum) » 50,7 + « Value-added tax (VAT) (petroleum) » 0,0 + « Value-added tax (imports, excl. petroleum) » 82,7 ; somme des trois lignes = 133,4 ; = SM/92/224 (133,4)"}
   - {periode: 1990, valeur: 122.4, document: "FMI, SM/96/276, Côte d'Ivoire : Statistical Annex, 1996",
      url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/1404.PDF",
      page: 28, tableau: tabl. 21, lecture: image, releve_le: 2026-12-25,
+     composantes: [{libelle: "Value-added tax (indirect, excl. petroleum)", valeur: 56.6}, {libelle: "Value-added tax (VAT) (petroleum)", valeur: 3.9}, {libelle: "Value-added tax (imports, excl. petroleum)", valeur: 61.9}],
      note: "lu sur l'image (pdftoppm -r 130) : « Value-added tax (indirect, excl. petroleum) » 56,6 + « Value-added tax (VAT) (petroleum) » 3,9 + « Value-added tax (imports, excl. petroleum) » 61,9 ; somme des trois lignes = 122,4 ; SM/92/224 : 124,0 (écart -1,6 : domestique 58,2 contre 56,6 ; importations + pétrole 65,8 identique)"}
   - {periode: 1991, valeur: 134.4, document: "FMI, SM/96/276, Côte d'Ivoire : Statistical Annex, 1996",
      url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/1404.PDF",
      page: 28, tableau: tabl. 21, lecture: image, releve_le: 2026-12-25,
+     composantes: [{libelle: "Value-added tax (indirect, excl. petroleum)", valeur: 55.5}, {libelle: "Value-added tax (VAT) (petroleum)", valeur: 20.8}, {libelle: "Value-added tax (imports, excl. petroleum)", valeur: 58.1}],
      note: "lu sur l'image (pdftoppm -r 130) : « Value-added tax (indirect, excl. petroleum) » 55,5 + « Value-added tax (VAT) (petroleum) » 20,8 + « Value-added tax (imports, excl. petroleum) » 58,1 ; somme des trois lignes = 134,4 ; SM/92/224 : 154,0 (écart -19,6 : domestique 71,9 contre 55,5 ; imports 82,1 contre 78,9)"}
   - {periode: 1992, valeur: 148.5, document: "FMI, SM/96/276, Côte d'Ivoire : Statistical Annex, 1996",
      url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/1404.PDF",
      page: 28, tableau: tabl. 21, lecture: image, releve_le: 2026-12-25,
+     composantes: [{libelle: "Value-added tax (indirect, excl. petroleum)", valeur: 58.7}, {libelle: "Value-added tax (VAT) (petroleum)", valeur: 30.7}, {libelle: "Value-added tax (imports, excl. petroleum)", valeur: 59.1}],
      note: "lu sur l'image (pdftoppm -r 130) : « Value-added tax (indirect, excl. petroleum) » 58,7 + « Value-added tax (VAT) (petroleum) » 30,7 + « Value-added tax (imports, excl. petroleum) » 59,1 ; somme des trois lignes = 148,5 ; absent de SM/92/224"}

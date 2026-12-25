@@ -13,12 +13,15 @@ valeurs:
   - {periode: 1986, valeur: 147.1, document: "FMI, SM/89/230, Côte d'Ivoire : Recent Economic Developments, 1989",
      url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/89538.PDF",
      page: 65, tableau: tabl. 13, lecture: image, releve_le: 2026-12-25,
+     composantes: [{libelle: "Value-added tax (minus refunds)", valeur: 45.5}, {libelle: "Value-added tax on imports", valeur: 101.6}],
      note: "lu sur l'image (pdftoppm -r 130) : « Value-added tax (minus refunds) » 45,5 + « Value-added tax on imports » 101,6 ; somme des deux lignes = 147,1"}
   - {periode: 1987, valeur: 134.2, document: "FMI, SM/89/230, Côte d'Ivoire : Recent Economic Developments, 1989",
      url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/89538.PDF",
      page: 65, tableau: tabl. 13, lecture: image, releve_le: 2026-12-25,
+     composantes: [{libelle: "Value-added tax (minus refunds)", valeur: 40.5}, {libelle: "Value-added tax on imports", valeur: 93.7}],
      note: "lu sur l'image (pdftoppm -r 130) : « Value-added tax (minus refunds) » 40,5 + « Value-added tax on imports » 93,7 ; somme des deux lignes = 134,2 ; même somme que SM/92/224 (134,2)"}
   - {periode: 1988, valeur: 125.3, document: "FMI, SM/89/230, Côte d'Ivoire : Recent Economic Developments, 1989",
      url: "https://stoprdcom01e2.blob.core.windows.net/allfiles/IG/Production%20Hosting/Adlib/Public%20Documents/EB/89538.PDF",
      page: 65, tableau: tabl. 13, lecture: image, releve_le: 2026-12-25,
+     composantes: [{libelle: "Value-added tax (minus refunds)", valeur: 41.1}, {libelle: "Value-added tax on imports", valeur: 84.2}],
      note: "lu sur l'image (pdftoppm -r 130) : « Value-added tax (minus refunds) » 41,1 + « Value-added tax on imports » 84,2 ; somme des deux lignes = 125,3 ; colonne Outturn ; même somme que SM/92/224 (125,3)"}
