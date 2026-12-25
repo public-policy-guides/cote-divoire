@@ -157,6 +157,16 @@ _Markdown(_q2.figure_tabs(
 Pour mémoire, le même rapport établi sur la ligne « Recettes totales et dons » donne un
 **majorant** du taux de pression fiscale (il inclut dons et recettes non fiscales).
 
+Ce ratio n'est pas, à proprement parler, le critère de convergence de l'UEMOA. Le Pacte de
+convergence, de stabilité, de croissance et de solidarité de 2015 retient la pression fiscale
+comme critère de second rang, avec une norme de 20 % du PIB [@uemoa2015aa01] ; son application
+est suspendue depuis le 27 avril 2020 (crise sanitaire) [@uemoa2020declpacte], si bien qu'un taux
+inférieur à la norme ne vaut plus manquement au sens du Pacte. Depuis juin 2022, le contenu des « recettes fiscales » de ce critère est harmonisé
+[@uemoa2022dec01] : recettes nettes des exonérations (sauf celles des marchés financés sur
+ressources extérieures), prélèvements communautaires exclus, impôts des collectivités
+territoriales inclus. On ne sait pas si la série de la BCEAO utilisée ici suit cette définition :
+les ratios d'avant et d'après 2022 ne se comparent qu'avec cette réserve.
+
 ```{python}
 #| echo: false
 #| output: asis

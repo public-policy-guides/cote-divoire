@@ -945,6 +945,57 @@
    "page": "I-VII",
    "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5361731w/f29.item",
    "note": "Supplément relié à la suite du JOCI du 31 décembre 1908 (Gallica bd6t5361731w, vues 29-35, p. [I]-VII ; série cb32802066f). P. [I] : impôt de capitation (arrêté du 14 mai 1901), dû pour chaque habitant indigène de plus de dix ans, « fixée à 2 fr. 50 par an » ; patentes (arrêtés des 26/02/1904 et 3/07/1906), licences. P. V : droits d'enregistrement, « un franc cinquante centimes par acte (arrêtés des 3 avril 1891 et 28 février 1906) », mutations de permis miniers 0,10 F/ha (recherches) et 0,50 F/ha (exploitation) (arrêté du 28/02/1906) ; droits de greffe (arrêté du 27 août 1894), droits fixes par acte de 0 F 75 (I) à 12 F (IV). Lu à l'image (vues 29 et 33)."
+  },
+  {
+   "id": "uemoa2015aa01",
+   "type": "legislation",
+   "title": "Acte additionnel n° 01/2015/CCEG/UEMOA du 19 janvier 2015 instituant un Pacte de convergence, de stabilité, de croissance et de solidarité entre les États membres de l'UEMOA",
+   "issued": {
+    "date-parts": [
+     [
+      2015,
+      1,
+      19
+     ]
+    ]
+   },
+   "jurisdiction": "UEMOA",
+   "URL": "https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20Additionnel%20n%C2%B0%2001-2015%20instutuant%20un%20pacte%20de%20convegeance....pdf",
+   "note": "art. 8 (pression fiscale, critère de second rang, norme de 20 %)"
+  },
+  {
+   "id": "uemoa2022dec01",
+   "type": "legislation",
+   "title": "Décision n° 01/2022/CM/UEMOA du 24 juin 2022 portant harmonisation du contenu de l'agrégat recettes fiscales des critères de convergence (Bulletin officiel de l'UEMOA n° 113)",
+   "issued": {
+    "date-parts": [
+     [
+      2022,
+      6,
+      24
+     ]
+    ]
+   },
+   "jurisdiction": "UEMOA",
+   "URL": "https://www.uemoa.int/sites/default/files/bibliotheque/bulletin-officiel-ndeg113-de-luemoa-deuxieme-trimestre-2022.pdf",
+   "note": "annexe, section III (règles de calcul)"
+  },
+  {
+   "id": "uemoa2020declpacte",
+   "type": "legislation",
+   "title": "Déclaration de la Conférence des chefs d'État et de gouvernement de l'UEMOA sur le Pacte de convergence, de stabilité, de croissance et de solidarité, Abidjan, 27 avril 2020",
+   "issued": {
+    "date-parts": [
+     [
+      2020,
+      4,
+      27
+     ]
+    ]
+   },
+   "jurisdiction": "UEMOA",
+   "URL": "https://www.tralac.org/documents/resources/covid-19/regional/3436-declaration-of-the-waemu-conference-of-heads-of-state-and-government-on-the-convergence-stability-growth-and-solidarity-pact-27-april-2020/file.html",
+   "note": "« suspend temporairement l'application » du Pacte (copie tralac)"
   }
  ]
 }
