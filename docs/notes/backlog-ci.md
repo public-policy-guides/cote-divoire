@@ -10,6 +10,9 @@
 - Volume Quarto scaffoldé via `ppg-volume`.
 - Une page : l'impôt sur le revenu des salaires (ITS), barème 2024 à six tranches.
 - `dispositifs/impot-revenu.yml`, `glossaire.yml`, `references.json`, accueil, « comment constitué ».
+- SOC-10 (2026-12-24, PR #58) : ppg-core monté à core fea01f2 ; `ppg-agreement` valeur 99/115, date 80/96,
+  texte 56/64 ; planchers figés dans `agreement.lock.yml`. Restes : 4 points où le modèle ne cite aucun acte
+  (référence absente ou périmée, à combler dans openfisca-cote-d-ivoire) ; 2 paramètres sans chemin.
 
 ## Lacunes / à reconstituer (sources non trouvées en ligne)
 
