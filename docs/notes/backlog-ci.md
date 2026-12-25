@@ -13,6 +13,17 @@
 - SOC-10 (2026-12-24, PR #58) : ppg-core monté à core fea01f2 ; `ppg-agreement` valeur 99/115, date 80/96,
   texte 56/64 ; planchers figés dans `agreement.lock.yml`. Restes : 4 points où le modèle ne cite aucun acte
   (référence absente ou périmée, à combler dans openfisca-cote-d-ivoire) ; 2 paramètres sans chemin.
+- Accord texte 63/63 (2026-12-25, guide PR #60, modèle PR #114 et #115 = 2.3.3/2.3.4) : le modèle cite
+  l'ordonnance 2023-719 (IS, CN, IGR clos en 2024) et la LF 2001 (TVA 20 %) ; paramètres des bourses
+  scolaires ajoutés au modèle, chemins posés (0 sans chemin) ; le guide rattache les valeurs 2024 à
+  l'ordonnance (`its-2024#1`), les taux de TVA de 2003 à l'annexe fiscale 2012 (`tva-cgi#2`), le
+  transfert PFSP au rapport BM (`pfsp-2016#1`, le décret 2018-102 ne fixe pas le montant). Valeur 101/117,
+  date 82/98 ; planchers relevés.
+- **Reste (socle, pas ce dépôt)** : les 16 points de valeur en écart sont tous des valeurs du modèle à une
+  date conventionnelle antérieure à la première saisie du guide (1950-01-01 : 11 droits d'enregistrement,
+  IS/CN/IGR, TVA ; droits de douane 2007-01-01). `ppg-agreement` les compte « guide absent » au lieu de les
+  rapprocher de `attestee_le` comme le fait `socle.repere`. À verser au backlog du socle (autre session) ;
+  rien à corriger côté guide sans source antérieure.
 
 ## Lacunes / à reconstituer (sources non trouvées en ligne)
 
