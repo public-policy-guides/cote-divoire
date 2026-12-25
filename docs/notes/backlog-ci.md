@@ -43,7 +43,7 @@ Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont 
   lisible couvrant 1997-2014.
 - l. 634 / 1273 : modèle, doublon `prelevement_communautaire_de_solidarite` (décision du 25/12 : attendre une rupture majeure).
 - l. 609-611 : prolonger `ci-tofe-recettes` / `ci-recettes-fiscales` à 2024 (miroir 2025-03-19) quand une page l'emploie.
-- l. 111-121 : rendement de l'ITS après 1991 et de la TVA hors 1986-1992 (DGI, FMI) ; TVA 1986-1992 faite le 25/12.
+- Rendement TVA/ITS : faits 1981-2001 (ITS) et 1986-1996 (TVA) ; avant 1986 non isolable (constat du 25/12) ; après 1996 : décision TVA OCDE ci-dessus.
 - l. 637 : taux AT avant 1999 ; l. 912 : partage 50/50 CMU et date des premiers prélèvements (modèle).
 - l. 953-954 : branchement CEQ / `bourses-scolaires` au modèle (reporté).
 - l. 707-731, 781 : coûts unitaires de soin, effectifs de boursiers (RAP 2021).
@@ -191,7 +191,15 @@ Ces deux séries débloqueront `ratios_prelevements_md` et `structure_recettes_m
   (rupture de périmètre, à décider). 1997 « Est. » dans CR/98/46 ; 1994 « Est. » dans SM/95/301 et SM/96/276 (réalisé dans CR/98/46).
   CR/08/142 et CR/09/33 sans détail fiscal. 1981-1985 non isolée (SM/86/128 tabl. XXVIII, SM/85/146, SM/84/81, SM/83/93 : « General taxes »
   seulement ; SM/81/45 et SM/82/85 non relus ; lignes « VAT and customs duty » des opérations du Trésor non exploitées) ; Banque mondiale
-  DRD-227 (`bm-1987-drd227-vat-cote-ivoire.pdf`) non consulté pour 1975-1985.
+  DRD-227 (`bm-1987-drd227-vat-cote-ivoire.pdf`) : voir ci-dessous.
+- [x] **TVA avant 1986 (constat du 25/12, agent documentaliste, couche texte seulement)** : **non isolable en niveau**.
+  SM/81/45 tabl. XXVII p. 115 du PDF (1976-1980) et SM/82/85 tabl. XXX p. 101 (1977-1981) : ligne la plus fine « 5.1 General
+  taxes » ; TVA à l'importation rangée dans les recettes affectées. Écarts à confirmer sur image entre les deux documents (1976
+  « domestic taxes on goods and services » 47,842 / 50,60 ; 1980 « General taxes » 50,05 / 48,890). BM DRD-227 tabl. 4 p. 24 :
+  **ratios seulement** (source CIRES 1985) — TVA intérieure/PIB 0,021 (1975), 0,031 (1980), 0,043 (1982) ; TVA importations/PIB
+  0,029 / 0,031 / 0,026 ; parts dans les recettes fiscales ; tabl. 9 : taux effectifs 1971-1982. Piste : citer ces ratios dans
+  le texte de `_impots_indirects.qmd` (après relecture sur l'image p. 24), pas de niveau reconstitué. Non suivis : CIRES 1985,
+  `bm-1981-3113-finance-vol3-annexe2.pdf`, annuaires BCEAO.
 - [x] **Impôt sur le revenu des personnes 1992-2001 (fait 2026-12-25)** : `ci-ir-personnes-1992` (SM/96/276, 56,4), `-1993` (SM/95/301, 49,7),
   `-1994-1996` (CR/98/46 : 58,0 / 68,8 / 77,0), `-1997-2001` (CR/04/157 tabl. 20 p. 24 : 97,8 / 104,8 / 115,8 / 128,2 / 133,5) ;
   ligne « Individual income taxes » ; PIB du même document dans `ci-pib-fmi-1981-2001`. Contrôle : 1989-1991 de SM/96/276 = 55,2 / 60,5 / 53,9
