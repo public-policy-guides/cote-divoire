@@ -197,8 +197,10 @@ Ces deux séries débloqueront `ratios_prelevements_md` et `structure_recettes_m
   taxes » ; TVA à l'importation rangée dans les recettes affectées. Écarts à confirmer sur image entre les deux documents (1976
   « domestic taxes on goods and services » 47,842 / 50,60 ; 1980 « General taxes » 50,05 / 48,890). BM DRD-227 tabl. 4 p. 24 :
   **ratios seulement** (source CIRES 1985) — TVA intérieure/PIB 0,021 (1975), 0,031 (1980), 0,043 (1982) ; TVA importations/PIB
-  0,029 / 0,031 / 0,026 ; parts dans les recettes fiscales ; tabl. 9 : taux effectifs 1971-1982. Piste : citer ces ratios dans
-  le texte de `_impots_indirects.qmd` (après relecture sur l'image p. 24), pas de niveau reconstitué. Non suivis : CIRES 1985,
+  0,029 / 0,031 / 0,026 ; parts dans les recettes fiscales ; tabl. 9 : taux effectifs 1971-1982. **Relu sur l'image (25/12)** :
+  parts dans les recettes fiscales **citées** dans `_impots_indirects.qmd` (clé `bm1987drd227`, tabl. 4, p. 24 du PDF) ; ratio
+  « Dom. VAT/GDP » **non cité** : il vaut effort fiscal × part TVA+TPS en 1965, 1980, 1982, mais pas en 1970 (0,026 contre 0,021)
+  ni en 1975 (0,021 contre 0,028) ; aucun niveau reconstitué. Non suivis : CIRES 1985,
   `bm-1981-3113-finance-vol3-annexe2.pdf`, annuaires BCEAO.
 - [x] **Impôt sur le revenu des personnes 1992-2001 (fait 2026-12-25)** : `ci-ir-personnes-1992` (SM/96/276, 56,4), `-1993` (SM/95/301, 49,7),
   `-1994-1996` (CR/98/46 : 58,0 / 68,8 / 77,0), `-1997-2001` (CR/04/157 tabl. 20 p. 24 : 97,8 / 104,8 / 115,8 / 128,2 / 133,5) ;
