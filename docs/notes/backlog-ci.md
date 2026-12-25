@@ -8,6 +8,10 @@ Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont 
   (B) appliquer la règle de la TVA (« le document le plus récent prime ») : 1987-1988 SM/92/224, 1989-1992 SM/96/276 (55,2 / 60,5 /
   53,9 / 56,4) avec le PIB de SM/96/276, rupture déplacée en 1989. Recommandé : B (cohérence avec la TVA ; 1989 identique dans les
   deux documents) ; A seulement si l'on tient à la ligne « ITS/CNS/IGR », au libellé plus précis.
+- **EN ATTENTE du feu vert de roadmap** (message du 25/12) : ENV 2015, lots bruts AFD, LIS et WB copiés en lecture seule dans
+  ~/data/cote_d_ivoire/env/2015/ (SHA256SUMS, PROVENANCE.md) ; Q36 (défaut le 30/12) : comparer les lots et proposer le lot de
+  référence (fichier alimentation absent). Ne pas commencer avant le feu vert.
+- Impôt sur le revenu après 2001 : non isolable dans 21 rapports du FMI de 2007 à 2025 ni dans le TOFE BCEAO (PR #84) ; pistes : DGI, DGTCP.
 - TVA après 1996 : TVA intérieure fusionnée avec l'ASDI dans CR/99/70 et CR/04/157 (voir « Rendement par impôt »).
 - l. 634 / 1273 : modèle, doublon `prelevement_communautaire_de_solidarite` (décision du 25/12 : attendre une rupture majeure).
 - l. 609-611 : prolonger `ci-tofe-recettes` / `ci-recettes-fiscales` à 2024 (miroir 2025-03-19) quand une page l'emploie.
