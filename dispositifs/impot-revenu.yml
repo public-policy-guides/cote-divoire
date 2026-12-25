@@ -153,6 +153,7 @@ etapes:
         url: https://www.ccge-ci.com/nos-ressources/item/download/8_029539181e06212e20f87a24cd712043
 
   - periode: revenus à partir de 2024
+    id: its-2024
     nature: >
       Rupture majeure : la réforme des impôts sur les traitements et salaires fusionne les trois
       impôts cédulaires (IS, CN, IGR) en un impôt unique et progressif, l'impôt sur les traitements,
@@ -202,7 +203,7 @@ etapes:
 parametres:
   - id: taux_is
     datation: paie            # retenue à la source sans décalage : date de la paie (modèle : période = année des salaires)
-    etapes: {"1978-01-01": cedulaires-1978, "1979-01-01": cedulaires-1979}
+    etapes: {"1978-01-01": cedulaires-1978, "1979-01-01": cedulaires-1979, "2024-01-01": its-2024#1}
     libelle: Impôt sur les traitements et salaires (IS, avant 2024)
     champ: taux appliqué à 80 % du revenu brut (art. 120 du CGI ancien) ; assiette non précisée avant 1992
     unite: "%"
@@ -210,7 +211,7 @@ parametres:
     valeurs: {"1978-01-01": 0.015, "2024-01-01": null}
   - id: bareme_cn
     datation: paie            # retenue à la source sans décalage : date de la paie (modèle : période = année des salaires)
-    etapes: {"1978-01-01": cedulaires-1978, "1979-01-01": cedulaires-1979}
+    etapes: {"1978-01-01": cedulaires-1978, "1979-01-01": cedulaires-1979, "2024-01-01": its-2024#1}
     type: bareme
     libelle: Barème de la contribution nationale (CN, avant 2024)
     champ: barème mensuel, par tranche de salaire net imposable (loi n° 62-61 du 16 février 1962)
@@ -222,7 +223,7 @@ parametres:
       "2024-01-01": null
   - id: bareme_igr
     datation: paie            # retenue à la source sans décalage : date de la paie (modèle : période = année des salaires)
-    etapes: {"1978-01-01": cedulaires-1978, "1979-01-01": cedulaires-1979}
+    etapes: {"1978-01-01": cedulaires-1978, "1979-01-01": cedulaires-1979, "2024-01-01": its-2024#1}
     type: bareme
     libelle: Barème de l'IGR sur salaires (avant 2024)
     champ: >-
@@ -240,6 +241,7 @@ parametres:
                      [10106000, 0.375]]
       "2024-01-01": null
   - id: bareme_its
+    etapes: {"2024-01-01": its-2024#1}   # le barème est fixé par l'ordonnance (art. 119 bis du CGI)
     datation: paie            # retenue à la source sans décalage : date de la paie (modèle : période = année des salaires)
     type: bareme
     libelle: Barème de l'ITS
