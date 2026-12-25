@@ -14,7 +14,8 @@
         ]
       },
       "jurisdiction": "Côte d'Ivoire",
-      "URL": "https://cotedivoirepaie.ci/wp-content/uploads/2023/10/ORDONNANCE-2023-719-DU-13-09-23-REFORME-DES-IMPOTS.pdf"
+      "URL": "https://cotedivoirepaie.ci/wp-content/uploads/2023/10/ORDONNANCE-2023-719-DU-13-09-23-REFORME-DES-IMPOTS.pdf",
+      "title-short": "Ordonnance n° 2023-719 du 13 septembre 2023"
     },
     {
       "id": "ci2023lf2024",
@@ -30,7 +31,8 @@
         ]
       },
       "jurisdiction": "Côte d'Ivoire",
-      "URL": "https://www.dgbf.ci/wp-content/uploads/2024/03/Loi-de-Finances-Portant-Budget-de-lEtat-pour-lannee-2024.pdf"
+      "URL": "https://www.dgbf.ci/wp-content/uploads/2024/03/Loi-de-Finances-Portant-Budget-de-lEtat-pour-lannee-2024.pdf",
+      "title-short": "Loi de finances n° 2023-1000 du 18 décembre 2023"
     },
     {
       "id": "dgi2024impotstaxes",
@@ -144,7 +146,8 @@
         ]
       },
       "jurisdiction": "Côte d'Ivoire",
-      "URL": "https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf"
+      "URL": "https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf",
+      "title-short": "Circulaire n° 1883 du 12 décembre 2017"
     },
     {
       "id": "cicedeao2006tec",
@@ -160,7 +163,8 @@
         ]
       },
       "jurisdiction": "CEDEAO",
-      "URL": "https://www.douanes.ci/info/tec"
+      "URL": "https://www.douanes.ci/info/tec",
+      "title-short": "Décision A/DEC.17/01/06 du 12 janvier 2006"
     },
     {
       "id": "deloitte2024ci",
