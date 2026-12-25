@@ -27,6 +27,7 @@ etapes:
         url: https://filetsociaux-ci.org/wp-content/uploads/2024/03/PGES_Filets-Sociaux_IPF_BM-revu-tr.pdf
 
   - periode: barème du projet de décembre 2016 à 2023 (cohortes 1 à 4), donc en vigueur en 2021
+    id: pfsp-2016
     nature: >
       Transfert monétaire de 36 000 FCFA par trimestre et par ménage bénéficiaire, pendant trois ans à compter de l'enrôlement. Un forfait de sortie de 72 000 FCFA (l'équivalent de
       deux trimestres) est versé en une fois aux ménages en fin de cycle, pour l'inclusion économique.
@@ -86,6 +87,7 @@ etapes:
         url: https://www.koaci.com/article/2026/11/26/cote-divoire/societe/cote-divoire-filets-sociaux-productifs-100-000-nouveaux-menages-enroles-le-programme-franchit-le-cap-des-627-000-beneficiaires_203086.html
 parametres:
   - id: transfert_trimestriel
+    etapes: {"2016-12-01": pfsp-2016#1}   # montant fixé par les documents du projet (BM), pas par le décret n° 2018-102
     libelle: Transfert monétaire trimestriel par ménage bénéficiaire
     champ: pendant trois ans à compter de l'enrôlement
     unite: FCFA

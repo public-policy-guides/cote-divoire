@@ -71,11 +71,13 @@ etapes:
         lecture: "copie : corpus JO cote_ivoire-2021-05 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2021/annexe-4_DPPD-PAP-2021-2023.pdf)"
 parametres:
   - id: bourse_entiere
+    chemin: prestations.bourses_scolaires.bourse_entiere
     libelle: Bourse entière du secondaire général
     champ: par boursier et par an
     unite: FCFA
     valeurs: {"2021-07-15": 36000}
   - id: demi_bourse
+    chemin: prestations.bourses_scolaires.demi_bourse
     libelle: Demi-bourse du secondaire général
     champ: par boursier et par an
     unite: FCFA

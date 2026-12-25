@@ -134,13 +134,14 @@ etapes:
 # repérage des écarts (non capturé à ce jour).
 parametres:
   - id: taux_normal
-    etapes: {"1982-01-01": tva-1960-1993}
+    etapes: {"1982-01-01": tva-1960-1993, "2003-01-01": tva-cgi#2}   # 18 % attesté par l'annexe fiscale 2012, art. 2
     libelle: Taux normal
     champ: cas général (art. 359 du CGI)
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.tva.taux_normal
     valeurs: {"1982-01-01": 0.25, "1994-01-01": 0.20, "2003-01-01": 0.18}
   - id: taux_reduit
+    etapes: {"2003-01-01": tva-cgi#2}   # 9 % attesté par l'annexe fiscale 2012, art. 2
     libelle: Taux réduit
     glossaire: taux-reduit
     champ: >-
