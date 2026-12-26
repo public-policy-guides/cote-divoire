@@ -1,5 +1,13 @@
 # ENV 2015 (Côte d'Ivoire) : choix du lot brut de référence
 
+> **Corrigée et dépassée le 26/12** par `env-2015-genealogie.md` (règle de l'auteur : remonter aux données les plus en
+> amont). Points erronés ci-dessous : `WB/hhcons2015.dta` est un produit TaxIneQ du 07/05/2020, pas de la Banque mondiale
+> (son `weight` arrondit `pond`, d'où les 109 habitants) ; `baseindividu.apure` (24/05/2015) n'est pas postérieur à `.dta`
+> (18/11/2015) ni à `.vf` (30/12/2016) ; le lot « WB » est la diffusion officielle de l'INS (IHSN 7330, 38 fichiers, dont
+> `Section M` et `weight_original`, non détenus), découpée par l'INS le 07/01/2016 depuis ses bases apurées ; le dossier
+> « AFD » est un mélange reçu par TaxIneQ (bases apurées INS de mai 2015 et retraitements 2015-2016). Horodatages Stata
+> revérifiés le 26/12.
+
 Statut : analyse en lecture seule, soumise à validation de l'auteur (Q36 a). Racine : `~/data/cote_d_ivoire/env/2015/`.
 Contrôle d'intégrité : `sha256sum -c SHA256SUMS` sans écart sur les 72 fichiers. Tous les chiffres ci-dessous ont été
 recalculés (scripts temporaires, lecture par colonnes) ; ce qui n'a pas été vérifié est dit.
