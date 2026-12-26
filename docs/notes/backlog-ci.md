@@ -29,7 +29,7 @@ Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont 
   2018 v03, 15 en 2021 v02) ; (2) 898 lignes de `ehcvm_menage` 2021 sans grappe ni ménage, absentes de `ehcvm_welfare` ;
   (3) catalogues ANStat : nada.anstat.ci hors DNS (copie Wayback 12/2025 sans ENV ni EHCVM), centre de calcul 403, à
   ouvrir dans un navigateur ; UEMOA (n° 45, 61 : connexion) ; compléments du 26/12 dans les deux notes (EPAM : F02BN =
-  renommage probable ; 898 lignes : explication à confirmer, clé hhid ; ehcvm_* non périmés sur composition, revenus et
+  renommage probable ; 898 lignes : explication confirmée le 26/12 (702 non remplis + 196 fiches de s14b_me seules) ; ehcvm_* non périmés sur composition, revenus et
   emplois non testés ; ENV : apure01 endommagé au-delà de la ligne 4 532, H2 et identifiant_H1 = produits TaxIneQ 2017) ; (4) avec accord (envoi à un tiers) :
   demander à l'ANStat ou à la BM les bases NSU et PRIX 2018, les programmes de construction des `ehcvm_*` et les notes de
   version ; (5) EPAM : `cot22.pdf`, `CIFRINFO.pdf` pour l'énigme `F02BN` et les agrégats (Oh et Venkataraman, 1992). Historique : (message du 25/12) : ENV 2015, lots bruts AFD, LIS et WB copiés en lecture seule dans
