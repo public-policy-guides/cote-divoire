@@ -8,7 +8,7 @@ from IPython.display import Markdown
 disp = dispositif.charger(racine() / "dispositifs" / "soutien-covid-19.yml")
 ```
 
-Le **Fonds spécial de solidarité et de soutien d'urgence humanitaire** (« Fonds spécial de solidarité COVID-19 », FSS), créé par l'ordonnance n° 2020-382 du 15 avril 2020, a versé en 2020 et 2021 des transferts monétaires d'urgence aux ménages vulnérables touchés par la pandémie. Le montant de l'assistance est fixé par le comité de gestion du fonds, non par l'ordonnance.
+Le **Fonds spécial de solidarité et de soutien d'urgence humanitaire** (« Fonds spécial de solidarité COVID-19 », FSS), créé par l'ordonnance n° 2020-382 du 15 avril 2020 [@ordonnance-2020-382], a versé en 2020 et 2021 des transferts monétaires d'urgence aux ménages vulnérables touchés par la pandémie. Le montant de l'assistance est fixé par le comité de gestion du fonds, non par l'ordonnance [@fss-covid19-rapport-2021-12].
 
 ## L'état du droit
 
@@ -20,9 +20,9 @@ Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01") + "\n\n"
 
 ## Chiffres publiés
 
-- **Montant par ménage** : 75 000 FCFA, versés en trois mensualités de 25 000 FCFA en 2020 (annonce de l'unité de gestion des filets sociaux, 4 mai 2020) et en une fois en 2021 (rapport d'activités du FSS, décembre 2021). Les ménages bénéficiaires des filets sociaux productifs sont exclus.
-- **Ménages pris en charge en 2021** : 136 810 (14 352 dans le Grand Abidjan, 122 458 à l'intérieur du pays), pour 10 260 750 000 FCFA (même rapport).
-- **Cumul 2020-2021** : 331 055 ménages pour 24 737 775 000 FCFA (même rapport).
+- **Montant par ménage** : 75 000 FCFA, versés en trois mensualités de 25 000 FCFA en 2020 (annonce de l'unité de gestion des filets sociaux [@ugp-filets-sociaux-covid-2020]) et en une fois en 2021 (rapport d'activités du FSS [@fss-covid19-rapport-2021-12, pp. 10-11]). Les ménages bénéficiaires des filets sociaux productifs sont exclus.
+- **Ménages pris en charge en 2021** : 136 810 (14 352 dans le Grand Abidjan, 122 458 à l'intérieur du pays), pour 10 260 750 000 FCFA [@fss-covid19-rapport-2021-12, p. 6].
+- **Cumul 2020-2021** : 331 055 ménages pour 24 737 775 000 FCFA [@fss-covid19-rapport-2021-12].
 
 Le fonds a aussi pris en charge des travailleurs en chômage technique (1 899 en 2021, montant variable) et des factures d'électricité et d'eau au tarif social ; ces prises en charge ne sont pas des transferts monétaires aux ménages vulnérables.
 

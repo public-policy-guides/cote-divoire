@@ -20,9 +20,9 @@ Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01") + "\n\n"
 
 ## Chiffres publiés
 
-- **Rémunération** : 2 500 FCFA par jour de travail, six heures par jour et cinq jours par semaine, pendant six mois (rapport d'achèvement du PEJEDEC, Banque mondiale, 2021). La note de l'unité de projet indique « environ 55 000 FCFA par mois ».
-- **En 2021** : 5 977 jeunes mis en activités par le programme THIMO de l'Agence Emploi Jeunes, pour un montant global de 572 701 939 FCFA (Rapports annuels de performance 2021, DGBF, p. 1283).
-- **En 2023** : 55 000 FCFA par mois, dont 20 000 FCFA épargnés et remis en fin de contrat (ministère de la Solidarité, 17 avril 2023).
+- **Rémunération** : 2 500 FCFA par jour de travail, six heures par jour et cinq jours par semaine, pendant six mois selon le rapport d'achèvement du PEJEDEC [@bm-p122546-icr-2021, p. 18]. La note de l'unité de projet indique « environ 55 000 FCFA par mois » [@pejedec-note-thimo, pp. 1, 3].
+- **En 2021** : 5 977 jeunes mis en activités par le programme THIMO de l'Agence Emploi Jeunes, pour un montant global de 572 701 939 FCFA [@rap-2021-consolides, p. 1283].
+- **En 2023** : 55 000 FCFA par mois, dont 20 000 FCFA épargnés et remis en fin de contrat [@msolidarite-thimo-guiberoua-2023].
 
 Aucune pièce datée de 2021 ne confirme le barème pour cette année-là : le rapport de performance donne l'effectif et le montant, pas la rémunération. Le barème est fixé par le manuel d'exécution du projet, non par un texte réglementaire.
 

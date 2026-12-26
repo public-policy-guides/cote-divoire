@@ -20,12 +20,12 @@ Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01") + "\n\n"
 
 ## Chiffres publiés
 
-- **Montant du transfert** : 36 000 FCFA par trimestre et par ménage bénéficiaire, pendant trois ans à compter de l'enrôlement, selon le rapport d'achèvement de la Banque mondiale (2024) et la fiche Solidarité du bilan gouvernemental 2011-2020. Le montant est fixé par les documents du projet ; le décret n° 2018-102 du 24 janvier 2018 définit le transfert sans en fixer le montant.
-- **Forfait de sortie** : 72 000 FCFA versés une fois aux ménages en fin de cycle (même rapport de la Banque mondiale).
-- **Ménages enrôlés, par cohorte** : 35 000 (décembre 2016 et décembre 2017), 15 000 (décembre 2018), 77 000 (décembre 2019), puis 100 000 financés par l'État en décembre 2020 au titre de la riposte au COVID-19 (rapport d'achèvement de la Banque mondiale, tableau 2).
-- **Bénéficiaires au 21 octobre 2021** : 127 000 ménages, soit 766 253 personnes, au titre du financement de la Banque mondiale (rapport de suivi n° 13 de la Banque mondiale, novembre 2021).
+- **Montant du transfert** : 36 000 FCFA par trimestre et par ménage bénéficiaire, pendant trois ans à compter de l'enrôlement, selon le rapport d'achèvement de la Banque mondiale [@bm-p143332-icr-2024] et la fiche Solidarité du bilan gouvernemental 2011-2020 [@gouv-bilan-2011-2020-solidarite, p. 4]. Le montant est fixé par les documents du projet ; le décret n° 2018-102 du 24 janvier 2018 définit le transfert sans en fixer le montant [@decret-2018-102, art. 1].
+- **Forfait de sortie** : 72 000 FCFA versés une fois aux ménages en fin de cycle [@bm-p143332-icr-2024].
+- **Ménages enrôlés, par cohorte** : 35 000 (décembre 2016 et décembre 2017), 15 000 (décembre 2018), 77 000 (décembre 2019), puis 100 000 financés par l'État en décembre 2020 au titre de la riposte au COVID-19 [@bm-p143332-icr-2024, tableau 2].
+- **Bénéficiaires au 21 octobre 2021** : 127 000 ménages, soit 766 253 personnes, au titre du financement de la Banque mondiale selon le rapport de suivi n° 13 de la Banque mondiale [@bm-p143332-isr13-2021, pp. 1, 3].
 
-- **Ménages payés en 2021** : 192 000 ménages ont reçu les quatre versements trimestriels de 36 000 FCFA de l'année, pour une cible de 227 000 ; le rapport attribue l'écart à la contrepartie de l'État, qui n'a pas été mobilisée en entier. Le projet a exécuté 32 788 970 112 FCFA en 2021, sur 32 908 585 190 FCFA de crédits (ministère de la Solidarité, dans les *Rapports annuels de performance 2021* de la direction générale du Budget, p. 1509-1515).
+- **Ménages payés en 2021** : 192 000 ménages ont reçu les quatre versements trimestriels de 36 000 FCFA de l'année, pour une cible de 227 000 ; le rapport attribue l'écart à la contrepartie de l'État, qui n'a pas été mobilisée en entier. Le projet a exécuté 32 788 970 112 FCFA en 2021, sur 32 908 585 190 FCFA de crédits (ministère de la Solidarité, dans les *Rapports annuels de performance 2021* de la direction générale du Budget [@rap-2021-consolides, pp. 1509-1515]).
 
 ## Base législative {.unnumbered}
 

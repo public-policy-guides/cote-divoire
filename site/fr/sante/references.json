@@ -1,1 +1,301 @@
-[]
+{
+  "items": [
+    {
+      "id": "loi-2014-131-cmu",
+      "type": "legislation",
+      "title": "Loi n° 2014-131 du 24 mars 2014 instituant la Couverture maladie universelle",
+      "title-short": "Loi n° 2014-131 du 24 mars 2014",
+      "issued": {
+        "date-parts": [
+          [
+            2014,
+            3,
+            24
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://ipscnam.ci/wp-content/uploads/2023/09/Loi-N%C2%B02014-131-dinstituant-la-Couverture-Maladie-Universelle.pdf"
+    },
+    {
+      "id": "decret-2017-123",
+      "type": "legislation",
+      "title": "Décret n° 2017-123 du 22 février 2017 fixant le montant et les modalités de recouvrement des cotisations dues au titre du régime général de base et du régime d'assistance médicale",
+      "title-short": "Décret n° 2017-123 du 22 février 2017",
+      "issued": {
+        "date-parts": [
+          [
+            2017,
+            2,
+            22
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "note": "Texte non trouvé en libre accès."
+    },
+    {
+      "id": "cigouv-ccm-2017-02-22",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Gouvernement de Côte d'Ivoire"
+        }
+      ],
+      "title": "Communiqué du Conseil des ministres du 22 février 2017",
+      "issued": {
+        "date-parts": [
+          [
+            2017,
+            2,
+            22
+          ]
+        ]
+      },
+      "publisher": "Gouvernement de Côte d'Ivoire",
+      "URL": "https://blog.ivoire-juriste.com/2017/02/les-differents-projets-de-decrets-adoptes-en-conseil-des-ministres-cote-divoire.html",
+      "note": "Copie Ivoire-Juriste."
+    },
+    {
+      "id": "servicepublic-cmu-cotisations-2016",
+      "type": "webpage",
+      "author": [
+        {
+          "literal": "Service public de Côte d'Ivoire"
+        }
+      ],
+      "title": "Procédure relative aux prestations de la CMU : le paiement des cotisations",
+      "issued": {
+        "date-parts": [
+          [
+            2016,
+            11,
+            8
+          ]
+        ]
+      },
+      "URL": "https://www.servicepublic.gouv.ci/accueil/detaildemarcheparticulier/1/189/14",
+      "note": "Date de dernière mise à jour indiquée en pied de page."
+    },
+    {
+      "id": "cnam-tarification-cmu-2019",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Caisse nationale d'assurance maladie (CNAM)"
+        }
+      ],
+      "title": "Actes et tarification de la Couverture maladie universelle (CMU)",
+      "issued": {
+        "date-parts": [
+          [
+            2019,
+            6,
+            13
+          ]
+        ]
+      },
+      "publisher": "CNAM",
+      "URL": "https://dap.ci/wp-content/uploads/2021/06/CMU_Actes-et-tarification_13-Juin-2019.pdf",
+      "note": "Copie hébergée par dap.ci."
+    },
+    {
+      "id": "servicepublic-cmu-ticket-moderateur",
+      "type": "webpage",
+      "author": [
+        {
+          "literal": "Service public de Côte d'Ivoire"
+        }
+      ],
+      "title": "Fiche de démarche sur la Couverture maladie universelle (ticket modérateur et prise en charge)",
+      "URL": "https://servicepublic.gouv.ci/accueil/detaildemarcheparticulier/3/190/14"
+    },
+    {
+      "id": "arrete-003-mshp-meps-2019",
+      "type": "legislation",
+      "title": "Arrêté interministériel n° 003/MSHP/MEPS du 4 janvier 2019 (tarifs des actes applicables aux assurés de la Couverture maladie universelle)",
+      "title-short": "Arrêté interministériel n° 003/MSHP/MEPS du 4 janvier 2019",
+      "issued": {
+        "date-parts": [
+          [
+            2019,
+            1,
+            4
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "note": "Texte non trouvé ; contenu présenté par la CNAM."
+    },
+    {
+      "id": "wikipedia-cmu-ci",
+      "type": "webpage",
+      "author": [
+        {
+          "literal": "Wikipédia"
+        }
+      ],
+      "title": "Couverture maladie universelle (Côte d'Ivoire)",
+      "container-title": "Wikipédia",
+      "URL": "https://fr.wikipedia.org/wiki/Couverture_maladie_universelle_(C%C3%B4te_d'Ivoire)"
+    },
+    {
+      "id": "budget-citoyen-2021",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère du Budget"
+        }
+      ],
+      "title": "Budget citoyen 2021",
+      "issued": {
+        "date-parts": [
+          [
+            2021
+          ]
+        ]
+      },
+      "publisher": "Ministère du Budget, République de Côte d'Ivoire",
+      "URL": "https://budget.gouv.ci/doc/Budget_Citoyen_2021_VERSIONF.pdf"
+    },
+    {
+      "id": "rapport-loi-reglement-2021",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Direction générale du Budget et des Finances (DGBF)"
+        }
+      ],
+      "title": "Projet de rapport de présentation du projet de loi de règlement pour l'année 2021",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            11
+          ]
+        ]
+      },
+      "publisher": "DGBF, République de Côte d'Ivoire",
+      "URL": "https://www.dgbf.ci/wp-content/uploads/2022/11/PROJET-DE-RAPPORT-DE-PRESENTATION-DU-PROJET-DE-LOIS-DE-REGLEMENT-POUR-LANNEE-2021.pdf"
+    },
+    {
+      "id": "dppd-pap-2021-2023-annexe4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Direction générale du Budget et des Finances (DGBF)"
+        }
+      ],
+      "title": "Documents de programmation pluriannuelle des dépenses et projets annuels de performance (DPPD-PAP) 2021-2023, annexe 4 à la loi n° 2020-972 du 23 décembre 2020",
+      "issued": {
+        "date-parts": [
+          [
+            2021
+          ]
+        ]
+      },
+      "publisher": "DGBF, République de Côte d'Ivoire",
+      "URL": "https://www.dgbf.ci/wp-content/uploads/2024/04/annexe-4_DPPD-PAP-2021-2023.pdf"
+    },
+    {
+      "id": "rap-2021-consolides",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Direction générale du Budget et des Finances (DGBF)"
+        }
+      ],
+      "title": "Rapports annuels de performance 2021",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            10
+          ]
+        ]
+      },
+      "publisher": "DGBF, République de Côte d'Ivoire",
+      "URL": "https://www.dgbf.ci/wp-content/uploads/2024/04/Rapport-Annuel-de-Performance-2021.pdf",
+      "note": "Rapports consolidés de tous les ministères ; pagination imprimée = page PDF − 4."
+    },
+    {
+      "id": "ccomptes-relf-2021",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Cour des comptes de Côte d'Ivoire"
+        }
+      ],
+      "title": "Rapport définitif sur l'exécution de la loi de finances en vue du règlement du budget de l'année 2021",
+      "number": "Expédition n° 42/2022",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            9,
+            27
+          ]
+        ]
+      },
+      "publisher": "Cour des comptes",
+      "URL": "https://courdescomptes.ci/fichiers/1680284298EXPEDITION%20%20RELF%202021.pdf"
+    },
+    {
+      "id": "psgouv-gratuite-ciblee",
+      "type": "webpage",
+      "author": [
+        {
+          "literal": "Programme social du Gouvernement (PSGouv)"
+        }
+      ],
+      "title": "Gratuité ciblée des soins",
+      "URL": "https://psgouv.ci/v2/welcome/details_sous_menu/gratuit-cible-des-soins297",
+      "note": "Tableau « Gratuité ciblée des soins, activités par année » 2022-2024, source ministère de la Santé."
+    },
+    {
+      "id": "pnlp-fin-campagne-milda",
+      "type": "webpage",
+      "author": [
+        {
+          "literal": "Programme national de lutte contre le paludisme (PNLP)"
+        }
+      ],
+      "title": "Fin de la campagne de distribution gratuite des moustiquaires en Côte d'Ivoire",
+      "URL": "http://web.archive.org/web/20240313033717/https://www.pnlpcotedivoire.org/article-detail/8/82/fin-de-la-campagne-de-distribution-gratuite-des-moustiquaires-en-cote-d-ivoire"
+    },
+    {
+      "id": "fm-oig-23-018",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Fonds mondial, Bureau de l'Inspecteur général"
+        }
+      ],
+      "title": "Rapport d'audit GF-OIG-23-018 : Côte d'Ivoire",
+      "number": "GF-OIG-23-018",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            12,
+            4
+          ]
+        ]
+      },
+      "publisher": "Fonds mondial",
+      "URL": "https://www.theglobalfund.org/media/13520/oig_gf-oig-23-018_report_en.pdf"
+    },
+    {
+      "id": "fm-ppm-prix-milda-2021t2",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Fonds mondial"
+        }
+      ],
+      "title": "Pooled Procurement Mechanism Reference Pricing: LLINs (version Quarter 2 2021)",
+      "publisher": "Fonds mondial",
+      "URL": "http://web.archive.org/web/20210703071015/https://www.theglobalfund.org/media/5861/psm_llinreferenceprices_table_en.pdf"
+    }
+  ]
+}

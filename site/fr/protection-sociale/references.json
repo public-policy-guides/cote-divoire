@@ -1,1 +1,215 @@
-[]
+{
+  "items": [
+    {
+      "id": "bm-p143332-icr-2024",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Banque mondiale"
+        }
+      ],
+      "title": "Implementation Completion and Results Report: Côte d'Ivoire Productive Social Safety Net Project (P143332)",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            6,
+            25
+          ]
+        ]
+      },
+      "publisher": "Banque mondiale",
+      "URL": "https://documents.worldbank.org/curated/en/099070324080526823/pdf/BOSIB-b370c194-1f21-4147-ac7d-07dcbd2e5ace.pdf"
+    },
+    {
+      "id": "gouv-bilan-2011-2020-solidarite",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Gouvernement de Côte d'Ivoire"
+        }
+      ],
+      "title": "Bilan 2011-2020, fiche Solidarité et lutte contre la pauvreté",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            10
+          ]
+        ]
+      },
+      "publisher": "Gouvernement de Côte d'Ivoire",
+      "URL": "https://bilan2011-2020.gouv.ci/fichier/theme/1602507980Fiche-SOLIDARITE.pdf"
+    },
+    {
+      "id": "decret-2018-102",
+      "type": "legislation",
+      "title": "Décret n° 2018-102 du 24 janvier 2018 autorisant le traitement de données à caractère personnel pour la mise en œuvre du Projet Filets sociaux productifs",
+      "title-short": "Décret n° 2018-102 du 24 janvier 2018",
+      "issued": {
+        "date-parts": [
+          [
+            2018,
+            1,
+            24
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://faolex.fao.org/docs/pdf/IVC187382.pdf",
+      "note": "JORCI du 12 avril 2018, p. 362 (copie FAOLEX)."
+    },
+    {
+      "id": "bm-p143332-isr13-2021",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Banque mondiale"
+        }
+      ],
+      "title": "Implementation Status and Results Report n° 13 : CI Productive Social Safety Net (P143332)",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            11,
+            19
+          ]
+        ]
+      },
+      "publisher": "Banque mondiale",
+      "URL": "http://documents.worldbank.org/curated/en/500291637342520066/pdf/Disclosable-Version-of-the-ISR-CI-Productive-Social-Safety-Net-P143332-Sequence-No-13.pdf"
+    },
+    {
+      "id": "rap-2021-consolides",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Direction générale du Budget et des Finances (DGBF)"
+        }
+      ],
+      "title": "Rapports annuels de performance 2021",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            10
+          ]
+        ]
+      },
+      "publisher": "DGBF, République de Côte d'Ivoire",
+      "URL": "https://www.dgbf.ci/wp-content/uploads/2024/04/Rapport-Annuel-de-Performance-2021.pdf",
+      "note": "Rapports consolidés de tous les ministères ; pagination imprimée = page PDF − 4."
+    },
+    {
+      "id": "ordonnance-2020-382",
+      "type": "legislation",
+      "title": "Ordonnance n° 2020-382 du 15 avril 2020 portant création, attributions, organisation et fonctionnement du Fonds spécial de solidarité et de soutien d'urgence humanitaire",
+      "title-short": "Ordonnance n° 2020-382 du 15 avril 2020",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            4,
+            15
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "http://www.droit-afrique.com/uploads/RCI-Ordonnance-2020-382-fonds-special-solidarite-pandemie.pdf"
+    },
+    {
+      "id": "ugp-filets-sociaux-covid-2020",
+      "type": "webpage",
+      "author": [
+        {
+          "literal": "Unité de gestion du projet Filets sociaux productifs (ministère de la Solidarité)"
+        }
+      ],
+      "title": "Lutte contre le Coronavirus : le Gouvernement accorde des transferts monétaires de 25 000 F CFA à des ménages vulnérables",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            5,
+            4
+          ]
+        ]
+      },
+      "URL": "https://filetsociaux-ci.org/lutte-contre-le-coronavirus-le-gouvernement-accorde-des-transferts-monetaires-de-25-000-f-cfa-a-des-menages-vulnerables/"
+    },
+    {
+      "id": "fss-covid19-rapport-2021-12",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère de la Solidarité et de la Lutte contre la pauvreté"
+        }
+      ],
+      "title": "Rapport d'activités du Fonds spécial de solidarité et de soutien (FSS COVID-19), décembre 2021",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            12
+          ]
+        ]
+      },
+      "publisher": "Ministère de la Solidarité et de la Lutte contre la pauvreté",
+      "URL": "https://solidarite.gouv.ci/uploads/doc/Rapport_dactivit%C3%A9s_du_Fonds_Sp%C3%A9cial_de_Solidarit%C3%A9_et_de_Soutien_(FSS_COVID-19)_DECEMBRE_2021.pdf"
+    },
+    {
+      "id": "bm-p122546-icr-2021",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Banque mondiale"
+        }
+      ],
+      "title": "Implementation Completion and Results Report: Emergency Youth Employment and Skills Development Project (PEJEDEC, P122546)",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            6,
+            29
+          ]
+        ]
+      },
+      "publisher": "Banque mondiale",
+      "URL": "http://documents.worldbank.org/curated/en/695651626689625495/pdf/Cote-dIvoire-Emergency-Youth-Employment-and-Skills-Development-Project.pdf"
+    },
+    {
+      "id": "pejedec-note-thimo",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Unité de coordination du projet PEJEDEC"
+        }
+      ],
+      "title": "Résultats à court terme — THIMO (note de politique)",
+      "publisher": "PEJEDEC",
+      "URL": "http://www.pejedec.org/content/download/policy_note_thimo_pejedec_pdf.pdf"
+    },
+    {
+      "id": "msolidarite-thimo-guiberoua-2023",
+      "type": "webpage",
+      "author": [
+        {
+          "literal": "Ministère de la Solidarité"
+        }
+      ],
+      "title": "Guibéroua : Des chèques de plus de 14 millions de FCFA remis à 120 jeunes",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            4,
+            17
+          ]
+        ]
+      },
+      "URL": "https://solidarite.gouv.ci/actualite/actudetail/guibroua-des-chques-de-plus-de-14-millions-remis-120-jeunes815"
+    }
+  ]
+}
