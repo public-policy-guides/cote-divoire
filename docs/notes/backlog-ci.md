@@ -90,6 +90,15 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 - **Contrôles du 26/12** (ci-dessous, § « Contrôles de cohérence du 26/12 ») : bibliographies vides des volumes éducation,
   protection sociale et santé ; lien WEO en 404.
 
+- **Comptes nationaux longs (core-uemoa, 26/12, décision Q63 a ; rôle D4 du guide, à notre rythme, après outils et nettoyage)** :
+  outils `ppg-undata-sna` (core #185) et `ppg-splice` (core #186 : base récente fait foi, rétropolations officielles d'abord,
+  coefficient et années de calage tracés). Captures UNdata tables 1.1 et 1.2 sous
+  `~/data/policy-guides-sources/west-africa/corpus/cote_ivoire/undata/` (code 384). Méthode :
+  `../core-uemoa/docs/notes/comptes-nationaux-longs.md` § 6. CI : UNdata 1.1 donne SCN 1968 (1970-2000), SCN 1993 (2005-2014),
+  SCN 2008 (2015-2023), **aucun chevauchement 2001-2004** : pont par la rétropolation ANStat de la BDSM (2000-2014). Table 4.5
+  (S13) : 1989-2000 seulement, non capturée. À faire : instantanés et annexe PIB du guide (remplacer ou compléter
+  `ci-pib-nominal` / `pib_segments`), sans collecte neuve.
+
 > **Datation.** Les dates 2026-12-06 à 2026-12-08 écrites ici sont une dérive des agents : elles désignent le 2026-12-05 (horloge système, commits). Gardées telles quelles pour l'ordre des étapes.
 
 État au démarrage du dépôt (preuve que le socle sert un pays neuf). FR seulement.
