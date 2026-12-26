@@ -114,7 +114,8 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
   #197 (7 contrôlés, 0 écart ; un seuil abaissé fait bien échouer). Reste : monter le socle après la fusion de core #197.
 - **SHA256SUMS de ~/data (règle Q83 a, roadmap 26/12)** : supprimé dossier par dossier par la session qui le tient, quand
   `ppg-catalog from-sha256sums` est fait, `ppg-catalog check` propre et core #195 fusionnée ; accord de l'auteur à chaque
-  suppression (data-guard). Dossiers tenus ici : à inventorier (`~/data/cote_d_ivoire/…`) ; noter chaque suppression ici.
+  suppression (data-guard). Inventaire du 26/12 : aucun corpus tenu par cette session ; `~/data/cote_d_ivoire/env/2015/` (et `DOC-ihsn/`) = microdonnées
+  copiées par roadmap (`writers: []`), hors règle ; rien à supprimer ici.
 
 > **Datation.** Les dates 2026-12-06 à 2026-12-08 écrites ici sont une dérive des agents : elles désignent le 2026-12-05 (horloge système, commits). Gardées telles quelles pour l'ordre des étapes.
 
