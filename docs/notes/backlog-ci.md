@@ -17,7 +17,7 @@ Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont 
   colonne `source` du cache complétée par « somme de : … ».
 - **ENV 2015 : feu vert reçu (Q36 = a, 26/12)** ; note `docs/notes/env-2015-choix-du-lot.md` (option C recommandée : AFD
   `baseindividu.apure` + `pauv` pour poids et agrégat, WB en contrôle, LIS en oracle ; P0 46,34 % recalculé et vérifié) transmise à
-  roadmap pour validation de l'auteur. Historique : (message du 25/12) : ENV 2015, lots bruts AFD, LIS et WB copiés en lecture seule dans
+  roadmap. **Q44 reportée par l'auteur (26/12)** : ne pas figer le lot ; la note reste la référence. Historique : (message du 25/12) : ENV 2015, lots bruts AFD, LIS et WB copiés en lecture seule dans
   ~/data/cote_d_ivoire/env/2015/ (SHA256SUMS, PROVENANCE.md) ; Q36 (défaut le 30/12) : comparer les lots et proposer le lot de
   référence (fichier alimentation absent). Ne pas commencer avant le feu vert.
 - [x] **Fait (26/12, PR #94)** : TVA OCDE 1997-2025 (Q42 = A) et ITS OCDE 2002-2025 (Q43 = A, remplace la DGI 2015-2019
