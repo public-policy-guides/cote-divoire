@@ -15,7 +15,9 @@ Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont 
 - [x] **Fait (25/12)** : relevés TVA 1986-1996 (`ci-tva-1986-1988`, `-1987-1991`, `-1989-1992`, `-1993`, `-1994-1996`) réécrits en
   `composantes:` (core #169, socle monté à 3065b4a) ; `valeur` gardée en contrôle de la somme ; valeurs et golden inchangés,
   colonne `source` du cache complétée par « somme de : … ».
-- **EN ATTENTE du feu vert de roadmap** (message du 25/12) : ENV 2015, lots bruts AFD, LIS et WB copiés en lecture seule dans
+- **ENV 2015 : feu vert reçu (Q36 = a, 26/12)** ; note `docs/notes/env-2015-choix-du-lot.md` (option C recommandée : AFD
+  `baseindividu.apure` + `pauv` pour poids et agrégat, WB en contrôle, LIS en oracle ; P0 46,34 % recalculé et vérifié) transmise à
+  roadmap pour validation de l'auteur. Historique : (message du 25/12) : ENV 2015, lots bruts AFD, LIS et WB copiés en lecture seule dans
   ~/data/cote_d_ivoire/env/2015/ (SHA256SUMS, PROVENANCE.md) ; Q36 (défaut le 30/12) : comparer les lots et proposer le lot de
   référence (fichier alimentation absent). Ne pas commencer avant le feu vert.
 - **Décision TVA OCDE : Q42 = A (auteur, 26/12, via roadmap)**. Commande de lecture SDMX demandée à core (besoin précis envoyé le
