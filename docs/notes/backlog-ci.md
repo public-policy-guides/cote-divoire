@@ -119,7 +119,8 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
   48 999) : à remplacer par un millésime EDEN/ANStat quand il paraît ; identité des emplois en écart en 1988 (série 10, 30 Md) ;
   années de base des séries UNdata CI : **lues le 26/12 dans la table 1.2 recapturée par core-uemoa (Q84 a)** : série 10
   (SCN 1968) en prix de 1975 (1975-1979) puis de 1986 (1986-2000) ; séries 100 et 1000 en prix de l'année précédente
-  (Base Year −1). La série 10 en valeur couvre donc deux bases (1975 et 1986) : libellé à préciser dans l'annexe.
+  (Base Year −1). La série 10 en valeur couvre donc deux bases (1975 et 1986) : **précisé dans l'annexe (#124, 26/12)** ; légende
+  gardée « SCN 1968 » (aucun volume 1970-1974 ni 1980-1985 dans la table 1.2).
 
 - **Volumes sans clé `[@…]` (core #197, Q76 a, 26/12)** : `cotisations-sociales`, `marche-travail`, `retraites` (chapitres
   générés des dispositifs, sources en liens). Liste de transition `[recette] uncited_volumes_allowed` dans `socle.toml` ; à
@@ -1534,7 +1535,10 @@ Passe de contrôles systématiques (rien d'autre n'étant actionnable) :
   Défaut gardé dans `KNOWN_FAILURES`, motif écrit. Défaut (2) = **C**, confirmé par roadmap et posé comme règle « revenus =
   entrées de l'injecteur ; impôts indirects = CEQ » : modèle **2.4.0** (openfisca-cote-d-ivoire #123, publiée sur PyPI ; CEQ
   afrique-ouest construit dans les deux modes ; aucune montée : contrainte `>=1.7`, le guide n'emploie pas le paquet).
-- [ ] **Écart modèle ↔ CGI (juriste, 26/12)** : art. 193-2° (V2026) distingue dépôts ≤ 1 an et comptes courants à 13,5 %
+- [x] **Fait (26/12)** : modèle **2.4.1** (openfisca-cote-d-ivoire #124, PyPI) : paramètre `comptes_de_depots_inferieur_a_1_an_particuliers`
+  (13,5 %, `attestee_le: 2026-01-01`, date d'effet toujours inconnue) ; le taux des comptes courants particuliers (13,5 %) existait
+  déjà : seul manquait celui des dépôts. Aucune formule ne lit ces taux. Historique :
+  **Écart modèle ↔ CGI (juriste, 26/12)** : art. 193-2° (V2026) distingue dépôts ≤ 1 an et comptes courants à 13,5 %
   (particuliers) / 16,5 % (entreprises) ; le modèle met 16,5 % sans distinction. **Vérifié le 26/12** sur
   https://dgi.cgici.com/V2026/page-57.html (art. 193-2° a et b). Portée : ces taux de dépôt ne sont lus par aucune formule
   (`impot_revenu_creances` n'applique que le taux général de 18 %) ; correction = ajouter le taux « particuliers » attesté
