@@ -20,8 +20,8 @@ Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01") + "\n\n"
 
 ## Chiffres publiés
 
-- **Montants en 2021** : bourse entière de 36 000 FCFA par an, pour une moyenne annuelle d'au moins 12 au premier cycle ou d'au moins 11 au second cycle ; demi-bourse de 18 000 FCFA par an, pour une moyenne de 11 à 11,99 au premier cycle ou de 10 à 10,99 au second cycle (ministère de l'Éducation nationale, jeu de données publié le 15 juillet 2021 sur data.gouv.ci). Les mêmes montants sont rapportés par la presse en 2026.
-- **Crédits 2021** transférés à la Direction de l'orientation et des bourses : 1,1 milliard de FCFA pour le secondaire général et 167,5 millions de FCFA pour le secondaire technique (DPPD-PAP 2021-2023).
+- **Montants en 2021** : bourse entière de 36 000 FCFA par an, pour une moyenne annuelle d'au moins 12 au premier cycle ou d'au moins 11 au second cycle ; demi-bourse de 18 000 FCFA par an, pour une moyenne de 11 à 11,99 au premier cycle ou de 10 à 10,99 au second cycle (jeu de données du ministère de l'Éducation nationale publié le 15 juillet 2021 sur data.gouv.ci [@datagouvci-bourses-scolaires-2021]). Les mêmes montants sont rapportés par la presse en 2026 [@abidjannet-bourses-2026; @koaci-bourse-seuils-2026].
+- **Crédits 2021** transférés à la Direction de l'orientation et des bourses : 1,1 milliard de FCFA pour le secondaire général et 167,5 millions de FCFA pour le secondaire technique [@dppd-pap-2021-2023-annexe4, p. 405].
 
 L'effectif des boursiers en 2021 n'est pas publié dans les pièces trouvées. Aucune bourse de niveau primaire n'a été identifiée ; les bourses de l'enseignement supérieur ne sont pas traitées ici.
 

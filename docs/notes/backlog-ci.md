@@ -1440,7 +1440,11 @@ Passe de contrôles systématiques (rien d'autre n'étant actionnable) :
 - Liens du catalogue (21) : 403 sur imf.org (filtrage des robots, PDF déjà relus) ; **404 sur
   `api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO_2026_APR_VINTAGE/`** (point d'accès WEO à corriger quand la série
   WEO sera rafraîchie).
-- [ ] **Volumes éducation, protection sociale et santé : `references.json` vides**, aucune clé `[@…]` dans leurs 11 chapitres ;
+- [x] **Fait (26/12)** : 41 entrées (éducation 13, protection sociale 11, santé 17), 43 citations posées. Reste : décret
+  n° 2017-123 et arrêté n° 003/MSHP/MEPS du 4/01/2019 sans texte trouvé ; dates de publication GCNF, PAM, PEJEDEC inconnues ;
+  titres officiels des fiches Service public, pages PSGouv et PNLP (titres descriptifs) ; **phase active de la CMU au
+  1/10/2024 : seule source Wikipédia (antérieure à l'événement), source primaire à trouver**. Constat initial :
+  **Volumes éducation, protection sociale et santé : `references.json` vides**, aucune clé `[@…]` dans leurs 11 chapitres ;
   les sources sont nommées dans le texte (ex. « CNAM, *Actes et tarification de la CMU*, 2019 ») ou viennent des fiches
   `dispositifs/*.yml` par les inclusions générées. À convertir en entrées bibliographiques ; une phrase sans source à reprendre
   (`sante/_couverture_maladie.qmd` : « phase active lancée le 1er octobre 2024 »).
