@@ -98,6 +98,11 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
   SCN 2008 (2015-2023), **aucun chevauchement 2001-2004** : pont par la rétropolation ANStat de la BDSM (2000-2014). Table 4.5
   (S13) : 1989-2000 seulement, non capturée. À faire : instantanés et annexe PIB du guide (remplacer ou compléter
   `ci-pib-nominal` / `pib_segments`), sans collecte neuve.
+  **Premier passage (26/12, `docs/notes/pib-long-undata-2026-12-26.md`)** : UNdata 1000 = base 2015 (2015-2022) ;
+  rétropolation officielle 1996-2014 = coefficient constant 1,3823 ; WEO avant 1990 ≈ SCN 1968 × 1,382 (±2 %).
+  **EDEN avant 1985 décalé de 1 à 2 ans** (défaut du JSON DBnomics ; FMI SM/86/128 confirme UNdata) : caveat posé
+  au catalogue ; à signaler aux sessions SN, ML et core-uemoa. **Décision Q-PIB-long** (ancre du raccord avant 1990 ;
+  recommandé A, ancre 1996) : options dans la note. Ensuite (si A) : instantané, catalogue avec `controle_de` WEO, annexe PIB.
 
 - **Volumes sans clé `[@…]` (core #197, Q76 a, 26/12)** : `cotisations-sociales`, `marche-travail`, `retraites` (chapitres
   générés des dispositifs, sources en liens). Liste de transition `[recette] uncited_volumes_allowed` dans `socle.toml` ; à

@@ -137,6 +137,7 @@
   caveats:
     - 'Snapshot data/seriescache/ci-pib-nominal-eden-long.csv. 1960-2024. Segments (colonne base) : avant 1990 ancienne série raccordée, non rebasée (saut 1989-1990 : 3 110 → 3 726) ; 1990-2024 base 2015. 2023-2024 viennent d''un millésime antérieur à la révision de 2022 (ci.pib_nominal).'
     - 'Comporte des ruptures de base : n''en tirer ni croissance ni ratio à travers un changement de segment.'
+    - "Constat du 26/12 : avant 1985, la série est décalée dans le temps et ne doit pas être utilisée. 1975-1984 = série 10 (SCN 1968) d'UNdata de deux ans plus tôt (1983 = 2 291,4 = UNdata 1981 ; 1984 = 2 486,6 = UNdata 1982), 1972-1973 d'un an ; le FMI (SM/86/128, tabl. II, p. 93) confirme UNdata. Défaut présent dans le JSON DBnomics (série AAASR1015A0BP), pas dans l'extraction."
     - "Recoupement déclaré (core #197) : contrôlé contre ci.pib_nominal à 2,5 % ; écarts constatés le 26/12 : nuls sauf 2022-2024 (-1,1 ; -2,5 ; -0,8 %), révisions entre millésimes."
 
 - id: ci.pib_nominal_wdi
