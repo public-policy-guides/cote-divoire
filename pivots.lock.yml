@@ -5,19 +5,20 @@ depot_donnees: ${POLICY_GUIDES_SOURCES}/west-africa
 exclure: [local_site]
 pivots:
   depenses-tofe-bceao-ci:
-    # Ligne D1 du TOFE (EDEN A_2, AAAFP1023A0AP) via DBnomics ; cache identique au millésime (1960-2024).
-    # L'export direct du 2026-11-27 (partiel, 2018-2022) donne 2022 = 9 666,3 contre 9 666,4 : non monté.
-    millesime: "2025-03-19"
+    # Ligne D1 du TOFE (EDEN A_2, AAAFP1023A0AP). Cache 1960-2025 = export EDEN direct du 2026-12-26 (Q114 a),
+    # complet ; révise 2022 (9 666,4 → 9 666,3) et 2024 (10 896,5 → 10 757,2) du miroir 2025-03-19.
+    millesime: "2026-12-26"
     series: [ci-tofe-depenses]
   recettes-tofe-bceao-ci:
-    # Ligne R1 du TOFE (EDEN A_2, AAAFP1001A0AP). Cache 2018-2022 = export direct du 2026-11-27 = miroir 2025-03-19.
-    millesime: "2026-11-27"
+    # Ligne R1 du TOFE (EDEN A_2, AAAFP1001A0AP). Cache 1960-2025 = export EDEN direct du 2026-12-26 (2024 révisé).
+    millesime: "2026-12-26"
     series: [ci-tofe-recettes]
   recettes-fiscales-tofe-bceao-ci:
-    # Recettes fiscales du TOFE (EDEN A_2, AAAFP1004A0AP). Cache 2018-2022 = export du 2026-11-27 = miroir 2025-03-19.
-    millesime: "2026-11-27"
+    # Recettes fiscales du TOFE (EDEN A_2, AAAFP1004A0AP). Cache 1960-2025 = export EDEN direct du 2026-12-26.
+    millesime: "2026-12-26"
     series: [ci-recettes-fiscales]
   ihpc-bceao-ci:
     # IHPC annuel, base 2014 (EDEN A_5, AAASR3017A0BP) via DBnomics ; cache identique au millésime (1971-2024).
+    # EDEN est passé en base 2023 = 100 (export du 2026-12-26) : changement de base, non monté.
     millesime: "2025-03-19"
     series: [ci-ipc]

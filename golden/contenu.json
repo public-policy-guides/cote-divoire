@@ -132,12 +132,12 @@
    ]
   },
   "fr/fiscalite/_annexe_comptes_nation.html": {
-   "empreinte": "24691784b833201520041e83dbab72cdd30df68c",
-   "empreinte_cellules": "3d3c4450c3e328decf56442aeb93fbad43483309",
+   "empreinte": "c76e52c4a17e182fd859306ea3c140178ed4874b",
+   "empreinte_cellules": "02acf1b070362920ded34a9452425fdca9a4d2c4",
    "empreinte_titres": "a4f18596c87f9d8e834e93ead93778c552b3fc1b",
    "figures": 5,
-   "mots_prose": 2466,
-   "n_cellules": 691,
+   "mots_prose": 2445,
+   "n_cellules": 931,
    "titres": [
     "Table des matières",
     "Annexe A — Annexe — Les comptes nationaux",
@@ -228,11 +228,11 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "ee69a80037a5399a4767f41c8d2eace823eef770",
-   "empreinte_cellules": "dfad784d313e39f04e703c5a593cab895016b287",
+   "empreinte": "621298609e587ff63c399d0bd0ebcfdea84c593c",
+   "empreinte_cellules": "61e7e1a3476ad613682cf5bd513695396fbfedde",
    "empreinte_titres": "95bf8c0231255f54da22ead36820adf68752ef84",
    "figures": 4,
-   "mots_prose": 6047,
+   "mots_prose": 6037,
    "n_cellules": 1262,
    "titres": [
     "Table des matières",
@@ -250,11 +250,11 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "b985ed13ff0136f7ef741d8f1e19d39a6189daba",
-   "empreinte_cellules": "fd6a81f1e4c792523e620b56ddbda869b4e56aad",
+   "empreinte": "b59d42f39ff819ce3a8fcc61710deb0a174487bb",
+   "empreinte_cellules": "d01e6609b93318165d25726ab30ea5a0491ad801",
    "empreinte_titres": "0541afd1f711cd2010034735c56699ab8ff204a3",
    "figures": 4,
-   "mots_prose": 4482,
+   "mots_prose": 4472,
    "n_cellules": 418,
    "titres": [
     "Table des matières",
