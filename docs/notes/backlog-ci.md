@@ -1467,5 +1467,15 @@ Passe de contrôles systématiques (rien d'autre n'étant actionnable) :
   `impot_revenu.creances[taux]` absents avant 2008 (date conventionnelle) : dater d'après les textes ou découper les formules
   par régime ; (2) `tva`, `revenu_non_salarie`, `autres_revenus_du_capital`, `revenu_foncier_brut` : entrées déclarées ou
   venant du paquet CEQ ? (choix à faire avec roadmap).
-- [ ] Vérifier la publication PyPI de 2.3.10/2.3.11 (PyPI à 2.3.9 le 26/12 à 9 h 20), puis monter la dépendance si le guide l'emploie.
+- [x] PyPI : 2.3.11 publiée (vérifié le 26/12, `pip index versions`) ; le guide n'emploie pas le paquet, rien à monter.
+- **Défaut (1) : décision attendue (26/12)**. Constat : aucun texte antérieur à 2014 ne date l'IRF (3 %) ni les taux de l'IRC
+  dans le dépôt (dispositif `taxe-fonciere` : annexe fiscale 2014, loi n° 2013-908, hors libre accès ; IRC attesté en 2022
+  seulement) ; dater « d'après les textes » demande une recherche, ralentie par la consigne de l'auteur du 26/12. Options :
+  (A) garder `KNOWN_FAILURES` jusqu'à un texte. Avantages : rien d'inventé. Inconvénients : simulations avant 2008 en erreur.
+  (B) formules découpées : impôt nul (ou variable non calculée) avant la première date du paramètre. Avantages : tests verts.
+  Inconvénients : un zéro silencieux pour des impôts qui existaient (IRF, IRC bien antérieurs à 2008).
+  (C) reculer la date conventionnelle (p. ex. 1960) en gardant `attestee_le`. Avantages : simple. Inconvénients : valeurs non
+  sourcées sur 50 ans.
+  (D) lecture ciblée des notes d'historique du CGI HTML DGI (art. 149-156 et 193, source déjà au registre, sans collecte neuve)
+  par le juriste, puis A ou datation. **Recommandé : D puis A** ; ce qui ferait changer : besoin pressant de simuler avant 2008.
 
