@@ -103,6 +103,11 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
   **EDEN avant 1985 décalé de 1 à 2 ans** (défaut du JSON DBnomics ; FMI SM/86/128 confirme UNdata) : caveat posé
   au catalogue ; à signaler aux sessions SN, ML et core-uemoa. **Décision Q-PIB-long** (ancre du raccord avant 1990 ;
   recommandé A, ancre 1996) : options dans la note. Ensuite (si A) : instantané, catalogue avec `controle_de` WEO, annexe PIB.
+  **Mise à jour 26/12 (roadmap)** : Q-PIB-long sera réécrite selon Q86 d (PIB par période, base officielle la plus récente,
+  ruptures marquées, aucun coefficient) — mais Q86 d est **suspendue** (l'auteur précise si l'affichage de toutes les séries
+  rétropolées ensemble la remplace ou s'y ajoute). Rien à appliquer d'ici là. Conflit signalé à roadmap : les relevés
+  documentaires IR 1981-2001 et TVA 1986-1996 utilisent le PIB du même document (décision du 25/12) ; avec d, 1990-1996
+  passeraient en base 2015 (IR 1990 : 1,88 % → 1,48 %). Recommandé : garder le PIB du même document pour ces relevés.
 
 - **Volumes sans clé `[@…]` (core #197, Q76 a, 26/12)** : `cotisations-sociales`, `marche-travail`, `retraites` (chapitres
   générés des dispositifs, sources en liens). Liste de transition `[recette] uncited_volumes_allowed` dans `socle.toml` ; à
