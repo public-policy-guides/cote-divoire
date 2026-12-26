@@ -250,6 +250,213 @@
         ]
       },
       "URL": "https://www.agenceecofin.com/economie/1203-74730-cote-d-ivoire-le-pib-a-bondi-de-38-suite-a-une-revision-de-la-methodologie-de-calcul"
+    },
+    {
+      "id": "loi-1999-477",
+      "type": "legislation",
+      "title": "Loi n° 99-477 du 2 août 1999 portant modification du Code de prévoyance sociale",
+      "title-short": "Loi n° 99-477 du 2 août 1999",
+      "issued": {
+        "date-parts": [
+          [
+            1999,
+            8,
+            2
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://www.cnps.ci/wp-content/uploads/2020/08/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf",
+      "note": "JORCI du 2 septembre 1999 (copie CNPS)."
+    },
+    {
+      "id": "ordonnance-2012-03",
+      "type": "legislation",
+      "title": "Ordonnance n° 2012-03 du 11 janvier 2012 modifiant les articles 22, 50, 95, 149 à 163 ter et complétant l'article 168 de la loi n° 99-477 du 2 août 1999 portant modification du Code de prévoyance sociale",
+      "title-short": "Ordonnance n° 2012-03 du 11 janvier 2012",
+      "issued": {
+        "date-parts": [
+          [
+            2012,
+            1,
+            11
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://cotedivoire.eregulations.org/media/ordonnance_code_prevoyance_sociale_225.pdf",
+      "note": "Copie ressaisie diffusée par le portail eRegulations Côte d'Ivoire (CEPICI), non officielle."
+    },
+    {
+      "id": "cigouv-ccm-2012-01-11",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Gouvernement de Côte d'Ivoire"
+        }
+      ],
+      "title": "Communiqué du Conseil des ministres du 11 janvier 2012",
+      "issued": {
+        "date-parts": [
+          [
+            2012,
+            1,
+            11
+          ]
+        ]
+      },
+      "publisher": "Gouvernement de Côte d'Ivoire",
+      "URL": "https://www.gouv.ci/uploads/publications/1372331568CCM_11_01_2012.pdf"
+    },
+    {
+      "id": "cnps-guide-assure-social-2021",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Caisse nationale de prévoyance sociale (CNPS)"
+        }
+      ],
+      "title": "Guide de l'assuré social",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            3
+          ]
+        ]
+      },
+      "publisher": "CNPS",
+      "URL": "https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-ASSURE-SOCIAL.pdf",
+      "note": "Mis en ligne en mars 2021. Pages du PDF."
+    },
+    {
+      "id": "cnps-fiche-vieillesse-2022",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Caisse nationale de prévoyance sociale (CNPS)"
+        }
+      ],
+      "title": "Assurance vieillesse",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            11
+          ]
+        ]
+      },
+      "publisher": "CNPS",
+      "URL": "https://www.cnps.ci/wp-content/uploads/2022/11/ASSURANCE-VIEILLESSE-V2.pdf",
+      "note": "Fiche mise en ligne en novembre 2022."
+    },
+    {
+      "id": "presidence-ccm-2025-10-01",
+      "type": "webpage",
+      "author": [
+        {
+          "literal": "Présidence de la République de Côte d'Ivoire"
+        }
+      ],
+      "title": "Communiqué du Conseil des ministres du mercredi 1er octobre 2025",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            10,
+            1
+          ]
+        ]
+      },
+      "publisher": "Présidence de la République de Côte d'Ivoire",
+      "URL": "https://www.presidence.ci/communiques-ministres/communique-du-conseil-des-ministres-du-mercredi-01-octobre-2025/"
+    },
+    {
+      "id": "presidence-ccm-2026-09-23",
+      "type": "webpage",
+      "author": [
+        {
+          "literal": "Présidence de la République de Côte d'Ivoire"
+        }
+      ],
+      "title": "Communiqué du Conseil des ministres du mercredi 23 septembre 2026",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            23
+          ]
+        ]
+      },
+      "publisher": "Présidence de la République de Côte d'Ivoire",
+      "URL": "https://www.presidence.ci/communiques-ministres/communique-du-conseil-des-ministres-du-mercredi-23-septembre-2026/"
+    },
+    {
+      "id": "mfp-percevoir-pension",
+      "type": "webpage",
+      "author": [
+        {
+          "literal": "Ministère de la Fonction publique"
+        }
+      ],
+      "title": "Comment vite percevoir sa pension",
+      "URL": "https://www.fonctionpublique.gouv.ci/index.php/front-page/navigator/viewpage/_alaune/223",
+      "note": "Page web, non datée."
+    },
+    {
+      "id": "ordonnance-2012-303",
+      "type": "legislation",
+      "title": "Ordonnance n° 2012-303 du 4 avril 2012 portant organisation des régimes de pensions gérés par la CGRAE",
+      "title-short": "Ordonnance n° 2012-303 du 4 avril 2012",
+      "issued": {
+        "date-parts": [
+          [
+            2012,
+            4,
+            4
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://web.sgg.gouv.ci/uploads/publications/1373647429Decret%20N_2012-303.pdf",
+      "note": "Copie du Secrétariat général du Gouvernement (SGG)."
+    },
+    {
+      "id": "decret-2012-365",
+      "type": "legislation",
+      "title": "Décret n° 2012-365 du 18 avril 2012 fixant les modalités d'application de l'ordonnance n° 2012-303 du 4 avril 2012 portant organisation des régimes de pensions gérés par la CGRAE",
+      "title-short": "Décret n° 2012-365 du 18 avril 2012",
+      "issued": {
+        "date-parts": [
+          [
+            2012,
+            4,
+            18
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://web.sgg.gouv.ci/uploads/publications/1373647016Decret%20N_2012-365.pdf",
+      "note": "Copie du Secrétariat général du Gouvernement (SGG)."
+    },
+    {
+      "id": "decret-2012-652",
+      "type": "legislation",
+      "title": "Décret n° 2012-652 du 11 juillet 2012 portant fixation de la limite d'âge statutaire de départ à la retraite des personnels civils de l'État régis par le Statut général de la Fonction publique",
+      "title-short": "Décret n° 2012-652 du 11 juillet 2012",
+      "issued": {
+        "date-parts": [
+          [
+            2012,
+            7,
+            11
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://web.sgg.gouv.ci/uploads/publications/1373646924Decret%20N_2012-652.pdf",
+      "note": "Copie du Secrétariat général du Gouvernement (SGG)."
     }
   ]
 }

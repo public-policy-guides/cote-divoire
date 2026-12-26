@@ -9,7 +9,7 @@ disp = dispositif.charger(racine() / "dispositifs" / "cotisations-sociales.yml")
 REGIME = "agents publics"
 ```
 
-Ce chapitre traite du régime des **agents publics**.
+Ce chapitre traite du régime des **agents publics**, dont les pensions sont gérées par la CGRAE. Selon le ministère de la Fonction publique, la cotisation est, de l'indépendance à la fin de 2011, de 18 % du traitement indiciaire, dont 6 % retenus sur le fonctionnaire et 12 % à la charge de l'État [@mfp-percevoir-pension]. L'ordonnance n° 2012-303 du 4 avril 2012, en vigueur au 1er janvier 2012, renvoie au décret la retenue sur traitement et la contribution de l'État employeur [@ordonnance-2012-303, art. 55] ; le décret n° 2012-365 du 18 avril 2012 les fixe à 8,33 % pour l'agent et à 16,67 % pour l'État, soit 25 % au total [@decret-2012-365, art. 18].
 
 ## L'état du droit
 

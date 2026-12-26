@@ -9,7 +9,7 @@ disp = dispositif.charger(racine() / "dispositifs" / "retraites.yml")
 REGIME = "agents publics"
 ```
 
-Ce chapitre traite du régime des **agents publics**.
+Ce chapitre traite du régime des **agents publics**, dont les pensions sont gérées par la CGRAE. Jusqu'en 2011, la limite d'âge statutaire est de 57 ans, et de 60 ans pour les grades A4 à A7, selon le ministère de la Fonction publique [@mfp-percevoir-pension]. L'ordonnance n° 2012-303 du 4 avril 2012, en vigueur au 1er janvier 2012, et son décret d'application n° 2012-365 du 18 avril 2012 fixent la pension des fonctionnaires civils à 1,75 % des émoluments de base par annuité liquidable, dans la limite de 40 annuités [@ordonnance-2012-303, art. 11-12; @decret-2012-365, art. 4-5] ; le décret n° 2012-652 du 11 juillet 2012 porte la limite d'âge à 60 ans, et à 65 ans pour les grades A4 à A7 [@decret-2012-652, art. 2].
 
 ## L'état du droit
 

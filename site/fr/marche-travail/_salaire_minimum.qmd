@@ -8,7 +8,7 @@ from IPython.display import Markdown
 disp = dispositif.charger(racine() / "dispositifs" / "smig.yml")
 ```
 
-Le **salaire minimum interprofessionnel garanti** (SMIG) est le plancher légal de rémunération des salariés. Il est fixé par décret et revalorisé par paliers.
+Le **salaire minimum interprofessionnel garanti** (SMIG) est le plancher légal de rémunération des salariés. Il est fixé par décret et revalorisé par paliers. Avant la revalorisation de 2013, le guide de l'employeur de la Caisse nationale de prévoyance sociale cite un SMIG mensuel de 36 607 FCFA [@cnps-guide-employeur-2021, p. 12]. Le décret n° 2013-791 du 20 novembre 2013 le porte à 60 000 FCFA [@decret-2013-791, art. 1], montant auquel l'annexe fiscale pour 2017 se réfère pour le crédit d'impôt pour création d'emplois [@ci2016af2017, p. 25]. Le décret n° 2022-986 du 21 décembre 2022 le porte à 75 000 FCFA à compter du 1er janvier 2023 [@decret-2022-986; @cnps-plafond-cotisations-2023, p. 1].
 
 ## Le montant dans le temps
 

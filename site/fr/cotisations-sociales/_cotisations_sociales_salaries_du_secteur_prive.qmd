@@ -9,7 +9,7 @@ disp = dispositif.charger(racine() / "dispositifs" / "cotisations-sociales.yml")
 REGIME = "salariés du secteur privé"
 ```
 
-Ce chapitre traite du régime des **salariés du secteur privé**.
+Ce chapitre traite du régime des **salariés du secteur privé**, affiliés à la Caisse nationale de prévoyance sociale (CNPS), qui gère les branches des prestations familiales, des accidents du travail et de la retraite. Le premier état chiffré connu de leurs cotisations est celui de janvier 1986, que résume le Fonds monétaire international : 5,50 % pour les prestations familiales et 2,50 % pour les accidents du travail, à la charge de l'employeur et sous un plafond de salaire annuel de 840 000 FCFA, et 3 % pour la retraite, dont 1,80 % à la charge de l'employeur et 1,20 % à la charge du salarié [@imf-sm-86-128-1986, p. 84]. La loi n° 99-477 du 2 août 1999 refond le Code de prévoyance sociale : elle fixe les taux des prestations familiales et des accidents du travail, entièrement à la charge de l'employeur, et renvoie au décret celui de la retraite [@loi-1999-477, art. 12, 13, 17 et 21]. L'ordonnance n° 2012-03 du 11 janvier 2012 porte la cotisation retraite, de 8 % jusqu'en 2011, à 12 % en 2012 puis à 14 % à partir de 2013, répartie à 55 % pour l'employeur et 45 % pour le salarié [@ordonnance-2012-03, art. 22; @cigouv-ccm-2012-01-11, pp. 2-3]. La CNPS publie les taux et les plafonds en vigueur [@cnps-guide-employeur-2021, p. 12; @cnps-guide-assure-social-2021, p. 9; @cnps-recouvrement-2018, p. 1] ; depuis le 1er janvier 2023, le plancher et les plafonds de cotisation suivent le SMIG de 75 000 FCFA [@cnps-plafond-cotisations-2023, p. 1].
 
 ## L'état du droit
 
