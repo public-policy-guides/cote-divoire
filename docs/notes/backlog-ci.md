@@ -1528,7 +1528,14 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   Reports : textes non lus (annexe fiscale 2016 art. 12, ordonnance 2023-719, décret 2017-123 CMU, arrêté 0048/MEN/DOB
   2012 bourses) ; page imprimée de l'annexe 2012 art. 21 à reconfirmer (pied « Page 44 », référence « 43 ») ; cgrae :
   retirer la référence Fonction publique (état antérieur) puis indexer.
-- [ ] **C (44 après 2.4.3 ; B restants 21 = écartés)** : à chercher au JO par domaine (juriste, lots bornés), en commençant par les paramètres cités par le guide.
+- [x] **C : fait en partie (#127, 2.4.4)** : 30 paramètres à plusieurs dates aux références indexées par date (aucune sous
+  une date conventionnelle 1950 : date attestée, ou note) ; 3 taux IRC (comptes de dépôts > 1 an) référencés au CGI 2026
+  art. 193-2° a (10 %, 5 %, 1 % vérifiés). Audit après : B 24, C 30 (dont 17 dates de valeur conventionnelles non
+  couvertes, état réel). **Reste (D/C)** : 6 droits d'enregistrement et 2 IRC/foncier à date unique conventionnelle
+  (rien à ventiler) ; `bons_et_obligations_tresor_moins_1_an` / `entre_1_an_et_5_ans` (10 %, 5 %) absents de l'art. 193 :
+  source à trouver ; `bareme_pwc` sans aucune source ni historique git (à sourcer ou supprimer : décision modèle) ;
+  `smig_mensuel` 1994 (presse seulement) ; `abattement`/`abattement_igr` 2024 (clôture `null`, ordonnance 2023-719 à
+  rattacher) ; AT avant 1999 sans source. Juriste par domaine, lots bornés.
 
 ## Modèle : test par année (Q62, 26/12)
 
