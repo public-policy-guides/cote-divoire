@@ -1,9 +1,13 @@
-# Éléments pour la réunion Cogneau / TaxIneQ / Zulaika : données d'enquêtes de Côte d'Ivoire
+# Éléments pour la réunion Cogneau / TaxIneQ / Zulaika Diarra : données d'enquêtes de Côte d'Ivoire
 
 Préparé le 26/12/2026 (session cote-divoire). Visio des coauteurs TaxIneQ : 5/01 14 h ou 7/01 10 h (choix de Cogneau,
 suivi par la session relations). Aucune démarche auprès des producteurs avant cette réunion.
 Principe retenu par l'auteur : partir des données brutes les plus en amont et documenter leur histoire avant tout choix de lot.
 Détail et preuves : `env-2015-genealogie.md`, `enquetes-genealogie.md`, `env-2015-choix-du-lot.md`.
+
+Participants côté données : Denis Cogneau (PSE, projet DECOPOL) ; Zulaika Diarra (ENSAE, stage à PSE avec D. Cogneau),
+qui travaille sur l'incidence fiscale en Côte d'Ivoire (méthode CEQ) avec l'**EPAM 1988** (Banque mondiale, cat. 82) et
+l'**EHCVM 2021-2022** (cat. 6273) : les points 3 et 4 la concernent directement (fiche du carnet de la session relations).
 
 ## 1. ENV 2015 : ce que les coauteurs savent peut-être
 
@@ -36,14 +40,18 @@ Détail et preuves : `env-2015-genealogie.md`, `enquetes-genealogie.md`, `env-20
 - 2018 (cat. 4292, v03) : bases des enquêtes NSU et PRIX non publiées, d'où `ehcvm_conso` non reconstructible ; aucun programme
   de construction des fichiers `ehcvm_*` ; v03 a remplacé 7 sections sans republier les fichiers construits.
 - 2021 (cat. 6273, v02) : 15 sections remplacées sans note de version ; 898 lignes de `ehcvm_menage` sans grappe ni ménage,
-  absentes de `ehcvm_welfare` (explication à confirmer).
+  absentes de `ehcvm_welfare` : 702 ménages « non remplis » de `s00_me` et 196 fiches présentes dans la seule section `s14b_me`
+  (confirmé le 26/12) — lignes à exclure. Fichiers construits concordants avec les sections remplacées sur la composition des
+  ménages ; revenus et emplois non testés. **Question pour Z. Diarra** : part-elle des sections brutes ou des fichiers `ehcvm_*` ?
 - **Questions** : les coauteurs ont-ils les programmes de construction des `ehcvm_*` ou les bases NSU/PRIX 2018 ? Faut-il
   signaler les 898 lignes à la Banque mondiale ensemble ?
 
-## 4. EPAM 1985-1988 (pour mémoire)
+## 4. EPAM 1985-1988 (base de travail de Z. Diarra pour 1988)
 
 - Agrégats de revenu et de dépense construits par McKay et Johnson (méthode Johnson, McKay et Round, 1990), pondérations en
-  trois jeux (Oh et Venkataraman, 1992) ; saisie d'origine inaccessible par la Banque mondiale. Intérêt pour TaxIneQ à sonder.
+  trois jeux (Oh et Venkataraman, 1992) ; saisie d'origine inaccessible par la Banque mondiale ; en 1987-1988, 45 observations
+  du module entreprises non agricoles reclassées entre années (documentation BM). **Questions** : quels agrégats et quelles
+  pondérations Z. Diarra emploie-t-elle pour 1988 ? Les reconstruit-elle depuis les fichiers bruts ?
 
 ## 5. Ce que l'on attend de la réunion
 
