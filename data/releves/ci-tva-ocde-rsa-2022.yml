@@ -1,0 +1,51 @@
+# Relevé documentaire (socle.releves) : TVA (catégorie 5111) de la Côte d'Ivoire, édition 2022 des statistiques
+# des recettes publiques en Afrique (OCDE/ATAF/CUA). Relevé de CONTRÔLE du segment tiré du flux SDMX (ci-tva-ocde-rsa) :
+# non tracé. PDF natif (couche texte nette). Cache : ppg-manual-series refresh.
+serie: ci-tva-ocde-rsa-2022
+titre: TVA (5111), recettes des administrations publiques (OCDE, Revenue Statistics in Africa 2022, tabl. 5.8)
+unite: Md FCFA
+perimetre: >-
+  Côte d'Ivoire ; catégorie 5111 « Taxes sur la valeur ajoutée » = TVA recouvrée par la DGI (intérieure) + TVA
+  recouvrée par la DGD (importation), nettes des remboursements de crédits de TVA (nuls en 1995 et 2000) ; ASDI
+  exclue (rangée en 1300).
+valeurs:
+  - {periode: 1995, valeur: 206.914, document: "OCDE/ATAF/CUA, Statistiques des recettes publiques en Afrique 2022 (Revenue Statistics in Africa 2022)",
+     url: "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/11/revenue-statistics-in-africa-2022_fdf56bd7/ea66fbde-en-fr.pdf",
+     page: 221, tableau: tabl. 5.8, lecture: couche_texte, releve_le: 2026-12-25,
+     note: "converti des millions FCFA (206 914 M, ligne 5111) ; lignes de détail : TVA brute DGI 67 614 ; remboursements DGI 0 ; TVA brute DGD 139 300 ; remboursements DGD 0 ; somme 206 914"}
+  - {periode: 2000, valeur: 255.297, document: "OCDE/ATAF/CUA, Statistiques des recettes publiques en Afrique 2022 (Revenue Statistics in Africa 2022)",
+     url: "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/11/revenue-statistics-in-africa-2022_fdf56bd7/ea66fbde-en-fr.pdf",
+     page: 221, tableau: tabl. 5.8, lecture: couche_texte, releve_le: 2026-12-25,
+     note: "converti des millions FCFA (255 297 M, ligne 5111) ; lignes de détail : TVA brute DGI 106 797 ; remboursements DGI 0 ; TVA brute DGD 148 500 ; remboursements DGD 0 ; somme 255 297"}
+  - {periode: 2005, valeur: 267.107, document: "OCDE/ATAF/CUA, Statistiques des recettes publiques en Afrique 2022 (Revenue Statistics in Africa 2022)",
+     url: "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/11/revenue-statistics-in-africa-2022_fdf56bd7/ea66fbde-en-fr.pdf",
+     page: 221, tableau: tabl. 5.8, lecture: couche_texte, releve_le: 2026-12-25,
+     note: "converti des millions FCFA (267 107 M, ligne 5111) ; lignes de détail : TVA brute DGI 112 304 ; remboursements DGI -8 100 ; TVA brute DGD 172 802 ; remboursements DGD -9 899 ; somme 267 107"}
+  - {periode: 2010, valeur: 473.712, document: "OCDE/ATAF/CUA, Statistiques des recettes publiques en Afrique 2022 (Revenue Statistics in Africa 2022)",
+     url: "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/11/revenue-statistics-in-africa-2022_fdf56bd7/ea66fbde-en-fr.pdf",
+     page: 221, tableau: tabl. 5.8, lecture: couche_texte, releve_le: 2026-12-25,
+     note: "converti des millions FCFA (473 712 M, ligne 5111) ; lignes de détail : TVA brute DGI 194 241 ; remboursements DGI -15 480 ; TVA brute DGD 313 870 ; remboursements DGD -18 919 ; somme 473 712"}
+  - {periode: 2015, valeur: 680.081, document: "OCDE/ATAF/CUA, Statistiques des recettes publiques en Afrique 2022 (Revenue Statistics in Africa 2022)",
+     url: "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/11/revenue-statistics-in-africa-2022_fdf56bd7/ea66fbde-en-fr.pdf",
+     page: 221, tableau: tabl. 5.8, lecture: couche_texte, releve_le: 2026-12-25,
+     note: "converti des millions FCFA (680 081 M, ligne 5111) ; lignes de détail : TVA brute DGI 327 995 ; remboursements DGI -41 825 ; TVA brute DGD 445 028 ; remboursements DGD -51 118 ; somme 680 080 (écart d'arrondi -1 M)"}
+  - {periode: 2016, valeur: 703.826, document: "OCDE/ATAF/CUA, Statistiques des recettes publiques en Afrique 2022 (Revenue Statistics in Africa 2022)",
+     url: "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/11/revenue-statistics-in-africa-2022_fdf56bd7/ea66fbde-en-fr.pdf",
+     page: 221, tableau: tabl. 5.8, lecture: couche_texte, releve_le: 2026-12-25,
+     note: "converti des millions FCFA (703 826 M, ligne 5111) ; lignes de détail : TVA brute DGI 354 521 ; remboursements DGI -38 159 ; TVA brute DGD 446 235 ; remboursements DGD -58 771 ; somme 703 826"}
+  - {periode: 2017, valeur: 795.366, document: "OCDE/ATAF/CUA, Statistiques des recettes publiques en Afrique 2022 (Revenue Statistics in Africa 2022)",
+     url: "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/11/revenue-statistics-in-africa-2022_fdf56bd7/ea66fbde-en-fr.pdf",
+     page: 221, tableau: tabl. 5.8, lecture: couche_texte, releve_le: 2026-12-25,
+     note: "converti des millions FCFA (795 366 M, ligne 5111) ; lignes de détail : TVA brute DGI 422 679 ; remboursements DGI -43 107 ; TVA brute DGD 469 599 ; remboursements DGD -53 805 ; somme 795 366"}
+  - {periode: 2018, valeur: 883.175, document: "OCDE/ATAF/CUA, Statistiques des recettes publiques en Afrique 2022 (Revenue Statistics in Africa 2022)",
+     url: "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/11/revenue-statistics-in-africa-2022_fdf56bd7/ea66fbde-en-fr.pdf",
+     page: 221, tableau: tabl. 5.8, lecture: couche_texte, releve_le: 2026-12-25,
+     note: "converti des millions FCFA (883 175 M, ligne 5111) ; lignes de détail : TVA brute DGI 471 327 ; remboursements DGI -42 599 ; TVA brute DGD 504 893 ; remboursements DGD -50 446 ; somme 883 175"}
+  - {periode: 2019, valeur: 963.541, document: "OCDE/ATAF/CUA, Statistiques des recettes publiques en Afrique 2022 (Revenue Statistics in Africa 2022)",
+     url: "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/11/revenue-statistics-in-africa-2022_fdf56bd7/ea66fbde-en-fr.pdf",
+     page: 221, tableau: tabl. 5.8, lecture: couche_texte, releve_le: 2026-12-25,
+     note: "converti des millions FCFA (963 541 M, ligne 5111) ; lignes de détail : TVA brute DGI 516 161 ; remboursements DGI -49 349 ; TVA brute DGD 547 827 ; remboursements DGD -51 099 ; somme 963 540 (écart d'arrondi -1 M)"}
+  - {periode: 2020, valeur: 960.051, document: "OCDE/ATAF/CUA, Statistiques des recettes publiques en Afrique 2022 (Revenue Statistics in Africa 2022)",
+     url: "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/11/revenue-statistics-in-africa-2022_fdf56bd7/ea66fbde-en-fr.pdf",
+     page: 221, tableau: tabl. 5.8, lecture: couche_texte, releve_le: 2026-12-25,
+     note: "converti des millions FCFA (960 051 M, ligne 5111) ; lignes de détail : TVA brute DGI 505 522 ; remboursements DGI -44 080 ; TVA brute DGD 544 935 ; remboursements DGD -46 326 ; somme 960 051"}

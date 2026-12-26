@@ -18,7 +18,23 @@ Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont 
 - **EN ATTENTE du feu vert de roadmap** (message du 25/12) : ENV 2015, lots bruts AFD, LIS et WB copiés en lecture seule dans
   ~/data/cote_d_ivoire/env/2015/ (SHA256SUMS, PROVENANCE.md) ; Q36 (défaut le 30/12) : comparer les lots et proposer le lot de
   référence (fichier alimentation absent). Ne pas commencer avant le feu vert.
-- Impôt sur le revenu après 2001 : non isolable dans 21 rapports du FMI de 2007 à 2025 ni dans le TOFE BCEAO (PR #84) ; pistes : DGI, DGTCP.
+- **Décision TVA OCDE : Q42 = A (auteur, 26/12, via roadmap)**. Commande de lecture SDMX demandée à core (besoin précis envoyé le
+  26/12 : flux DF_REVCIV, filtres dimension=valeur, cache `ci-tva-ocde-rsa` en Md, provenance) ; à brancher dès sa fusion
+  (segment 1997-2025, `pib_segments` base 2015, ruptures 1997 et 2005). Fait en attendant : relevé de contrôle
+  `ci-tva-ocde-rsa-2022` (PDF 2022, tabl. 5.8, **p. 221 du PDF**, couche texte ; 1995, 2000, 2005, 2010, 2015-2020 ; non tracé).
+- Impôt sur le revenu après 2001 : non isolable dans 21 rapports du FMI de 2007 à 2025 ni dans le TOFE BCEAO (PR #84).
+  **Source trouvée le 26/12** : le même flux OCDE porte l'ITS seul (T_3000 « impôts sur salaires », ligne nationale L_5286
+  « Tax on salaries and wages: balance », S13), 1990-2025 (Md : 1997 98,9 ; 2001 146,1 ; 2002 157,8 ; 2010 197,5 ; 2015 360,7 ;
+  2019 503,1 ; 2025 804,1), imprimée aussi au tabl. 5.8 du PDF 2022 (« Impôt sur traitements et salaires (ITS), solde »).
+  Contrôles : DGI 2017 430,3 = OCDE ; 2019 503,2 contre 503,1 ; 2015 353,6 contre 360,7 ; FMI « Individual income taxes »
+  1997 97,8 contre 98,9, 2001 133,5 contre 146,1 (périmètre différent : ITS seul contre ITS + CN + IGR).
+  **Décision attendue (26/12)** — intégrer l'ITS OCDE au rattachement `impot-revenu` :
+  (A) segment OCDE 2002-2025 qui remplace le segment DGI 2015-2019 (gardé en contrôle) ; rupture de périmètre en 2002.
+  Avantages : série continue jusqu'en 2025, une seule source après 2001, même commande que la TVA. Inconvénients : la DGI,
+  document paginé, passe en contrôle ; exception à « PIB du même document » (PIB base 2015).
+  (B) segments OCDE 2002-2014 et 2020-2025 autour du segment DGI 2015-2019. Avantages : garde la source nationale.
+  Inconvénients : trois changements de source en dix ans, 2015 décalé de 7 Md entre les deux sources.
+  (C) ne rien ajouter. **Recommandé : A** ; ce qui ferait changer : préférence de principe pour les documents nationaux paginés.
 - TVA après 1996 : **source trouvée le 25/12** (agent documentaliste, valeurs revérifiées sur le CSV) : OCDE/ATAF/CUA, *Revenue
   Statistics in Africa* ; tabl. 5.8 « Côte d'Ivoire » p. 219-220 de l'édition 2022 (PDF :
   https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/11/revenue-statistics-in-africa-2022_fdf56bd7/ea66fbde-en-fr.pdf ;
