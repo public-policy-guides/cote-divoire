@@ -43,7 +43,7 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
   26/12 : flux DF_REVCIV, filtres dimension=valeur, cache `ci-tva-ocde-rsa` en Md, provenance) ; à brancher dès sa fusion
   (segment 1997-2025, `pib_segments` base 2015, ruptures 1997 et 2005). Fait en attendant : relevé de contrôle
   `ci-tva-ocde-rsa-2022` (PDF 2022, tabl. 5.8, **p. 221 du PDF**, couche texte ; 1995, 2000, 2005, 2010, 2015-2020 ; non tracé).
-- Impôt sur le revenu après 2001 : non isolable dans 21 rapports du FMI de 2007 à 2025 ni dans le TOFE BCEAO (PR #84).
+- [x] Impôt sur le revenu après 2001 (fait : Q43 = A, PR #94) : non isolable dans 21 rapports du FMI de 2007 à 2025 ni dans le TOFE BCEAO (PR #84).
   **Source trouvée le 26/12** : le même flux OCDE porte l'ITS seul (T_3000 « impôts sur salaires », ligne nationale L_5286
   « Tax on salaries and wages: balance », S13), 1990-2025 (Md : 1997 98,9 ; 2001 146,1 ; 2002 157,8 ; 2010 197,5 ; 2015 360,7 ;
   2019 503,1 ; 2025 804,1), imprimée aussi au tabl. 5.8 du PDF 2022 (« Impôt sur traitements et salaires (ITS), solde »).
@@ -56,7 +56,7 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
   (B) segments OCDE 2002-2014 et 2020-2025 autour du segment DGI 2015-2019. Avantages : garde la source nationale.
   Inconvénients : trois changements de source en dix ans, 2015 décalé de 7 Md entre les deux sources.
   (C) ne rien ajouter. **Recommandé : A** ; ce qui ferait changer : préférence de principe pour les documents nationaux paginés.
-- TVA après 1996 : **source trouvée le 25/12** (agent documentaliste, valeurs revérifiées sur le CSV) : OCDE/ATAF/CUA, *Revenue
+- [x] TVA après 1996 (**fait : Q42 = A, PR #94**) : **source trouvée le 25/12** (agent documentaliste, valeurs revérifiées sur le CSV) : OCDE/ATAF/CUA, *Revenue
   Statistics in Africa* ; tabl. 5.8 « Côte d'Ivoire » p. 219-220 de l'édition 2022 (PDF :
   https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/11/revenue-statistics-in-africa-2022_fdf56bd7/ea66fbde-en-fr.pdf ;
   années 1995, 2000, 2005, 2010, 2015-2020) et flux SDMX annuel 1990-2025 `OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVCIV`, catégorie
@@ -67,7 +67,7 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
   ≈ ±5 %. **Constat** : TVA DGI brute OCDE 2015 = 327 995 = ligne « Tva » des rapports DGI (`ci-tva-dgi-2015-2019`) : cette ligne est
   la TVA intérieure brute seule (importation exclue), le périmètre est établi. Lacunes : creux DGI 2003 (113 593 contre 147 004 en
   2002) et DGD 2000 (148 500 contre 171 100 en 1999) non expliqués ; éditions RSA 2025/2026 non lues (HTML 403).
-  **Décision attendue (25/12)** — intégrer la TVA OCDE au rattachement `tva` :
+  Décision posée le 25/12 (tranchée : A) — intégrer la TVA OCDE au rattachement `tva` :
   (A) segment 1997-2025 tiré du flux SDMX (commande du socle à écrire : lecture SDMX OCDE → cache `ci-tva-ocde-rsa`, provenance
   et date du millésime), PIB base 2015 (`ci-pib-nominal`) par `pib_segments`, ruptures 1997 (changement de source) et 2005 (net
   des remboursements) ; les 6 années du PDF 2022 en relevé de contrôle. Avantages : série annuelle complète, édition la plus
@@ -80,7 +80,7 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
   lisible couvrant 1997-2014.
 - § « Figures riches » : modèle, doublon `prelevement_communautaire_de_solidarite` (décision du 25/12 : attendre une rupture majeure).
 - § « Grandeurs pivots » : prolonger `ci-tofe-recettes` / `ci-recettes-fiscales` à 2024 (miroir 2025-03-19) quand une page l'emploie.
-- Rendement TVA/ITS : faits 1981-2001 (ITS) et 1986-1996 (TVA) ; avant 1986 non isolable (constat du 25/12) ; après 1996 : décision TVA OCDE ci-dessus.
+- Rendement TVA/ITS : faits 1981-2001 (ITS) et 1986-1996 (TVA) ; avant 1986 non isolable (constat du 25/12) ; après 1996 : TVA OCDE branchée (Q42 = A, PR #94).
 - § « Figures riches » : taux AT avant 1999 ; § « 2026-12-22 (suite 14) » : partage 50/50 CMU et date des premiers prélèvements (modèle).
 - § « Santé et éducation : pilote dispositifs » : branchement CEQ / `bourses-scolaires` au modèle (reporté) ; coûts unitaires de
   soin, effectifs de boursiers (RAP 2021).
