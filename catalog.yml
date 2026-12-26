@@ -122,6 +122,8 @@
 # raccordées à la série principale ni entre elles. Rafraîchies par sources-afrique-ouest/scripts/pib_long_extraire.py.
 
 - id: ci.pib_nominal_eden_long
+  controle_de: ci.pib_nominal
+  tolerance: 2.5
   titre: PIB nominal, série longue EDEN (segments de base juxtaposés)
   unite: milliards FCFA
   perimetre: Côte d'Ivoire
@@ -135,8 +137,12 @@
   caveats:
     - 'Snapshot data/seriescache/ci-pib-nominal-eden-long.csv. 1960-2024. Segments (colonne base) : avant 1990 ancienne série raccordée, non rebasée (saut 1989-1990 : 3 110 → 3 726) ; 1990-2024 base 2015. 2023-2024 viennent d''un millésime antérieur à la révision de 2022 (ci.pib_nominal).'
     - 'Comporte des ruptures de base : n''en tirer ni croissance ni ratio à travers un changement de segment.'
+    - "Recoupement déclaré (core #197) : contrôlé contre ci.pib_nominal à 2,5 % ; écarts constatés le 26/12 : nuls sauf 2022-2024 (-1,1 ; -2,5 ; -0,8 %), révisions entre millésimes."
 
 - id: ci.pib_nominal_wdi
+  controle_de: ci.pib_nominal
+  tolerance: 0.5
+  rupture: 2014
   titre: PIB nominal, série longue Banque mondiale (WDI)
   unite: milliards FCFA
   perimetre: Côte d'Ivoire
@@ -149,8 +155,12 @@
       consulte_le: 2026-12-04
   caveats:
     - 'Snapshot data/seriescache/ci-pib-nominal-wdi.csv. 1960-2025. Avant 1990 = ancienne série EDEN ; 1990-1999 très en dessous de la base 2015 (1990 : 2 939 contre 3 726 ; 1995 : 5 491 contre 7 558) puis au-dessus en 1999 (11 619 contre 10 534) : raccord Banque mondiale non documenté, à ne pas utiliser sans examen. Constat du 26/12 : 1990-1995 = ancienne base publiée par le FMI (1990 : 2 939,3, identique à SM/96/276 ; 1991 : 2 960,0 ; 1992 : 2 952,1), base plus récente à partir de 1996 : rupture de base en 1996 dans WDI. 2023 = WEO (48 999), millésime plus récent que EDEN.'
+    - "Recoupement déclaré (core #197) : contrôlé contre ci.pib_nominal à 0,5 % à partir de 2014 ; écarts constatés le 26/12 : 2003-2013 de -2,0 à +3,3 %, 1990-2002 jusqu'à -27,6 % (raccords Banque mondiale distincts de la base 2015 de la BCEAO, voir ci-dessus)."
 
 - id: ci.pib_nominal_weo
+  controle_de: ci.pib_nominal
+  tolerance: 0.5
+  rupture: 1995
   titre: PIB nominal, série longue FMI (WEO avril 2026)
   unite: milliards FCFA
   perimetre: Côte d'Ivoire
@@ -163,6 +173,7 @@
       consulte_le: 2026-12-04
   caveats:
     - 'Snapshot data/seriescache/ci-pib-nominal-weo.csv. 1980-2024 (prévisions exclues). Seule série sans saut sur 1980-2024 : avant 1990, rétropolation FMI de la base 2015 (1989 : 4 303 contre 3 110 dans EDEN) ; ensuite proche d''EDEN base 2015.'
+    - "Recoupement déclaré (core #197) : contrôlé contre ci.pib_nominal à 0,5 % à partir de 1995 ; écarts constatés le 26/12 : 1990-1994 jusqu'à +9,1 % (rétropolation FMI)."
 
 - id: ci.ir_personnes_1981_1985
   titre: Impôt sur le revenu des personnes physiques (FMI, « Individual »), 1981-1985
@@ -197,6 +208,8 @@
     - 'Périmètre distinct de ci.ir_personnes_1981_1985 ; le plan (plan-macro.yml) les met bout à bout avec des ruptures en 1987 et en 1989 (SM/96/276 prime à partir de 1989).'
 
 - id: ci.its_cns_igr_1987_1991
+  controle_de: ci.its_cns_igr_1987_1988
+  tolerance: 0.1
   titre: Impôts sur le revenu des personnes (ITS, CNS, IGR) (FMI, « Personal income »), 1987-1991
   unite: milliards FCFA
   perimetre: Côte d'Ivoire, recettes fiscales de l'administration centrale (ligne « Personal income (ITS/CNS/IGR) » des impôts directs)
@@ -214,6 +227,7 @@
   caveats:
     - 'Relevé documentaire : data/releves/ci-its-cns-igr-1987-1991.yml (ppg-manual-series), cache data/seriescache/ci-its-cns-igr-1987-1991.csv. Valeurs lues sur l''image de la page (2026-12-09), couche texte concordante.'
     - 'Relevé de contrôle, non tracé : le plan retient ci.its_cns_igr_1987_1988 pour 1987-1988 et ci.ir_personnes_1989_1992 (SM/96/276) à partir de 1989 (décision du 25/12/2026, document le plus récent).'
+    - "Recoupement déclaré (core #197) : contrôlé contre ci.its_cns_igr_1987_1988 à 0,1 % (1987-1988 identiques)."
 
 - id: ci.tva_1987_1991
   titre: TVA totale, recettes de l'État (FMI, SM/92/224 tabl. 20), 1987-1991
@@ -342,6 +356,8 @@
     - Rattachement impot-revenu du plan (segment) ; non raccordé à ci.its_cns_igr_1987_1988 (intitulé et révision de 1990-1991).
 
 - id: ci.its_dgi_2015_2019
+  controle_de: ci.its_ocde_rsa
+  tolerance: 2.5
   titre: Produit de l'ITS recouvré par la DGI (ligne « tot. ITS »), 2015-2019
   unite: milliards FCFA
   perimetre: "Côte d'Ivoire, recettes brutes de la DGI, ligne « tot. ITS » (impôt sur revenus et salaires + solde ITS) ; pas le PIB ni le périmètre du FMI"
@@ -356,6 +372,7 @@
     - "2018 : le rapport 2018 donnait 474 449 (-1 315) ; l'écart imprimé du rapport 2019 (-17 366) correspond à 474 449 : incohérence interne du rapport 2019, valeur révisée retenue."
     - "2020 non relevé : le rapport 2020 n'a pas de tableau des recettes par impôt ; 2015 ne sort que du rapport 2016 (rapport 2015 en 404). "
     - "Rattachement impot-revenu du plan, segment 2015-2019 (décision A du 25/12/2026) : ratio au PIB des comptes nationaux base 2015 (ci.pib_nominal, pib_segments), exception à la règle du PIB du même document ; ITS seul, périmètre plus étroit que « Individual income taxes » du FMI : rupture en 2015, non raccordée."
+    - "Recoupement déclaré (core #197) : contrôlé contre ci.its_ocde_rsa à 2,5 % ; écarts constatés : 2015 et 2016 -2,0 %, nuls ensuite."
 
 - id: ci.tva_dgi_2015_2019
   titre: TVA recouvrée par la DGI (ligne « Tva »), 2015-2019
@@ -421,6 +438,8 @@
     - 'PIB du rattachement impot-revenu (plan-macro.yml, serie_pib) : ratios de chaque segment des recettes au PIB du document de période (décision du 25/12/2026), non au PIB rebasé 2015 (+38 % en 1990).'
 
 - id: ci.pib_fmi_1986_1996
+  controle_de: ci.pib_fmi_1981_2001
+  tolerance: 1.5
   titre: PIB nominal d'époque (FMI, SM/89/230, SM/96/276, SM/95/301, CR/98/46), 1986-1996
   unite: milliards FCFA
   perimetre: Côte d'Ivoire, produit intérieur brut aux prix courants, ancienne base des comptes nationaux (avant le rebasage 2015)
@@ -438,6 +457,7 @@
   caveats:
     - 'Relevé documentaire : data/releves/ci-pib-fmi-1986-1996.yml (ppg-manual-series), cache data/seriescache/ci-pib-fmi-1986-1996.csv. Valeurs lues sur l''image des pages (2026-12-25) ; ratios imprimés (recettes/PIB) concordants.'
     - 'PIB du rattachement tva (plan-macro.yml, serie_pib) : PIB du document de chaque segment des recettes de TVA. SM/96/276 révise fortement le PIB 1989-1991 par rapport à SM/92/224 (3 112,8 contre 2 985 en 1989 ; 2 960,0 contre 2 690 en 1991).'
+    - "Recoupement déclaré (core #197) : contrôlé contre ci.pib_fmi_1981_2001 à 1,5 % ; écart maximal constaté -1,0 % (1988), révision entre rapports."
 
 - id: ci.bdsm_ere_agregats
   titre: Équilibre ressources-emplois et agrégats des comptes nationaux annuels, à prix courants (BDSM UEMOA, fiche SFCN11-01)
@@ -474,6 +494,8 @@
     - 'À rapprocher du TOFE EDEN (ci.tofe_recettes), non identique : 2019, TOFE 5 158,4 Md contre 4 507,3 (S.1311B) ou 5 031,1 (S.13).'
 
 - id: ci.tva_ocde_rsa_2022
+  controle_de: ci.tva_ocde_rsa
+  tolerance: 0.1
   titre: TVA (catégorie 5111), Revenue Statistics in Africa 2022 — relevé de contrôle
   unite: milliards FCFA
   perimetre: "Côte d'Ivoire, TVA DGI (intérieure) + DGD (importation), nette des remboursements de crédits (à partir de 2005) ; ASDI exclue"
@@ -486,6 +508,7 @@
     - 'Relevé documentaire : data/releves/ci-tva-ocde-rsa-2022.yml, cache data/seriescache/ci-tva-ocde-rsa-2022.csv ; couche texte du PDF natif.'
     - "Contrôle du segment SDMX ci-tva-ocde-rsa (décision Q42 = A, 26/12) : non tracé. Années 1995, 2000, 2005, 2010, 2015-2020."
     - "Ligne « Recettes TVA (brute) - DGI » de 2015 (327 995) = ligne « Tva » des rapports de la DGI (ci.tva_dgi_2015_2019) : cette dernière est la TVA intérieure brute."
+    - "Recoupement déclaré (core #197) : contrôlé contre ci.tva_ocde_rsa à 0,1 % ; identique sur les 9 années communes (26/12)."
 
 - id: ci.tva_ocde_rsa
   titre: TVA (catégorie 5111), recettes des administrations publiques, 1997-2025 (OCDE/ATAF/CUA)
