@@ -1451,3 +1451,12 @@ Passe de contrôles systématiques (rien d'autre n'étant actionnable) :
 - Index du backlog : renvois par numéro de ligne périmés, remplacés par des titres de section.
 - 35 branches distantes fusionnées supprimées (branches non fusionnées : `site` seulement, gardée).
 
+## Modèle : test par année (Q62, 26/12)
+
+- [x] openfisca-cote-d-ivoire #121 (2.3.10) et #122 (2.3.11) : `tests/test_years.py`, 52 cas, 4 s.
+- [ ] Défauts déclarés `KNOWN_FAILURES`, à corriger un par PR dans le modèle : (1) `impot_revenu[foncier]` et
+  `impot_revenu.creances[taux]` absents avant 2008 (date conventionnelle) : dater d'après les textes ou découper les formules
+  par régime ; (2) `tva`, `revenu_non_salarie`, `autres_revenus_du_capital`, `revenu_foncier_brut` : entrées déclarées ou
+  venant du paquet CEQ ? (choix à faire avec roadmap).
+- [ ] Vérifier la publication PyPI de 2.3.10/2.3.11 (PyPI à 2.3.9 le 26/12 à 9 h 20), puis monter la dépendance si le guide l'emploie.
+
