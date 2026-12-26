@@ -1512,6 +1512,29 @@ Passe de contrôles systématiques (rien d'autre n'étant actionnable) :
 - Index du backlog : renvois par numéro de ligne périmés, remplacés par des titres de section.
 - 35 branches distantes fusionnées supprimées (branches non fusionnées : `site` seulement, gardée).
 
+## Modèle : manques de métadonnées par degré de confiance (core #225, 26/12)
+
+Audit `ppg-explorer audit` (json-model 5.1.2, clone `labels-ar` : `PPG_JSON_MODEL=~/projets/openfisca-json-model`) :
+A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attestee_le`.
+- [x] **A (9) : fait**, openfisca-cote-d-ivoire #125 (2.4.2) : renommage en `last_value_still_valid_on` ; 14 fichiers refusés restent.
+- [ ] **Q-attestee (décision de convention, envoyée à roadmap)** : 14 paramètres (B « attested before the last value ») gardent
+  `attestee_le` ; dans ce modèle la clé date la **valeur par défaut appliquée depuis 1950** (la première), pas la dernière
+  (ex. `tva.taux_normal` : 1982 ; `retraite.salarie` : 2013 ; `impot_revenu.bareme` : 1978). Renommer serait faux.
+  Options : (a) déplacer la date dans `metadata.notes` indexé par la première date (« valeur attestée en vigueur au X »),
+  json-model l'accepte, mais le socle (`repere.py`, `openfisca_params.attestee_le`) perd la date lisible par machine, sauf
+  adaptation de core ; (b) supprimer la clé (l'information reste dans `documentation`) : perte nette ; (c) garder
+  `attestee_le` : l'explorateur refuse 14 fichiers ; (d) saisir explicitement la valeur à la date attestée (même valeur,
+  aucun résultat changé) et dater la référence par X : touche `values`, contraire à la règle « métadonnées seulement ».
+  **Recommandé : (a) + lecture de `notes` par core** ; ce qui ferait changer : une clé OpenFisca standard pour « valeur
+  attestée à une date » (à demander aux mainteneurs de json-model).
+- [ ] **B (49 corrections proposées par `fix --tier B`)** : relevé du 26/12, **19 à exclure** sans sondage, car la date unique
+  est conventionnelle ou les références plus tardives : 6 au 1950-01-01 (droits d'enregistrement), 9 au 2008-01-01 (IRC,
+  IRVM, foncier), 3 au 2014-01-01 (IPF, IRF ; loi de 2014 non lue), `tva.taux_reduit` (références sur des taux antérieurs).
+  Indexer leurs références par cette date ferait lire au socle une attestation à 1950/2008. **À signaler à core** :
+  `explorer_fix` devrait sauter les dates conventionnelles (documentation « convention », plancher 1950). 30 restants :
+  sondage de 20 contre les textes (juriste, `build/explorer-b-sondage.csv`), puis application filtrée.
+- [ ] **C (36)** : à chercher au JO par domaine (juriste, lots bornés), en commençant par les paramètres cités par le guide.
+
 ## Modèle : test par année (Q62, 26/12)
 
 - [x] openfisca-cote-d-ivoire #121 (2.3.10) et #122 (2.3.11) : `tests/test_years.py`, 52 cas, 4 s.
