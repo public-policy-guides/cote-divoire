@@ -17,6 +17,7 @@ etapes:
       - titre: CNPS, Guide de l'employeur (mis en ligne en 2021, contenu antérieur à la revalorisation de 2013)
         article: p. 12 du PDF
         url: https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-EMPLOYEUR.pdf
+        cle: cnps-guide-employeur-2021
       - titre: Décret fixant le SMIG à 36 607 FCFA (numéro et date non identifiés ici, JO)
 
   - periode: novembre 2013 - décembre 2022
@@ -36,10 +37,12 @@ etapes:
       - titre: Décret n° 2013-791 du 20 novembre 2013 portant revalorisation du salaire minimum interprofessionnel garanti, en abrégé SMIG
         article: art. 1 (p. 2 du PDF ; fichier publié par le SGG sous le nom « Decret_N_2013_711 »)
         url: https://web.sgg.gouv.ci/uploads/publications/1399281753Decret_N_2013_711_du_18_octobre_2013.pdf
+        cle: decret-2013-791
       - titre: Annexe fiscale à la loi de finances pour 2017 (référence au décret n° 2013-791)
         article: p. 25 du PDF (page imprimée 4)
         lecture: OCR, vérifié sur l'image
         url: https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
+        cle: ci2016af2017
 
   - periode: à partir de janvier 2023
     nature: >
@@ -52,6 +55,8 @@ etapes:
     statut: verifie
     textes:
       - titre: Décret n° 2022-986 du 21 décembre 2022 portant revalorisation du SMIG (texte non retrouvé sur un site national ; cité par la CNPS)
+        cle: decret-2022-986
       - titre: CNPS, communiqué « Nouveau plafond des cotisations sociales de la CNPS » (janvier 2023)
         article: p. 1 du PDF
         url: https://www.cnps.ci/wp-content/uploads/2023/01/NOUVEAU-PLAFOND-DES-COTISATIONS-SOCIALES-DE-LA-CNPS.pdf
+        cle: cnps-plafond-cotisations-2023

@@ -103,9 +103,9 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
   générés des dispositifs, sources en liens). Liste de transition `[recette] uncited_volumes_allowed` dans `socle.toml` ; à
   résorber en citant (clés dans `references.json`, convention `../core/docs/conventions/bibliographie.md`), puis retirer de la liste.
   **Résorbé le 26/12** : 35 clés (19 + 5 + 11) tirées des dispositifs et de `sources/textes-officiels.yml`, citées dans les
-  phrases d'ouverture des 7 chapitres ; table `[recette]` retirée. Reste : (a) poser `cle:` sur les `textes` de
-  `dispositifs/{cotisations-sociales,prestations-familiales,smig,retraites}.yml` (registres cités, ancres `#r-…`), en
-  vérifiant qu'aucun autre volume ne les rend ; (b) sans entrée faute de texte ou d'URL : ordonnance n° 2025-407 du
+  phrases d'ouverture des 7 chapitres ; table `[recette]` retirée. (a) **Fait (PR #114, 26/12)** : `cle:` sur 43 textes
+  des quatre registres (rendus seulement par leurs volumes ; golden recapturé ; `ppg-render` laisse des copies non suivies
+  `guide.csl` et `_glossaire.qmd` dans le volume rendu, à signaler au socle). Reste (b) sans entrée faute de texte ou d'URL : ordonnance n° 2025-407 du
   18 juin 2025 (prime spéciale CGRAE), décret n° 2017-486 du 26 juillet 2017 (allocations familiales), textes CNPS
   antérieurs à 1999 (arrêté n° 8868 de 1955, lois n° 64-190 et 68-595), décret fixant le SMIG à 36 607 FCFA ; le décret
   n° 2022-986 a une entrée sans URL (`decret-2022-986`).

@@ -34,6 +34,7 @@ etapes:
       - titre: FMI, SM/86/128, Côte d'Ivoire — Recent Economic Developments (10 juin 1986), Appendix I « Summary of the Tax System, as at January 1986 », rubrique 2 « Social Security contributions »
         article: p. 84 du PDF (p. imprimée 65), lu sur l'image
         url: https://archivescatalog.imf.org/Details/ArchiveExecutive/125080507
+        cle: imf-sm-86-128-1986
 
   - periode: CNPS — 1999-2011
     regime: salariés du secteur privé
@@ -60,9 +61,11 @@ etapes:
       - titre: Loi n° 99-477 du 2 août 1999 portant modification du Code de prévoyance sociale (JORCI du 2 septembre 1999)
         article: art. 12 (p. 2 du PDF, JO p. 706) ; art. 13, 17 et 21 (p. 3, JO p. 707) ; art. 23 (p. 4, JO p. 708) ; art. 169 (JO p. 719)
         url: https://www.cnps.ci/wp-content/uploads/2020/08/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf
+        cle: loi-1999-477
       - titre: Communiqué du Conseil des ministres du 11 janvier 2012 (taux retraite de 8 % avant la réforme)
         article: p. 3 du PDF
         url: https://www.gouv.ci/uploads/publications/1372331568CCM_11_01_2012.pdf
+        cle: cigouv-ccm-2012-01-11
 
   - periode: CNPS — 2012
     regime: salariés du secteur privé
@@ -79,9 +82,11 @@ etapes:
       - titre: Ordonnance n° 2012-03 du 11 janvier 2012 modifiant les articles 22, 50, 95, 149 à 163 ter et complétant l'article 168 de la loi n° 99-477
         article: art. 22 nouveau (p. 1-2 du PDF) — copie ressaisie diffusée par le portail eRegulations Côte d'Ivoire (CEPICI)
         url: https://cotedivoire.eregulations.org/media/ordonnance_code_prevoyance_sociale_225.pdf
+        cle: ordonnance-2012-03
       - titre: Communiqué du Conseil des ministres du 11 janvier 2012 (taux de 8 à 12 % en 2012, puis 14 % dès janvier 2013 ; âge de 55 à 60 ans)
         article: p. 2-3 du PDF
         url: https://www.gouv.ci/uploads/publications/1372331568CCM_11_01_2012.pdf
+        cle: cigouv-ccm-2012-01-11
 
   - periode: CNPS — 2013-2022
     regime: salariés du secteur privé
@@ -99,15 +104,19 @@ etapes:
       - titre: Ordonnance n° 2012-03 du 11 janvier 2012 (taux retraite de 14 % au-delà du 31 décembre 2012)
         article: art. 22 nouveau (p. 1 du PDF)
         url: https://cotedivoire.eregulations.org/media/ordonnance_code_prevoyance_sociale_225.pdf
+        cle: ordonnance-2012-03
       - titre: CNPS, Guide de l'assuré social (mis en ligne en mars 2021)
         article: p. 9 du PDF (5,75 % dont 0,75 % maternité sous plafond de 70 000 F ; AT 2 à 5 % ; retraite 14 % sous plafond de 2 700 000 FCFA, 7,7 % / 6,3 %)
         url: https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-ASSURE-SOCIAL.pdf
+        cle: cnps-guide-assure-social-2021
       - titre: CNPS, Guide de l'employeur (mis en ligne en 2021, contenu partiellement antérieur à 2013)
         article: p. 12 du PDF (taux ; répartition 55/45 ; plancher SMIG « actuel » de 36 607 FCFA ; plafonds 70 000 F et 1 647 315 FCFA par mois)
         url: https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-EMPLOYEUR.pdf
+        cle: cnps-guide-employeur-2021
       - titre: CNPS, fiche « Recouvrement » (édition 2018)
         article: p. 1 du PDF (taux 5 % / 0,75 % / 2 à 5 % / 14 %)
         url: https://www.cnps.ci/wp-content/uploads/2020/08/Recouvrement.pdf
+        cle: cnps-recouvrement-2018
 
   - periode: CNPS — à partir de 2023
     regime: salariés du secteur privé
@@ -123,6 +132,7 @@ etapes:
       - titre: CNPS, communiqué « Nouveau plafond des cotisations sociales de la CNPS » (janvier 2023)
         article: p. 1 du PDF
         url: https://www.cnps.ci/wp-content/uploads/2023/01/NOUVEAU-PLAFOND-DES-COTISATIONS-SOCIALES-DE-LA-CNPS.pdf
+        cle: cnps-plafond-cotisations-2023
 
   # ------------------------------------------------------------------ CNPS, travailleurs indépendants
   - periode: CNPS — travailleurs indépendants, à partir de 2020
@@ -148,12 +158,15 @@ etapes:
       - titre: Ordonnance n° 2019-636 du 17 juillet 2019 portant institution de régimes de prévoyance sociale des travailleurs indépendants
         article: art. 2 (p. 2 du PDF), art. 17 (p. 5)
         url: https://www.cnps.ci/wp-content/uploads/2020/08/ORDON-N-%C2%A6-2019-636-DU-17-07-2019-TRAVAILLEUR-INDEP.pdf
+        cle: ordonnance-2019-636
       - titre: Décret n° 2020-308 du 4 mars 2020 fixant les modalités de fonctionnement des régimes de prévoyance sociale des travailleurs indépendants (JORCI du 18 mai 2020)
         article: art. 6 (p. 1 du PDF, JO p. 581)
         url: https://www.cnps.ci/wp-content/uploads/2020/08/Decret-n-%C2%A62020-308-du-4-mars-2020-fixant-les-modalit%C3%A9s-de-fonctionnement-des-r%C3%A9gimes-de-pr%C3%A9voyance-sociale-des-travailleurs-2.pdf
+        cle: decret-2020-308
       - titre: Arrêté n° 2020-065/MEPS/CAB du 16 juillet 2020 fixant le revenu plancher par catégorie socioprofessionnelle et le revenu plafond du RSTI
         article: art. 4-5 (p. 3 du PDF), art. 8-10 (p. 3-4)
         url: https://www.cnps.ci/wp-content/uploads/2020/08/Arr%C3%AAt%C3%A9-revenu-plancher-RSTI.pdf
+        cle: arrete-2020-065-meps
 
   # ------------------------------------------------------------------ CGRAE, agents de l'État
   - periode: CGRAE — jusqu'en 2011
@@ -167,6 +180,7 @@ etapes:
     textes:
       - titre: Ministère de la Fonction publique, « Comment vite percevoir sa pension » (page web)
         url: https://www.fonctionpublique.gouv.ci/index.php/front-page/navigator/viewpage/_alaune/223
+        cle: mfp-percevoir-pension
 
   - periode: CGRAE — à partir de 2012
     regime: agents publics
@@ -184,6 +198,8 @@ etapes:
       - titre: Ordonnance n° 2012-303 du 4 avril 2012 portant organisation des régimes de pensions gérés par la CGRAE
         article: art. 55 (p. 13 du PDF), art. 214 (entrée en vigueur au 1er janvier 2012, p. 43)
         url: https://web.sgg.gouv.ci/uploads/publications/1373647429Decret%20N_2012-303.pdf
+        cle: ordonnance-2012-303
       - titre: Décret n° 2012-365 du 18 avril 2012 fixant les modalités d'application de l'ordonnance n° 2012-303
         article: art. 18-19 (p. 5 du PDF), art. 37 (p. 9), art. 44 (p. 10), art. 61 (p. 13)
         url: https://web.sgg.gouv.ci/uploads/publications/1373647016Decret%20N_2012-365.pdf
+        cle: decret-2012-365
