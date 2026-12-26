@@ -23,7 +23,8 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
   2015, en partie dans le dossier « AFD » ; diffusion officielle = lot « WB », 36/38 fichiers ; manquent `Section M`,
   `weight_original`, `aliment_apureT`…). PROVENANCE.md corrigé par roadmap (Q45 = a) ; recherche de `Section M` /
   `aliment_apureT` / `weight_original` sans solliciter personne confiée à roadmap (Q47 = a), puis demandes rédigées par
-  relations, envoyées par l'auteur. Q44 reste reportée.
+  relations, envoyées par l'auteur. Q44 reste reportée. **Décision de l'auteur (26/12) : attendre la visio TaxIneQ** ;
+  ensuite, envoi groupé des demandes aux tiers (ANStat, BM, TaxIneQ ; accès au catalogue ANStat joint), par l'auteur.
 - **Généalogie EHCVM 2018/2021 et EPAM 1985-1988 (26/12)** : `docs/notes/enquetes-genealogie.md`. Lots détenus = diffusion
   complète de la Banque mondiale, dernière version, extraits identiques aux archives (revérifié sur `ehcvm_menage` 2021) ;
   aucun n'est l'amont absolu. Reports : (1) cohérence des fichiers construits `ehcvm_*` avec les sections remplacées (7 en
