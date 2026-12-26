@@ -8,7 +8,7 @@ from IPython.display import Markdown
 disp = dispositif.charger(racine() / "dispositifs" / "prestations-familiales.yml")
 ```
 
-Les **prestations familiales** — allocations familiales, prestations de maternité — sont servies par les caisses de sécurité sociale et financées par les cotisations patronales.
+Les **prestations familiales** — allocations familiales, prestations de maternité — sont servies par les caisses de sécurité sociale et financées par les cotisations patronales. La loi n° 99-477 du 2 août 1999 leur consacre un titre du Code de prévoyance sociale : allocation au foyer du travailleur, allocations prénatales et de maternité, allocations familiales et indemnité journalière de la femme salariée en congé de maternité, dont le taux est fixé par décret en fonction du SMIG [@loi-1999-477, art. 38-55]. L'allocation familiale est portée à 2 500 FCFA par enfant et par mois au 1er janvier 2015, puis à 5 000 FCFA au 1er juillet 2016, par un décret adopté en Conseil des ministres le 26 juillet 2017 [@cigouv-ccm-2017-07-26, pp. 2-3; @cnps-bulletin-pf-2022, p. 1]. Les montants des autres prestations ne sont attestés que par les publications de la Caisse nationale de prévoyance sociale [@cnps-depliant-pf-2018, pp. 1-2; @cnps-guide-assure-social-2021, pp. 10-14; @cnps-fiche-allocations-familiales-2022, p. 1; @cnps-fiche-maternite-2024, pp. 1-4].
 
 ## L'état du droit
 

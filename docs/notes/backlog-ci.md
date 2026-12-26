@@ -102,6 +102,13 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 - **Volumes sans clé `[@…]` (core #197, Q76 a, 26/12)** : `cotisations-sociales`, `marche-travail`, `retraites` (chapitres
   générés des dispositifs, sources en liens). Liste de transition `[recette] uncited_volumes_allowed` dans `socle.toml` ; à
   résorber en citant (clés dans `references.json`, convention `../core/docs/conventions/bibliographie.md`), puis retirer de la liste.
+  **Résorbé le 26/12** : 35 clés (19 + 5 + 11) tirées des dispositifs et de `sources/textes-officiels.yml`, citées dans les
+  phrases d'ouverture des 7 chapitres ; table `[recette]` retirée. Reste : (a) poser `cle:` sur les `textes` de
+  `dispositifs/{cotisations-sociales,prestations-familiales,smig,retraites}.yml` (registres cités, ancres `#r-…`), en
+  vérifiant qu'aucun autre volume ne les rend ; (b) sans entrée faute de texte ou d'URL : ordonnance n° 2025-407 du
+  18 juin 2025 (prime spéciale CGRAE), décret n° 2017-486 du 26 juillet 2017 (allocations familiales), textes CNPS
+  antérieurs à 1999 (arrêté n° 8868 de 1955, lois n° 64-190 et 68-595), décret fixant le SMIG à 36 607 FCFA ; le décret
+  n° 2022-986 a une entrée sans URL (`decret-2022-986`).
 - **Recoupements chiffrés à déclarer (core #197)** : dans `catalog.yml`, `controle_de: <id>` + `tolerance:` (+ `rupture:`), doc
   `../core/docs/conventions/catalogue-et-series.md` § 3 bis ; candidats : `ci-its-dgi-2015-2019` et `ci-tva-dgi-2015-2019` contre
   les séries OCDE, `ci-tva-ocde-rsa-2022`, `ci-its-cns-igr-1987-1991`, relevés TVA (somme des composantes). Après montée du socle.

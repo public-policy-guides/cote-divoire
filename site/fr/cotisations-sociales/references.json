@@ -250,6 +250,373 @@
         ]
       },
       "URL": "https://www.agenceecofin.com/economie/1203-74730-cote-d-ivoire-le-pib-a-bondi-de-38-suite-a-une-revision-de-la-methodologie-de-calcul"
+    },
+    {
+      "id": "loi-1999-477",
+      "type": "legislation",
+      "title": "Loi n° 99-477 du 2 août 1999 portant modification du Code de prévoyance sociale",
+      "title-short": "Loi n° 99-477 du 2 août 1999",
+      "issued": {
+        "date-parts": [
+          [
+            1999,
+            8,
+            2
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://www.cnps.ci/wp-content/uploads/2020/08/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf",
+      "note": "JORCI du 2 septembre 1999 (copie CNPS)."
+    },
+    {
+      "id": "imf-sm-86-128-1986",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Fonds monétaire international (FMI)"
+        }
+      ],
+      "title": "Côte d'Ivoire — Recent Economic Developments",
+      "number": "SM/86/128",
+      "issued": {
+        "date-parts": [
+          [
+            1986,
+            6,
+            10
+          ]
+        ]
+      },
+      "publisher": "FMI",
+      "URL": "https://archivescatalog.imf.org/Details/ArchiveExecutive/125080507",
+      "note": "Appendix I, « Summary of the Tax System, as at January 1986 ». Pages du PDF."
+    },
+    {
+      "id": "ordonnance-2012-03",
+      "type": "legislation",
+      "title": "Ordonnance n° 2012-03 du 11 janvier 2012 modifiant les articles 22, 50, 95, 149 à 163 ter et complétant l'article 168 de la loi n° 99-477 du 2 août 1999 portant modification du Code de prévoyance sociale",
+      "title-short": "Ordonnance n° 2012-03 du 11 janvier 2012",
+      "issued": {
+        "date-parts": [
+          [
+            2012,
+            1,
+            11
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://cotedivoire.eregulations.org/media/ordonnance_code_prevoyance_sociale_225.pdf",
+      "note": "Copie ressaisie diffusée par le portail eRegulations Côte d'Ivoire (CEPICI), non officielle."
+    },
+    {
+      "id": "cigouv-ccm-2012-01-11",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Gouvernement de Côte d'Ivoire"
+        }
+      ],
+      "title": "Communiqué du Conseil des ministres du 11 janvier 2012",
+      "issued": {
+        "date-parts": [
+          [
+            2012,
+            1,
+            11
+          ]
+        ]
+      },
+      "publisher": "Gouvernement de Côte d'Ivoire",
+      "URL": "https://www.gouv.ci/uploads/publications/1372331568CCM_11_01_2012.pdf"
+    },
+    {
+      "id": "cnps-guide-assure-social-2021",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Caisse nationale de prévoyance sociale (CNPS)"
+        }
+      ],
+      "title": "Guide de l'assuré social",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            3
+          ]
+        ]
+      },
+      "publisher": "CNPS",
+      "URL": "https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-ASSURE-SOCIAL.pdf",
+      "note": "Mis en ligne en mars 2021. Pages du PDF."
+    },
+    {
+      "id": "cnps-guide-employeur-2021",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Caisse nationale de prévoyance sociale (CNPS)"
+        }
+      ],
+      "title": "Guide de l'employeur",
+      "issued": {
+        "date-parts": [
+          [
+            2021
+          ]
+        ]
+      },
+      "publisher": "CNPS",
+      "URL": "https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-EMPLOYEUR.pdf",
+      "note": "Mis en ligne en 2021 ; contenu en partie antérieur à 2013. Pages du PDF."
+    },
+    {
+      "id": "cnps-recouvrement-2018",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Caisse nationale de prévoyance sociale (CNPS)"
+        }
+      ],
+      "title": "Recouvrement",
+      "issued": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      },
+      "publisher": "CNPS",
+      "URL": "https://www.cnps.ci/wp-content/uploads/2020/08/Recouvrement.pdf",
+      "note": "Fiche, édition 2018, mise en ligne en 2020."
+    },
+    {
+      "id": "cnps-plafond-cotisations-2023",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Caisse nationale de prévoyance sociale (CNPS)"
+        }
+      ],
+      "title": "Nouveau plafond des cotisations sociales de la CNPS",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            1
+          ]
+        ]
+      },
+      "publisher": "CNPS",
+      "URL": "https://www.cnps.ci/wp-content/uploads/2023/01/NOUVEAU-PLAFOND-DES-COTISATIONS-SOCIALES-DE-LA-CNPS.pdf",
+      "note": "Communiqué."
+    },
+    {
+      "id": "ordonnance-2019-636",
+      "type": "legislation",
+      "title": "Ordonnance n° 2019-636 du 17 juillet 2019 portant institution de régimes de prévoyance sociale des travailleurs indépendants",
+      "title-short": "Ordonnance n° 2019-636 du 17 juillet 2019",
+      "issued": {
+        "date-parts": [
+          [
+            2019,
+            7,
+            17
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://www.cnps.ci/wp-content/uploads/2020/08/ORDON-N-%C2%A6-2019-636-DU-17-07-2019-TRAVAILLEUR-INDEP.pdf",
+      "note": "Copie CNPS."
+    },
+    {
+      "id": "decret-2020-308",
+      "type": "legislation",
+      "title": "Décret n° 2020-308 du 4 mars 2020 fixant les modalités de fonctionnement des régimes de prévoyance sociale des travailleurs indépendants",
+      "title-short": "Décret n° 2020-308 du 4 mars 2020",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            3,
+            4
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://www.cnps.ci/wp-content/uploads/2020/08/Decret-n-%C2%A62020-308-du-4-mars-2020-fixant-les-modalit%C3%A9s-de-fonctionnement-des-r%C3%A9gimes-de-pr%C3%A9voyance-sociale-des-travailleurs-2.pdf",
+      "note": "JORCI du 18 mai 2020, p. 581 (extrait, copie CNPS)."
+    },
+    {
+      "id": "arrete-2020-065-meps",
+      "type": "legislation",
+      "title": "Arrêté n° 2020-065/MEPS/CAB du 16 juillet 2020 fixant le revenu plancher par catégorie socioprofessionnelle et le revenu plafond du régime social des travailleurs indépendants",
+      "title-short": "Arrêté n° 2020-065/MEPS/CAB du 16 juillet 2020",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            7,
+            16
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://www.cnps.ci/wp-content/uploads/2020/08/Arr%C3%AAt%C3%A9-revenu-plancher-RSTI.pdf",
+      "note": "Ministre de l'Emploi et de la Protection sociale (copie CNPS)."
+    },
+    {
+      "id": "mfp-percevoir-pension",
+      "type": "webpage",
+      "author": [
+        {
+          "literal": "Ministère de la Fonction publique"
+        }
+      ],
+      "title": "Comment vite percevoir sa pension",
+      "URL": "https://www.fonctionpublique.gouv.ci/index.php/front-page/navigator/viewpage/_alaune/223",
+      "note": "Page web, non datée."
+    },
+    {
+      "id": "ordonnance-2012-303",
+      "type": "legislation",
+      "title": "Ordonnance n° 2012-303 du 4 avril 2012 portant organisation des régimes de pensions gérés par la CGRAE",
+      "title-short": "Ordonnance n° 2012-303 du 4 avril 2012",
+      "issued": {
+        "date-parts": [
+          [
+            2012,
+            4,
+            4
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://web.sgg.gouv.ci/uploads/publications/1373647429Decret%20N_2012-303.pdf",
+      "note": "Copie du Secrétariat général du Gouvernement (SGG)."
+    },
+    {
+      "id": "decret-2012-365",
+      "type": "legislation",
+      "title": "Décret n° 2012-365 du 18 avril 2012 fixant les modalités d'application de l'ordonnance n° 2012-303 du 4 avril 2012 portant organisation des régimes de pensions gérés par la CGRAE",
+      "title-short": "Décret n° 2012-365 du 18 avril 2012",
+      "issued": {
+        "date-parts": [
+          [
+            2012,
+            4,
+            18
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://web.sgg.gouv.ci/uploads/publications/1373647016Decret%20N_2012-365.pdf",
+      "note": "Copie du Secrétariat général du Gouvernement (SGG)."
+    },
+    {
+      "id": "cigouv-ccm-2017-07-26",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Gouvernement de Côte d'Ivoire"
+        }
+      ],
+      "title": "Communiqué du Conseil des ministres du 26 juillet 2017",
+      "issued": {
+        "date-parts": [
+          [
+            2017,
+            7,
+            26
+          ]
+        ]
+      },
+      "publisher": "Gouvernement de Côte d'Ivoire",
+      "URL": "https://www.gouv.ci/uploads/publications/1501147088CCM%20du%2026%2007%2017-V4%20DEF%20(1).pdf"
+    },
+    {
+      "id": "cnps-depliant-pf-2018",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Caisse nationale de prévoyance sociale (CNPS)"
+        }
+      ],
+      "title": "Prestations familiales",
+      "issued": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      },
+      "publisher": "CNPS",
+      "URL": "https://www.cnps.ci/wp-content/uploads/2020/08/Prestations-Familiales.pdf",
+      "note": "Dépliant, édition 2018, mis en ligne en 2020."
+    },
+    {
+      "id": "cnps-fiche-allocations-familiales-2022",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Caisse nationale de prévoyance sociale (CNPS)"
+        }
+      ],
+      "title": "Allocations familiales",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            11
+          ]
+        ]
+      },
+      "publisher": "CNPS",
+      "URL": "https://www.cnps.ci/wp-content/uploads/2022/11/ALLOCATIONS-FAMILIALES-V2.pdf",
+      "note": "Fiche mise en ligne en novembre 2022."
+    },
+    {
+      "id": "cnps-bulletin-pf-2022",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Caisse nationale de prévoyance sociale (CNPS)"
+        }
+      ],
+      "title": "Bulletin d'informations statistiques sur les prestations familiales, n° 01",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            6
+          ]
+        ]
+      },
+      "publisher": "CNPS",
+      "URL": "https://www.cnps.ci/wp-content/uploads/2023/04/BULLETIN-DINFORMATIONS-STATISTIQUES-SUR-LES-PRESTATIONS-FAMILIALES-JUIN-2022.pdf"
+    },
+    {
+      "id": "cnps-fiche-maternite-2024",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Caisse nationale de prévoyance sociale (CNPS)"
+        }
+      ],
+      "title": "Les allocations de maternité",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            7
+          ]
+        ]
+      },
+      "publisher": "CNPS",
+      "URL": "https://www.cnps.ci/wp-content/uploads/2024/07/LES-ALLOCATIONS-DE-MATERNITRE.pdf",
+      "note": "Fiche mise en ligne en juillet 2024."
     }
   ]
 }

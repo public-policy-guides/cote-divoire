@@ -9,7 +9,7 @@ disp = dispositif.charger(racine() / "dispositifs" / "cotisations-sociales.yml")
 REGIME = "non-salariés et régimes universels"
 ```
 
-Ce chapitre traite du régime des **non-salariés et régimes universels**.
+Ce chapitre traite du régime des **non-salariés et régimes universels**, c'est-à-dire du régime social des travailleurs indépendants (RSTI) géré par la Caisse nationale de prévoyance sociale (CNPS). L'ordonnance n° 2019-636 du 17 juillet 2019 institue ce régime, qui couvre la maladie, l'accident, la maternité et la vieillesse, ainsi qu'une retraite complémentaire obligatoire, et renvoie leurs taux au décret [@ordonnance-2019-636, art. 2 et 17]. Le décret n° 2020-308 du 4 mars 2020 fixe la cotisation au RSTI à 12 % du revenu forfaitaire mensuel déclaré et celle de la retraite complémentaire à 9 % de l'écart entre ce revenu et le revenu plafond [@decret-2020-308, art. 6] ; l'arrêté n° 2020-065/MEPS/CAB du 16 juillet 2020 fixe ce revenu plafond à 180 000 FCFA par mois, ainsi que les revenus planchers de chaque catégorie socioprofessionnelle [@arrete-2020-065-meps, art. 4-5].
 
 ## L'état du droit
 
