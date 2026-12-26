@@ -263,3 +263,20 @@ Lecture seule ; scripts `/tmp/env5*.py` (métadonnées, puis quelques colonnes),
 2. `identifiant_H1_avec_activite` : retrouver le `.do` TaxIneQ (dépôt du projet, octobre 2017) pour savoir à quoi sert
    la sélection.
 3. Centre de calcul ANStat : consultation par un navigateur humain.
+
+## Centre de calcul de l'ANStat, vu dans le navigateur de l'auteur (26/12)
+
+- `https://centredecalcul.anstat.ci/` s'affiche dans un navigateur (Cloudflare ne bloque que les accès automatiques) ;
+  l'ancienne adresse `…/welcome/databasescc` renvoie une erreur 404 (page déplacée).
+- « Plateforme officielle de l'ANStat », « Microdonnées sécurisées » : recensements, enquêtes ménages, données d'entreprises,
+  données individuelles anonymisées mises à disposition des chercheurs, administrations et partenaires « dans un cadre
+  conventionné ».
+- Accès en quatre étapes : (1) compte (identité, institution de rattachement) ; (2) projet de recherche décrivant les bases
+  demandées, examiné par l'ANStat ; (3) convention d'accès (confidentialité, conditions d'usage) ; (4) travail dans un
+  environnement sécurisé, « Web, VM ou sur site », fixé par la convention selon la sensibilité de la base.
+- Le catalogue n'a pas chargé (« Impossible de charger les dernières bases pour le moment ») : présence de l'ENV 2015 et de
+  sa `Section M` **non vérifiée**.
+- Conséquence probable : l'amont détenu par l'ANStat se consulte dans son environnement, sans téléchargement ; une chaîne de
+  microsimulation locale ne pourrait pas l'utiliser telle quelle. À vérifier dans le catalogue et la FAQ (mode d'accès par
+  base) avant de rédiger une demande. Aucun compte créé, rien soumis.
+
