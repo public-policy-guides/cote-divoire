@@ -828,7 +828,7 @@ Texte complet (socle, inchangé) :
 > - [ ] CI : `_annexe_comptes_nation.qmd` l. 141 et 185, figure `None` si la série est vide → ne
 >       lève plus (tableau seul) ; vérifier que c'est le rendu voulu.
 
-#### 7. CSL sans suffixe d'année (part CI de L. 1324) — cible `docs/notes/backlog-ci.md`
+#### 7. CSL sans suffixe d'année (part CI de socle L. 1324) — cible `docs/notes/backlog-ci.md`
 
 
 - [x] (fait le 2026-12-22) `site/guide.csl` supprimé : référencé nulle part, les 7 volumes rendent par
@@ -1416,7 +1416,7 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - [x] Relecture des 27 lignes `incertain` du Tableau n° 5 : 9 corrigées (coquilles de l'original, valeur imprimée conservée), 18 confirmées (`relecture-incertain-1937.csv`).
 - [ ] Prélèvement sur la caisse de réserve : 13.713.797,10 F au chapitre 10 des recettes contre 7.713.797,10 F au relevé de la caisse (20 mai 1938) : 6.000.000 F non expliqués (prélèvement antérieur au 1er juin 1937 possible, non établi).
 - [x] Tableau n° 9 « Procès-verbal de concordance » (vue 136) saisi (3 lignes) : recettes, dépenses et excédent identiques au Tableau n° 7 ; confirme 16.764.359,11.
-- [x] Lignes 221 et 557 de `depenses-1937.csv` : valeur imprimée conservée (378,61 ; 14.052,50), statut `lu`, coquille probable en note (2026-12-25).
+- [x] Enregistrements 221 et 557 de `depenses-1937.csv` : valeur imprimée conservée (378,61 ; 14.052,50), statut `lu`, coquille probable en note (2026-12-25).
 - [x] Quatre contrôles refaits (2026-12-25) : art. 10 chap. XIII, art. 5 chap. X, chap. VIII, art. 4 chap. VII ; résultats dans `depenses-1937.md` (fin) et notes du CSV (lignes 221, 227, 557).
 - [x] Guillemets des notes à « ; » : fichiers réécrits en quoting `csv` standard, colonnes constantes (18, 10, 9) vérifiées (2026-12-25).
 - [ ] Textes des arrêtés locaux cités en observations (n° 177 F. 1 du 14 juin 1937 ; 204 F. 1 du 27 mai 1938 ; 467 F. 1 du 19 nov. 1937 ; 3961 F. 3 du 28 déc. 1936 ; 62 F. 3 du 3 févr. 1937 ; décret du 16 juil. 1935, non cherché) : recherche du 2026-12-25 (juriste, 1 min) = aucun texte libre. Gallica ne couvre le JO de la Côte d'Ivoire que 1899-1920 ; Google Books `dMGrQcddhpUC` (JO CI 1938) et `Uq8IUh1AwfoC` (v. 43, 1937) en extraits seulement ; HathiTrust 101730208 (v. 43) en recherche seule ; papier : BnF FOL-LC12-347, ANOM BIB AOM 50111. Les extraits donnent les arrêtés généraux d'approbation : 1610 F. 1 (pour le 177 ; confirmé par le compte lui-même, p. 83 : « approuvé par arrêté général 1610 F. 1 du 26 juin 1937 », lu le 25/12), 3553 F. 1 D. du 3 déc. 1937 (pour le 467), 692 F. 5 du 13 mars 1937 (pour le 3961), 693 F. 5 du 15 mars 1937 (pour le 62) ; non vérifiés au-delà de l'extrait. Pistes non suivies : recherche plein texte HathiTrust, JO de l'AOF sur Gallica, ANOM en ligne.
