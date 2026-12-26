@@ -102,9 +102,16 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 - **Volumes sans clé `[@…]` (core #197, Q76 a, 26/12)** : `cotisations-sociales`, `marche-travail`, `retraites` (chapitres
   générés des dispositifs, sources en liens). Liste de transition `[recette] uncited_volumes_allowed` dans `socle.toml` ; à
   résorber en citant (clés dans `references.json`, convention `../core/docs/conventions/bibliographie.md`), puis retirer de la liste.
-- **Recoupements chiffrés à déclarer (core #197)** : dans `catalog.yml`, `controle_de: <id>` + `tolerance:` (+ `rupture:`), doc
-  `../core/docs/conventions/catalogue-et-series.md` § 3 bis ; candidats : `ci-its-dgi-2015-2019` et `ci-tva-dgi-2015-2019` contre
-  les séries OCDE, `ci-tva-ocde-rsa-2022`, `ci-its-cns-igr-1987-1991`, relevés TVA (somme des composantes). Après montée du socle.
+  **Résorbé le 26/12** : 35 clés (19 + 5 + 11) tirées des dispositifs et de `sources/textes-officiels.yml`, citées dans les
+  phrases d'ouverture des 7 chapitres ; table `[recette]` retirée. Reste : (a) poser `cle:` sur les `textes` de
+  `dispositifs/{cotisations-sociales,prestations-familiales,smig,retraites}.yml` (registres cités, ancres `#r-…`), en
+  vérifiant qu'aucun autre volume ne les rend ; (b) sans entrée faute de texte ou d'URL : ordonnance n° 2025-407 du
+  18 juin 2025 (prime spéciale CGRAE), décret n° 2017-486 du 26 juillet 2017 (allocations familiales), textes CNPS
+  antérieurs à 1999 (arrêté n° 8868 de 1955, lois n° 64-190 et 68-595), décret fixant le SMIG à 36 607 FCFA ; le décret
+  n° 2022-986 a une entrée sans URL (`decret-2022-986`).
+- [x] **Recoupements déclarés (PR #109, 26/12)** : 7 `controle_de` dans `catalog.yml` (PIB WDI rupture 2014, WEO rupture 1995,
+  EDEN long 2,5 %, ITS DGI contre OCDE 2,5 %, TVA RSA 2022, ITS 1987-1991, PIB FMI 1986-1996), vérifiés avec la branche de core
+  #197 (7 contrôlés, 0 écart ; un seuil abaissé fait bien échouer). Reste : monter le socle après la fusion de core #197.
 - **SHA256SUMS de ~/data (règle Q83 a, roadmap 26/12)** : supprimé dossier par dossier par la session qui le tient, quand
   `ppg-catalog from-sha256sums` est fait, `ppg-catalog check` propre et core #195 fusionnée ; accord de l'auteur à chaque
   suppression (data-guard). Dossiers tenus ici : à inventorier (`~/data/cote_d_ivoire/…`) ; noter chaque suppression ici.
@@ -1378,7 +1385,7 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   316 191,69 F (coquille p. 99 définitivement close). Excédent définitif de l'exercice imprimé à la vue 81
   (recouvrements 123 607 816,39 − paiements 106 843 457,28) : **16 764 369,11 F imprimé contre 16 764 359,11 F
   calculé, écart de 10 F non tranché** (chiffre des dizaines, cache local à 1500 px de large insuffisant).
-- [x] Écart de 10 F sur l'excédent définitif de l'exercice 1937 (vue 81) : à confirmer sur un scan haute résolution. (vérifié 2026-12-25 : tranché en suite 38, l. 1234 : coquille de l'original, 16.764.359,11 au Tableau n° 7)
+- [x] Écart de 10 F sur l'excédent définitif de l'exercice 1937 (vue 81) : à confirmer sur un scan haute résolution. (vérifié 2026-12-25 : tranché en suite 38 : coquille de l'original, 16.764.359,11 au Tableau n° 7)
 - [ ] Lectures `incertain` à revoir sur un second scan (tous lots) : chap. III art. 1er § 5 (crédit 4.100/1.100,
   glyphe ambigu) ; chap. IV art. 4 (4 F) ; chap. XIII (en moins 653 940,27 F, report de l'art. 9) ; chap. XV
   art. 10 (10 000 F) ; chap. XX art. 5 § 9 et art. 6 § 1 (glyphes 4/1).
@@ -1387,7 +1394,7 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - [x] Normaliser si besoin les guillemets des notes CSV contenant des « ; » (la lecture par `csv` standard passe
   déjà, testé). (vérifié 2026-12-25 : fichiers réécrits en quoting `csv` standard, l. 1241)
 - ~~[ ] Textes des arrêtés locaux cités en observations (n° 177 F.1 du 14/06/1937, n° 204 F.1 du 27/05/1938, n° 467~~
-  ~~F.1 du 19/11/1937, n° 3961 F.3 du 28/12/1936, n° 62 F.3 du 03/02/1937) : absents du corpus examiné, non cherchés.~~ *(doublon périmé, vérifié 2026-12-25 : repris et à jour l. 1243)*
+  ~~F.1 du 19/11/1937, n° 3961 F.3 du 28/12/1936, n° 62 F.3 du 03/02/1937) : absents du corpus examiné, non cherchés.~~ *(doublon périmé, vérifié 2026-12-25 : repris et à jour)*
 - Branche `benjello/depenses-1937`, 5 commits (recettes résolus + 4 lots dépenses + rapprochement), PR à ouvrir.
 - [x] Versé dans `#sec-enr-mise-en-place` : recettes 1937 de l'enregistrement (art. 1er, 1 527 003,73 F, dont actes
   1 520 739,93) et du timbre (art. 2, 1 253 872,12 F, dont timbre-taxe 1 192 182,90), prévisions 1 306 000 et 1 050 000

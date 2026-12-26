@@ -250,6 +250,99 @@
         ]
       },
       "URL": "https://www.agenceecofin.com/economie/1203-74730-cote-d-ivoire-le-pib-a-bondi-de-38-suite-a-une-revision-de-la-methodologie-de-calcul"
+    },
+    {
+      "id": "decret-2013-791",
+      "type": "legislation",
+      "title": "Décret n° 2013-791 du 20 novembre 2013 portant revalorisation du salaire minimum interprofessionnel garanti, en abrégé SMIG",
+      "title-short": "Décret n° 2013-791 du 20 novembre 2013",
+      "issued": {
+        "date-parts": [
+          [
+            2013,
+            11,
+            20
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://web.sgg.gouv.ci/uploads/publications/1399281753Decret_N_2013_711_du_18_octobre_2013.pdf",
+      "note": "Copie du Secrétariat général du Gouvernement (SGG), publiée sous le nom de fichier « Decret_N_2013_711 »."
+    },
+    {
+      "id": "decret-2022-986",
+      "type": "legislation",
+      "title": "Décret n° 2022-986 du 21 décembre 2022 portant revalorisation du salaire minimum interprofessionnel garanti (SMIG)",
+      "title-short": "Décret n° 2022-986 du 21 décembre 2022",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            12,
+            21
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "note": "Texte non publié en libre accès ; numéro, date et montant attestés par le communiqué de la CNPS de janvier 2023."
+    },
+    {
+      "id": "ci2016af2017",
+      "type": "legislation",
+      "title": "Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 portant Budget de l'État pour l'année 2017",
+      "issued": {
+        "date-parts": [
+          [
+            2016,
+            12,
+            8
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf",
+      "title-short": "Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016"
+    },
+    {
+      "id": "cnps-guide-employeur-2021",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Caisse nationale de prévoyance sociale (CNPS)"
+        }
+      ],
+      "title": "Guide de l'employeur",
+      "issued": {
+        "date-parts": [
+          [
+            2021
+          ]
+        ]
+      },
+      "publisher": "CNPS",
+      "URL": "https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-EMPLOYEUR.pdf",
+      "note": "Mis en ligne en 2021 ; contenu en partie antérieur à 2013. Pages du PDF."
+    },
+    {
+      "id": "cnps-plafond-cotisations-2023",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Caisse nationale de prévoyance sociale (CNPS)"
+        }
+      ],
+      "title": "Nouveau plafond des cotisations sociales de la CNPS",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            1
+          ]
+        ]
+      },
+      "publisher": "CNPS",
+      "URL": "https://www.cnps.ci/wp-content/uploads/2023/01/NOUVEAU-PLAFOND-DES-COTISATIONS-SOCIALES-DE-LA-CNPS.pdf",
+      "note": "Communiqué."
     }
   ]
 }
