@@ -205,7 +205,7 @@ Le socle fournit `socle.frise` (figures en escalier de valeurs datées), mais **
   **Fait (2026-12-25)** : frise du taux normal `fig-tva-escalier` (bloc `tableau_valeurs` + `escalier: true` du plan
   `fiscalite-impots-indirects-plan.yml`, valeurs 1982/1994/2003 du dispositif) ; callout « À confirmer » de la page réécrit
   (textes de 1994 et 2003 absents ; taux réduits avant 2009 non datés, 11 % fin 1997 selon le FMI, hors figure).
-- **Accises** (`dispositifs/droits-accises.yml`, vers les l. 174 et 307) : directive 03/98/CM/UEMOA
+- **Accises** (`dispositifs/droits-accises.yml`) : directive 03/98/CM/UEMOA
   modifiée par 03/2009/CM/UEMOA (vérifiée) ; parfumerie et cosmétiques 5-15 %, assiette au prix
   sortie-usine hors TVA (art. 4). Tabacs : directive 01/2017/CM/UEMOA, fourchette 50-150 %
   (art. 6), transposition au 31 décembre 2019 ; abroge 03/98 pour les tabacs (vérifiée). Même note ;
@@ -219,7 +219,7 @@ Le socle fournit `socle.frise` (figures en escalier de valeurs datées), mais **
 
 ## À faire ensuite
 
-- [x] Catalogue de séries (`catalog.yml`) monté (vérifié 2026-12-25 : `catalog.yml`, séries `ci.*`). Registre : pas de `sources/registre.yml` local, le registre commun est `west-africa` (voir l. 971) ; `corpus.yml` et `sources/textes-officiels.yml` existent.
+- [x] Catalogue de séries (`catalog.yml`) monté (vérifié 2026-12-25 : `catalog.yml`, séries `ci.*`). Registre : pas de `sources/registre.yml` local, le registre commun est `west-africa` ; `corpus.yml` et `sources/textes-officiels.yml` existent.
   *(montage vérifié ci-dessus)*
 - [x] Pages TVA et droits de douane, séries macro (vérifié 2026-12-25 : `site/fr/fiscalite/_impots_indirects.qmd`, `_annexe_comptes_nation.qmd`, séries TOFE au `catalog.yml`).
 
