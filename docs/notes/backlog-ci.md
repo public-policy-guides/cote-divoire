@@ -109,9 +109,9 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
   18 juin 2025 (prime spéciale CGRAE), décret n° 2017-486 du 26 juillet 2017 (allocations familiales), textes CNPS
   antérieurs à 1999 (arrêté n° 8868 de 1955, lois n° 64-190 et 68-595), décret fixant le SMIG à 36 607 FCFA ; le décret
   n° 2022-986 a une entrée sans URL (`decret-2022-986`).
-- **Recoupements chiffrés à déclarer (core #197)** : dans `catalog.yml`, `controle_de: <id>` + `tolerance:` (+ `rupture:`), doc
-  `../core/docs/conventions/catalogue-et-series.md` § 3 bis ; candidats : `ci-its-dgi-2015-2019` et `ci-tva-dgi-2015-2019` contre
-  les séries OCDE, `ci-tva-ocde-rsa-2022`, `ci-its-cns-igr-1987-1991`, relevés TVA (somme des composantes). Après montée du socle.
+- [x] **Recoupements déclarés (PR #109, 26/12)** : 7 `controle_de` dans `catalog.yml` (PIB WDI rupture 2014, WEO rupture 1995,
+  EDEN long 2,5 %, ITS DGI contre OCDE 2,5 %, TVA RSA 2022, ITS 1987-1991, PIB FMI 1986-1996), vérifiés avec la branche de core
+  #197 (7 contrôlés, 0 écart ; un seuil abaissé fait bien échouer). Reste : monter le socle après la fusion de core #197.
 - **SHA256SUMS de ~/data (règle Q83 a, roadmap 26/12)** : supprimé dossier par dossier par la session qui le tient, quand
   `ppg-catalog from-sha256sums` est fait, `ppg-catalog check` propre et core #195 fusionnée ; accord de l'auteur à chaque
   suppression (data-guard). Dossiers tenus ici : à inventorier (`~/data/cote_d_ivoire/…`) ; noter chaque suppression ici.
