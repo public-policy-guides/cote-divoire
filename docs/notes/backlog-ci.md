@@ -99,6 +99,16 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
   (S13) : 1989-2000 seulement, non capturée. À faire : instantanés et annexe PIB du guide (remplacer ou compléter
   `ci-pib-nominal` / `pib_segments`), sans collecte neuve.
 
+- **Volumes sans clé `[@…]` (core #197, Q76 a, 26/12)** : `cotisations-sociales`, `marche-travail`, `retraites` (chapitres
+  générés des dispositifs, sources en liens). Liste de transition `[recette] uncited_volumes_allowed` dans `socle.toml` ; à
+  résorber en citant (clés dans `references.json`, convention `../core/docs/conventions/bibliographie.md`), puis retirer de la liste.
+- **Recoupements chiffrés à déclarer (core #197)** : dans `catalog.yml`, `controle_de: <id>` + `tolerance:` (+ `rupture:`), doc
+  `../core/docs/conventions/catalogue-et-series.md` § 3 bis ; candidats : `ci-its-dgi-2015-2019` et `ci-tva-dgi-2015-2019` contre
+  les séries OCDE, `ci-tva-ocde-rsa-2022`, `ci-its-cns-igr-1987-1991`, relevés TVA (somme des composantes). Après montée du socle.
+- **SHA256SUMS de ~/data (règle Q83 a, roadmap 26/12)** : supprimé dossier par dossier par la session qui le tient, quand
+  `ppg-catalog from-sha256sums` est fait, `ppg-catalog check` propre et core #195 fusionnée ; accord de l'auteur à chaque
+  suppression (data-guard). Dossiers tenus ici : à inventorier (`~/data/cote_d_ivoire/…`) ; noter chaque suppression ici.
+
 > **Datation.** Les dates 2026-12-06 à 2026-12-08 écrites ici sont une dérive des agents : elles désignent le 2026-12-05 (horloge système, commits). Gardées telles quelles pour l'ordre des étapes.
 
 État au démarrage du dépôt (preuve que le socle sert un pays neuf). FR seulement.
