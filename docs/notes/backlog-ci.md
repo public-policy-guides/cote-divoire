@@ -1517,23 +1517,18 @@ Passe de contrôles systématiques (rien d'autre n'étant actionnable) :
 Audit `ppg-explorer audit` (json-model 5.1.2, clone `labels-ar` : `PPG_JSON_MODEL=~/projets/openfisca-json-model`) :
 A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attestee_le`.
 - [x] **A (9) : fait**, openfisca-cote-d-ivoire #125 (2.4.2) : renommage en `last_value_still_valid_on` ; 14 fichiers refusés restent.
-- [ ] **Q-attestee (décision de convention, envoyée à roadmap)** : 14 paramètres (B « attested before the last value ») gardent
-  `attestee_le` ; dans ce modèle la clé date la **valeur par défaut appliquée depuis 1950** (la première), pas la dernière
-  (ex. `tva.taux_normal` : 1982 ; `retraite.salarie` : 2013 ; `impot_revenu.bareme` : 1978). Renommer serait faux.
-  Options : (a) déplacer la date dans `metadata.notes` indexé par la première date (« valeur attestée en vigueur au X »),
-  json-model l'accepte, mais le socle (`repere.py`, `openfisca_params.attestee_le`) perd la date lisible par machine, sauf
-  adaptation de core ; (b) supprimer la clé (l'information reste dans `documentation`) : perte nette ; (c) garder
-  `attestee_le` : l'explorateur refuse 14 fichiers ; (d) saisir explicitement la valeur à la date attestée (même valeur,
-  aucun résultat changé) et dater la référence par X : touche `values`, contraire à la règle « métadonnées seulement ».
-  **Recommandé : (a) + lecture de `notes` par core** ; ce qui ferait changer : une clé OpenFisca standard pour « valeur
-  attestée à une date » (à demander aux mainteneurs de json-model).
-- [ ] **B (49 corrections proposées par `fix --tier B`)** : relevé du 26/12, **19 à exclure** sans sondage, car la date unique
-  est conventionnelle ou les références plus tardives : 6 au 1950-01-01 (droits d'enregistrement), 9 au 2008-01-01 (IRC,
-  IRVM, foncier), 3 au 2014-01-01 (IPF, IRF ; loi de 2014 non lue), `tva.taux_reduit` (références sur des taux antérieurs).
-  Indexer leurs références par cette date ferait lire au socle une attestation à 1950/2008. **À signaler à core** :
-  `explorer_fix` devrait sauter les dates conventionnelles (documentation « convention », plancher 1950). 30 restants :
-  sondage de 20 contre les textes (juriste, `build/explorer-b-sondage.csv`), puis application filtrée.
-- [ ] **C (36)** : à chercher au JO par domaine (juriste, lots bornés), en commençant par les paramètres cités par le guide.
+- [x] **Q-attestee : tranchée par core (#228, option a)** ; fait, openfisca-cote-d-ivoire #126 (2.4.3) : les 14 `attestee_le`
+  de la première valeur (défaut depuis 1950) passées en `metadata.notes` sous la première date ; le socle y lit la date.
+  json-model : 0 fichier refusé, l'explorateur se construit.
+- [x] **B : fait (#126, 2.4.3)**, `fix --tier B --conventional-date 2008-01-01` (core #228 ne déduit plus sur dates
+  conventionnelles) : 34 propositions, sondage de 23 contre les textes (juriste, `build/explorer-b-sondage.csv` : 15 OK,
+  6 FAUX, 2 indécidables), **20 appliquées**, 14 écartées (cgrae.agent/etat : référence sur l'état antérieur ;
+  cmu_* : 22/02/2017 = adoption ; bourses : date de publication ; forfait_sortie, travaux_himo : conventionnelles ;
+  transfert_trimestriel, soutien_covid_19 : indécidables ; IPF/IRF 2014 : loi non lue ; tva.taux_reduit).
+  Reports : textes non lus (annexe fiscale 2016 art. 12, ordonnance 2023-719, décret 2017-123 CMU, arrêté 0048/MEN/DOB
+  2012 bourses) ; page imprimée de l'annexe 2012 art. 21 à reconfirmer (pied « Page 44 », référence « 43 ») ; cgrae :
+  retirer la référence Fonction publique (état antérieur) puis indexer.
+- [ ] **C (44 après 2.4.3 ; B restants 21 = écartés)** : à chercher au JO par domaine (juriste, lots bornés), en commençant par les paramètres cités par le guide.
 
 ## Modèle : test par année (Q62, 26/12)
 
