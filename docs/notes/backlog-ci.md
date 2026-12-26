@@ -1536,6 +1536,34 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   source à trouver ; `bareme_pwc` sans aucune source ni historique git (à sourcer ou supprimer : décision modèle) ;
   `smig_mensuel` 1994 (presse seulement) ; `abattement`/`abattement_igr` 2024 (clôture `null`, ordonnance 2023-719 à
   rattacher) ; AT avant 1999 sans source. Juriste par domaine, lots bornés.
+- [x] **B resserré (core #229/#230, guide #133, 27/12)** : dry-run B 10, C 44, un seul type « index reference by ».
+  Sondage des 10 (`build/explorer-b-sondage-2.csv`) : 0 juste, 7 FAUX, 3 indécidables → **rien appliqué**, modèle
+  reste 2.4.4. Faux remontés à core (dates « conventionnelle/borne/adoption en Conseil/annonce » non captées ; liste
+  mêlant des références antérieures d'un autre taux ; références toutes postérieures de > 2 ans à la date).
+- [x] **Restes D (juriste, 27/12), modèle #128 (2.4.5)** : (1) `creances.bons_et_obligations_tresor_*` (10 %, 5 %) =
+  ancien art. 193-2° c du CGI, pour les personnes physiques ; abrogé par l'annexe fiscale 2019 (loi 2018-984, art. 12,
+  PDF p. 41, imprimée 17, relu) qui exonère ces intérêts (art. 236 ter) : 0 au 2019-01-01 (date déduite). Début des taux
+  non établi (2004 selon l'exposé des motifs) ; personnes morales non modélisées. (2) `abattement`/`abattement_igr` :
+  clôture 2024 référencée (ordonnance 2023-719 art. 1-2, copie tierce ; annexe fiscale 2025 art. 16 A, PDF p. 78, relu :
+  « a supprimé l'abattement de 20 % »). Date du 1/01/2024 non lue sur texte officiel (note DGI 00026 à OCRiser).
+  (3) **`bareme_pwc` : décision (Q-pwc)** : 7 tranches 0/15/20/25/35/45/60 % aux seuils de l'IGR sur salaires de 1979 sur
+  revenu net, bande à 10 % absente ; ni source, ni date, inutilisé dans le code, dernier commit 2020. Options : (a) supprimer
+  (+ : rien de non sourcé, `bareme.yaml` couvre 1979 ; − : perte d'une saisie peut-être tirée de PwC WTS) ; (b) garder
+  en C. **Recommandé : a** ; ce qui ferait changer : une page PwC WTS ancienne retrouvée qui en fasse un contrôle.
+- [ ] **Textes non lus (juriste, 27/12 : aucun des quatre lu)** : décret 2017-123 introuvable (NATLEX 403) ; abidjan.net
+  (APA, 1/03/2019) : un décret modificatif fixe le début du paiement des cotisations CMU au 1/07/2019 (numéro inconnu,
+  secondaire) → `cmu_*` à redater quand le texte est lu ; annexe fiscale 2016 art. 12 (`droits_sociaux`, 1 %) : AF 2016
+  non trouvée sur la DGBF ; arrêté 0048/MEN/DOB du 21/05/2012 non publié (montant 36 000 F non attesté par texte) ;
+  **annexe fiscale 2014 (loi 2013-908) récupérée** par l'archive web (droit-afrique, 12 p., scan image, SHA256
+  4020db42…, `/tmp/af2014.pdf`) : OCR à finir (art. 9-11, foncier) puis capture au corpus (accord ~/data).
+- [ ] **EDEN publie 2023-2025 (sondé le 27/12, `build/eden-2026-12-27/`, `eden_extraire.py` tableaux 3 et 2)** : PIB
+  2023-2024 = 48 998,9 / 52 820,7 (= WEO à 0,01 près), 2025 = 58 061,1 ; TOFE révisé en 2024 (R1 8 663,5 contre 8 775,9 ;
+  D1 10 757,2 contre 10 896,5 ; recettes fiscales 2023-2024 6 508,0 / 7 271,8), 2025 ajouté. **Décision (Q-EDEN-2026-12)** :
+  (A) capturer l'export au corpus WA (`ppg-capture --from-local` + `eden_direct_tidy.py`, millesime 2026-12-27, PR du dépôt
+  WA), puis monter les 4 pivots et `ci-pib-nominal` 2023-2024 dans le guide (+ : PIB officiel au lieu du WEO, TOFE à 2024,
+  chaîne des pivots respectée ; − : écriture dans ~/data, ratios 2024 retouchés, golden) ; (B) export gardé dans le
+  guide seul (+ : pas d'écriture ~/data ; − : contourne les pivots régionaux) ; (C) attendre. **Recommandé : A** ; ce qui
+  ferait changer : 2023-2025 marqués provisoires/estimations par la BCEAO.
 
 ## Modèle : test par année (Q62, 26/12)
 
