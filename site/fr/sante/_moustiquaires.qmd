@@ -20,8 +20,8 @@ Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01") + "\n\n"
 
 ## Chiffres publiés
 
-- **Campagne d'avril 2021** : 19 millions de moustiquaires prévues pour un peu plus de 26 millions d'habitants (Programme national de lutte contre le paludisme) ; 18,5 millions distribuées en 2021, contre 15,9 millions en 2018 (Fonds mondial, rapport d'audit GF-OIG-23-018, 2023).
-- **Prix d'achat de référence** du Fonds mondial au deuxième trimestre 2021, hors transport et distribution : 1,89 à 2,69 dollars par moustiquaire standard, 2,65 à 3,37 dollars par moustiquaire avec synergiste, selon la dimension.
+- **Campagne d'avril 2021** : 19 millions de moustiquaires prévues pour un peu plus de 26 millions d'habitants [@pnlp-fin-campagne-milda] ; 18,5 millions distribuées en 2021, contre 15,9 millions en 2018 [@fm-oig-23-018].
+- **Prix d'achat de référence** du Fonds mondial au deuxième trimestre 2021, hors transport et distribution : 1,89 à 2,69 dollars par moustiquaire standard, 2,65 à 3,37 dollars par moustiquaire avec synergiste, selon la dimension [@fm-ppm-prix-milda-2021t2].
 
 La moustiquaire est remise gratuitement au ménage : c'est une prestation en nature. Le coût effectif de la campagne ivoirienne n'est pas publié dans les pièces trouvées.
 

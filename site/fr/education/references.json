@@ -1,1 +1,248 @@
-[]
+{
+  "items": [
+    {
+      "id": "datagouvci-bourses-scolaires-2021",
+      "type": "dataset",
+      "author": [
+        {
+          "literal": "Ministère de l'Éducation nationale et de l'Alphabétisation (MENA), service statistique"
+        }
+      ],
+      "title": "Informations sur le renouvellement des bourses scolaires",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            7,
+            15
+          ]
+        ]
+      },
+      "publisher": "data.gouv.ci",
+      "URL": "https://data.gouv.ci/data-fair/api/v1/datasets/informations-sur-le-renouvellement-des-bourses-scolaires/lines?size=100&format=csv",
+      "note": "Licence ouverte."
+    },
+    {
+      "id": "koaci-bourse-seuils-2026",
+      "type": "article-newspaper",
+      "author": [
+        {
+          "literal": "KOACI"
+        }
+      ],
+      "title": "Côte d'Ivoire : Les nouveaux seuils de la bourse scolaire fixés à 150,44 points pour la 6e…",
+      "container-title": "KOACI",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            28
+          ]
+        ]
+      },
+      "URL": "https://www.koaci.com/article/2026/04/28/cote-divoire/societe/cote-divoire-les-nouveaux-seuils-de-la-bourse-scolaire-fixes-a-15044-points-pour-la-6e-et-une-moyenne-dorientation-de-144120-pour-la-seconde_196218.html"
+    },
+    {
+      "id": "abidjannet-bourses-2026",
+      "type": "article-newspaper",
+      "author": [
+        {
+          "literal": "Abidjan.net"
+        }
+      ],
+      "title": "Education nationale : le ministère engagé à faire de l'orientation, de l'affectation et des bourses scolaires un levier d'équité et de mérite",
+      "container-title": "Abidjan.net",
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "URL": "https://news.abidjan.net/articles/747765/education-nationale-le-ministere-engage-a-faire-de-lorientation-de-laffectation-et-des-bourses-scolaires-un-levier-dequite-et-de-merite"
+    },
+    {
+      "id": "dppd-pap-2021-2023-annexe4",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Direction générale du Budget et des Finances (DGBF)"
+        }
+      ],
+      "title": "Documents de programmation pluriannuelle des dépenses et projets annuels de performance (DPPD-PAP) 2021-2023, annexe 4 à la loi n° 2020-972 du 23 décembre 2020",
+      "issued": {
+        "date-parts": [
+          [
+            2021
+          ]
+        ]
+      },
+      "publisher": "DGBF, République de Côte d'Ivoire",
+      "URL": "https://www.dgbf.ci/wp-content/uploads/2024/04/annexe-4_DPPD-PAP-2021-2023.pdf"
+    },
+    {
+      "id": "loi-2015-635",
+      "type": "legislation",
+      "title": "Loi n° 2015-635 du 17 septembre 2015 portant modification de la loi n° 95-696 du 7 septembre 1995 relative à l'enseignement",
+      "title-short": "Loi n° 2015-635 du 17 septembre 2015",
+      "issued": {
+        "date-parts": [
+          [
+            2015,
+            9,
+            17
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "URL": "http://web.archive.org/web/20240408032556id_/https://www.enseignement.gouv.ci/files/Loi2015enseignementobligatoire.pdf",
+      "note": "JORCI n° 15 du 25 septembre 2015, p. 153-154 (copie web.archive.org)."
+    },
+    {
+      "id": "mena-dsps-analyse-2020-2021",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère de l'Éducation nationale et de l'Alphabétisation (MENA), DSPS"
+        }
+      ],
+      "title": "Rapport d'analyse statistique du système éducatif 2020-2021",
+      "issued": {
+        "date-parts": [
+          [
+            2021
+          ]
+        ]
+      },
+      "publisher": "MENA",
+      "URL": "https://mena-desps.org/static/docs/statistics/rapport/rap_ana_20202021.pdf"
+    },
+    {
+      "id": "rapport-loi-reglement-2021",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Direction générale du Budget et des Finances (DGBF)"
+        }
+      ],
+      "title": "Projet de rapport de présentation du projet de loi de règlement pour l'année 2021",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            11
+          ]
+        ]
+      },
+      "publisher": "DGBF, République de Côte d'Ivoire",
+      "URL": "https://www.dgbf.ci/wp-content/uploads/2022/11/PROJET-DE-RAPPORT-DE-PRESENTATION-DU-PROJET-DE-LOIS-DE-REGLEMENT-POUR-LANNEE-2021.pdf"
+    },
+    {
+      "id": "mena-discours-rentree-2022-2023",
+      "type": "speech",
+      "author": [
+        {
+          "literal": "Ministère de l'Éducation nationale et de l'Alphabétisation (MENA)"
+        }
+      ],
+      "title": "Discours de rentrée scolaire 2022-2023",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            9,
+            5
+          ]
+        ]
+      },
+      "URL": "https://www.education.gouv.ci/assets/pdf/Ministere/Discours/Discours_1.pdf"
+    },
+    {
+      "id": "koaci-kits-scolaires-2024",
+      "type": "article-newspaper",
+      "author": [
+        {
+          "literal": "KOACI"
+        }
+      ],
+      "title": "Côte d'Ivoire : Rentrée scolaire 2024-2025, plus de 4 millions de kits scolaires seront distribués gratuitement dans les écoles primaires publiques pour un montant de plus de 8 milliards FCFA",
+      "container-title": "KOACI",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            9,
+            18
+          ]
+        ]
+      },
+      "URL": "https://www.koaci.com/index.php/article/2024/09/18/cote-divoire/societe/cote-divoire-rentree-scolaire-2024-2025-plus-de-4-millions-de-kits-scolaires-seront-distribues-gratuitement-dans-les-ecoles-primaires-publiques-pour-un-montant-de-plus-de-8-milliards-fcfa_180935.html"
+    },
+    {
+      "id": "lf-2022-annexe14-coges",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Direction générale du Budget et des Finances (DGBF)"
+        }
+      ],
+      "title": "Loi de finances 2022, annexe 14 : Subventions aux COGES",
+      "issued": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "publisher": "DGBF, République de Côte d'Ivoire",
+      "URL": "https://www.dgbf.ci/wp-content/uploads/2022/03/10-ANNEXE-14-COGES.pdf"
+    },
+    {
+      "id": "gcnf-alimentation-scolaire-civ-2021",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Global Child Nutrition Foundation"
+        }
+      ],
+      "title": "Enquête mondiale sur les programmes d'alimentation scolaire 2021 : Côte d'Ivoire",
+      "publisher": "Global Child Nutrition Foundation",
+      "URL": "https://gcnf.org/wp-content/uploads/2022/10/Cote-dIvoire_FRENCH_2021_r2.pdf",
+      "note": "Questionnaire rempli par la Direction des cantines scolaires (MENA)."
+    },
+    {
+      "id": "wfp-acr-civ-2021",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Programme alimentaire mondial (PAM)"
+        }
+      ],
+      "title": "Côte d'Ivoire Annual Country Report 2021",
+      "publisher": "PAM",
+      "URL": "https://docs.wfp.org/api/documents/WFP-0000137855/download/"
+    },
+    {
+      "id": "rap-2021-consolides",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Direction générale du Budget et des Finances (DGBF)"
+        }
+      ],
+      "title": "Rapports annuels de performance 2021",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            10
+          ]
+        ]
+      },
+      "publisher": "DGBF, République de Côte d'Ivoire",
+      "URL": "https://www.dgbf.ci/wp-content/uploads/2024/04/Rapport-Annuel-de-Performance-2021.pdf",
+      "note": "Rapports consolidés de tous les ministères ; pagination imprimée = page PDF − 4."
+    }
+  ]
+}
