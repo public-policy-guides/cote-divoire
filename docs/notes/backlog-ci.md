@@ -1525,4 +1525,7 @@ Passe de contrôles systématiques (rien d'autre n'étant actionnable) :
   sourcées sur 50 ans.
   (D) lecture ciblée des notes d'historique du CGI HTML DGI (art. 149-156 et 193, source déjà au registre, sans collecte neuve)
   par le juriste, puis A ou datation. **Recommandé : D puis A** ; ce qui ferait changer : besoin pressant de simuler avant 2008.
+- **Décisions de l'auteur (26/12, « je suis tes recos »)** : défaut (1) = **D puis A** (juriste lancé le 26/12 sur les notes
+  du CGI HTML, art. 149-156 et 193) ; défaut (2) = **C** (revenus en entrée, TVA calculée par CEQ), à confirmer avec roadmap
+  (demande envoyée) ; catalogue ANStat = **reporté**, puis demande d'accès jointe à l'envoi groupé d'après la visio TaxIneQ.
 
