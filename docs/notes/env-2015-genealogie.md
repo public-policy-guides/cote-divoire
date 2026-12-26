@@ -211,3 +211,55 @@ le dossier AFD (INS ? AFD ? BM ?) n'est écrit nulle part.
 - Mettre à jour `env-2015-choix-du-lot.md` (§ 2 et § 4 : `hhcons2015` est un produit TaxIneQ ; `.apure` date de mai 2015)
   et `PROVENANCE.md` (producteur INS, diffusion v01 BM/IHSN, fichiers manquants) — écriture sous `~/data` à faire avec
   l'accord de l'auteur.
+
+---
+
+## Compléments du 26/12
+
+Lecture seule ; scripts `/tmp/env5*.py` (métadonnées, puis quelques colonnes), non conservés.
+
+### `AFD/baseindividu.apure01.dta` : lisible en partie, endommagé
+
+- pyreadstat échoue (`ReadstatError: Unable to allocate memory`, avec ou sans `encoding='latin1'`) ; **pandas lit
+  l'en-tête** et le début des données. En-tête (octets bruts) : format 115 (Stata 12/13), **659 variables ×
+  47 635 lignes** (même effectif que `.apure`), horodatage Stata **« 22 Jul 2015 10:52 »** ; mtime Dropbox 2017-02-01
+  (copie TaxIneQ, comme le reste du dossier).
+- Variables : les 560 de `baseindividu.apure` (aucune ne manque) **plus 99 variables calculées** : `pond`,
+  `strate_ancien` (« ancienne stratification »), `hhsize`, indicateurs d'emploi (`pat`, `popemp`, `chom`, `tchom`,
+  `empform`, `empinform`, `branchesection*`, `sousemploi`…), consommation personnelle (`conspers*`) et **indicateurs de
+  pauvreté** (`deflateur`, `depalim`, `deplog`, `depenseM`, `depense_tete`, `depense_tete_dft`, `seuil`, `P0`, `P1`,
+  `P2`) — les mêmes noms que `pauv.dta`.
+- **Données endommagées à partir de la ligne 4 533** : les 4 532 premières lignes (grappes 1 à 97, `hh1` croissant,
+  `pond` plausible, p. ex. 649,76) se lisent ; au-delà, valeurs absurdes (`hh1` = 4,5e178, `pond` = −2,8e180), soit
+  43 082 lignes illisibles ; le bloc qui suit les données ne commence pas par une table d'étiquettes. Fichier tronqué ou
+  corrompu à la copie ; pas de réparation possible sans l'original.
+- **Place dans l'arbre** : `.apure` (24/05/2015) → **`.apure01` (22/07/2015)** = base individuelle apurée enrichie des
+  indicateurs d'emploi et de pauvreté, entre l'atelier d'Agboville et le profil de pauvreté (nov. 2015). Branche AFD-a/b,
+  sans équivalent dans le lot WB. `pond` varie à l'intérieur du ménage dans 35 % des ménages (sur les lignes lisibles,
+  en partie corrompues : à revérifier sur les 4 532 premières seulement).
+
+### `WB/Section H2.dta` et `WB/identifiant_H1_avec_activite.dta`
+
+- `Section H2` : lisible en `latin1` ; 15 209 × 26 ; horodatage Stata **16/10/2017 10:40** (mtime 09:40, même jour) ;
+  identifiants `hh1 hh2 h3iid h8iid` ; 6 849 ménages, tous présents dans `Section H1`. Mêmes dimensions et variables que
+  le DDI (déjà établi) ; valeurs d'avant 2017 non vérifiables.
+- `identifiant_H1_avec_activite` : 9 765 × 4 (`hh1 hh2 h3iid h8iid`), clés uniques, horodatage **15/10/2017 23:55**
+  (veille du réenregistrement de H2). Ses 9 765 clés sont **toutes des parcelles de `Section H1`** (`h3id`, `h8id` ;
+  H1 : 12 955 lignes, 12 660 clés distinctes) ; 4 377 seulement figurent dans H2. C'est donc une **sélection des
+  parcelles de H1** renommée au format des identifiants de H2, construite par l'utilisateur (TaxIneQ, octobre 2017) ;
+  pas un fichier de l'INS ni de la Banque mondiale. Le `.do` qui l'a produit n'a pas été retrouvé.
+
+### NADA de l'ANStat et centre de calcul
+
+- `nada.anstat.ci` ne se résout plus (DNS, 26/12). Copie Wayback du 09/12/2025 : 33 études de 1986 à 2012, sans
+  microdonnées ; **pas d'ENV 2015**.
+- `centredecalcul.anstat.ci/welcome/databasescc` : 403 Cloudflare (`curl` avec User-Agent navigateur, `web_fetch`) ;
+  pas de copie Wayback. Le lot ENV 2015 que pourrait y diffuser l'ANStat reste inconnu.
+
+### Reports et lacunes
+
+1. `baseindividu.apure01` : chercher une copie saine (Dropbox historique, membres de TaxIneQ) ; en attendant, ne lire
+   que les 4 532 premières lignes, et comparer `P0`, `pond`, `depense_tete` avec `pauv.dta` sur ce bloc.
+2. `identifiant_H1_avec_activite` : retrouver le `.do` TaxIneQ (dépôt du projet, octobre 2017) pour savoir à quoi sert
+   la sélection.
+3. Centre de calcul ANStat : consultation par un navigateur humain.
