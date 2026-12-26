@@ -108,6 +108,15 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
   rétropolées ensemble la remplace ou s'y ajoute). Rien à appliquer d'ici là. Conflit signalé à roadmap : les relevés
   documentaires IR 1981-2001 et TVA 1986-1996 utilisent le PIB du même document (décision du 25/12) ; avec d, 1990-1996
   passeraient en base 2015 (IR 1990 : 1,88 % → 1,48 %). Recommandé : garder le PIB du même document pour ces relevés.
+  **Fait (Q87 a de l'auteur, 26/12, PR #119)** : (1) annexe comptes nationaux, section « Le PIB sur longue période : toutes
+  les bases ensemble » (SCN 1968 1970-2000, SCN 1993 2005-2014, base 2015 rétropolée 1990-2024, sans raccord ; écarts en
+  note : 38 % sur 2005-2014, 15 à 39 % sur 1990-2000) ; EDEN, WDI, WEO en comparaison (EDEN décalé avant 1985, dit) ;
+  instantanés `ci-pib-nominal-undata-scn68` / `-scn93` (`scripts/undata_pib.py`, contrôles `data/controles/`), catalogue.
+  (2) PIB de normalisation par période déclaré (`plan-macro.yml`) : aucun ratio publié ne change (ratios généraux ≥ 1990 ;
+  relevés FMI au PIB du même document, exception (3)). Q-PIB-long close (ancres de raccord abandonnées).
+  Reports : 2023-2024 de `ci-pib-nominal` viennent du WEO (pas une base officielle ; UNdata 1000 donne 2023 = 48 294 contre
+  48 999) : à remplacer par un millésime EDEN/ANStat quand il paraît ; identité des emplois en écart en 1988 (série 10, 30 Md) ;
+  années de base des séries UNdata CI inconnues (table 1.2 sans colonne « Base Year », recapture soumise à accord).
 
 - **Volumes sans clé `[@…]` (core #197, Q76 a, 26/12)** : `cotisations-sociales`, `marche-travail`, `retraites` (chapitres
   générés des dispositifs, sources en liens). Liste de transition `[recette] uncited_volumes_allowed` dans `socle.toml` ; à

@@ -176,6 +176,38 @@
     - 'Snapshot data/seriescache/ci-pib-nominal-weo.csv. 1980-2024 (prévisions exclues). Seule série sans saut sur 1980-2024 : avant 1990, rétropolation FMI de la base 2015 (1989 : 4 303 contre 3 110 dans EDEN) ; ensuite proche d''EDEN base 2015.'
     - "Recoupement déclaré (core #197) : contrôlé contre ci.pib_nominal à 0,5 % à partir de 1995 ; écarts constatés le 26/12 : 1990-1994 jusqu'à +9,1 % (rétropolation FMI)."
 
+- id: ci.pib_nominal_undata_scn68
+  titre: PIB nominal, SCN 1968 (UNdata, série 10)
+  unite: milliards FCFA
+  perimetre: Côte d'Ivoire
+  frequence: A
+  base: "SCN 1968 (série UNdata 10)"
+  famille: pib_nominal_long
+  sources:
+    - nom: UNdata, National Accounts Official Country Data, table 1.1 (groupe 101), Côte d'Ivoire, série 10
+      url: https://data.un.org/Data.aspx?d=SNA&f=group_code%3a101%3bcountry_code%3a384
+      consulte_le: 2026-12-26
+  caveats:
+    - 'Snapshot data/seriescache/ci-pib-nominal-undata-scn68.csv (pages UNdata capturées le 26/12/2026). 1970-2000.'
+    - 'UNdata rediffuse les comptes transmis par la Côte d''Ivoire à la Division de statistique des Nations unies. Série brute, dans sa base, jamais raccordée : n''en tirer ni croissance ni ratio à travers un changement de base.'
+    - 'Chevauche la base 2015 rétropolée sur 1990-2000 : rapport base 2015 / série 10 de 1,151 (1990) à 1,387 (2000), constant à 1,382 sur 1996-1998. Base officielle la plus récente pour 1970-1989 (PIB de normalisation par période, décision Q87 a).'
+    - 'Recoupe le FMI (SM/86/128 : 1981 2 291,5 ; 1982 2 486,6) ; la série longue EDEN est décalée d''un à deux ans avant 1985.'
+
+- id: ci.pib_nominal_undata_scn93
+  titre: PIB nominal, SCN 1993 (UNdata, série 100)
+  unite: milliards FCFA
+  perimetre: Côte d'Ivoire
+  frequence: A
+  base: "SCN 1993 (série UNdata 100)"
+  famille: pib_nominal_long
+  sources:
+    - nom: UNdata, National Accounts Official Country Data, table 1.1 (groupe 101), Côte d'Ivoire, série 100
+      url: https://data.un.org/Data.aspx?d=SNA&f=group_code%3a101%3bcountry_code%3a384
+      consulte_le: 2026-12-26
+  caveats:
+    - 'Snapshot data/seriescache/ci-pib-nominal-undata-scn93.csv (pages UNdata capturées le 26/12/2026). 2005-2014 ; 2001-2004 absents de la table.'
+    - 'Série brute, dans sa base, jamais raccordée. Chevauche la base 2015 rétropolée sur 2005-2014 : rapport constant de 1,382 (± 0,03 %), soit le relèvement d''environ 38 % annoncé au rebasage. La série 1000 de la même table (SCN 2008, 2015-2023) est la base 2015 (ci.pib_nominal) à 0,002 % près sur 2015-2022.'
+
 - id: ci.ir_personnes_1981_1985
   titre: Impôt sur le revenu des personnes physiques (FMI, « Individual »), 1981-1985
   unite: milliards FCFA

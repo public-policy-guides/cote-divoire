@@ -46,7 +46,13 @@ uv run ppg-splice build/undata/ci-pib-splice-in.csv --order base2015,undata-1000
 Dispersion des rapports sur 1990-2000 : 12,8 % autour de la moyenne ; le choix d'ancre déplace le niveau de 1970-1989
 de ±20 %. C'est un choix de fond (décision Q-PIB-long ci-dessous).
 
-## Décision attendue de l'auteur (Q-PIB-long)
+## Décision (Q-PIB-long) — close : remplacée par Q87 a (26/12)
+
+L'auteur a tranché pour tous les pays (Q87 a) : séries montrées ensemble sans raccord ; ratios au PIB de
+normalisation par période, sans coefficient ; relevés documentaires au PIB du même document. Les options
+ci-dessous, fondées sur une ancre de raccord, sont abandonnées ; elles restent pour mémoire.
+
+### Options posées (pour mémoire)
 
 - **A. Ancre 1996 (recommandée)** : série 10 × 1,38237 pour 1970-1989, base 2015 ensuite. + coefficient de la
   rétropolation officielle (constant sur 1996-2014, deux anciennes bases) ; recoupe le WEO à 2 % près. − le saut de
