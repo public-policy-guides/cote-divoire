@@ -20,7 +20,16 @@ Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont 
   roadmap. **Q44 reportée (26/12), puis rouverte** avec la règle de l'auteur (remonter aux données brutes les plus en amont,
   enquêter sur leur histoire avant tout choix de lot) : `docs/notes/env-2015-genealogie.md` (amont = bases apurées INS de mai
   2015, en partie dans le dossier « AFD » ; diffusion officielle = lot « WB », 36/38 fichiers ; manquent `Section M`,
-  `weight_original`, `aliment_apureT`…). **Accord demandé** : corriger `~/data/cote_d_ivoire/env/2015/PROVENANCE.md`. Historique : (message du 25/12) : ENV 2015, lots bruts AFD, LIS et WB copiés en lecture seule dans
+  `weight_original`, `aliment_apureT`…). PROVENANCE.md corrigé par roadmap (Q45 = a) ; recherche de `Section M` /
+  `aliment_apureT` / `weight_original` sans solliciter personne confiée à roadmap (Q47 = a), puis demandes rédigées par
+  relations, envoyées par l'auteur. Q44 reste reportée.
+- **Généalogie EHCVM 2018/2021 et EPAM 1985-1988 (26/12)** : `docs/notes/enquetes-genealogie.md`. Lots détenus = diffusion
+  complète de la Banque mondiale, dernière version, extraits identiques aux archives (revérifié sur `ehcvm_menage` 2021) ;
+  aucun n'est l'amont absolu. Reports : (1) cohérence des fichiers construits `ehcvm_*` avec les sections remplacées (7 en
+  2018 v03, 15 en 2021 v02) ; (2) 898 lignes de `ehcvm_menage` 2021 sans grappe ni ménage, absentes de `ehcvm_welfare` ;
+  (3) catalogues ANStat (nada.anstat.ci injoignable) et UEMOA (n° 45, 61 : connexion) ; (4) avec accord (envoi à un tiers) :
+  demander à l'ANStat ou à la BM les bases NSU et PRIX 2018, les programmes de construction des `ehcvm_*` et les notes de
+  version ; (5) EPAM : `cot22.pdf`, `CIFRINFO.pdf` pour l'énigme `F02BN` et les agrégats (Oh et Venkataraman, 1992). Historique : (message du 25/12) : ENV 2015, lots bruts AFD, LIS et WB copiés en lecture seule dans
   ~/data/cote_d_ivoire/env/2015/ (SHA256SUMS, PROVENANCE.md) ; Q36 (défaut le 30/12) : comparer les lots et proposer le lot de
   référence (fichier alimentation absent). Ne pas commencer avant le feu vert.
 - [x] **Fait (26/12, PR #94)** : TVA OCDE 1997-2025 (Q42 = A) et ITS OCDE 2002-2025 (Q43 = A, remplace la DGI 2015-2019
