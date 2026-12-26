@@ -196,7 +196,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 - *périmètre* : Côte d'Ivoire · *unité* : milliards FCFA · *PIB base* : 2015
 
 - BCEAO EDEN (années 2018-2022)
-- BCEAO, base EDEN, via DBnomics (BCEAO/TOFE) (années 2018-2022)
+- BCEAO EDEN, export direct du 2026-12-26 (années 2018-2022)
 :::
 
 :::

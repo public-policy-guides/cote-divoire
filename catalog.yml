@@ -20,7 +20,7 @@
   caveats:
     - 'Snapshot : data/seriescache/ci-pib-nominal.csv (1990-2024, virgule décimale). 2018-2022 : capture EDEN directe (2026-11-27, sources-afrique-ouest/scripts/eden_extraire.py) ; 1990-2017 : miroir DBnomics, millésime 2025-03-19 (sources-afrique-ouest/scripts/pib_long_extraire.py, 2026-12-04). Jonction contrôlée : 2018-2021 identiques dans les deux.'
     - 'Décision (2026-12-04) : la série principale commence en 1990, début de la base 2015 rétropolée ; avant 1990, voir les séries longues ci.pib_nominal_eden_long, ci.pib_nominal_wdi, ci.pib_nominal_weo.'
-    - '2023-2024 (48 998,9 et 52 820,7) : FMI WEO avril 2026, segment marqué dans la colonne source (décision du 2026-12-05, EDEN indisponible) ; le WEO égale la capture EDEN à 0,1 Md près en 2021-2022. Le FMI donnait 48 294 pour 2023 dans le CR 25/218 (révision de +1,5 %). À remplacer par EDEN dès qu''un millésime postérieur est capturé ; les 2023-2024 d''EDEN via DBnomics (millésime antérieur à la révision de 2022) ne sont pas repris.'
+    - '2023-2024 (48 998,9 et 52 820,7) : export EDEN direct du 2026-12-26 (corpus WA corpus/bceao/eden-direct-ci-tab3-2026-12-26.csv) ; jusque-là FMI WEO avril 2026 (décision du 2026-12-05, EDEN indisponible), identique à 0,1 Md près. EDEN donne aussi 2025 (58 061,1), non repris (chiffre récent).'
     - 'Identique au miroir DBnomics 2018-2021 ; 2022 diffère (43 771,2 dans DBnomics), la capture EDEN étant postérieure et révisée (cf. sources-afrique-ouest/docs/notes/backlog-stats.md).'
     - 'Base 2015 publiée dans EDEN à partir du millésime du 2020-10-24, rétropolée jusqu''en 1990 ; l''ancienne base (1996 ?, à confirmer) donnait un PIB 2015 inférieur de 28 % (+38 % à la révision).'
 
@@ -40,7 +40,7 @@
       url: https://documents.economie-ivoirienne.ci/api/records?q=TOFE
       consulte_le: 2026-12-05
   caveats:
-    - 'Snapshot : data/seriescache/ci-tofe-recettes.csv (2018-2022) ; valeurs identiques au miroir DBnomics (vérifié le 2026-12-04).'
+    - 'Snapshot : data/seriescache/ci-tofe-recettes.csv (1960-2025) = export EDEN direct du 2026-12-26 (corpus WA corpus/bceao/eden-direct-ci-tab2-2026-12-26.csv, pivot recettes-tofe-bceao-ci) ; 2018-2022 identiques à l''export du 2026-11-27 ; 2024 révisé (8 775,9 dans le miroir 2025-03-19 → 8 663,5). 2025 : chiffre récent, susceptible de révision.'
     - 'Inclut les dons : ne pas l''utiliser comme numérateur d''une pression fiscale (voir ci.recettes_fiscales).'
     - 'Périmètre plus large que la GFS budgétaire du FMI (2018 : 4 764 contre 4 136, +15 %). Écart expliqué par le TOFE détaillé de la DGE/DPPSE : les recettes non fiscales EDEN (636) comprennent les cotisations sociales CNPS/CGRAE (479,20), et les « recettes en capital » EDEN (231) sont les recettes affectées et la parafiscalité (recettes fiscales DGE « y c. recettes affectées et parafiscalité » 3 882,35 − EDEN 3 651,1). Détail : sources-afrique-ouest/docs/notes/fmi-acces.md.'
 
@@ -58,6 +58,7 @@
       consulte_le: 2026-11-27
   caveats:
     - 'Snapshot : data/seriescache/ci-tofe-depenses.csv (1960-2024), écrit par socle.connecteurs.interface.vers_cache avec ppg_core_uemoa.dbnomics_bceao.connector("2") (EDEN en 404 depuis le 2026-12-03). Identique à la capture EDEN directe sur 2018-2022 (à 0,1 Md près : 9 666,4 contre 9 666,3 en 2022).'
+    - 'Mise à jour du 2026-12-26 : cache remplacé par l''export EDEN direct du 2026-12-26 (1960-2025, pivot depenses-tofe-bceao-ci) ; révise 2022 (9 666,4 → 9 666,3) et 2024 (10 896,5 → 10 757,2), ajoute 2025 (11 593,7, susceptible de révision).'
     - 'Dénominateur depenses_etat de plan-macro.yml. Même périmètre large que ci.tofe_recettes (TOFE EDEN) : à rapprocher des recettes totales et dons, pas de la GFS du FMI. Les millésimes EDEN antérieurs n''ont pas été comparés (ruptures de format du TOFE non recherchées avant 2018) ; 2023-2024 provisoires dans ce millésime.'
 
 - id: ci.recettes_fiscales
@@ -76,7 +77,7 @@
       url: https://documents.economie-ivoirienne.ci/api/records?q=TOFE
       consulte_le: 2026-12-05
   caveats:
-    - 'Snapshot : data/seriescache/ci-recettes-fiscales.csv (2018-2022) ; valeurs identiques au miroir DBnomics (vérifié le 2026-12-04).'
+    - 'Snapshot : data/seriescache/ci-recettes-fiscales.csv (1960-2025) = export EDEN direct du 2026-12-26 (pivot recettes-fiscales-tofe-bceao-ci) ; 2018-2022 identiques à l''export du 2026-11-27. 2025 : chiffre récent, susceptible de révision.'
     - 'Hors recettes affectées et parafiscalité (231 Md en 2018, rangées par EDEN en « recettes en capital ») : le TOFE de la DGE/DPPSE, qui les inclut, donne 3 882,35 en 2018 contre 3 651,1 ici.'
     - 'Agrégat seul : la TVA n''y est pas isolée. Les recettes fiscales de l''OCDE (Statistiques des recettes publiques en Afrique, S1311) sont proches mais pas identiques (2018 : 3 715 contre 3 651) : concepts à réconcilier avant de mêler les deux sources.'
 

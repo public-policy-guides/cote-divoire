@@ -1547,7 +1547,7 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   clôture 2024 référencée (ordonnance 2023-719 art. 1-2, copie tierce ; annexe fiscale 2025 art. 16 A, PDF p. 78, relu :
   « a supprimé l'abattement de 20 % »). Date du 1/01/2024 non lue sur texte officiel : la note DGI 00026 du 3/01/2024 (6 p., OCR le 26/12) ne la donne pas
   (« entrée en vigueur de l'ordonnance » sans date) ; reste le JO de l'ordonnance (hors libre accès).
-  (3) **`bareme_pwc` : décision (Q-pwc)** : 7 tranches 0/15/20/25/35/45/60 % aux seuils de l'IGR sur salaires de 1979 sur
+  (3) **`bareme_pwc` : supprimé (Q113 a, 2.4.7)** : 7 tranches 0/15/20/25/35/45/60 % aux seuils de l'IGR sur salaires de 1979 sur
   revenu net, bande à 10 % absente ; ni source, ni date, inutilisé dans le code, dernier commit 2020. Options : (a) supprimer
   (+ : rien de non sourcé, `bareme.yaml` couvre 1979 ; − : perte d'une saisie peut-être tirée de PwC WTS) ; (b) garder
   en C. **Recommandé : a** ; ce qui ferait changer : une page PwC WTS ancienne retrouvée qui en fasse un contrôle.
@@ -1559,14 +1559,15 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   OCR ; SHA256 4020db42…, copie dans `build/af2014/`) : art. 9-11 = champ des impôts fonciers (art. 156, 158 ; IPF étendu
   aux bâtis productifs), **aucun taux** → modèle #129 (2.4.6, documentation et référence ; explorer B 0, C 52). Capture
   au corpus : accord ~/data (avec Q-EDEN-2026-12).
-- [ ] **EDEN publie 2023-2025 (sondé le 26/12, `build/eden-2026-12-26/`, `eden_extraire.py` tableaux 3 et 2)** : PIB
-  2023-2024 = 48 998,9 / 52 820,7 (= WEO à 0,01 près), 2025 = 58 061,1 ; TOFE révisé en 2024 (R1 8 663,5 contre 8 775,9 ;
-  D1 10 757,2 contre 10 896,5 ; recettes fiscales 2023-2024 6 508,0 / 7 271,8), 2025 ajouté. **Décision (Q-EDEN-2026-12)** :
-  (A) capturer l'export au corpus WA (`ppg-capture --from-local` + `eden_direct_tidy.py`, millesime 2026-12-26, PR du dépôt
-  WA), puis monter les 4 pivots et `ci-pib-nominal` 2023-2024 dans le guide (+ : PIB officiel au lieu du WEO, TOFE à 2024,
-  chaîne des pivots respectée ; − : écriture dans ~/data, ratios 2024 retouchés, golden) ; (B) export gardé dans le
-  guide seul (+ : pas d'écriture ~/data ; − : contourne les pivots régionaux) ; (C) attendre. **Recommandé : A** ; ce qui
-  ferait changer : 2023-2025 marqués provisoires/estimations par la BCEAO.
+- [x] **EDEN 2026-12-26 monté (décision Q114 a de l'auteur)** : export direct CI 1960-2025 (tableaux 2, 3, 5) capturé au
+  corpus WA par `ppg-capture` (`corpus/bceao/eden-ci-tab*-1960-2025.csv`, mises en long `eden-direct-ci-tab*-2026-12-26.csv`),
+  millésimes 2026-12-26 des 3 pivots TOFE (PR WA #16) ; guide : `ci-tofe-recettes`, `ci-recettes-fiscales`, `ci-tofe-depenses`
+  = export 1960-2025, `ci-pib-nominal` 2023-2024 d'EDEN (au lieu du WEO, mêmes valeurs), lock, catalogue, notes de lecture ;
+  pression fiscale et recettes/PIB désormais 1990-2024 (au lieu de 2018-2022) ; golden recapturé. Révisions : D1 2024
+  10 896,5 → 10 757,2, R1 2024 8 775,9 → 8 663,5. **IHPC d'EDEN rebasé (2023 = 100)** : `ci-ipc` reste en base 2014
+  (millésime 2025-03-19) ; à déclarer comme pivot distinct le jour où les prix constants doivent aller au-delà de 2024.
+  Annexe fiscale 2014 capturée (`corpus/cote_ivoire/droit-afrique/`). Q-pwc = a (Q113) : `bareme_pwc` supprimé, modèle
+  #130 (2.4.7).
 
 ## Modèle : test par année (Q62, 26/12)
 

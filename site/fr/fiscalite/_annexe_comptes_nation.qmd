@@ -36,18 +36,16 @@ df_pib = pd.DataFrame({"Année": annees, "PIB nominal (Md FCFA)": [round(v) for 
 fr.register_provenance(
     "pib-nominal",
     titre="PIB nominal de la Côte d'Ivoire (base 2015)",
-    source_ligne=("BCEAO EDEN, comptes nationaux (base 2015) ; 2023-2024 : FMI, Perspectives de "
-                  "l'économie mondiale (avril 2026). Changements de base : voir la chronologie ci-dessous."),
+    source_ligne=("BCEAO EDEN, comptes nationaux (base 2015). "
+                  "Changements de base : voir la chronologie ci-dessous."),
     unite="milliards de FCFA",
     perimetre="PIB nominal, base 2015 (SCN 2008), série publiée par la BCEAO.")
 fr.figure_tabs(
     fig, df_pib, "pib-nominal", slug="pib-nominal", nominal=False,
     caption="PIB nominal de la Côte d'Ivoire (base 2015), en milliards de FCFA",
     note_lecture=("Série en base 2015, de 1990 (début de la rétropolation) à 2024 : 2018-2022 extraits "
-                  "de la base EDEN (BCEAO) le 2026-11-27, 1990-2017 de son miroir DBnomics "
-                  "(millésime de mars 2025), identique sur les années communes ; 2023-2024 du FMI "
-                  "(Perspectives de l'économie mondiale, avril 2026), égal à EDEN en 2021-2022, "
-                  "en attendant un millésime EDEN plus récent."),
+                  "de la base EDEN (BCEAO) le 2026-11-27, 2023-2024 le 2026-12-26, 1990-2017 de son "
+                  "miroir DBnomics (millésime de mars 2025), identique sur les années communes."),
     generated="{{< meta date >}}")
 ```
 
@@ -213,7 +211,8 @@ _Markdown(_q2.figure_tabs(
     caption="Pression fiscale stricto sensu (recettes fiscales en % du PIB, base PIB 2015)",
     sources_md=_srcf,
     note_lecture=("Ratio calculé uniquement pour les années couvertes par les deux séries "
-                  "(2018-2022). Recettes fiscales seules, hors dons et recettes non fiscales."),
+                  "(1990-2024). Recettes fiscales seules, hors dons et recettes non fiscales ; "
+                  "avant 2015, PIB de la base 2015 rétropolé."),
 ))
 ```
 
@@ -269,7 +268,7 @@ Markdown(quarto.figure_tabs(
     caption="Recettes totales et dons de l'État en % du PIB (base PIB 2015)",
     sources_md=sources,
     note_lecture=("Ratio calculé uniquement pour les années couvertes par les deux séries "
-                  "(PIB 2018-2022). Inclut les dons : majorant du taux de pression fiscale."),
+                  "(1990-2024). Inclut les dons : majorant du taux de pression fiscale."),
 ))
 ```
 
