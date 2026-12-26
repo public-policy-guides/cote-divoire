@@ -1545,7 +1545,8 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   PDF p. 41, imprimée 17, relu) qui exonère ces intérêts (art. 236 ter) : 0 au 2019-01-01 (date déduite). Début des taux
   non établi (2004 selon l'exposé des motifs) ; personnes morales non modélisées. (2) `abattement`/`abattement_igr` :
   clôture 2024 référencée (ordonnance 2023-719 art. 1-2, copie tierce ; annexe fiscale 2025 art. 16 A, PDF p. 78, relu :
-  « a supprimé l'abattement de 20 % »). Date du 1/01/2024 non lue sur texte officiel (note DGI 00026 à OCRiser).
+  « a supprimé l'abattement de 20 % »). Date du 1/01/2024 non lue sur texte officiel : la note DGI 00026 du 3/01/2024 (6 p., OCR le 26/12) ne la donne pas
+  (« entrée en vigueur de l'ordonnance » sans date) ; reste le JO de l'ordonnance (hors libre accès).
   (3) **`bareme_pwc` : décision (Q-pwc)** : 7 tranches 0/15/20/25/35/45/60 % aux seuils de l'IGR sur salaires de 1979 sur
   revenu net, bande à 10 % absente ; ni source, ni date, inutilisé dans le code, dernier commit 2020. Options : (a) supprimer
   (+ : rien de non sourcé, `bareme.yaml` couvre 1979 ; − : perte d'une saisie peut-être tirée de PwC WTS) ; (b) garder
