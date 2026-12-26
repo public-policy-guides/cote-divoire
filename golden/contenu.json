@@ -21,7 +21,7 @@
    "empreinte_cellules": "2101ed267ede66493f6666d809b80cc4c8a911fc",
    "empreinte_titres": "63c5b046a7e44371f5fddc45ce277d223c887bb2",
    "figures": 0,
-   "mots_prose": 156,
+   "mots_prose": 286,
    "n_cellules": 18,
    "titres": [
     "Table des matières",
@@ -35,7 +35,7 @@
    "empreinte_cellules": "06e6aa6a63cf3709380b1ff8c9a01f3253d0a469",
    "empreinte_titres": "b97a2689513b02a5bc4fd19320b11486aee4f992",
    "figures": 0,
-   "mots_prose": 166,
+   "mots_prose": 317,
    "n_cellules": 14,
    "titres": [
     "Table des matières",
@@ -49,7 +49,7 @@
    "empreinte_cellules": "dbb3e200b1c9bcfc4ec3f27968e2ea174d829147",
    "empreinte_titres": "3f590e30f5fe110629e9ea5f08849bb5165f19ca",
    "figures": 0,
-   "mots_prose": 429,
+   "mots_prose": 727,
    "n_cellules": 40,
    "titres": [
     "Table des matières",
@@ -63,7 +63,7 @@
    "empreinte_cellules": "077209758c33aeda486e68577601768997aba561",
    "empreinte_titres": "3c92109a91c23c5ba865f8dbabf5dd0e994c3815",
    "figures": 0,
-   "mots_prose": 318,
+   "mots_prose": 504,
    "n_cellules": 33,
    "titres": [
     "Table des matières",
@@ -136,7 +136,7 @@
    "empreinte_cellules": "8e588a33ee8ca2198250c07e4c3533344d2a932f",
    "empreinte_titres": "bdc980139937a4fa83d04d92f25a092b17927960",
    "figures": 4,
-   "mots_prose": 1653,
+   "mots_prose": 1756,
    "n_cellules": 467,
    "titres": [
     "Table des matières",
@@ -150,8 +150,8 @@
    ]
   },
   "fr/fiscalite/_droits_accises.html": {
-   "empreinte": "3160d4ba8c6178334f79c4b7920d4da0d69844a6",
-   "empreinte_cellules": "48d219e6e0ce48207ea04ebcaeb8c0f55eb794ab",
+   "empreinte": "c960f3dd664586ee5ed2329c49b5083c018db59b",
+   "empreinte_cellules": "a468974ac81a561d419c207cbad41e10e34076eb",
    "empreinte_titres": "2ba8ac889a6537b7e138f8de4544cd619aad7aa2",
    "figures": 0,
    "mots_prose": 1656,
@@ -315,7 +315,7 @@
    "empreinte_cellules": "758034236df1a9341d21b2762043e6047454f031",
    "empreinte_titres": "9f3b69abbdee0a66139bbb9d88dcb714404a03d6",
    "figures": 1,
-   "mots_prose": 362,
+   "mots_prose": 495,
    "n_cellules": 82,
    "titres": [
     "Table des matières",
@@ -404,7 +404,7 @@
    "empreinte_cellules": "04600ac26a8aa7f1be3d3726b7ad40b6c46384d6",
    "empreinte_titres": "f42382a74a0d057c5bd15ecfa4f869cb4926a638",
    "figures": 0,
-   "mots_prose": 234,
+   "mots_prose": 382,
    "n_cellules": 25,
    "titres": [
     "Table des matières",
@@ -418,7 +418,7 @@
    "empreinte_cellules": "e390e07646a22f66584b0f44b510763ce4e91f79",
    "empreinte_titres": "cfd1ff07a11dcb26de2a9a0efb6ae8d8c1745448",
    "figures": 0,
-   "mots_prose": 336,
+   "mots_prose": 573,
    "n_cellules": 26,
    "titres": [
     "Table des matières",
