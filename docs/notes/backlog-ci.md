@@ -1535,6 +1535,9 @@ Passe de contrôles systématiques (rien d'autre n'étant actionnable) :
   entrées de l'injecteur ; impôts indirects = CEQ » : modèle **2.4.0** (openfisca-cote-d-ivoire #123, publiée sur PyPI ; CEQ
   afrique-ouest construit dans les deux modes ; aucune montée : contrainte `>=1.7`, le guide n'emploie pas le paquet).
 - [ ] **Écart modèle ↔ CGI (juriste, 26/12)** : art. 193-2° (V2026) distingue dépôts ≤ 1 an et comptes courants à 13,5 %
-  (particuliers) / 16,5 % (entreprises) ; le modèle met 16,5 % sans distinction. À vérifier sur la page 57 puis à corriger
-  dans le modèle (une PR). Textes de 1987, 2007-488, 2008-381 : JO hors libre accès.
+  (particuliers) / 16,5 % (entreprises) ; le modèle met 16,5 % sans distinction. **Vérifié le 26/12** sur
+  https://dgi.cgici.com/V2026/page-57.html (art. 193-2° a et b). Portée : ces taux de dépôt ne sont lus par aucune formule
+  (`impot_revenu_creances` n'applique que le taux général de 18 %) ; correction = ajouter le taux « particuliers » attesté
+  en 2026, date d'effet inconnue (la note cite 87-260, 2007-488, 2012-1179, 2018-984 sans dire lequel l'a introduit) :
+  à faire dans le modèle avec `attestee_le`, une PR. Textes de 1987, 2007-488, 2008-381 : JO hors libre accès.
 
