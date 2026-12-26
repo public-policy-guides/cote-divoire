@@ -47,6 +47,10 @@ jobs:
       - name: Contrôles du guide (ppg-verify-all --no-render)
         run: uv run ppg-verify-all --no-render
 
+      # Tests du dépôt (tests/) : installés par l'extra dev, jamais lancés avant le 26/12.
+      - name: Tests (pytest)
+        run: uv run python -m pytest -q -p no:warnings
+
       - name: Assembler le multi-book
         run: uv run ppg-assemble --manifest structure-fr.yml --root site --output site/_site --optimize
       - name: Garde-fou golden (non-régression du contenu)
