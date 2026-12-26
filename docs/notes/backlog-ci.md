@@ -1385,7 +1385,7 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   316 191,69 F (coquille p. 99 définitivement close). Excédent définitif de l'exercice imprimé à la vue 81
   (recouvrements 123 607 816,39 − paiements 106 843 457,28) : **16 764 369,11 F imprimé contre 16 764 359,11 F
   calculé, écart de 10 F non tranché** (chiffre des dizaines, cache local à 1500 px de large insuffisant).
-- [x] Écart de 10 F sur l'excédent définitif de l'exercice 1937 (vue 81) : à confirmer sur un scan haute résolution. (vérifié 2026-12-25 : tranché en suite 38, l. 1234 : coquille de l'original, 16.764.359,11 au Tableau n° 7)
+- [x] Écart de 10 F sur l'excédent définitif de l'exercice 1937 (vue 81) : à confirmer sur un scan haute résolution. (vérifié 2026-12-25 : tranché en suite 38 : coquille de l'original, 16.764.359,11 au Tableau n° 7)
 - [ ] Lectures `incertain` à revoir sur un second scan (tous lots) : chap. III art. 1er § 5 (crédit 4.100/1.100,
   glyphe ambigu) ; chap. IV art. 4 (4 F) ; chap. XIII (en moins 653 940,27 F, report de l'art. 9) ; chap. XV
   art. 10 (10 000 F) ; chap. XX art. 5 § 9 et art. 6 § 1 (glyphes 4/1).
@@ -1394,7 +1394,7 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 - [x] Normaliser si besoin les guillemets des notes CSV contenant des « ; » (la lecture par `csv` standard passe
   déjà, testé). (vérifié 2026-12-25 : fichiers réécrits en quoting `csv` standard, l. 1241)
 - ~~[ ] Textes des arrêtés locaux cités en observations (n° 177 F.1 du 14/06/1937, n° 204 F.1 du 27/05/1938, n° 467~~
-  ~~F.1 du 19/11/1937, n° 3961 F.3 du 28/12/1936, n° 62 F.3 du 03/02/1937) : absents du corpus examiné, non cherchés.~~ *(doublon périmé, vérifié 2026-12-25 : repris et à jour l. 1243)*
+  ~~F.1 du 19/11/1937, n° 3961 F.3 du 28/12/1936, n° 62 F.3 du 03/02/1937) : absents du corpus examiné, non cherchés.~~ *(doublon périmé, vérifié 2026-12-25 : repris et à jour)*
 - Branche `benjello/depenses-1937`, 5 commits (recettes résolus + 4 lots dépenses + rapprochement), PR à ouvrir.
 - [x] Versé dans `#sec-enr-mise-en-place` : recettes 1937 de l'enregistrement (art. 1er, 1 527 003,73 F, dont actes
   1 520 739,93) et du timbre (art. 2, 1 253 872,12 F, dont timbre-taxe 1 192 182,90), prévisions 1 306 000 et 1 050 000

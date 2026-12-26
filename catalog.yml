@@ -242,6 +242,7 @@
     - 'Relevé documentaire : data/releves/ci-tva-1987-1991.yml (ppg-manual-series), cache data/seriescache/ci-tva-1987-1991.csv. Valeurs lues sur l''image de la page (2026-12-25).'
     - "Somme des deux lignes (TVA intérieure y compris informel taxé + TVA à l'importation, pétrole compris) ; TPS non incluse. Tableau non précisé brut/net de remboursements. Écart avec SM/96/276 : 1990 -1,6 et 1991 -19,6 (SM/96 plus bas) ; 1989 identique. À arbitrer au plan."
     - 'Rattachement tva du plan (plan-macro.yml) ; les trois relevés TVA (1986-88, 1987-91, 1989-92) se recouvrent : un seul document par année à retenir.'
+    - "Relevé de contrôle, non tracé (plan-macro.yml, rattachement tva : SM/96/276 retenu pour 1989-1992)."
 
 - id: ci.tva_1986_1988
   titre: TVA totale, recettes de l'État (FMI, SM/89/230 tabl. 13), 1986-1988
@@ -388,6 +389,7 @@
     - "2015 327 995 ; 2016 361 225 (rapport 2016, p. 51) ; 2017 422 679 (rapport 2018, tabl. 8, p. 26 du PDF ; identique rapport 2017) ; 2018 471 327 (rapport 2018 : 471 328, arrondi) ; 2019 516 274 (rapport 2019, p. 32)."
     - "Périmètre à vérifier : aucune ligne « TVA à l'importation » dans les tableaux de la DGI, mais aucun rapport ne définit la ligne. AIRSI en ligne distincte (ci.airsi_dgi_2015_2019). 2020 non relevé (rapport 2020 sans tableau)."
     - "Rattachement au plan-macro non décidé ; à ne pas raccorder aux séries FMI ci-tva-1986-1992 (TVA intérieure + importations)."
+    - "Non tracé : rattachement au plan non décidé (périmètre ci-dessus) ; constat du 26/12 : la ligne « Tva » = TVA DGI brute de l'OCDE (2015 : 327 995), voir ci.tva_ocde_rsa."
 
 - id: ci.airsi_dgi_2015_2019
   titre: Prélèvement AIRSI recouvré par la DGI, 2015-2019
@@ -416,6 +418,7 @@
     - 'Relevé documentaire : data/releves/ci-recettes-dgi-2015-2020.yml (ppg-manual-series), cache data/seriescache/ci-recettes-dgi-2015-2020.csv. Valeurs lues sur l''image des pages (2026-12-25).'
     - "1 658 345 ; 1 821 355 ; 1 963 429 ; 2 149 378 (rapport 2018 : 2 146,9 Md) ; 2 306 662 (rapport 2020 : 2 302,868 Md par différence) ; 2020 : 2 352,135 Md (texte, p. 40). Ruptures possibles de périmètre à vérifier."
     - "Ces rapports ne donnent pas de PIB : aucun relevé de PIB créé ; le ratio à un PIB (EDEN base 2015 ou FMI) reste à décider avec le rattachement au plan-macro."
+    - "Non tracé : rattachement au plan-macro non décidé (voir ci-dessus)."
 
 - id: ci.pib_fmi_1981_2001
   titre: PIB nominal d'époque (FMI, SM/86/128, SM/92/224, SM/96/276, SM/95/301, CR/98/46, CR/04/157), 1981-2001
