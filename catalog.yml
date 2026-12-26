@@ -486,3 +486,30 @@
     - 'Relevé documentaire : data/releves/ci-tva-ocde-rsa-2022.yml, cache data/seriescache/ci-tva-ocde-rsa-2022.csv ; couche texte du PDF natif.'
     - "Contrôle du segment SDMX ci-tva-ocde-rsa (décision Q42 = A, 26/12) : non tracé. Années 1995, 2000, 2005, 2010, 2015-2020."
     - "Ligne « Recettes TVA (brute) - DGI » de 2015 (327 995) = ligne « Tva » des rapports de la DGI (ci.tva_dgi_2015_2019) : cette dernière est la TVA intérieure brute."
+
+- id: ci.tva_ocde_rsa
+  titre: TVA (catégorie 5111), recettes des administrations publiques, 1997-2025 (OCDE/ATAF/CUA)
+  unite: milliards FCFA
+  perimetre: "Côte d'Ivoire, TVA DGI (intérieure) + DGD (importation), nette des remboursements de crédits de TVA (non nuls à partir de 2005) ; ASDI exclue"
+  frequence: A
+  sources:
+    - nom: "OCDE/ATAF/CUA, Revenue Statistics in Africa, flux SDMX OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVCIV (T_5111, S13)"
+      url: https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVCIV/all?format=csvfilewithlabels
+      consulte_le: 2026-12-26
+  caveats:
+    - 'Fiche data/sdmx/ci-tva-ocde-rsa.yml (ppg-sdmx), cache data/seriescache/ci-tva-ocde-rsa.csv, provenance data/sdmx/provenance/ci-tva-ocde-rsa.yml (URL, SHA256, millésime).'
+    - "Décision Q42 = A (26/12) : segment 1997-2025 du rattachement tva, PIB base 2015 (ci-pib-nominal) ; ruptures 1997 (changement de source) et 2005 (net des remboursements). Contrôle : ci.tva_ocde_rsa_2022."
+    - "Creux non expliqués : TVA DGI 2003 (113,6 contre 147,0 en 2002) ; TVA DGD 2000 (148,5 contre 171,1 en 1999)."
+
+- id: ci.its_ocde_rsa
+  titre: Impôt sur les traitements et salaires (ITS, solde), 2002-2025 (OCDE/ATAF/CUA)
+  unite: milliards FCFA
+  perimetre: "Côte d'Ivoire, ITS seul (ligne nationale « Tax on salaries and wages: balance », rangée par l'OCDE en 3000, impôts sur salaires) ; hors fonds de formation professionnelle"
+  frequence: A
+  sources:
+    - nom: "OCDE/ATAF/CUA, Revenue Statistics in Africa, flux SDMX OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVCIV (T_3000, L_5286, S13) ; imprimé au tabl. 5.8 de l'édition 2022, p. 221 du PDF"
+      url: https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVCIV/all?format=csvfilewithlabels
+      consulte_le: 2026-12-26
+  caveats:
+    - 'Fiche data/sdmx/ci-its-ocde-rsa.yml (ppg-sdmx), cache data/seriescache/ci-its-ocde-rsa.csv, provenance data/sdmx/provenance/ci-its-ocde-rsa.yml.'
+    - "Décision Q43 = A (26/12) : segment 2002-2025 du rattachement impot-revenu, remplace ci-its-dgi-2015-2019 (contrôle : 2017 430,3 = ; 2019 503,2 contre 503,1 ; 2015 353,6 contre 360,7). Rupture de périmètre en 2002 (FMI : ITS + CN + IGR jusqu'en 2001)."

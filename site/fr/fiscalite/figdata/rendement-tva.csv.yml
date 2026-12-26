@@ -1,5 +1,5 @@
-series: [ci-tva-1986-1988, ci-tva-1989-1992, ci-tva-1993, ci-tva-1994-1996, ci-recettes-fiscales, ci-tofe-recettes, ci-tofe-depenses, ci-pib-fmi-1986-1996]
+series: [ci-tva-1986-1988, ci-tva-1989-1992, ci-tva-1993, ci-tva-1994-1996, ci-tva-ocde-rsa, ci-recettes-fiscales, ci-tofe-recettes, ci-tofe-depenses, ci-pib-fmi-1986-1996, ci-pib-nominal]
 sources: []
 fiches: []
 caveats: []
-generated: 2026-12-25
+generated: 2026-12-26

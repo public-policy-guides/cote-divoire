@@ -403,10 +403,14 @@ de 1996 révise 1990 et 1991 en baisse de 4 à 5 milliards par rapport au rappor
 identique). Ces lignes n'ont pas forcément le même périmètre : elles sont présentées bout à bout,
 sans raccord, avec des ruptures en 1987 et en 1989 ; 1986 manque. Après 2001, les rapports du FMI
 et le tableau des opérations financières de l'État ne donnent plus que l'ensemble des impôts directs
-(impôt sur les sociétés compris) : aucune donnée de 2002 à 2014. Pour 2015-2019, les rapports
-d'activités de la Direction générale des impôts donnent le seul impôt sur les traitements et salaires
-(recettes brutes, ligne « tot. ITS ») : périmètre plus étroit, d'où une rupture en 2015 ; ces rapports
-ne publiant pas de PIB, le ratio y est calculé sur le PIB des comptes nationaux en base 2015.
+(impôt sur les sociétés compris). À partir de 2002, la série reprend les statistiques des recettes
+publiques en Afrique de l'OCDE, du Forum sur l'administration fiscale africaine et de la Commission de
+l'Union africaine, qui isolent le seul impôt sur les traitements et salaires [@ocde2022rsa, tabl. 5.8,
+p. 221 du PDF]. Le périmètre est plus étroit que celui des rapports du FMI, d'où une rupture en 2002.
+Les montants concordent avec les rapports d'activités de la Direction générale des impôts : 430,3
+milliards en 2017 dans les deux sources, 503,1 contre 503,2 en 2019 ; en 2015, 360,7 contre 353,6.
+Cette base de données ne publiant pas de PIB, le ratio y est calculé sur le PIB des comptes nationaux
+en base 2015.
 Pour 1997, le PIB publié en 2004 (6 842 milliards) dépasse de 14 % celui publié en 1999 (5 984
 milliards). Le ratio au PIB rapporte chaque segment au PIB publié par le FMI dans le même rapport
 (ancienne base des comptes nationaux ; pour 1981-1985, tableau des ressources et emplois, 1983
@@ -423,14 +427,14 @@ fr.charger_catalogue(_racine() / "catalog.yml")
 print(socle_plan.rendement_onglets(
     socle_plan.charger(_racine() / "plan-macro.yml"), "impot-revenu",
     dossier=_racine() / "data" / "seriescache", slug="rendement-ir",
-    caption="Impôts sur le revenu des personnes en Côte d'Ivoire, 1981-2019 : en % des dépenses totales et prêts nets, et du PIB (jusqu'en 2001, ancienne base publiée dans le même rapport du FMI ; 2015-2019, ITS seul de la DGI et PIB base 2015), ruptures en 1987, 1989 et 2015",
+    caption="Impôts sur le revenu des personnes en Côte d'Ivoire, 1981-2025 : en % des dépenses et du PIB (jusqu'en 2001, rapports du FMI, ancienne base publiée dans le même rapport ; 2002-2025, ITS seul selon l'OCDE et PIB base 2015), ruptures en 1987, 1989 et 2002",
     generated="{{< meta date >}}"))
 ```
 
-::: {.callout-note title="Rendement récent non isolable"}
+::: {.callout-note title="Tableau des opérations financières de l'État"}
 La ligne « Impôts directs » est **nulle** (0,000) dans le TOFE détaillé de la BCEAO (base EDEN)
-pour 2018-2022 : le rendement propre de l'ITS n'y est pas isolable [@bceaoeden]. Les annuaires de la DGI et les lois de
-règlement, qui pourraient l'isoler, ne sont pas exploités ici.
+pour 2018-2022 : le rendement propre de l'ITS n'y est pas isolable [@bceaoeden]. La série récente
+vient donc des statistiques de l'OCDE.
 :::
 
 ## L'état du droit
