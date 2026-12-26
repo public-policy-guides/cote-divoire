@@ -28,18 +28,18 @@ rattachements:
     # (CR/04/157). Ruptures : 1987 (périmètre), 1989 (SM/95-96 révisent 1990-91 : 60,5 et 53,9 contre 64,2
     # et 58,5 ; 1989 identique), 1997 (PIB révisé, 6 842 contre 5 984,4) ; 1986 manque ; 2002 « Est. » non retenue ; après 2002 cherché (FMI 2007-2025, TOFE BCEAO) : seul « Direct taxes » agrégé, aucun segment possible.
     # Exige un socle qui accepte une liste (serie_rendement en segments).
-    serie_rendement: [ci-ir-personnes-1981-1985, ci-its-cns-igr-1987-1988, ci-ir-personnes-1989-1992, ci-ir-personnes-1993, ci-ir-personnes-1994-1996, ci-ir-personnes-1997-2001, ci-its-dgi-2015-2019]
+    serie_rendement: [ci-ir-personnes-1981-1985, ci-its-cns-igr-1987-1988, ci-ir-personnes-1989-1992, ci-ir-personnes-1993, ci-ir-personnes-1994-1996, ci-ir-personnes-1997-2001, ci-its-ocde-rsa]
     # PIB du document de période de chaque segment (décision du 25/12/2026) : 1981-1985, SM/86/128
     # tabl. II ; 1987-1988, SM/92/224 tabl. 20 ; 1989-2001, document du segment (voir le relevé du PIB). Le PIB base 2015 du plan (+38 % en 1990) ne cadre pas
     # avec les recettes publiées à l'époque.
     serie_pib: ci-pib-fmi-1981-2001
-    # 2015-2019 : ITS seul (ligne « tot. ITS », recettes brutes de la DGI, rapports d'activités), décision A du
-    # 25/12/2026 ; les rapports n'ont pas de PIB : PIB des comptes nationaux base 2015 (exception à la règle du
-    # PIB du même document). 2002-2014 : aucune ligne isolée (FMI 2007-2025, TOFE BCEAO).
-    pib_segments: {ci-its-dgi-2015-2019: ci-pib-nominal}
+    # 2002-2025 : ITS seul, OCDE/ATAF/CUA Revenue Statistics in Africa, flux SDMX (data/sdmx/ci-its-ocde-rsa.yml),
+    # décision Q43 = A (auteur, 26/12/2026) ; remplace le segment DGI 2015-2019 (ci-its-dgi-2015-2019, gardé en
+    # contrôle, non tracé). Base de données sans PIB : PIB des comptes nationaux base 2015 (exception à la règle).
+    pib_segments: {ci-its-ocde-rsa: ci-pib-nominal}
     # Dénominateur de la légende : les recettes (TOFE) ne couvrent que 2018-2019 ; dépenses seules.
     denominateurs: [depenses_etat]
-    ruptures: {"2015": "ITS seul, recettes brutes de la DGI ; PIB des comptes nationaux base 2015"}
+    ruptures: {"2002": "ITS seul (OCDE) ; PIB des comptes nationaux base 2015"}
     libelles: {rendement: Impôts sur le revenu des personnes}
 
   - ref: tva
@@ -52,10 +52,16 @@ rattachements:
     # identiques à SM/92/224) ; 1989-1992 SM/96/276 tabl. 21 (le plus récent ; 1990-1991 révisés par
     # rapport à SM/92/224, relevé de contrôle ci-tva-1987-1991, non tracé) ; 1993 SM/95/301 tabl. 21 ; 1994-1996
     # CR/98/46 tabl. 21. Rupture marquée en 1989. Série arrêtée en 1996 : dès CR/99/70 la TVA intérieure est
-    # fusionnée avec l'ASDI (« VAT and withholding tax »), non isolable ; 1997 « Est. » non retenue.
-    serie_rendement: [ci-tva-1986-1988, ci-tva-1989-1992, ci-tva-1993, ci-tva-1994-1996]
-    # PIB du document de chaque segment (même règle que l'impôt sur le revenu, décision du 25/12/2026).
+    # fusionnée avec l'ASDI (« VAT and withholding tax ») chez le FMI ; 1997 « Est. » non retenue.
+    # 1997-2025 : OCDE/ATAF/CUA, Revenue Statistics in Africa, flux SDMX (data/sdmx/ci-tva-ocde-rsa.yml, ppg-sdmx),
+    # décision Q42 = A (auteur, 26/12/2026) : TVA DGI + DGD, ASDI exclue, nette des remboursements à partir de 2005.
+    # Contrôle : relevé ci-tva-ocde-rsa-2022 (PDF 2022, non tracé ; FMI 1995-1996 à ±5 %).
+    serie_rendement: [ci-tva-1986-1988, ci-tva-1989-1992, ci-tva-1993, ci-tva-1994-1996, ci-tva-ocde-rsa]
+    # PIB du document de chaque segment (même règle que l'impôt sur le revenu, décision du 25/12/2026) ;
+    # segment OCDE : PIB des comptes nationaux base 2015 (base de données sans PIB propre ; exception, décision Q42 = A).
     serie_pib: ci-pib-fmi-1986-1996
+    pib_segments: {ci-tva-ocde-rsa: ci-pib-nominal}
+    ruptures: {"1997": "OCDE (Revenue Statistics in Africa) ; PIB des comptes nationaux base 2015", "2005": "nette des remboursements de crédits de TVA"}
     libelles: {rendement: Taxe sur la valeur ajoutée}
 
   - ref: droits-douane

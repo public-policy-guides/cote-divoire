@@ -1,0 +1,10 @@
+series: ci-its-ocde-rsa
+url: https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVCIV/all?format=csvfilewithlabels&startPeriod=2002&endPeriod=2025
+retrieved_at: '2026-12-26T06:10:27'
+last_modified: '2026-11-24'
+vintage: '2026-11-24'
+raw_sha256: 681ccf5a07a0c1a14851eae91265d5b3098a00c41f29a0c68a2ef63979c83b44
+raw_path: ~/.cache/ppg/sdmx/681ccf5a07a0c1a14851eae91265d5b3098a00c41f29a0c68a2ef63979c83b44.csv
+spec_sha256: 80b1552df56054e2ddfd683eaf16d46a18d55044f754dfadedf025c8cd373d7e
+cache_sha256: 0a2a08661ecc78ee645f2ae2ae0f6db104e3b95b03eb426a2e8de4721880cde5
+observations: 24

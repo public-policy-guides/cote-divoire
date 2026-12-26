@@ -1109,6 +1109,27 @@
         ]
       },
       "URL": "https://documents1.worldbank.org/curated/en/632961468770351612/pdf/multi-page.pdf"
+    },
+    {
+      "id": "ocde2022rsa",
+      "type": "report",
+      "author": [
+        {
+          "literal": "OCDE, Forum sur l'administration fiscale africaine et Commission de l'Union africaine"
+        }
+      ],
+      "title": "Statistiques des recettes publiques en Afrique 2022",
+      "publisher": "Éditions OCDE",
+      "publisher-place": "Paris",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            11
+          ]
+        ]
+      },
+      "URL": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/11/revenue-statistics-in-africa-2022_fdf56bd7/ea66fbde-en-fr.pdf"
     }
   ]
 }

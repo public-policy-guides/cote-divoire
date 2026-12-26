@@ -1,0 +1,14 @@
+# Série SDMX (ppg-sdmx refresh) : TVA (5111) de la Côte d'Ivoire, OCDE/ATAF/CUA, Revenue Statistics in Africa.
+# Décision Q42 = A (auteur, 26/12) : segment 1997-2025 du rattachement `tva` (plan-macro.yml), PIB base 2015.
+# Contrôle : relevé ci-tva-ocde-rsa-2022 (PDF 2022, tabl. 5.8, p. 221).
+series: ci-tva-ocde-rsa
+dataflow: OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVCIV
+filters: {MEASURE: TAX_REV, STANDARD_REVENUE: T_5111, SECTOR: S13, CTRY_SPECIFIC_REVENUE: _T, UNIT_MEASURE: XOF, FREQ: A}
+expect: {UNIT_MULT: "6"}
+start: 1997
+end: 2025
+scale: 0.001
+decimals: 3
+source: OCDE/ATAF/CUA, Revenue Statistics in Africa, flux DF_REVCIV, T_5111/S13
+components: CTRY_SPECIFIC_REVENUE
+checks: {1997: 251446, 2000: 255297, 2005: 267107, 2010: 473712, 2015: 680081, 2019: 963541, 2024: 1531767}

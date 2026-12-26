@@ -472,3 +472,44 @@
     - 'S.13 consolidé 2018-2023 seulement ; avant 2018, utiliser les sous-secteurs, dont la couverture varie (S.1311B 1995-2023, S.1314 2001-2023 avec des trous). Aucun raccord entre sous-secteurs.'
     - 'Contrôles (west-africa, scripts/ci_comptes_cache.py -> corpus/fmi/gfs-ci-controles.csv) : revenus = impôts + cotisations + dons + autres, impôts G11, cotisations G12, dépenses G2, rémunérations, prestations, G2M = G2 + investissement net, solde net de prêt = G1 - G2M ; 530 contrôles dans l''arrondi, un écart : S.1314 en 2002 (recettes totales 113,1 Md sans ventilation, composantes à 0), classé incohérence de la publication.'
     - 'À rapprocher du TOFE EDEN (ci.tofe_recettes), non identique : 2019, TOFE 5 158,4 Md contre 4 507,3 (S.1311B) ou 5 031,1 (S.13).'
+
+- id: ci.tva_ocde_rsa_2022
+  titre: TVA (catégorie 5111), Revenue Statistics in Africa 2022 — relevé de contrôle
+  unite: milliards FCFA
+  perimetre: "Côte d'Ivoire, TVA DGI (intérieure) + DGD (importation), nette des remboursements de crédits (à partir de 2005) ; ASDI exclue"
+  frequence: A
+  sources:
+    - nom: "OCDE/ATAF/CUA, Statistiques des recettes publiques en Afrique 2022, tabl. 5.8 « Côte d'Ivoire », p. 221 du PDF"
+      url: https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/11/revenue-statistics-in-africa-2022_fdf56bd7/ea66fbde-en-fr.pdf
+      consulte_le: 2026-12-25
+  caveats:
+    - 'Relevé documentaire : data/releves/ci-tva-ocde-rsa-2022.yml, cache data/seriescache/ci-tva-ocde-rsa-2022.csv ; couche texte du PDF natif.'
+    - "Contrôle du segment SDMX ci-tva-ocde-rsa (décision Q42 = A, 26/12) : non tracé. Années 1995, 2000, 2005, 2010, 2015-2020."
+    - "Ligne « Recettes TVA (brute) - DGI » de 2015 (327 995) = ligne « Tva » des rapports de la DGI (ci.tva_dgi_2015_2019) : cette dernière est la TVA intérieure brute."
+
+- id: ci.tva_ocde_rsa
+  titre: TVA (catégorie 5111), recettes des administrations publiques, 1997-2025 (OCDE/ATAF/CUA)
+  unite: milliards FCFA
+  perimetre: "Côte d'Ivoire, TVA DGI (intérieure) + DGD (importation), nette des remboursements de crédits de TVA (non nuls à partir de 2005) ; ASDI exclue"
+  frequence: A
+  sources:
+    - nom: "OCDE/ATAF/CUA, Revenue Statistics in Africa, flux SDMX OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVCIV (T_5111, S13)"
+      url: https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVCIV/all?format=csvfilewithlabels
+      consulte_le: 2026-12-26
+  caveats:
+    - 'Fiche data/sdmx/ci-tva-ocde-rsa.yml (ppg-sdmx), cache data/seriescache/ci-tva-ocde-rsa.csv, provenance data/sdmx/provenance/ci-tva-ocde-rsa.yml (URL, SHA256, millésime).'
+    - "Décision Q42 = A (26/12) : segment 1997-2025 du rattachement tva, PIB base 2015 (ci-pib-nominal) ; ruptures 1997 (changement de source) et 2005 (net des remboursements). Contrôle : ci.tva_ocde_rsa_2022."
+    - "Creux non expliqués : TVA DGI 2003 (113,6 contre 147,0 en 2002) ; TVA DGD 2000 (148,5 contre 171,1 en 1999)."
+
+- id: ci.its_ocde_rsa
+  titre: Impôt sur les traitements et salaires (ITS, solde), 2002-2025 (OCDE/ATAF/CUA)
+  unite: milliards FCFA
+  perimetre: "Côte d'Ivoire, ITS seul (ligne nationale « Tax on salaries and wages: balance », rangée par l'OCDE en 3000, impôts sur salaires) ; hors fonds de formation professionnelle"
+  frequence: A
+  sources:
+    - nom: "OCDE/ATAF/CUA, Revenue Statistics in Africa, flux SDMX OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVCIV (T_3000, L_5286, S13) ; imprimé au tabl. 5.8 de l'édition 2022, p. 221 du PDF"
+      url: https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVCIV/all?format=csvfilewithlabels
+      consulte_le: 2026-12-26
+  caveats:
+    - 'Fiche data/sdmx/ci-its-ocde-rsa.yml (ppg-sdmx), cache data/seriescache/ci-its-ocde-rsa.csv, provenance data/sdmx/provenance/ci-its-ocde-rsa.yml.'
+    - "Décision Q43 = A (26/12) : segment 2002-2025 du rattachement impot-revenu, remplace ci-its-dgi-2015-2019 (contrôle : 2017 430,3 = ; 2019 503,2 contre 503,1 ; 2015 353,6 contre 360,7). Rupture de périmètre en 2002 (FMI : ITS + CN + IGR jusqu'en 2001)."

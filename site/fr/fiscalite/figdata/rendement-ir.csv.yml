@@ -1,4 +1,4 @@
-series: [ci-ir-personnes-1981-1985, ci-its-cns-igr-1987-1988, ci-ir-personnes-1989-1992, ci-ir-personnes-1993, ci-ir-personnes-1994-1996, ci-ir-personnes-1997-2001, ci-its-dgi-2015-2019, ci-tofe-depenses, ci-pib-fmi-1981-2001, ci-pib-nominal]
+series: [ci-ir-personnes-1981-1985, ci-its-cns-igr-1987-1988, ci-ir-personnes-1989-1992, ci-ir-personnes-1993, ci-ir-personnes-1994-1996, ci-ir-personnes-1997-2001, ci-its-ocde-rsa, ci-tofe-depenses, ci-pib-fmi-1981-2001, ci-pib-nominal]
 sources: []
 fiches: []
 caveats: []

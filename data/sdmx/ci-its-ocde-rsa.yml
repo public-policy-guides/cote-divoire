@@ -1,0 +1,14 @@
+# Série SDMX (ppg-sdmx refresh) : impôt sur les traitements et salaires (ITS, solde) de la Côte d'Ivoire,
+# OCDE/ATAF/CUA, Revenue Statistics in Africa (rangé en 3000 « impôts sur salaires », ligne nationale L_5286).
+# Décision Q43 = A (auteur, 26/12) : segment 2002-2025 du rattachement `impot-revenu`, remplace la DGI 2015-2019
+# (ci-its-dgi-2015-2019, gardée en contrôle) ; PIB base 2015.
+series: ci-its-ocde-rsa
+dataflow: OECD.CTP.TPS,DSD_REV_AFRICA@DF_REVCIV
+filters: {MEASURE: TAX_REV, STANDARD_REVENUE: T_3000, SECTOR: S13, CTRY_SPECIFIC_REVENUE: L_5286, UNIT_MEASURE: XOF, FREQ: A}
+expect: {UNIT_MULT: "6"}
+start: 2002
+end: 2025
+scale: 0.001
+decimals: 3
+source: OCDE/ATAF/CUA, Revenue Statistics in Africa, flux DF_REVCIV, T_3000/L_5286 (ITS, solde)/S13
+checks: {2002: 157778, 2010: 197467, 2015: 360719}

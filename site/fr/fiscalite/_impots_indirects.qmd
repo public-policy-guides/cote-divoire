@@ -127,11 +127,23 @@ rapports sont mis bout à bout, sans recouvrement : celui de 1989 pour 1986-1988
 nette des remboursements), l'annexe statistique de 1996 pour 1989-1992 (TVA sur les produits
 pétroliers isolée à partir de 1990 et ajoutée ici), le rapport de 1995 pour 1993 et l'annexe
 statistique de 1998 pour 1994-1996. Les annexes suivantes confondent la TVA intérieure et le
-prélèvement d'acompte sur divers impôts : la série s'arrête donc en 1996. Le rapport de 1992 donnait pour 1991 un
+prélèvement d'acompte sur divers impôts : la série du FMI s'arrête donc en 1996. Le rapport de 1992 donnait pour 1991 un
 produit supérieur de 19,6 milliards, à peu près le montant du prélèvement d'acompte sur divers
 impôts que l'annexe de 1996 range hors de la TVA ; on retient l'annexe, plus récente. Comme pour
 l'impôt sur le revenu, le ratio au PIB rapporte chaque année au PIB publié dans le même rapport
 (ancienne base des comptes nationaux).
+
+À partir de 1997, la série reprend les statistiques des recettes publiques en Afrique de l'OCDE, du
+Forum sur l'administration fiscale africaine et de la Commission de l'Union africaine : TVA perçue par la
+direction générale des impôts et TVA perçue par les douanes à l'importation, sans le prélèvement d'acompte
+sur divers impôts, que cette classification range ailleurs. Deux changements de périmètre sont à garder en
+tête. En 1997, la source change ; pour 1995 et 1996, les deux sources diffèrent d'environ 5 %. À partir de
+2005, la TVA est nette des remboursements de crédits de TVA ; ces remboursements, nuls dans la série
+avant cette date, représentent 12 % du produit brut en 2015 [@ocde2022rsa, tabl. 5.8, p. 221 du PDF].
+Cette base de données ne publie pas de PIB : le ratio de ce segment rapporte la TVA au PIB des comptes
+nationaux en base 2015. La chute du ratio au PIB en 1997 tient pour l'essentiel à ce changement de
+base : le PIB de 1996 vaut 5 474 milliards de francs CFA dans le rapport du FMI et 8 584 milliards en base 2015,
+soit 57 % de plus.
 
 Avant 1986, les rapports du FMI ne donnent que l'agrégat des « taxes générales » sur les biens et
 services, sans isoler la TVA. Une étude de la Banque mondiale de 1987 en donne seulement la part dans les
@@ -148,7 +160,7 @@ fr.charger_catalogue(racine() / "catalog.yml")
 print(socle_plan.rendement_onglets(
     socle_plan.charger(racine() / "plan-macro.yml"), "tva",
     dossier=racine() / "data" / "seriescache", slug="rendement-tva",
-    caption="Taxe sur la valeur ajoutée en Côte d'Ivoire, 1986-1996 : en % des dépenses totales et prêts nets, et du PIB (ancienne base, publié dans le même rapport du FMI), changements de document en 1989, 1993 et 1994",
+    caption="Taxe sur la valeur ajoutée en Côte d'Ivoire, 1986-2025 : en % des dépenses et du PIB (1986-1996 : rapports du FMI, PIB publié dans le même rapport, changements de document en 1989, 1993 et 1994 ; 1997-2025 : OCDE, PIB des comptes nationaux base 2015, nette des remboursements à partir de 2005)",
     generated="{{< meta date >}}"))
 ```
 

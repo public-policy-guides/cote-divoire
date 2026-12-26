@@ -11,7 +11,7 @@ Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont 
   `impot-revenu`, PIB base 2015 (`ci-pib-nominal`) par `pib_segments` (socle core #168), rupture 2015 annotée, dénominateur
   limité aux dépenses ; 1,31-1,46 % du PIB. **B pour la TVA** : `ci-tva-dgi-2015-2019` reste hors plan tant que le périmètre de
   la ligne « Tva » n'est pas établi (à citer dans le texte si une page en a besoin).
-- Socle (signalé, pas ce dépôt) : sur la figure `rendement-ir`, les étiquettes de rupture 1993 et 1994 se chevauchent.
+- [x] Socle : étiquettes de rupture rapprochées décalées sur deux niveaux (core #170), figure `rendement-ir` re-rendue (26/12).
 - [x] **Fait (25/12)** : relevés TVA 1986-1996 (`ci-tva-1986-1988`, `-1987-1991`, `-1989-1992`, `-1993`, `-1994-1996`) réécrits en
   `composantes:` (core #169, socle monté à 3065b4a) ; `valeur` gardée en contrôle de la somme ; valeurs et golden inchangés,
   colonne `source` du cache complétée par « somme de : … ».
@@ -20,7 +20,26 @@ Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont 
   roadmap pour validation de l'auteur. Historique : (message du 25/12) : ENV 2015, lots bruts AFD, LIS et WB copiés en lecture seule dans
   ~/data/cote_d_ivoire/env/2015/ (SHA256SUMS, PROVENANCE.md) ; Q36 (défaut le 30/12) : comparer les lots et proposer le lot de
   référence (fichier alimentation absent). Ne pas commencer avant le feu vert.
-- Impôt sur le revenu après 2001 : non isolable dans 21 rapports du FMI de 2007 à 2025 ni dans le TOFE BCEAO (PR #84) ; pistes : DGI, DGTCP.
+- [x] **Fait (26/12, PR #94)** : TVA OCDE 1997-2025 (Q42 = A) et ITS OCDE 2002-2025 (Q43 = A, remplace la DGI 2015-2019
+  gardée en contrôle) branchés par `ppg-sdmx` (core #170 ; fiches data/sdmx/, millésime 2026-11-24), PIB base 2015 par
+  `pib_segments`, ruptures TVA 1997 et 2005, IR 2002 ; textes et légendes mis à jour ; clé `ocde2022rsa` ; golden.
+  Chute du ratio TVA/PIB en 1997 : changement de base du PIB (+57 % en 1996), dit dans le texte. Historique : Commande de lecture SDMX demandée à core (besoin précis envoyé le
+  26/12 : flux DF_REVCIV, filtres dimension=valeur, cache `ci-tva-ocde-rsa` en Md, provenance) ; à brancher dès sa fusion
+  (segment 1997-2025, `pib_segments` base 2015, ruptures 1997 et 2005). Fait en attendant : relevé de contrôle
+  `ci-tva-ocde-rsa-2022` (PDF 2022, tabl. 5.8, **p. 221 du PDF**, couche texte ; 1995, 2000, 2005, 2010, 2015-2020 ; non tracé).
+- Impôt sur le revenu après 2001 : non isolable dans 21 rapports du FMI de 2007 à 2025 ni dans le TOFE BCEAO (PR #84).
+  **Source trouvée le 26/12** : le même flux OCDE porte l'ITS seul (T_3000 « impôts sur salaires », ligne nationale L_5286
+  « Tax on salaries and wages: balance », S13), 1990-2025 (Md : 1997 98,9 ; 2001 146,1 ; 2002 157,8 ; 2010 197,5 ; 2015 360,7 ;
+  2019 503,1 ; 2025 804,1), imprimée aussi au tabl. 5.8 du PDF 2022 (« Impôt sur traitements et salaires (ITS), solde »).
+  Contrôles : DGI 2017 430,3 = OCDE ; 2019 503,2 contre 503,1 ; 2015 353,6 contre 360,7 ; FMI « Individual income taxes »
+  1997 97,8 contre 98,9, 2001 133,5 contre 146,1 (périmètre différent : ITS seul contre ITS + CN + IGR).
+  **Décision Q43 = A (26/12), faite (PR #94).** Options qui étaient posées :
+  (A) segment OCDE 2002-2025 qui remplace le segment DGI 2015-2019 (gardé en contrôle) ; rupture de périmètre en 2002.
+  Avantages : série continue jusqu'en 2025, une seule source après 2001, même commande que la TVA. Inconvénients : la DGI,
+  document paginé, passe en contrôle ; exception à « PIB du même document » (PIB base 2015).
+  (B) segments OCDE 2002-2014 et 2020-2025 autour du segment DGI 2015-2019. Avantages : garde la source nationale.
+  Inconvénients : trois changements de source en dix ans, 2015 décalé de 7 Md entre les deux sources.
+  (C) ne rien ajouter. **Recommandé : A** ; ce qui ferait changer : préférence de principe pour les documents nationaux paginés.
 - TVA après 1996 : **source trouvée le 25/12** (agent documentaliste, valeurs revérifiées sur le CSV) : OCDE/ATAF/CUA, *Revenue
   Statistics in Africa* ; tabl. 5.8 « Côte d'Ivoire » p. 219-220 de l'édition 2022 (PDF :
   https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/11/revenue-statistics-in-africa-2022_fdf56bd7/ea66fbde-en-fr.pdf ;
