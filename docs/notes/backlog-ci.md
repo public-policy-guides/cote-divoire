@@ -116,7 +116,9 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
   relevés FMI au PIB du même document, exception (3)). Q-PIB-long close (ancres de raccord abandonnées).
   Reports : 2023-2024 de `ci-pib-nominal` viennent du WEO (pas une base officielle ; UNdata 1000 donne 2023 = 48 294 contre
   48 999) : à remplacer par un millésime EDEN/ANStat quand il paraît ; identité des emplois en écart en 1988 (série 10, 30 Md) ;
-  années de base des séries UNdata CI inconnues (table 1.2 sans colonne « Base Year », recapture soumise à accord).
+  années de base des séries UNdata CI : **lues le 26/12 dans la table 1.2 recapturée par core-uemoa (Q84 a)** : série 10
+  (SCN 1968) en prix de 1975 (1975-1979) puis de 1986 (1986-2000) ; séries 100 et 1000 en prix de l'année précédente
+  (Base Year −1). La série 10 en valeur couvre donc deux bases (1975 et 1986) : libellé à préciser dans l'annexe.
 
 - **Volumes sans clé `[@…]` (core #197, Q76 a, 26/12)** : `cotisations-sociales`, `marche-travail`, `retraites` (chapitres
   générés des dispositifs, sources en liens). Liste de transition `[recette] uncited_volumes_allowed` dans `socle.toml` ; à
