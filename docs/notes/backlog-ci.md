@@ -2,7 +2,8 @@
 
 ## Points ouverts (index, 2026-12-25)
 
-Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont ceux d'avant l'insertion de cet index : ajouter 19 ; la section citée donne le détail.
+Index des points encore ouverts. Les renvois se font par **titre de section** (§ « … »), jamais par numéro de ligne
+(périmés à chaque insertion ; corrigé le 26/12) ; la section citée donne le détail.
 
 - [x] **Fait (25/12, décision B de l'utilisateur)** — impôt sur le revenu 1989-1992 tiré de SM/96/276 (`ci-ir-personnes-1989-1992` :
   55,2 / 60,5 / 53,9 / 56,4, PIB du même document 3 112,8 / 2 939,3 / 2 960,0 / 2 952,1), 1987-1988 de SM/92/224
@@ -77,14 +78,17 @@ Index des points encore ouverts et actionnables en ligne. Les n° de ligne sont 
   (C) source citée dans le texte, figure arrêtée en 1996.
   **Recommandé : A** (B si l'on refuse une série sans page imprimée) ; ce qui ferait changer : une édition RSA PDF annuelle
   lisible couvrant 1997-2014.
-- l. 634 / 1273 : modèle, doublon `prelevement_communautaire_de_solidarite` (décision du 25/12 : attendre une rupture majeure).
-- l. 609-611 : prolonger `ci-tofe-recettes` / `ci-recettes-fiscales` à 2024 (miroir 2025-03-19) quand une page l'emploie.
+- § « Figures riches » : modèle, doublon `prelevement_communautaire_de_solidarite` (décision du 25/12 : attendre une rupture majeure).
+- § « Grandeurs pivots » : prolonger `ci-tofe-recettes` / `ci-recettes-fiscales` à 2024 (miroir 2025-03-19) quand une page l'emploie.
 - Rendement TVA/ITS : faits 1981-2001 (ITS) et 1986-1996 (TVA) ; avant 1986 non isolable (constat du 25/12) ; après 1996 : décision TVA OCDE ci-dessus.
-- l. 637 : taux AT avant 1999 ; l. 912 : partage 50/50 CMU et date des premiers prélèvements (modèle).
-- l. 953-954 : branchement CEQ / `bourses-scolaires` au modèle (reporté).
-- l. 707-731, 781 : coûts unitaires de soin, effectifs de boursiers (RAP 2021).
-- l. 1218 : relecture `incertain` du budget 1937 sur un second scan ; l. 1238 : 6 000 000 F de la caisse de réserve.
-- Sources hors ligne (JOCI, JOAOF, JORCI, arrêtés coloniaux, textes juriafrica) : voir l. 790, 926, 987-1150, 1243.
+- § « Figures riches » : taux AT avant 1999 ; § « 2026-12-22 (suite 14) » : partage 50/50 CMU et date des premiers prélèvements (modèle).
+- § « Santé et éducation : pilote dispositifs » : branchement CEQ / `bourses-scolaires` au modèle (reporté) ; coûts unitaires de
+  soin, effectifs de boursiers (RAP 2021).
+- § « 2026-12-22 (suite 19) » : relecture `incertain` du budget 1937 sur un second scan ; § « 2026-12-25 (suite 38) » :
+  6 000 000 F de la caisse de réserve.
+- Sources hors ligne (JOCI, JOAOF, JORCI, arrêtés coloniaux, textes juriafrica) : § « 2026-12-22 (suite 19) » et suivantes.
+- **Contrôles du 26/12** (ci-dessous, § « Contrôles de cohérence du 26/12 ») : bibliographies vides des volumes éducation,
+  protection sociale et santé ; lien WEO en 404.
 
 > **Datation.** Les dates 2026-12-06 à 2026-12-08 écrites ici sont une dérive des agents : elles désignent le 2026-12-05 (horloge système, commits). Gardées telles quelles pour l'ordre des étapes.
 
@@ -1422,3 +1426,24 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 ## 2026-12-25 (fin) — dates corrigées, chemins du socle
 - Les sessions du 25/12 avaient daté par erreur au 26/12 et au 27/12 (horloge système : 25/12, signalé par `ppg-session start`) : dates ramenées au 2026-12-25 dans ce backlog (sections récentes), `catalog.yml` (`consulte_le`), le relevé `ci-pib-fmi-1981-1991` (`releve_le`), `plan-macro.yml` et `recettes-1937.md` ; gel des pages concernées purgé et rendu de nouveau, golden inchangé.
 - Chemins `../../socle-socio-fiscal` (dépôt disparu) remplacés par `../core` (AGENTS.md, socle.toml, README, pyproject) ; `ppg-agents --configure .` relancé (agent `depouilleur-tiers` ajouté à opencode.json).
+
+## Contrôles de cohérence du 26/12
+
+Passe de contrôles systématiques (rien d'autre n'étant actionnable) :
+- `ppg-verify-all --no-render` : OK. Catalogue, caches et plan : cohérents (0 série orpheline) ; 8 caches non tracés, tous
+  des contrôles ou des séries longues documentées (`ci-tva-dgi-2015-2019`, `ci-airsi-dgi`,
+  `ci-recettes-dgi`, `ci-bdsm-ere-agregats`, `ci-fmi-gfs-s13`, PIB EDEN long, WDI, WEO).
+- Recoupements chiffrés : TVA OCDE SDMX = PDF 2022 (9 ans, 0 écart) ; ITS OCDE contre DGI 2015-2019 < 3 % ; PIB base 2015
+  contre WEO < 2 % sauf 1990, 1993, 1994 (−8 %) ; contre **WDI : rupture de base en 1996** (1990-1995 = ancienne base du FMI,
+  identique à SM/96/276) — consigné au catalogue.
+- Intégrité de `~/data/cote_d_ivoire/env/2015` (SHA256SUMS) : OK ; `ppg-doctor --data` : rien sur la Côte d'Ivoire.
+- Liens du catalogue (21) : 403 sur imf.org (filtrage des robots, PDF déjà relus) ; **404 sur
+  `api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO_2026_APR_VINTAGE/`** (point d'accès WEO à corriger quand la série
+  WEO sera rafraîchie).
+- [ ] **Volumes éducation, protection sociale et santé : `references.json` vides**, aucune clé `[@…]` dans leurs 11 chapitres ;
+  les sources sont nommées dans le texte (ex. « CNAM, *Actes et tarification de la CMU*, 2019 ») ou viennent des fiches
+  `dispositifs/*.yml` par les inclusions générées. À convertir en entrées bibliographiques ; une phrase sans source à reprendre
+  (`sante/_couverture_maladie.qmd` : « phase active lancée le 1er octobre 2024 »).
+- Index du backlog : renvois par numéro de ligne périmés, remplacés par des titres de section.
+- 35 branches distantes fusionnées supprimées (branches non fusionnées : `site` seulement, gardée).
+

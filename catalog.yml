@@ -148,7 +148,7 @@
       url: https://api.worldbank.org/v2/country/CIV/indicator/NY.GDP.MKTP.CN?format=json&per_page=100
       consulte_le: 2026-12-04
   caveats:
-    - 'Snapshot data/seriescache/ci-pib-nominal-wdi.csv. 1960-2025. Avant 1990 = ancienne série EDEN ; 1990-1999 très en dessous de la base 2015 (1990 : 2 939 contre 3 726 ; 1995 : 5 491 contre 7 558) puis au-dessus en 1999 (11 619 contre 10 534) : raccord Banque mondiale non documenté, à ne pas utiliser sans examen. 2023 = WEO (48 999), millésime plus récent que EDEN.'
+    - 'Snapshot data/seriescache/ci-pib-nominal-wdi.csv. 1960-2025. Avant 1990 = ancienne série EDEN ; 1990-1999 très en dessous de la base 2015 (1990 : 2 939 contre 3 726 ; 1995 : 5 491 contre 7 558) puis au-dessus en 1999 (11 619 contre 10 534) : raccord Banque mondiale non documenté, à ne pas utiliser sans examen. Constat du 26/12 : 1990-1995 = ancienne base publiée par le FMI (1990 : 2 939,3, identique à SM/96/276 ; 1991 : 2 960,0 ; 1992 : 2 952,1), base plus récente à partir de 1996 : rupture de base en 1996 dans WDI. 2023 = WEO (48 999), millésime plus récent que EDEN.'
 
 - id: ci.pib_nominal_weo
   titre: PIB nominal, série longue FMI (WEO avril 2026)
