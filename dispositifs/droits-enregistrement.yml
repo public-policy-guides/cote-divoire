@@ -92,10 +92,13 @@ etapes:
       est à la charge du cédant et prélevé par la SGI ou le notaire, et les cessions de titres cotés à
       la BRVM ainsi que certaines cessions d'étrangers à des Ivoiriens sont exonérées (annexe fiscale
       2017, art. 6).
-    date_effet: "2016-01-01"
+    date_effet: "2016-01-04"
     statut: verifie
     textes:
-      - titre: Annexe fiscale pour 2017, art. 6 — exposé des motifs citant l'annexe fiscale à la loi n° 2015-840 du 28 décembre 2015 (budget 2016), art. 12
+      - titre: "Annexe fiscale à la loi n° 2015-840 du 18 décembre 2015 portant budget de l'État pour 2016 (DGI), art. 12 : création de l'art. 764 bis (droit de 1 %), suppression du 19° de l'art. 703 ; note de service DGI n° 4060 du 31 décembre 2015 jointe : « prennent effet à compter du lundi 04 janvier 2016 » (copie tierce)"
+        article: art. 12, page imprimée 22 (p. 37 du PDF)
+        url: https://www.fichier-pdf.fr/2016/03/21/annexe-fiscale-2016-cote-d-ivoire/annexe-fiscale-2016-cote-d-ivoire.pdf
+      - titre: Annexe fiscale pour 2017, art. 6 — exposé des motifs citant l'annexe fiscale à la loi n° 2015-840 du 18 décembre 2015 (budget 2016), art. 12
         article: p. 34 du PDF (page imprimée 13)
         url: https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
       - titre: Code général des impôts (version HTML DGI 2026), art. 764 bis
@@ -277,7 +280,7 @@ parametres:
     champ: prix de cession (art. 764 bis du CGI)
     unite: "%"
     chemin: prelevements_obligatoires.droits_enregistrement.droits_sociaux
-    valeurs: {"2016-01-01": 0.01}
+    valeurs: {"2016-01-04": 0.01}
   - id: partage
     libelle: Partage
     champ: actif partagé

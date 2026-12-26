@@ -1503,8 +1503,11 @@ Passe de contrôles systématiques (rien d'autre n'étant actionnable) :
   WEO sera rafraîchie).
 - [x] **Fait (26/12)** : 41 entrées (éducation 13, protection sociale 11, santé 17), 43 citations posées. Reste : décret
   n° 2017-123 et arrêté n° 003/MSHP/MEPS du 4/01/2019 sans texte trouvé ; dates de publication GCNF, PAM, PEJEDEC inconnues ;
-  titres officiels des fiches Service public, pages PSGouv et PNLP (titres descriptifs) ; **phase active de la CMU au
-  1/10/2024 : seule source Wikipédia (antérieure à l'événement), source primaire à trouver**. Constat initial :
+  titres officiels des fiches Service public, pages PSGouv et PNLP (titres descriptifs). **Phase active de la CMU : fait (26/12,
+  nuit)** : la date du 1/10/2024 (Wikipédia) était fausse ; note P4H « Point sur la CMU », mai 2020, p. 2 (lue, SHA256 16f73584…) :
+  prélèvements au 1/07/2019, prestations au 1/10/2019 ; AIP 25/12/2024 et KOACI 20/03/2019 concordent. Texte, dispositif et
+  bibliographie santé corrigés (`p4h-point-cmu-2020`, `aip-cmu-prestations-2024`, `koaci-cmu-cotisations-2019`). Décret
+  modificatif de 2019 (report des cotisations au 1/07/2019) : numéro toujours inconnu. Constat initial :
   **Volumes éducation, protection sociale et santé : `references.json` vides**, aucune clé `[@…]` dans leurs 11 chapitres ;
   les sources sont nommées dans le texte (ex. « CNAM, *Actes et tarification de la CMU*, 2019 ») ou viennent des fiches
   `dispositifs/*.yml` par les inclusions générées. À convertir en entrées bibliographiques ; une phrase sans source à reprendre
@@ -1553,8 +1556,10 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   en C. **Recommandé : a** ; ce qui ferait changer : une page PwC WTS ancienne retrouvée qui en fasse un contrôle.
 - [ ] **Textes non lus (juriste, 26/12 : aucun des quatre lu)** : décret 2017-123 introuvable (NATLEX 403) ; abidjan.net
   (APA, 1/03/2019) : un décret modificatif fixe le début du paiement des cotisations CMU au 1/07/2019 (numéro inconnu,
-  secondaire) → `cmu_*` à redater quand le texte est lu ; annexe fiscale 2016 art. 12 (`droits_sociaux`, 1 %) : AF 2016
-  non trouvée sur la DGBF ; arrêté 0048/MEN/DOB du 21/05/2012 non publié (montant 36 000 F non attesté par texte) ;
+  secondaire) → `cmu_*` à redater quand le texte est lu ; annexe fiscale 2016 art. 12 (`droits_sociaux`, 1 %) : **lue le 26/12 (nuit)** sur une copie tierce
+  (fichier-pdf.fr, 58 p., SHA256 a4a2990a… ; art. 12 p. imprimée 22, p. 37 du PDF) : crée l'art. 764 bis (1 %), supprime le
+  19° de l'art. 703 ; note de service DGI n° 4060 jointe : effet au **4/01/2016** ; loi n° 2015-840 du **18** (et non 28)
+  décembre 2015 → modèle #131 (2.4.8, date 2016-01-04), dispositif et instantané du guide ; JO n° 21 spécial non consulté ; arrêté 0048/MEN/DOB du 21/05/2012 non publié (montant 36 000 F non attesté par texte) ;
   **annexe fiscale 2014 (loi 2013-908) lue** (archive web de la copie Droit-Afrique du JORCI du 27/12/2013, 12 p., scan,
   OCR ; SHA256 4020db42…, copie dans `build/af2014/`) : art. 9-11 = champ des impôts fonciers (art. 156, 158 ; IPF étendu
   aux bâtis productifs), **aucun taux** → modèle #129 (2.4.6, documentation et référence ; explorer B 0, C 52). Capture
