@@ -90,6 +90,25 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 - **Contrôles du 26/12** (ci-dessous, § « Contrôles de cohérence du 26/12 ») : bibliographies vides des volumes éducation,
   protection sociale et santé ; lien WEO en 404.
 
+- **Comptes nationaux longs (core-uemoa, 26/12, décision Q63 a ; rôle D4 du guide, à notre rythme, après outils et nettoyage)** :
+  outils `ppg-undata-sna` (core #185) et `ppg-splice` (core #186 : base récente fait foi, rétropolations officielles d'abord,
+  coefficient et années de calage tracés). Captures UNdata tables 1.1 et 1.2 sous
+  `~/data/policy-guides-sources/west-africa/corpus/cote_ivoire/undata/` (code 384). Méthode :
+  `../core-uemoa/docs/notes/comptes-nationaux-longs.md` § 6. CI : UNdata 1.1 donne SCN 1968 (1970-2000), SCN 1993 (2005-2014),
+  SCN 2008 (2015-2023), **aucun chevauchement 2001-2004** : pont par la rétropolation ANStat de la BDSM (2000-2014). Table 4.5
+  (S13) : 1989-2000 seulement, non capturée. À faire : instantanés et annexe PIB du guide (remplacer ou compléter
+  `ci-pib-nominal` / `pib_segments`), sans collecte neuve.
+
+- **Volumes sans clé `[@…]` (core #197, Q76 a, 26/12)** : `cotisations-sociales`, `marche-travail`, `retraites` (chapitres
+  générés des dispositifs, sources en liens). Liste de transition `[recette] uncited_volumes_allowed` dans `socle.toml` ; à
+  résorber en citant (clés dans `references.json`, convention `../core/docs/conventions/bibliographie.md`), puis retirer de la liste.
+- **Recoupements chiffrés à déclarer (core #197)** : dans `catalog.yml`, `controle_de: <id>` + `tolerance:` (+ `rupture:`), doc
+  `../core/docs/conventions/catalogue-et-series.md` § 3 bis ; candidats : `ci-its-dgi-2015-2019` et `ci-tva-dgi-2015-2019` contre
+  les séries OCDE, `ci-tva-ocde-rsa-2022`, `ci-its-cns-igr-1987-1991`, relevés TVA (somme des composantes). Après montée du socle.
+- **SHA256SUMS de ~/data (règle Q83 a, roadmap 26/12)** : supprimé dossier par dossier par la session qui le tient, quand
+  `ppg-catalog from-sha256sums` est fait, `ppg-catalog check` propre et core #195 fusionnée ; accord de l'auteur à chaque
+  suppression (data-guard). Dossiers tenus ici : à inventorier (`~/data/cote_d_ivoire/…`) ; noter chaque suppression ici.
+
 > **Datation.** Les dates 2026-12-06 à 2026-12-08 écrites ici sont une dérive des agents : elles désignent le 2026-12-05 (horloge système, commits). Gardées telles quelles pour l'ordre des étapes.
 
 État au démarrage du dépôt (preuve que le socle sert un pays neuf). FR seulement.
@@ -186,7 +205,7 @@ Le socle fournit `socle.frise` (figures en escalier de valeurs datées), mais **
   **Fait (2026-12-25)** : frise du taux normal `fig-tva-escalier` (bloc `tableau_valeurs` + `escalier: true` du plan
   `fiscalite-impots-indirects-plan.yml`, valeurs 1982/1994/2003 du dispositif) ; callout « À confirmer » de la page réécrit
   (textes de 1994 et 2003 absents ; taux réduits avant 2009 non datés, 11 % fin 1997 selon le FMI, hors figure).
-- **Accises** (`dispositifs/droits-accises.yml`, vers les l. 174 et 307) : directive 03/98/CM/UEMOA
+- **Accises** (`dispositifs/droits-accises.yml`) : directive 03/98/CM/UEMOA
   modifiée par 03/2009/CM/UEMOA (vérifiée) ; parfumerie et cosmétiques 5-15 %, assiette au prix
   sortie-usine hors TVA (art. 4). Tabacs : directive 01/2017/CM/UEMOA, fourchette 50-150 %
   (art. 6), transposition au 31 décembre 2019 ; abroge 03/98 pour les tabacs (vérifiée). Même note ;
@@ -200,7 +219,7 @@ Le socle fournit `socle.frise` (figures en escalier de valeurs datées), mais **
 
 ## À faire ensuite
 
-- [x] Catalogue de séries (`catalog.yml`) monté (vérifié 2026-12-25 : `catalog.yml`, séries `ci.*`). Registre : pas de `sources/registre.yml` local, le registre commun est `west-africa` (voir l. 971) ; `corpus.yml` et `sources/textes-officiels.yml` existent.
+- [x] Catalogue de séries (`catalog.yml`) monté (vérifié 2026-12-25 : `catalog.yml`, séries `ci.*`). Registre : pas de `sources/registre.yml` local, le registre commun est `west-africa` ; `corpus.yml` et `sources/textes-officiels.yml` existent.
   *(montage vérifié ci-dessus)*
 - [x] Pages TVA et droits de douane, séries macro (vérifié 2026-12-25 : `site/fr/fiscalite/_impots_indirects.qmd`, `_annexe_comptes_nation.qmd`, séries TOFE au `catalog.yml`).
 
@@ -1458,5 +1477,15 @@ Passe de contrôles systématiques (rien d'autre n'étant actionnable) :
   `impot_revenu.creances[taux]` absents avant 2008 (date conventionnelle) : dater d'après les textes ou découper les formules
   par régime ; (2) `tva`, `revenu_non_salarie`, `autres_revenus_du_capital`, `revenu_foncier_brut` : entrées déclarées ou
   venant du paquet CEQ ? (choix à faire avec roadmap).
-- [ ] Vérifier la publication PyPI de 2.3.10/2.3.11 (PyPI à 2.3.9 le 26/12 à 9 h 20), puis monter la dépendance si le guide l'emploie.
+- [x] PyPI : 2.3.11 publiée (vérifié le 26/12, `pip index versions`) ; le guide n'emploie pas le paquet, rien à monter.
+- **Défaut (1) : décision attendue (26/12)**. Constat : aucun texte antérieur à 2014 ne date l'IRF (3 %) ni les taux de l'IRC
+  dans le dépôt (dispositif `taxe-fonciere` : annexe fiscale 2014, loi n° 2013-908, hors libre accès ; IRC attesté en 2022
+  seulement) ; dater « d'après les textes » demande une recherche, ralentie par la consigne de l'auteur du 26/12. Options :
+  (A) garder `KNOWN_FAILURES` jusqu'à un texte. Avantages : rien d'inventé. Inconvénients : simulations avant 2008 en erreur.
+  (B) formules découpées : impôt nul (ou variable non calculée) avant la première date du paramètre. Avantages : tests verts.
+  Inconvénients : un zéro silencieux pour des impôts qui existaient (IRF, IRC bien antérieurs à 2008).
+  (C) reculer la date conventionnelle (p. ex. 1960) en gardant `attestee_le`. Avantages : simple. Inconvénients : valeurs non
+  sourcées sur 50 ans.
+  (D) lecture ciblée des notes d'historique du CGI HTML DGI (art. 149-156 et 193, source déjà au registre, sans collecte neuve)
+  par le juriste, puis A ou datation. **Recommandé : D puis A** ; ce qui ferait changer : besoin pressant de simuler avant 2008.
 

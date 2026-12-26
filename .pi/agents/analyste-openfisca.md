@@ -3,6 +3,7 @@ name: analyste-openfisca
 description: "SPÉCIFIQUE CÔTE D'IVOIRE. Analyste du modèle openfisca-cote-d-ivoire pour reperes-socio-fiscaux-cote-ivoire : méthode générique du socle plus les chemins du paquet ivoirien et son retard connu sur la réforme de l'ITS.\n"
 model: claude-haiku-4-5
 tools: [read, grep, find, ls, bash]
+exclude_extensions: datcrazy-handoff
 ---
 
 <!-- ppg-agents : assemblage de ../core/.pi/agents/analyste-openfisca.md (générique) et de .pi/agents/herites/analyste-openfisca.md (propre) : éditer la source, puis relancer ppg-agents -->
