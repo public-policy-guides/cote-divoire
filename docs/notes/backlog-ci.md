@@ -148,8 +148,8 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
   d'autres fichiers (faux positifs, signalés à core le 26/12) et des « info » (statuts annonce / à reconstituer).
   **26/12 après-midi** : socle monté à core #220 (PR #126) ; ppg-sanity : 0 erreur, 2 avertissements verify-all, contrôle
   `explorer` « non applicable » (aucun `[modele] depot` dans `socle.toml` ; le guide n'emploie pas le paquet du modèle).
-  Tests : `ppg-verify-all` lance déjà pytest (PR #127 qui l'ajoutait fermée, doublon ; branche `ci-pytest` non fusionnée
-  à supprimer avec accord). En local, `uv run pytest` prend le pytest global (hors venv) : lancer `uv run python -m pytest`.
+  Tests : `ppg-verify-all` lance déjà pytest (PR #127 qui l'ajoutait fermée, doublon ; branche `ci-pytest` supprimée
+  avec accord le 26/12). En local, `uv run pytest` prend le pytest global (hors venv) : lancer `uv run python -m pytest`.
 
 > **Datation.** Les dates 2026-12-06 à 2026-12-08 écrites ici sont une dérive des agents : elles désignent le 2026-12-05 (horloge système, commits). Gardées telles quelles pour l'ordre des étapes.
 
