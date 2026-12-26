@@ -170,7 +170,7 @@
    "empreinte_cellules": "ff6fa2b2887ee9a263691805caab4dd68e827c98",
    "empreinte_titres": "a2093db90d355ea5809770d15271cf36cdae5aa8",
    "figures": 0,
-   "mots_prose": 6106,
+   "mots_prose": 6175,
    "n_cellules": 358,
    "titres": [
     "Table des matières",
@@ -442,11 +442,11 @@
    ]
   },
   "fr/sante/_couverture_maladie.html": {
-   "empreinte": "84b773b1fd6a3f39079b095810d0a9653285390d",
-   "empreinte_cellules": "57c94a54fd5d3ca064358904c6c069bb534fc191",
+   "empreinte": "e465758c01b2784663b9fe75de96dbe789ea86d9",
+   "empreinte_cellules": "2d392f5887b13bd096623e52d2a1bf3f234833c6",
    "empreinte_titres": "77a5bc9a19fd9482b453e0266a5b395df6eab120",
    "figures": 0,
-   "mots_prose": 862,
+   "mots_prose": 1031,
    "n_cellules": 39,
    "titres": [
     "Table des matières",

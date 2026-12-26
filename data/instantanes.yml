@@ -38,27 +38,33 @@ _metadonnees:
       p. 53-54 du PDF - https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
   droits-accises.cartouches:
     reference:
-    - Direction des douanes, circulaire n° 66 du 30 avril 1970 (loi de finances pour
-      1970, n° 70-209, art. 19), « Date d'application » - https://www.douanes.ci/sites/default/files/base_documentaire/2708.pdf
-    - DGI, Impôts et taxes en Côte d'Ivoire, édition 2025, p. 53 (eau) et p. 55 (cartouches)
-      du PDF - https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
-    - DGI, Le système fiscal ivoirien (2024), p. 54 du PDF (eau) - https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
-    - Code général des impôts (HTML DGI 2026), art. 418-IV - https://dgi.cgici.com/V2026/page-124.html
+      '1970-04-26':
+      - Direction des douanes, circulaire n° 66 du 30 avril 1970 (loi de finances
+        pour 1970, n° 70-209, art. 19), « Date d'application » - https://www.douanes.ci/sites/default/files/base_documentaire/2708.pdf
+      - DGI, Impôts et taxes en Côte d'Ivoire, édition 2025, p. 53 (eau) et p. 55
+        (cartouches) du PDF - https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+      - DGI, Le système fiscal ivoirien (2024), p. 54 du PDF (eau) - https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
+      - Code général des impôts (HTML DGI 2026), art. 418-IV - https://dgi.cgici.com/V2026/page-124.html
   droits-accises.cosmetiques:
     reference:
-    - Code général des impôts (HTML DGI 2026), art. 418-VII, version antérieure («
-      porté à 50 % », loi n° 2020-972, an. fiscale, art. 26-1) - https://dgi.cgici.com/V2026/page-124.html
-    - Annexe fiscale à la loi n° 2021-899 du 21 décembre 2021 (budget 2022), art.
-      5, exposé des motifs (rappel de l'art. 26 de l'annexe 2021), p. 5 du PDF - https://budget.gouv.ci/doc/loi/An2022.pdf
+      '2021-01-01':
+      - Code général des impôts (HTML DGI 2026), art. 418-VII, version antérieure
+        (« porté à 50 % », loi n° 2020-972, an. fiscale, art. 26-1) - https://dgi.cgici.com/V2026/page-124.html
+      - Annexe fiscale à la loi n° 2021-899 du 21 décembre 2021 (budget 2022), art.
+        5, exposé des motifs (rappel de l'art. 26 de l'annexe 2021), p. 5 du PDF -
+        https://budget.gouv.ci/doc/loi/An2022.pdf
   droits-accises.cosmetiques_hydroquinone:
     reference:
-    - Code général des impôts (HTML DGI 2026), art. 418-VII, version antérieure («
-      porté à 50 % », loi n° 2020-972, an. fiscale, art. 26-1) - https://dgi.cgici.com/V2026/page-124.html
-    - Annexe fiscale à la loi n° 2021-899 du 21 décembre 2021 (budget 2022), art.
-      5, exposé des motifs (rappel de l'art. 26 de l'annexe 2021), p. 5 du PDF - https://budget.gouv.ci/doc/loi/An2022.pdf
-    - Annexe fiscale à la loi n° 2021-899 du 21 décembre 2021 (budget 2022), art.
-      5-3, p. 31 du PDF - https://budget.gouv.ci/doc/loi/An2022.pdf
-    - Code général des impôts (HTML DGI 2026), art. 418-VII - https://dgi.cgici.com/V2026/page-124.html
+      '2021-01-01':
+      - Code général des impôts (HTML DGI 2026), art. 418-VII, version antérieure
+        (« porté à 50 % », loi n° 2020-972, an. fiscale, art. 26-1) - https://dgi.cgici.com/V2026/page-124.html
+      - Annexe fiscale à la loi n° 2021-899 du 21 décembre 2021 (budget 2022), art.
+        5, exposé des motifs (rappel de l'art. 26 de l'annexe 2021), p. 5 du PDF -
+        https://budget.gouv.ci/doc/loi/An2022.pdf
+      '2022-01-01':
+      - Annexe fiscale à la loi n° 2021-899 du 21 décembre 2021 (budget 2022), art.
+        5-3, p. 31 du PDF - https://budget.gouv.ci/doc/loi/An2022.pdf
+      - Code général des impôts (HTML DGI 2026), art. 418-VII - https://dgi.cgici.com/V2026/page-124.html
   droits-accises.eau:
     reference:
     - Décret n° 94-657 du 14 décembre 1994 fixant le tarif de la taxe spéciale sur
@@ -70,81 +76,101 @@ _metadonnees:
     - Code général des impôts (HTML DGI 2026), art. 418-IV - https://dgi.cgici.com/V2026/page-124.html
   droits-accises.marbres_vehicules:
     reference:
-    - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
-      9, p. 8 (note) et p. 37 (texte) du PDF - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+      '2019-01-01':
+      - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
+        9, p. 8 (note) et p. 37 (texte) du PDF - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
   droits-accises.tabacs:
     reference:
-    - Annexe fiscale à la loi n° 2017-870 du 27 décembre 2017 (budget 2018), note
-      de présentation, p. 8 du PDF (page imprimée VI) — rappel du taux unique de 35
-      % fixé par l'annexe 2015 - https://www.dgbf.ci/wp-content/uploads/2022/03/11-ANNEXE-FISCALE-2018.pdf
-    - Code général des impôts (HTML DGI 2026), art. 418-III, notes d'historique (loi
-      n° 2014-861, an. fiscale, art. 5-1 et 5-2) - https://dgi.cgici.com/V2026/page-124.html
-    - Annexe fiscale à la loi n° 2017-870 du 27 décembre 2017 (budget 2018), art.
-      9, p. 45 du PDF (page imprimée 20) (couche texte à encodage décalé, vérifiée
-      sur l'image) - https://www.dgbf.ci/wp-content/uploads/2022/03/11-ANNEXE-FISCALE-2018.pdf
-    - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
-      10, exposé des motifs (rappel de l'ordonnance n° 2018-145, 38 % → 36 %), p.
-      38 du PDF (page imprimée 14) - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
-    - Ordonnance n° 2018-145 du 14 février 2018 relative à l'aménagement de l'annexe
-      fiscale 2018 (texte non publié en libre accès sur un site national)
-    - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
-      10, p. 8 (note, taux global 44 %) et p. 38 (texte) du PDF - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
-    - Annexe fiscale à la loi n° 2019-1080 du 18 décembre 2019 (budget 2020), art.
-      14, p. 49 du PDF (page imprimée 29) - https://budget.gouv.ci/doc/loi/ANNEXE%20FISCALE%202020.pdf
-    - Annexe fiscale à la loi n° 2021-899 du 21 décembre 2021 (budget 2022), art.
-      5, exposé des motifs, p. 31 du PDF (page imprimée 12) - https://budget.gouv.ci/doc/loi/An2022.pdf
-    - Code général des impôts (HTML DGI 2026), art. 418-III, version antérieure (39
-      %, loi n° 2020-972, an. fiscale, art. 4-1) - https://dgi.cgici.com/V2026/page-124.html
-    - Annexe fiscale à la loi n° 2021-899 du 21 décembre 2021 (budget 2022), art.
-      5-1 et 5-2, p. 5 (note) et p. 31 (texte) du PDF - https://budget.gouv.ci/doc/loi/An2022.pdf
-    - Annexe fiscale à la loi n° 2022-974 du 20 décembre 2022 (budget 2023), art.
-      4, p. 8 (note) et p. 18 (texte) du PDF - https://www.dgbf.ci/wp-content/uploads/2022/12/ANNEXE-1-ANNEXE-FISCALE-2023.pdf
-    - Annexe fiscale à la loi n° 2023-1000 du 18 décembre 2023 (budget 2024), art.
-      8 (accises) et art. 6 (timbre fiscal), p. 39 (art. 8) et p. 33 (art. 6) du PDF
-      - https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf
-    - Annexe fiscale à la loi n° 2024-1109 du 18 décembre 2024 (budget 2025), art.
-      19, exposé des motifs (décomposition 42 + 5 + 2 = 49 %), p. 85 du PDF - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
-    - Annexe fiscale à la loi n° 2024-1109 du 18 décembre 2024 (budget 2025), art.
-      19, p. 8 (note) et p. 85-87 (exposé et texte) du PDF - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
-    - Code général des impôts (HTML DGI 2026), art. 418-III (57 %) et art. 419 (base
-      minimale 20 000 F) - https://dgi.cgici.com/V2026/page-124.html
-    - Code général des impôts (HTML DGI 2026), art. 1085 (7 %) - https://dgi.cgici.com/V2026/page-250.html
-    - Code général des impôts (HTML DGI 2026), art. 1133 (6 %) - https://dgi.cgici.com/V2026/page-284.html
+      '2015-01-01':
+      - Annexe fiscale à la loi n° 2017-870 du 27 décembre 2017 (budget 2018), note
+        de présentation, p. 8 du PDF (page imprimée VI) — rappel du taux unique de
+        35 % fixé par l'annexe 2015 - https://www.dgbf.ci/wp-content/uploads/2022/03/11-ANNEXE-FISCALE-2018.pdf
+      - Code général des impôts (HTML DGI 2026), art. 418-III, notes d'historique
+        (loi n° 2014-861, an. fiscale, art. 5-1 et 5-2) - https://dgi.cgici.com/V2026/page-124.html
+      '2018-01-02':
+      - Code général des impôts (HTML DGI 2026), art. 418-III, notes d'historique
+        (loi n° 2014-861, an. fiscale, art. 5-1 et 5-2) - https://dgi.cgici.com/V2026/page-124.html
+      - Annexe fiscale à la loi n° 2017-870 du 27 décembre 2017 (budget 2018), art.
+        9, p. 45 du PDF (page imprimée 20) (couche texte à encodage décalé, vérifiée
+        sur l'image) - https://www.dgbf.ci/wp-content/uploads/2022/03/11-ANNEXE-FISCALE-2018.pdf
+      '2018-02-15':
+      - Code général des impôts (HTML DGI 2026), art. 418-III, notes d'historique
+        (loi n° 2014-861, an. fiscale, art. 5-1 et 5-2) - https://dgi.cgici.com/V2026/page-124.html
+      - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
+        10, exposé des motifs (rappel de l'ordonnance n° 2018-145, 38 % → 36 %), p.
+        38 du PDF (page imprimée 14) - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+      - Ordonnance n° 2018-145 du 14 février 2018 relative à l'aménagement de l'annexe
+        fiscale 2018 (texte non publié en libre accès sur un site national)
+      '2019-01-01':
+      - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
+        10, p. 8 (note, taux global 44 %) et p. 38 (texte) du PDF - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+      '2020-01-01':
+      - Annexe fiscale à la loi n° 2019-1080 du 18 décembre 2019 (budget 2020), art.
+        14, p. 49 du PDF (page imprimée 29) - https://budget.gouv.ci/doc/loi/ANNEXE%20FISCALE%202020.pdf
+      '2021-01-01':
+      - Annexe fiscale à la loi n° 2021-899 du 21 décembre 2021 (budget 2022), art.
+        5, exposé des motifs, p. 31 du PDF (page imprimée 12) - https://budget.gouv.ci/doc/loi/An2022.pdf
+      - Code général des impôts (HTML DGI 2026), art. 418-III, version antérieure
+        (39 %, loi n° 2020-972, an. fiscale, art. 4-1) - https://dgi.cgici.com/V2026/page-124.html
+      '2022-01-01':
+      - Annexe fiscale à la loi n° 2021-899 du 21 décembre 2021 (budget 2022), art.
+        5-1 et 5-2, p. 5 (note) et p. 31 (texte) du PDF - https://budget.gouv.ci/doc/loi/An2022.pdf
+      '2023-01-01':
+      - Annexe fiscale à la loi n° 2022-974 du 20 décembre 2022 (budget 2023), art.
+        4, p. 8 (note) et p. 18 (texte) du PDF - https://www.dgbf.ci/wp-content/uploads/2022/12/ANNEXE-1-ANNEXE-FISCALE-2023.pdf
+      '2024-01-01':
+      - Annexe fiscale à la loi n° 2023-1000 du 18 décembre 2023 (budget 2024), art.
+        8 (accises) et art. 6 (timbre fiscal), p. 39 (art. 8) et p. 33 (art. 6) du
+        PDF - https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf
+      '2025-01-01':
+      - Annexe fiscale à la loi n° 2024-1109 du 18 décembre 2024 (budget 2025), art.
+        19, exposé des motifs (décomposition 42 + 5 + 2 = 49 %), p. 85 du PDF - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
+      - Annexe fiscale à la loi n° 2024-1109 du 18 décembre 2024 (budget 2025), art.
+        19, p. 8 (note) et p. 85-87 (exposé et texte) du PDF - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
+      - Code général des impôts (HTML DGI 2026), art. 418-III (57 %) et art. 419 (base
+        minimale 20 000 F) - https://dgi.cgici.com/V2026/page-124.html
+      - Code général des impôts (HTML DGI 2026), art. 1085 (7 %) - https://dgi.cgici.com/V2026/page-250.html
+      - Code général des impôts (HTML DGI 2026), art. 1133 (6 %) - https://dgi.cgici.com/V2026/page-284.html
   droits-accises.tabacs_base_autres:
     reference:
-    - Annexe fiscale à la loi n° 2024-1109 du 18 décembre 2024 (budget 2025), art.
-      19, p. 8 (note) et p. 85-87 (exposé et texte) du PDF - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
-    - Code général des impôts (HTML DGI 2026), art. 418-III (57 %) et art. 419 (base
-      minimale 20 000 F) - https://dgi.cgici.com/V2026/page-124.html
-    - Code général des impôts (HTML DGI 2026), art. 1085 (7 %) - https://dgi.cgici.com/V2026/page-250.html
-    - Code général des impôts (HTML DGI 2026), art. 1133 (6 %) - https://dgi.cgici.com/V2026/page-284.html
+      '2025-01-01':
+      - Annexe fiscale à la loi n° 2024-1109 du 18 décembre 2024 (budget 2025), art.
+        19, p. 8 (note) et p. 85-87 (exposé et texte) du PDF - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
+      - Code général des impôts (HTML DGI 2026), art. 418-III (57 %) et art. 419 (base
+        minimale 20 000 F) - https://dgi.cgici.com/V2026/page-124.html
+      - Code général des impôts (HTML DGI 2026), art. 1085 (7 %) - https://dgi.cgici.com/V2026/page-250.html
+      - Code général des impôts (HTML DGI 2026), art. 1133 (6 %) - https://dgi.cgici.com/V2026/page-284.html
   droits-accises.tabacs_base_hors_union:
     reference:
-    - Annexe fiscale à la loi n° 2024-1109 du 18 décembre 2024 (budget 2025), art.
-      19, p. 8 (note) et p. 85-87 (exposé et texte) du PDF - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
-    - Code général des impôts (HTML DGI 2026), art. 418-III (57 %) et art. 419 (base
-      minimale 20 000 F) - https://dgi.cgici.com/V2026/page-124.html
-    - Code général des impôts (HTML DGI 2026), art. 1085 (7 %) - https://dgi.cgici.com/V2026/page-250.html
-    - Code général des impôts (HTML DGI 2026), art. 1133 (6 %) - https://dgi.cgici.com/V2026/page-284.html
-    - Annexe fiscale à la loi n° 2025-987 du 19 décembre 2025 (budget 2026), art.
-      26, p. 11 (note) et p. 100-101 (texte) du PDF - https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf
-    - Code général des impôts (HTML DGI 2026), art. 419-3 et 1085 - https://dgi.cgici.com/V2026/page-124.html
+      '2025-01-01':
+      - Annexe fiscale à la loi n° 2024-1109 du 18 décembre 2024 (budget 2025), art.
+        19, p. 8 (note) et p. 85-87 (exposé et texte) du PDF - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
+      '2026-01-01':
+      - Code général des impôts (HTML DGI 2026), art. 418-III (57 %) et art. 419 (base
+        minimale 20 000 F) - https://dgi.cgici.com/V2026/page-124.html
+      - Code général des impôts (HTML DGI 2026), art. 1085 (7 %) - https://dgi.cgici.com/V2026/page-250.html
+      - Code général des impôts (HTML DGI 2026), art. 1133 (6 %) - https://dgi.cgici.com/V2026/page-284.html
+      - Annexe fiscale à la loi n° 2025-987 du 19 décembre 2025 (budget 2026), art.
+        26, p. 11 (note) et p. 100-101 (texte) du PDF - https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf
+      - Code général des impôts (HTML DGI 2026), art. 419-3 et 1085 - https://dgi.cgici.com/V2026/page-124.html
   droits-accises.tabacs_solidarite:
     reference:
-    - Annexe fiscale à la loi n° 2024-1109 du 18 décembre 2024 (budget 2025), art.
-      19, p. 8 (note) et p. 85-87 (exposé et texte) du PDF - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
-    - Code général des impôts (HTML DGI 2026), art. 418-III (57 %) et art. 419 (base
-      minimale 20 000 F) - https://dgi.cgici.com/V2026/page-124.html
-    - Code général des impôts (HTML DGI 2026), art. 1085 (7 %) - https://dgi.cgici.com/V2026/page-250.html
-    - Code général des impôts (HTML DGI 2026), art. 1133 (6 %) - https://dgi.cgici.com/V2026/page-284.html
+      '2025-01-01':
+      - Annexe fiscale à la loi n° 2024-1109 du 18 décembre 2024 (budget 2025), art.
+        19, p. 8 (note) et p. 85-87 (exposé et texte) du PDF - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
+      - Code général des impôts (HTML DGI 2026), art. 418-III (57 %) et art. 419 (base
+        minimale 20 000 F) - https://dgi.cgici.com/V2026/page-124.html
+      - Code général des impôts (HTML DGI 2026), art. 1085 (7 %) - https://dgi.cgici.com/V2026/page-250.html
+      - Code général des impôts (HTML DGI 2026), art. 1133 (6 %) - https://dgi.cgici.com/V2026/page-284.html
   droits-accises.tabacs_sport:
     reference:
-    - Annexe fiscale à la loi n° 2024-1109 du 18 décembre 2024 (budget 2025), art.
-      19, p. 8 (note) et p. 85-87 (exposé et texte) du PDF - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
-    - Code général des impôts (HTML DGI 2026), art. 418-III (57 %) et art. 419 (base
-      minimale 20 000 F) - https://dgi.cgici.com/V2026/page-124.html
-    - Code général des impôts (HTML DGI 2026), art. 1085 (7 %) - https://dgi.cgici.com/V2026/page-250.html
-    - Code général des impôts (HTML DGI 2026), art. 1133 (6 %) - https://dgi.cgici.com/V2026/page-284.html
+      '2025-01-01':
+      - Annexe fiscale à la loi n° 2024-1109 du 18 décembre 2024 (budget 2025), art.
+        19, p. 8 (note) et p. 85-87 (exposé et texte) du PDF - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
+      - Code général des impôts (HTML DGI 2026), art. 418-III (57 %) et art. 419 (base
+        minimale 20 000 F) - https://dgi.cgici.com/V2026/page-124.html
+      - Code général des impôts (HTML DGI 2026), art. 1085 (7 %) - https://dgi.cgici.com/V2026/page-250.html
+      - Code général des impôts (HTML DGI 2026), art. 1133 (6 %) - https://dgi.cgici.com/V2026/page-284.html
   droits-accises.tsu_kilogramme:
     reference:
     - Code général des impôts (HTML DGI 2026), art. 407-408 - https://dgi.cgici.com/V2026/page-116.html
@@ -171,78 +197,90 @@ _metadonnees:
       1 %), art. 14 (art. 7 et 8 en vigueur le 1er janvier 2000) - https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l'UEMOA.PDF
   droits-douane.pcc:
     reference:
-    - Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 des Douanes ivoiriennes (entrée
-      en vigueur du TEC CEDEAO au 1er janvier 2015), p. 1-2 (RST 1 %, PCC 0,5 %, PCS
-      1 % transitoire) - https://www.douanes.ci/sites/default/files/tec/circulaires/2488.pdf
-    - Circulaire n° 1883 du 12 décembre 2017 des Douanes ivoiriennes (TEC CEDEAO base
-      SH 2017 ; RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %), p. 1-2 - https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
-    - Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 des Douanes ivoiriennes (TEC
-      CEDEAO base SH 2022 au 8 août 2023 ; mêmes taux), p. 2 - https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf
+      '2015-01-01':
+      - Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 des Douanes ivoiriennes (entrée
+        en vigueur du TEC CEDEAO au 1er janvier 2015), p. 1-2 (RST 1 %, PCC 0,5 %,
+        PCS 1 % transitoire) - https://www.douanes.ci/sites/default/files/tec/circulaires/2488.pdf
+      - Circulaire n° 1883 du 12 décembre 2017 des Douanes ivoiriennes (TEC CEDEAO
+        base SH 2017 ; RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %), p. 1-2 - https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
+      - Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 des Douanes ivoiriennes (TEC
+        CEDEAO base SH 2022 au 8 août 2023 ; mêmes taux), p. 2 - https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf
   droits-douane.pcs:
     reference:
-    - Circulaire n° 1883 du 12 décembre 2017 des Douanes ivoiriennes (TEC CEDEAO base
-      SH 2017 ; RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %), p. 1-2 - https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
-    - Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 des Douanes ivoiriennes (TEC
-      CEDEAO base SH 2022 au 8 août 2023 ; mêmes taux), p. 2 - https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf
-    - Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 des Douanes ivoiriennes (entrée
-      en vigueur du TEC CEDEAO au 1er janvier 2015), p. 1-2 (RST 1 %, PCC 0,5 %, PCS
-      1 % transitoire) - https://www.douanes.ci/sites/default/files/tec/circulaires/2488.pdf
-    - Acte additionnel n° 07/99 du 8 décembre 1999, art. 1er (PCS porté à 1 %) et
-      art. 2 (en vigueur le 1er janvier 2000) - https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B0%2007-%2099%20portant%20pr%C3%A9levement...pdf
-    - Acte additionnel n° 03/2017/CCEG/UEMOA du 10 avril 2017 portant réduction du
-      prélèvement communautaire de solidarité, art. 1er (0,8 % à compter du 1er juillet
-      2017) - https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B003-2017--CCEG-UEMOA%20portant%20r%C3%A9duction%20du%20pr%C3%A9l%C3%A8vement%20communautaire%20de%20solidarit%C3%A9%20(PCS).pdf
-    - Acte additionnel n° 01/2018/CCEG/UEMOA fixant le taux du prélèvement communautaire
-      de solidarité, art. 1er (maintenu à 0,8 % à compter du 1er janvier 2019, pour
-      un an) - https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B001-2018-CCEG-Uemoa%20fixant%20le%20taux%20du%20pr%C3%A9l%C3%A8vement%20communautaire%20(Pcs)..pdf
-    - Acte additionnel n° 01/2019/CCEG/UEMOA du 12 juillet 2019 fixant le taux du
-      prélèvement communautaire de solidarité, art. 1er (maintenu à 0,80 % à compter
-      du 1er janvier 2020), Bulletin officiel de l'UEMOA n° 105 - https://www.uemoa.int/sites/default/files/bibliotheque/bulletin_officiel_ndeg105.pdf
+      '2000-01-01':
+      - Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 des Douanes ivoiriennes (entrée
+        en vigueur du TEC CEDEAO au 1er janvier 2015), p. 1-2 (RST 1 %, PCC 0,5 %,
+        PCS 1 % transitoire) - https://www.douanes.ci/sites/default/files/tec/circulaires/2488.pdf
+      - Acte additionnel n° 07/99 du 8 décembre 1999, art. 1er (PCS porté à 1 %) et
+        art. 2 (en vigueur le 1er janvier 2000) - https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B0%2007-%2099%20portant%20pr%C3%A9levement...pdf
+      '2017-07-01':
+      - Circulaire n° 1883 du 12 décembre 2017 des Douanes ivoiriennes (TEC CEDEAO
+        base SH 2017 ; RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %), p. 1-2 - https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
+      - Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 des Douanes ivoiriennes (TEC
+        CEDEAO base SH 2022 au 8 août 2023 ; mêmes taux), p. 2 - https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf
+      - Acte additionnel n° 03/2017/CCEG/UEMOA du 10 avril 2017 portant réduction
+        du prélèvement communautaire de solidarité, art. 1er (0,8 % à compter du 1er
+        juillet 2017) - https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B003-2017--CCEG-UEMOA%20portant%20r%C3%A9duction%20du%20pr%C3%A9l%C3%A8vement%20communautaire%20de%20solidarit%C3%A9%20(PCS).pdf
+      - Acte additionnel n° 01/2018/CCEG/UEMOA fixant le taux du prélèvement communautaire
+        de solidarité, art. 1er (maintenu à 0,8 % à compter du 1er janvier 2019, pour
+        un an) - https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B001-2018-CCEG-Uemoa%20fixant%20le%20taux%20du%20pr%C3%A9l%C3%A8vement%20communautaire%20(Pcs)..pdf
+      - Acte additionnel n° 01/2019/CCEG/UEMOA du 12 juillet 2019 fixant le taux du
+        prélèvement communautaire de solidarité, art. 1er (maintenu à 0,80 % à compter
+        du 1er janvier 2020), Bulletin officiel de l'UEMOA n° 105 - https://www.uemoa.int/sites/default/files/bibliotheque/bulletin_officiel_ndeg105.pdf
   droits-douane.pua:
     attestee_le: '2018-01-01'
     reference:
-    - Circulaire n° 1883 du 12 décembre 2017 des Douanes ivoiriennes (TEC CEDEAO base
-      SH 2017 ; RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %), p. 1-2 - https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
-    - Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 des Douanes ivoiriennes (TEC
-      CEDEAO base SH 2022 au 8 août 2023 ; mêmes taux), p. 2 - https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf
+      '2018-01-01':
+      - Circulaire n° 1883 du 12 décembre 2017 des Douanes ivoiriennes (TEC CEDEAO
+        base SH 2017 ; RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %), p. 1-2 - https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
+      - Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 des Douanes ivoiriennes (TEC
+        CEDEAO base SH 2022 au 8 août 2023 ; mêmes taux), p. 2 - https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf
   droits-douane.rs:
     reference:
-    - Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 des Douanes ivoiriennes (entrée
-      en vigueur du TEC CEDEAO au 1er janvier 2015), p. 1-2 (RST 1 %, PCC 0,5 %, PCS
-      1 % transitoire) - https://www.douanes.ci/sites/default/files/tec/circulaires/2488.pdf
-    - Circulaire n° 1883 du 12 décembre 2017 des Douanes ivoiriennes (TEC CEDEAO base
-      SH 2017 ; RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %), p. 1-2 - https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
-    - Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 des Douanes ivoiriennes (TEC
-      CEDEAO base SH 2022 au 8 août 2023 ; mêmes taux), p. 2 - https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf
-    - Règlement n° 02/97/CM/UEMOA du 28 novembre 1997 portant adoption du tarif extérieur
-      commun de l'UEMOA, art. 7 (catégories 0 à 3, 0 %, 5 %, 10 %, 20 %), art. 8 (RS
-      1 %), art. 14 (art. 7 et 8 en vigueur le 1er janvier 2000) - https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l'UEMOA.PDF
-    - Règlement n° 02/2000/CM/UEMOA du 29 juin 2000 modifiant et complétant le règlement
-      n° 02/97/CM/UEMOA, art. 8 nouveau (RS 1 %) - https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/REGLEMENT/R%C3%A8glement%20n%C2%B0%2002-%202000-CM-UEMOA%20modifiant%20et%20compl%C3%A9tant%20le%20r%C3%A8glement%2002-97-CM-UEMOA.pdf
+      '2000-01-01':
+      - Règlement n° 02/97/CM/UEMOA du 28 novembre 1997 portant adoption du tarif
+        extérieur commun de l'UEMOA, art. 7 (catégories 0 à 3, 0 %, 5 %, 10 %, 20
+        %), art. 8 (RS 1 %), art. 14 (art. 7 et 8 en vigueur le 1er janvier 2000)
+        - https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l'UEMOA.PDF
+      - Règlement n° 02/2000/CM/UEMOA du 29 juin 2000 modifiant et complétant le règlement
+        n° 02/97/CM/UEMOA, art. 8 nouveau (RS 1 %) - https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/REGLEMENT/R%C3%A8glement%20n%C2%B0%2002-%202000-CM-UEMOA%20modifiant%20et%20compl%C3%A9tant%20le%20r%C3%A8glement%2002-97-CM-UEMOA.pdf
+      '2015-01-01':
+      - Circulaire n° 1687/MPMB/DGD du 29 décembre 2014 des Douanes ivoiriennes (entrée
+        en vigueur du TEC CEDEAO au 1er janvier 2015), p. 1-2 (RST 1 %, PCC 0,5 %,
+        PCS 1 % transitoire) - https://www.douanes.ci/sites/default/files/tec/circulaires/2488.pdf
+      - Circulaire n° 1883 du 12 décembre 2017 des Douanes ivoiriennes (TEC CEDEAO
+        base SH 2017 ; RS 1 %, PCC 0,5 %, PCS 0,8 %, PUA 0,2 %), p. 1-2 - https://www.douanes.ci/sites/default/files/base_documentaire/3786.pdf
+      - Circulaire n° 2258/MBPE/DGD du 31 juillet 2023 des Douanes ivoiriennes (TEC
+        CEDEAO base SH 2022 au 8 août 2023 ; mêmes taux), p. 2 - https://www.douanes.ci/sites/default/files/base_documentaire/c_2258.pdf
   droits-enregistrement.abattement_succession:
     attestee_le: '2011-12-31'
     reference:
-    - Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012),
-      art. 21 — exposé des motifs (mutation 10 %, bail 2,5 %), p. 75 du PDF (page
-      imprimée 42) - https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
-    - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
-      4 — exposé des motifs (échanges 6 % et 5 %), p. 30 du PDF (page imprimée 6)
-      - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
-    - Annexe fiscale pour 2017, art. 3 — exposé des motifs (taux de succession pouvant
-      atteindre 45 %, abattement de 20 000 000 F), p. 26 du PDF (page imprimée 5)
-      - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 713, 715, 721 et notes
-      d'historique - https://dgi.cgici.com/V2026/page-177.html
-    - Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 (budget 2017), art.
-      3, p. 26-27 (exposé des motifs) et p. 28-29 (texte) du PDF ; pages imprimées
-      5-8 - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 735 et 737 - https://dgi.cgici.com/V2026/page-177.html
+      '2011-12-31':
+      - Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012),
+        art. 21 — exposé des motifs (mutation 10 %, bail 2,5 %), p. 75 du PDF (page
+        imprimée 42) - https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 713, 715, 721 et notes
+        d'historique - https://dgi.cgici.com/V2026/page-177.html
+      '2017-01-01':
+      - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
+        4 — exposé des motifs (échanges 6 % et 5 %), p. 30 du PDF (page imprimée 6)
+        - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+      - Annexe fiscale pour 2017, art. 3 — exposé des motifs (taux de succession pouvant
+        atteindre 45 %, abattement de 20 000 000 F), p. 26 du PDF (page imprimée 5)
+        - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 713, 715, 721 et notes
+        d'historique - https://dgi.cgici.com/V2026/page-177.html
+      - Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 (budget 2017), art.
+        3, p. 26-27 (exposé des motifs) et p. 28-29 (texte) du PDF ; pages imprimées
+        5-8 - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 735 et 737 - https://dgi.cgici.com/V2026/page-177.html
   droits-enregistrement.abattement_succession_handicap:
     reference:
-    - Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 (budget 2017), art.
-      3, p. 26-27 (exposé des motifs) et p. 28-29 (texte) du PDF ; pages imprimées
-      5-8 - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 735 et 737 - https://dgi.cgici.com/V2026/page-177.html
+      '2017-01-01':
+      - Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 (budget 2017), art.
+        3, p. 26-27 (exposé des motifs) et p. 28-29 (texte) du PDF ; pages imprimées
+        5-8 - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 735 et 737 - https://dgi.cgici.com/V2026/page-177.html
   droits-enregistrement.associations:
     attestee_le: '2024-01-01'
     reference:
@@ -257,8 +295,9 @@ _metadonnees:
     - Code général des impôts (version HTML DGI 2026), art. 760, 762, 765 - https://dgi.cgici.com/V2026/page-177.html
   droits-enregistrement.bail_credit_bail:
     reference:
-    - Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012),
-      art. 21 — texte, p. 77 du PDF (page imprimée 43) - https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
+      '2012-01-01':
+      - Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012),
+        art. 21 — texte, p. 77 du PDF (page imprimée 43) - https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
   droits-enregistrement.bail_duree_limitee:
     attestee_le: '2011-12-31'
     reference:
@@ -289,72 +328,91 @@ _metadonnees:
       d'historique - https://dgi.cgici.com/V2026/page-177.html
   droits-enregistrement.credit_bailleur:
     reference:
-    - Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012),
-      art. 21 — texte, p. 77 du PDF (page imprimée 43) - https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 760 et note d'historique
-      (ord. n° 2013-280, n° 2014-163, n° 2015-206 ; crédit-bail réduit de moitié,
-      ord. n° 2015-771) - https://dgi.cgici.com/V2026/page-177.html
-    - Décret n° 61-175 du 18 mai 1961 fixant les modes de publication des lois et
-      actes réglementaires (JORCI du 8 juin 1961), art. 1er (exécution trois jours
-      francs après la publication au JO) - https://lexterra.ci/data/textes_autres/Publication/1961-05-18_D61-175_Publication.pdf
+      '2012-01-01':
+      - Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012),
+        art. 21 — texte, p. 77 du PDF (page imprimée 43) - https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 760 et note d'historique
+        (ord. n° 2013-280, n° 2014-163, n° 2015-206 ; crédit-bail réduit de moitié,
+        ord. n° 2015-771) - https://dgi.cgici.com/V2026/page-177.html
+      '2016-01-04':
+      - Code général des impôts (version HTML DGI 2026), art. 760 et note d'historique
+        (ord. n° 2013-280, n° 2014-163, n° 2015-206 ; crédit-bail réduit de moitié,
+        ord. n° 2015-771) - https://dgi.cgici.com/V2026/page-177.html
+      - Décret n° 61-175 du 18 mai 1961 fixant les modes de publication des lois et
+        actes réglementaires (JORCI du 8 juin 1961), art. 1er (exécution trois jours
+        francs après la publication au JO) - https://lexterra.ci/data/textes_autres/Publication/1961-05-18_D61-175_Publication.pdf
   droits-enregistrement.droit_fixe:
     attestee_le: '2020-01-01'
     reference:
-    - DGI, Barème de coûts en matière d'enregistrement (actes ou opérations), p. 1
-      du PDF - https://www.dgi.gouv.ci/assets/documents/muation%20immobiliere/Bareme_couts_matiere_enregistrement_actes.pdf
-    - 'DGI, Doctrine fiscale 2022 — régime fiscal du groupement d''intérêt économique
-      (art. 754 : 0,3 % / 0,1 % ; apports immobiliers 4 %, art. 760 ; meubles 18 000
-      F, art. 765), p. 349 du PDF - https://dgi.gouv.ci/assets/documents/pdf/DOCTRINE_FISCALE_2022.pdf'
-    - Code général des impôts (version HTML DGI 2026), art. 754 - https://dgi.cgici.com/V2026/page-177.html
-    - Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 (budget
-      2024), art. 2 (droit fixe 25 000 F ; cessions de terrains hors notaire, art.
-      760), p. 25-27 du PDF (pages imprimées 3-5) - https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf
-    - Annexe fiscale pour 2024, note de présentation (taxe de publicité foncière 1,2
-      % → 0,6 %, art. 12), p. 10 du PDF (page imprimée 66) - https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf
-    - DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 (Titre III, droits d'enregistrement),
-      p. 66 (actes des notaires, sociétés) et p. 70-78 (mutations, baux, successions,
-      partage) du PDF - https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 760, 762, 765 - https://dgi.cgici.com/V2026/page-177.html
+      '2020-01-01':
+      - DGI, Barème de coûts en matière d'enregistrement (actes ou opérations), p.
+        1 du PDF - https://www.dgi.gouv.ci/assets/documents/muation%20immobiliere/Bareme_couts_matiere_enregistrement_actes.pdf
+      - 'DGI, Doctrine fiscale 2022 — régime fiscal du groupement d''intérêt économique
+        (art. 754 : 0,3 % / 0,1 % ; apports immobiliers 4 %, art. 760 ; meubles 18
+        000 F, art. 765), p. 349 du PDF - https://dgi.gouv.ci/assets/documents/pdf/DOCTRINE_FISCALE_2022.pdf'
+      '2024-01-01':
+      - Code général des impôts (version HTML DGI 2026), art. 754 - https://dgi.cgici.com/V2026/page-177.html
+      - Annexe fiscale à la loi de finances n° 2023-1000 du 18 décembre 2023 (budget
+        2024), art. 2 (droit fixe 25 000 F ; cessions de terrains hors notaire, art.
+        760), p. 25-27 du PDF (pages imprimées 3-5) - https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf
+      - Annexe fiscale pour 2024, note de présentation (taxe de publicité foncière
+        1,2 % → 0,6 %, art. 12), p. 10 du PDF (page imprimée 66) - https://www.dgbf.ci/wp-content/uploads/2024/03/ANNEXE-1-ANNEXE-FISCALE.pdf
+      - DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 (Titre III, droits d'enregistrement),
+        p. 66 (actes des notaires, sociétés) et p. 70-78 (mutations, baux, successions,
+        partage) du PDF - https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 760, 762, 765 - https://dgi.cgici.com/V2026/page-177.html
   droits-enregistrement.droits_sociaux:
     reference:
-    - Annexe fiscale pour 2017, art. 6 — exposé des motifs citant l'annexe fiscale
-      à la loi n° 2015-840 du 28 décembre 2015 (budget 2016), art. 12, p. 34 du PDF
-      (page imprimée 13) - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 764 bis - https://dgi.cgici.com/V2026/page-177.html
+      '2016-01-04':
+      - Annexe fiscale à la loi n° 2015-840 du 18 décembre 2015 portant budget de
+        l'État pour 2016 (DGI), art. 12, page imprimée 22, p. 37 du PDF ; note de
+        service DGI n° 4060 du 31 décembre 2015 jointe (« prennent effet à compter
+        du lundi 04 janvier 2016 ») - https://www.fichier-pdf.fr/2016/03/21/annexe-fiscale-2016-cote-d-ivoire/annexe-fiscale-2016-cote-d-ivoire.pdf
+      - Annexe fiscale pour 2017, art. 6 — exposé des motifs citant l'annexe fiscale
+        2016, art. 12, p. 34 du PDF (page imprimée 13) - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 764 bis - https://dgi.cgici.com/V2026/page-177.html
   droits-enregistrement.echange_avec_retour:
     attestee_le: '2011-12-31'
     reference:
-    - Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012),
-      art. 21 — exposé des motifs (mutation 10 %, bail 2,5 %), p. 75 du PDF (page
-      imprimée 42) - https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
-    - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
-      4 — exposé des motifs (échanges 6 % et 5 %), p. 30 du PDF (page imprimée 6)
-      - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
-    - Annexe fiscale pour 2017, art. 3 — exposé des motifs (taux de succession pouvant
-      atteindre 45 %, abattement de 20 000 000 F), p. 26 du PDF (page imprimée 5)
-      - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 713, 715, 721 et notes
-      d'historique - https://dgi.cgici.com/V2026/page-177.html
-    - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
-      4, p. 30 du PDF (page imprimée 6) - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 720 - https://dgi.cgici.com/V2026/page-177.html
+      '2011-12-31':
+      - Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012),
+        art. 21 — exposé des motifs (mutation 10 %, bail 2,5 %), p. 75 du PDF (page
+        imprimée 42) - https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
+      - Annexe fiscale pour 2017, art. 3 — exposé des motifs (taux de succession pouvant
+        atteindre 45 %, abattement de 20 000 000 F), p. 26 du PDF (page imprimée 5)
+        - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 713, 715, 721 et notes
+        d'historique - https://dgi.cgici.com/V2026/page-177.html
+      '2019-01-01':
+      - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
+        4 — exposé des motifs (échanges 6 % et 5 %), p. 30 du PDF (page imprimée 6)
+        - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 713, 715, 721 et notes
+        d'historique - https://dgi.cgici.com/V2026/page-177.html
+      - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
+        4, p. 30 du PDF (page imprimée 6) - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 720 - https://dgi.cgici.com/V2026/page-177.html
   droits-enregistrement.echange_sans_retour:
     attestee_le: '2011-12-31'
     reference:
-    - Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012),
-      art. 21 — exposé des motifs (mutation 10 %, bail 2,5 %), p. 75 du PDF (page
-      imprimée 42) - https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
-    - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
-      4 — exposé des motifs (échanges 6 % et 5 %), p. 30 du PDF (page imprimée 6)
-      - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
-    - Annexe fiscale pour 2017, art. 3 — exposé des motifs (taux de succession pouvant
-      atteindre 45 %, abattement de 20 000 000 F), p. 26 du PDF (page imprimée 5)
-      - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 713, 715, 721 et notes
-      d'historique - https://dgi.cgici.com/V2026/page-177.html
-    - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
-      4, p. 30 du PDF (page imprimée 6) - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 720 - https://dgi.cgici.com/V2026/page-177.html
+      '2011-12-31':
+      - Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012),
+        art. 21 — exposé des motifs (mutation 10 %, bail 2,5 %), p. 75 du PDF (page
+        imprimée 42) - https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
+      - Annexe fiscale pour 2017, art. 3 — exposé des motifs (taux de succession pouvant
+        atteindre 45 %, abattement de 20 000 000 F), p. 26 du PDF (page imprimée 5)
+        - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 713, 715, 721 et notes
+        d'historique - https://dgi.cgici.com/V2026/page-177.html
+      '2019-01-01':
+      - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
+        4 — exposé des motifs (échanges 6 % et 5 %), p. 30 du PDF (page imprimée 6)
+        - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 713, 715, 721 et notes
+        d'historique - https://dgi.cgici.com/V2026/page-177.html
+      - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
+        4, p. 30 du PDF (page imprimée 6) - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 720 - https://dgi.cgici.com/V2026/page-177.html
   droits-enregistrement.fonds_commerce:
     attestee_le: '2011-12-31'
     reference:
@@ -383,8 +441,9 @@ _metadonnees:
     - Code général des impôts (version HTML DGI 2026), art. 760, 762, 765 - https://dgi.cgici.com/V2026/page-177.html
   droits-enregistrement.levee_option:
     reference:
-    - Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012),
-      art. 21 — texte, p. 77 du PDF (page imprimée 43) - https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
+      '2012-01-01':
+      - Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012),
+        art. 21 — texte, p. 77 du PDF (page imprimée 43) - https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
   droits-enregistrement.partage:
     attestee_le: '2020-01-01'
     reference:
@@ -396,56 +455,91 @@ _metadonnees:
     - Code général des impôts (version HTML DGI 2026), art. 754 - https://dgi.cgici.com/V2026/page-177.html
   droits-enregistrement.succession_autres:
     reference:
-    - Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 (budget 2017), art.
-      3, p. 26-27 (exposé des motifs) et p. 28-29 (texte) du PDF ; pages imprimées
-      5-8 - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 735 et 737 - https://dgi.cgici.com/V2026/page-177.html
+      '2017-01-01':
+      - Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 (budget 2017), art.
+        3, p. 26-27 (exposé des motifs) et p. 28-29 (texte) du PDF ; pages imprimées
+        5-8 - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 735 et 737 - https://dgi.cgici.com/V2026/page-177.html
   droits-enregistrement.succession_freres_soeurs:
     reference:
-    - Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 (budget 2017), art.
-      3, p. 26-27 (exposé des motifs) et p. 28-29 (texte) du PDF ; pages imprimées
-      5-8 - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 735 et 737 - https://dgi.cgici.com/V2026/page-177.html
+      '2017-01-01':
+      - Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 (budget 2017), art.
+        3, p. 26-27 (exposé des motifs) et p. 28-29 (texte) du PDF ; pages imprimées
+        5-8 - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 735 et 737 - https://dgi.cgici.com/V2026/page-177.html
   droits-enregistrement.succession_ligne_directe:
     reference:
-    - Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 (budget 2017), art.
-      3, p. 26-27 (exposé des motifs) et p. 28-29 (texte) du PDF ; pages imprimées
-      5-8 - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 735 et 737 - https://dgi.cgici.com/V2026/page-177.html
+      '2017-01-01':
+      - Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 (budget 2017), art.
+        3, p. 26-27 (exposé des motifs) et p. 28-29 (texte) du PDF ; pages imprimées
+        5-8 - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 735 et 737 - https://dgi.cgici.com/V2026/page-177.html
   droits-enregistrement.succession_parents:
     reference:
-    - Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 (budget 2017), art.
-      3, p. 26-27 (exposé des motifs) et p. 28-29 (texte) du PDF ; pages imprimées
-      5-8 - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 735 et 737 - https://dgi.cgici.com/V2026/page-177.html
+      '2017-01-01':
+      - Annexe fiscale à la loi n° 2016-1116 du 8 décembre 2016 (budget 2017), art.
+        3, p. 26-27 (exposé des motifs) et p. 28-29 (texte) du PDF ; pages imprimées
+        5-8 - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 735 et 737 - https://dgi.cgici.com/V2026/page-177.html
   droits-enregistrement.vente_immeubles:
     attestee_le: '2011-12-31'
     reference:
-    - Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012),
-      art. 21 — exposé des motifs (mutation 10 %, bail 2,5 %), p. 75 du PDF (page
-      imprimée 42) - https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
-    - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
-      4 — exposé des motifs (échanges 6 % et 5 %), p. 30 du PDF (page imprimée 6)
-      - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
-    - Annexe fiscale pour 2017, art. 3 — exposé des motifs (taux de succession pouvant
-      atteindre 45 %, abattement de 20 000 000 F), p. 26 du PDF (page imprimée 5)
-      - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 713, 715, 721 et notes
-      d'historique - https://dgi.cgici.com/V2026/page-177.html
-    - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
-      4 — exposé des motifs (« successivement réduit de 10 % à 7 %, puis à 6 % et
-      enfin à 4 % »), p. 30 du PDF (page imprimée 6) - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
-    - Communiqué du Conseil des ministres du 22 avril 2015 (ratification de l'ordonnance
-      n° 2015-206 du 24 mars 2015 modifiant l'article 760 du CGI, tel que modifié
-      par l'ordonnance n° 2014-163), p. 3 du PDF - https://www.gouv.ci/uploads/publications/1429777206CCM_220415_Vf.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 760 et note d'historique
-      (ord. n° 2013-280, n° 2014-163, n° 2015-206 ; crédit-bail réduit de moitié,
-      ord. n° 2015-771) - https://dgi.cgici.com/V2026/page-177.html
-    - Ordonnance n° 2014-163 du 2 avril 2014 (transcription par l'étude notariale
-      Angoua, source non officielle) - https://etudeangoua.com/2015/09/05/reduction-du-droit-de-mutation-en-matiere-immobiliere/
-    - Décret n° 61-175 du 18 mai 1961 fixant les modes de publication des lois et
-      actes réglementaires (JORCI du 8 juin 1961), art. 1er (exécution trois jours
-      francs après la publication au JO) - https://lexterra.ci/data/textes_autres/Publication/1961-05-18_D61-175_Publication.pdf
+      '2011-12-31':
+      - Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (budget 2012),
+        art. 21 — exposé des motifs (mutation 10 %, bail 2,5 %), p. 75 du PDF (page
+        imprimée 42) - https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 713, 715, 721 et notes
+        d'historique - https://dgi.cgici.com/V2026/page-177.html
+      - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
+        4 — exposé des motifs (« successivement réduit de 10 % à 7 %, puis à 6 % et
+        enfin à 4 % »), p. 30 du PDF (page imprimée 6) - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+      '2013-05-19':
+      - Code général des impôts (version HTML DGI 2026), art. 713, 715, 721 et notes
+        d'historique - https://dgi.cgici.com/V2026/page-177.html
+      - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
+        4 — exposé des motifs (« successivement réduit de 10 % à 7 %, puis à 6 % et
+        enfin à 4 % »), p. 30 du PDF (page imprimée 6) - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 760 et note d'historique
+        (ord. n° 2013-280, n° 2014-163, n° 2015-206 ; crédit-bail réduit de moitié,
+        ord. n° 2015-771) - https://dgi.cgici.com/V2026/page-177.html
+      - Décret n° 61-175 du 18 mai 1961 fixant les modes de publication des lois et
+        actes réglementaires (JORCI du 8 juin 1961), art. 1er (exécution trois jours
+        francs après la publication au JO) - https://lexterra.ci/data/textes_autres/Publication/1961-05-18_D61-175_Publication.pdf
+      '2014-04-22':
+      - Code général des impôts (version HTML DGI 2026), art. 713, 715, 721 et notes
+        d'historique - https://dgi.cgici.com/V2026/page-177.html
+      - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
+        4 — exposé des motifs (« successivement réduit de 10 % à 7 %, puis à 6 % et
+        enfin à 4 % »), p. 30 du PDF (page imprimée 6) - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 760 et note d'historique
+        (ord. n° 2013-280, n° 2014-163, n° 2015-206 ; crédit-bail réduit de moitié,
+        ord. n° 2015-771) - https://dgi.cgici.com/V2026/page-177.html
+      - Ordonnance n° 2014-163 du 2 avril 2014 (transcription par l'étude notariale
+        Angoua, source non officielle) - https://etudeangoua.com/2015/09/05/reduction-du-droit-de-mutation-en-matiere-immobiliere/
+      - Décret n° 61-175 du 18 mai 1961 fixant les modes de publication des lois et
+        actes réglementaires (JORCI du 8 juin 1961), art. 1er (exécution trois jours
+        francs après la publication au JO) - https://lexterra.ci/data/textes_autres/Publication/1961-05-18_D61-175_Publication.pdf
+      '2015-04-14':
+      - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
+        4 — exposé des motifs (échanges 6 % et 5 %), p. 30 du PDF (page imprimée 6)
+        - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+      - Annexe fiscale pour 2017, art. 3 — exposé des motifs (taux de succession pouvant
+        atteindre 45 %, abattement de 20 000 000 F), p. 26 du PDF (page imprimée 5)
+        - https://www.dgbf.ci/wp-content/uploads/2022/03/4-ANNEXE-FISCALE-2017.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 713, 715, 721 et notes
+        d'historique - https://dgi.cgici.com/V2026/page-177.html
+      - Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art.
+        4 — exposé des motifs (« successivement réduit de 10 % à 7 %, puis à 6 % et
+        enfin à 4 % »), p. 30 du PDF (page imprimée 6) - https://tresor.gouv.ci/tres/wp-content/uploads/2019/01/Annexe_fiscale_2019-1.pdf
+      - Communiqué du Conseil des ministres du 22 avril 2015 (ratification de l'ordonnance
+        n° 2015-206 du 24 mars 2015 modifiant l'article 760 du CGI, tel que modifié
+        par l'ordonnance n° 2014-163), p. 3 du PDF - https://www.gouv.ci/uploads/publications/1429777206CCM_220415_Vf.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 760 et note d'historique
+        (ord. n° 2013-280, n° 2014-163, n° 2015-206 ; crédit-bail réduit de moitié,
+        ord. n° 2015-771) - https://dgi.cgici.com/V2026/page-177.html
+      - Décret n° 61-175 du 18 mai 1961 fixant les modes de publication des lois et
+        actes réglementaires (JORCI du 8 juin 1961), art. 1er (exécution trois jours
+        francs après la publication au JO) - https://lexterra.ci/data/textes_autres/Publication/1961-05-18_D61-175_Publication.pdf
   filets-sociaux-productifs.forfait_sortie:
     reference:
     - Banque mondiale, Implementation Completion and Results Report, Côte d'Ivoire
@@ -462,74 +556,88 @@ _metadonnees:
   impot-revenu.bareme_cn:
     attestee_le: '1978-01-01'
     reference:
-    - Banque mondiale, rapport 3113, Finance in the development of the Ivory Coast,
-      vol. 3, Annex II (31/12/1981), Annex Table 12 « Ivory Coast - Summary of the
-      tax system, January 1978 », ITS (Tax Code art. 47-66), p. 44-49 du PDF - https://documents1.worldbank.org/curated/en/604881468020381349/pdf/multi0page.pdf
-    - FMI, SM/82/85, Ivory Coast - Recent Economic Developments (6 mai 1982), Appendix
-      I « Summary of the Tax System, as at January 1982 », p. 59 du PDF, et Appendix
-      II « Tax Changes From 1978 » (loi de finances 1979), p. 65 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125001734
-    - FMI, SM/86/128, Ivory Coast - Recent Economic Developments (10 juin 1986), Appendix
-      I « Summary of the Tax System, as at January 1986 », p. 83-89 du PDF, et Appendix
-      II « Tax Changes from 1981 », p. 90-91 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125080507
-    - FMI, SM/92/224, Côte d'Ivoire - Recent Economic Developments (23 décembre 1992),
-      Annex II « Summary of Ivoirien Tax System », CN, p. 136-137 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125104102
-    - Ministère du Budget, DGI, Impôts et taxes en Côte d'Ivoire (tableau synoptique),
-      édition 2022, 2.1.2 CN, p. 19-20 du PDF - https://www.ccge-ci.com/nos-ressources/item/download/8_029539181e06212e20f87a24cd712043
-    - FMI, SCR 98/46, Summary of the Tax System as of December 31, 1997, 1.2.3 National
-      contribution, p. 41-42 (p. 43-44 du PDF) - https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf
-    - Ordonnance n° 2023-719 du 13 septembre 2023 portant réforme des impôts sur les
-      traitements et salaires (fusion de l'IS, de la CN et de l'IGR sur salaires dans
-      l'ITS à partir des revenus de 2024, paramètre clos au 2024-01-01) - https://cotedivoirepaie.ci/wp-content/uploads/2023/10/ORDONNANCE-2023-719-DU-13-09-23-REFORME-DES-IMPOTS.pdf
+      '1978-01-01':
+      - Banque mondiale, rapport 3113, Finance in the development of the Ivory Coast,
+        vol. 3, Annex II (31/12/1981), Annex Table 12 « Ivory Coast - Summary of the
+        tax system, January 1978 », ITS (Tax Code art. 47-66), p. 44-49 du PDF - https://documents1.worldbank.org/curated/en/604881468020381349/pdf/multi0page.pdf
+      '1979-01-01':
+      - FMI, SM/82/85, Ivory Coast - Recent Economic Developments (6 mai 1982), Appendix
+        I « Summary of the Tax System, as at January 1982 », p. 59 du PDF, et Appendix
+        II « Tax Changes From 1978 » (loi de finances 1979), p. 65 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125001734
+      - FMI, SM/86/128, Ivory Coast - Recent Economic Developments (10 juin 1986),
+        Appendix I « Summary of the Tax System, as at January 1986 », p. 83-89 du
+        PDF, et Appendix II « Tax Changes from 1981 », p. 90-91 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125080507
+      - FMI, SM/92/224, Côte d'Ivoire - Recent Economic Developments (23 décembre
+        1992), Annex II « Summary of Ivoirien Tax System », CN, p. 136-137 du PDF
+        - https://archivescatalog.imf.org/Details/ArchiveExecutive/125104102
+      - Ministère du Budget, DGI, Impôts et taxes en Côte d'Ivoire (tableau synoptique),
+        édition 2022, 2.1.2 CN, p. 19-20 du PDF - https://www.ccge-ci.com/nos-ressources/item/download/8_029539181e06212e20f87a24cd712043
+      - FMI, SCR 98/46, Summary of the Tax System as of December 31, 1997, 1.2.3 National
+        contribution, p. 41-42 (p. 43-44 du PDF) - https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf
+      '2024-01-01':
+      - Ordonnance n° 2023-719 du 13 septembre 2023 portant réforme des impôts sur
+        les traitements et salaires (fusion de l'IS, de la CN et de l'IGR sur salaires
+        dans l'ITS à partir des revenus de 2024, paramètre clos au 2024-01-01) - https://cotedivoirepaie.ci/wp-content/uploads/2023/10/ORDONNANCE-2023-719-DU-13-09-23-REFORME-DES-IMPOTS.pdf
   impot-revenu.bareme_igr:
     attestee_le: '1978-01-01'
     reference:
-    - Banque mondiale, rapport 3113, Finance in the development of the Ivory Coast,
-      vol. 3, Annex II (31/12/1981), Annex Table 12 « Ivory Coast - Summary of the
-      tax system, January 1978 », IGR (Tax Code art. 85-111), p. 44-49 du PDF - https://documents1.worldbank.org/curated/en/604881468020381349/pdf/multi0page.pdf
-    - FMI, SM/82/85, Ivory Coast - Recent Economic Developments (6 mai 1982), Appendix
-      I « Summary of the Tax System, as at January 1982 », p. 59 du PDF, et Appendix
-      II « Tax Changes From 1978 » (loi de finances 1979), p. 65 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125001734
-    - FMI, SM/81/45, Ivory Coast - Recent Economic Developments (20 février 1981),
-      Appendix I « Summary of the Tax System, as at December 1980 », p. 77 du PDF
-      - https://archivescatalog.imf.org/Details/ArchiveExecutive/125004749
-    - FMI, SM/86/128, Ivory Coast - Recent Economic Developments (10 juin 1986), Appendix
-      I « Summary of the Tax System, as at January 1986 », p. 83-89 du PDF, et Appendix
-      II « Tax Changes from 1981 », p. 90-91 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125080507
-    - FMI, SM/89/230, Côte d'Ivoire - Recent Economic Developments (10 novembre 1989),
-      ch. II.3 « Tax revenue » (mesures de 1987-1988), p. 25-28 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125091238
-    - FMI, SM/92/224, Côte d'Ivoire - Recent Economic Developments (23 décembre 1992),
-      Annex II « Summary of Ivoirien Tax System », p. 136-137 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125104102
-    - Ministère du Budget, DGI, Impôts et taxes en Côte d'Ivoire (tableau synoptique),
-      édition 2022, 2.1.3 IGR retenu sur les salaires, barème annuel, p. 20-21 du
-      PDF - https://www.ccge-ci.com/nos-ressources/item/download/8_029539181e06212e20f87a24cd712043
-    - FMI, Côte d'Ivoire - Selected Issues and Statistical Appendix, SCR 98/46, Summary
-      of the Tax System as of December 31, 1997, 1.2.4 General income tax, p. 42 (p.
-      44 du PDF) - https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf
-    - Ordonnance n° 2023-719 du 13 septembre 2023 portant réforme des impôts sur les
-      traitements et salaires (fusion de l'IS, de la CN et de l'IGR sur salaires dans
-      l'ITS à partir des revenus de 2024, paramètre clos au 2024-01-01) - https://cotedivoirepaie.ci/wp-content/uploads/2023/10/ORDONNANCE-2023-719-DU-13-09-23-REFORME-DES-IMPOTS.pdf
+      '1978-01-01':
+      - Banque mondiale, rapport 3113, Finance in the development of the Ivory Coast,
+        vol. 3, Annex II (31/12/1981), Annex Table 12 « Ivory Coast - Summary of the
+        tax system, January 1978 », IGR (Tax Code art. 85-111), p. 44-49 du PDF -
+        https://documents1.worldbank.org/curated/en/604881468020381349/pdf/multi0page.pdf
+      '1979-01-01':
+      - FMI, SM/82/85, Ivory Coast - Recent Economic Developments (6 mai 1982), Appendix
+        I « Summary of the Tax System, as at January 1982 », p. 59 du PDF, et Appendix
+        II « Tax Changes From 1978 » (loi de finances 1979), p. 65 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125001734
+      - FMI, SM/81/45, Ivory Coast - Recent Economic Developments (20 février 1981),
+        Appendix I « Summary of the Tax System, as at December 1980 », p. 77 du PDF
+        - https://archivescatalog.imf.org/Details/ArchiveExecutive/125004749
+      - FMI, SM/86/128, Ivory Coast - Recent Economic Developments (10 juin 1986),
+        Appendix I « Summary of the Tax System, as at January 1986 », p. 83-89 du
+        PDF, et Appendix II « Tax Changes from 1981 », p. 90-91 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125080507
+      - FMI, SM/89/230, Côte d'Ivoire - Recent Economic Developments (10 novembre
+        1989), ch. II.3 « Tax revenue » (mesures de 1987-1988), p. 25-28 du PDF -
+        https://archivescatalog.imf.org/Details/ArchiveExecutive/125091238
+      - FMI, SM/92/224, Côte d'Ivoire - Recent Economic Developments (23 décembre
+        1992), Annex II « Summary of Ivoirien Tax System », p. 136-137 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125104102
+      - Ministère du Budget, DGI, Impôts et taxes en Côte d'Ivoire (tableau synoptique),
+        édition 2022, 2.1.3 IGR retenu sur les salaires, barème annuel, p. 20-21 du
+        PDF - https://www.ccge-ci.com/nos-ressources/item/download/8_029539181e06212e20f87a24cd712043
+      - FMI, Côte d'Ivoire - Selected Issues and Statistical Appendix, SCR 98/46,
+        Summary of the Tax System as of December 31, 1997, 1.2.4 General income tax,
+        p. 42 (p. 44 du PDF) - https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf
+      '2024-01-01':
+      - Ordonnance n° 2023-719 du 13 septembre 2023 portant réforme des impôts sur
+        les traitements et salaires (fusion de l'IS, de la CN et de l'IGR sur salaires
+        dans l'ITS à partir des revenus de 2024, paramètre clos au 2024-01-01) - https://cotedivoirepaie.ci/wp-content/uploads/2023/10/ORDONNANCE-2023-719-DU-13-09-23-REFORME-DES-IMPOTS.pdf
   impot-revenu.bareme_its:
     reference:
-    - Ordonnance n° 2023-719 du 13 septembre 2023, art. 119 bis du CGI (ITS)
-    - Note de service DGI n° 00026/MFB/DGI/DLCD du 3 janvier 2024, p. 2 (barème mensuel)
-      - https://dgi.gouv.ci/assets/documents/DOCTRINE%20FISCALE%202024/IMPOTS%20DIRECTS/IMPOT%20SUR%20LES%20TRAITEMENTS,%20SALAIRES,%20PENSIONS%20ET%20RENTES%20VIAGERES/N%C2%B0%2000026%20MFB%20DGI%20DLCD%20DU%2003%20JAN%202024%20Pr%C3%A9cisions%20relatives%20aux%20am%C3%A9nagements%20...%20des%20salari%C3%A9s.pdf
+      '2024-01-01':
+      - Ordonnance n° 2023-719 du 13 septembre 2023, art. 119 bis du CGI (ITS)
+      - Note de service DGI n° 00026/MFB/DGI/DLCD du 3 janvier 2024, p. 2 (barème
+        mensuel) - https://dgi.gouv.ci/assets/documents/DOCTRINE%20FISCALE%202024/IMPOTS%20DIRECTS/IMPOT%20SUR%20LES%20TRAITEMENTS,%20SALAIRES,%20PENSIONS%20ET%20RENTES%20VIAGERES/N%C2%B0%2000026%20MFB%20DGI%20DLCD%20DU%2003%20JAN%202024%20Pr%C3%A9cisions%20relatives%20aux%20am%C3%A9nagements%20...%20des%20salari%C3%A9s.pdf
   impot-revenu.taux_is:
     attestee_le: '1978-01-01'
     reference:
-    - Banque mondiale, rapport 3113, Finance in the development of the Ivory Coast,
-      vol. 3, Annex II (31/12/1981), Annex Table 12 « Ivory Coast - Summary of the
-      tax system, January 1978 », ITS (Tax Code art. 47-66), p. 44-49 du PDF - https://documents1.worldbank.org/curated/en/604881468020381349/pdf/multi0page.pdf
-    - FMI, SM/86/128, Ivory Coast - Recent Economic Developments (10 juin 1986), Appendix
-      I « Summary of the Tax System, as at January 1986 », p. 83-89 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125080507
-    - FMI, SM/92/224, Côte d'Ivoire - Recent Economic Developments (23 décembre 1992),
-      Annex II « Summary of Ivoirien Tax System », ITS, p. 136-137 du PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125104102
-    - Ministère du Budget, DGI, Impôts et taxes en Côte d'Ivoire (tableau synoptique),
-      édition 2022, 2.1.1 IS, p. 18 du PDF - https://www.ccge-ci.com/nos-ressources/item/download/8_029539181e06212e20f87a24cd712043
-    - FMI, SCR 98/46, Summary of the Tax System as of December 31, 1997, 1.2.2 ITS,
-      p. 41 (p. 43 du PDF) - https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf
-    - Ordonnance n° 2023-719 du 13 septembre 2023 portant réforme des impôts sur les
-      traitements et salaires (fusion de l'IS, de la CN et de l'IGR sur salaires dans
-      l'ITS à partir des revenus de 2024, paramètre clos au 2024-01-01) - https://cotedivoirepaie.ci/wp-content/uploads/2023/10/ORDONNANCE-2023-719-DU-13-09-23-REFORME-DES-IMPOTS.pdf
+      '1978-01-01':
+      - Banque mondiale, rapport 3113, Finance in the development of the Ivory Coast,
+        vol. 3, Annex II (31/12/1981), Annex Table 12 « Ivory Coast - Summary of the
+        tax system, January 1978 », ITS (Tax Code art. 47-66), p. 44-49 du PDF - https://documents1.worldbank.org/curated/en/604881468020381349/pdf/multi0page.pdf
+      - FMI, SM/86/128, Ivory Coast - Recent Economic Developments (10 juin 1986),
+        Appendix I « Summary of the Tax System, as at January 1986 », p. 83-89 du
+        PDF - https://archivescatalog.imf.org/Details/ArchiveExecutive/125080507
+      - FMI, SM/92/224, Côte d'Ivoire - Recent Economic Developments (23 décembre
+        1992), Annex II « Summary of Ivoirien Tax System », ITS, p. 136-137 du PDF
+        - https://archivescatalog.imf.org/Details/ArchiveExecutive/125104102
+      - Ministère du Budget, DGI, Impôts et taxes en Côte d'Ivoire (tableau synoptique),
+        édition 2022, 2.1.1 IS, p. 18 du PDF - https://www.ccge-ci.com/nos-ressources/item/download/8_029539181e06212e20f87a24cd712043
+      - FMI, SCR 98/46, Summary of the Tax System as of December 31, 1997, 1.2.2 ITS,
+        p. 41 (p. 43 du PDF) - https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf
+      '2024-01-01':
+      - Ordonnance n° 2023-719 du 13 septembre 2023 portant réforme des impôts sur
+        les traitements et salaires (fusion de l'IS, de la CN et de l'IGR sur salaires
+        dans l'ITS à partir des revenus de 2024, paramètre clos au 2024-01-01) - https://cotedivoirepaie.ci/wp-content/uploads/2023/10/ORDONNANCE-2023-719-DU-13-09-23-REFORME-DES-IMPOTS.pdf
   soutien-covid-19.transfert_menage:
     reference:
     - UGP Filets sociaux (ministère de la Solidarité), « Lutte contre le Coronavirus
@@ -552,99 +660,134 @@ _metadonnees:
       loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
   taxe-fonciere.ipf_emphyteote:
     reference:
-    - Annexe fiscale à la loi de finances n° 2025-987 du 19 décembre 2025 (budget
-      2026), art. 34 (art. 158, 164, 165, 166 CGI), p. 119-123 du PDF (pages imprimées
-      77-81) ; note de présentation p. 13-14 - https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf
-    - 'Annexe fiscale pour 2026, art. 18 (correction technique : rétablissement du
-      taux de 11 %, art. 153 et 158) et art. 16 (TVHA due par les possesseurs), p.
-      75 et 78-79 du PDF (pages imprimées 33 et 36-37) - https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf'
-    - Code général des impôts (version HTML DGI 2026), art. 158, 164, 165, 166 - https://dgi.cgici.com/V2026/page-41.html
+      '2026-01-01':
+      - Annexe fiscale à la loi de finances n° 2025-987 du 19 décembre 2025 (budget
+        2026), art. 34 (art. 158, 164, 165, 166 CGI), p. 119-123 du PDF (pages imprimées
+        77-81) ; note de présentation p. 13-14 - https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf
+      - 'Annexe fiscale pour 2026, art. 18 (correction technique : rétablissement
+        du taux de 11 %, art. 153 et 158) et art. 16 (TVHA due par les possesseurs),
+        p. 75 et 78-79 du PDF (pages imprimées 33 et 36-37) - https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf'
+      - Code général des impôts (version HTML DGI 2026), art. 158, 164, 165, 166 -
+        https://dgi.cgici.com/V2026/page-41.html
   taxe-fonciere.ipf_habitation:
     reference:
-    - DGI, Le système fiscal ivoirien (2024) — impôts fonciers, p. 36-43 du PDF (IRF
-      p. 39 ; IPF bâti p. 39-40 ; non bâti p. 41 ; TVHA p. 43) - https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
-    - Annexe fiscale à la loi n° 2019-1080 du 18 décembre 2019 (budget 2020), art.
-      8 (SCI de copropriété ; taux de 15 % des entreprises), p. 36-37 du PDF (pages
-      imprimées 16-17) - https://budget.gouv.ci/doc/loi/ANNEXE%20FISCALE%202020.pdf
-    - Annexe fiscale à la loi de finances n° 2021-899 du 21 décembre 2021 (budget
-      2022), art. 16 (constructions inachevées 15 % → 10 % ; art. 158, 161 bis, 165,
-      177, 179 bis), p. 51-53 du PDF (pages imprimées 32-34) - https://budget.gouv.ci/doc/loi/An2022.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
-      antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11 ;
-      loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
-    - Annexe fiscale à la loi de finances n° 2024-1109 du 18 décembre 2024 (budget
-      2025), art. 29 du PDF (art. 28 selon le CGI) — aménagement des dispositions
-      du CGI en matière d'impôt foncier, p. 118-123 du PDF (pages imprimées 74-79)
-      - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
-    - DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 — impôts fonciers, p. 23-29
-      du PDF - https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+      '2014-01-01':
+      - DGI, Le système fiscal ivoirien (2024) — impôts fonciers, p. 36-43 du PDF
+        (IRF p. 39 ; IPF bâti p. 39-40 ; non bâti p. 41 ; TVHA p. 43) - https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
+      - Annexe fiscale à la loi n° 2019-1080 du 18 décembre 2019 (budget 2020), art.
+        8 (SCI de copropriété ; taux de 15 % des entreprises), p. 36-37 du PDF (pages
+        imprimées 16-17) - https://budget.gouv.ci/doc/loi/ANNEXE%20FISCALE%202020.pdf
+      - Annexe fiscale à la loi de finances n° 2021-899 du 21 décembre 2021 (budget
+        2022), art. 16 (constructions inachevées 15 % → 10 % ; art. 158, 161 bis,
+        165, 177, 179 bis), p. 51-53 du PDF (pages imprimées 32-34) - https://budget.gouv.ci/doc/loi/An2022.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
+        antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11
+        ; loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
+      '2025-01-01':
+      - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
+        antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11
+        ; loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
+      - Annexe fiscale à la loi de finances n° 2024-1109 du 18 décembre 2024 (budget
+        2025), art. 29 du PDF (art. 28 selon le CGI) — aménagement des dispositions
+        du CGI en matière d'impôt foncier, p. 118-123 du PDF (pages imprimées 74-79)
+        - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
+      - DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 — impôts fonciers, p.
+        23-29 du PDF - https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
   taxe-fonciere.ipf_non_bati:
     reference:
-    - DGI, Le système fiscal ivoirien (2024) — impôts fonciers, p. 36-43 du PDF (IRF
-      p. 39 ; IPF bâti p. 39-40 ; non bâti p. 41 ; TVHA p. 43) - https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
-    - Annexe fiscale à la loi n° 2019-1080 du 18 décembre 2019 (budget 2020), art.
-      8 (SCI de copropriété ; taux de 15 % des entreprises), p. 36-37 du PDF (pages
-      imprimées 16-17) - https://budget.gouv.ci/doc/loi/ANNEXE%20FISCALE%202020.pdf
-    - Annexe fiscale à la loi de finances n° 2021-899 du 21 décembre 2021 (budget
-      2022), art. 16 (constructions inachevées 15 % → 10 % ; art. 158, 161 bis, 165,
-      177, 179 bis), p. 51-53 du PDF (pages imprimées 32-34) - https://budget.gouv.ci/doc/loi/An2022.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
-      antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11 ;
-      loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
-    - Annexe fiscale à la loi de finances n° 2024-1109 du 18 décembre 2024 (budget
-      2025), art. 29 du PDF (art. 28 selon le CGI) — aménagement des dispositions
-      du CGI en matière d'impôt foncier, p. 118-123 du PDF (pages imprimées 74-79)
-      - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
-    - DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 — impôts fonciers, p. 23-29
-      du PDF - https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+      '2014-01-01':
+      - DGI, Le système fiscal ivoirien (2024) — impôts fonciers, p. 36-43 du PDF
+        (IRF p. 39 ; IPF bâti p. 39-40 ; non bâti p. 41 ; TVHA p. 43) - https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
+      - Annexe fiscale à la loi n° 2019-1080 du 18 décembre 2019 (budget 2020), art.
+        8 (SCI de copropriété ; taux de 15 % des entreprises), p. 36-37 du PDF (pages
+        imprimées 16-17) - https://budget.gouv.ci/doc/loi/ANNEXE%20FISCALE%202020.pdf
+      - Annexe fiscale à la loi de finances n° 2021-899 du 21 décembre 2021 (budget
+        2022), art. 16 (constructions inachevées 15 % → 10 % ; art. 158, 161 bis,
+        165, 177, 179 bis), p. 51-53 du PDF (pages imprimées 32-34) - https://budget.gouv.ci/doc/loi/An2022.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
+        antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11
+        ; loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
+      '2025-01-01':
+      - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
+        antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11
+        ; loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
+      - Annexe fiscale à la loi de finances n° 2024-1109 du 18 décembre 2024 (budget
+        2025), art. 29 du PDF (art. 28 selon le CGI) — aménagement des dispositions
+        du CGI en matière d'impôt foncier, p. 118-123 du PDF (pages imprimées 74-79)
+        - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
+      - DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 — impôts fonciers, p.
+        23-29 du PDF - https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
   taxe-fonciere.ipf_non_bati_san_pedro:
     reference:
-    - DGI, Le système fiscal ivoirien (2024) — impôts fonciers, p. 36-43 du PDF (IRF
-      p. 39 ; IPF bâti p. 39-40 ; non bâti p. 41 ; TVHA p. 43) - https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
-    - Annexe fiscale à la loi n° 2019-1080 du 18 décembre 2019 (budget 2020), art.
-      8 (SCI de copropriété ; taux de 15 % des entreprises), p. 36-37 du PDF (pages
-      imprimées 16-17) - https://budget.gouv.ci/doc/loi/ANNEXE%20FISCALE%202020.pdf
-    - Annexe fiscale à la loi de finances n° 2021-899 du 21 décembre 2021 (budget
-      2022), art. 16 (constructions inachevées 15 % → 10 % ; art. 158, 161 bis, 165,
-      177, 179 bis), p. 51-53 du PDF (pages imprimées 32-34) - https://budget.gouv.ci/doc/loi/An2022.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
-      antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11 ;
-      loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
-    - Annexe fiscale à la loi de finances n° 2025-987 du 19 décembre 2025 (budget
-      2026), art. 34 (art. 158, 164, 165, 166 CGI), p. 119-123 du PDF (pages imprimées
-      77-81) ; note de présentation p. 13-14 - https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf
-    - 'Annexe fiscale pour 2026, art. 18 (correction technique : rétablissement du
-      taux de 11 %, art. 153 et 158) et art. 16 (TVHA due par les possesseurs), p.
-      75 et 78-79 du PDF (pages imprimées 33 et 36-37) - https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf'
-    - Code général des impôts (version HTML DGI 2026), art. 158, 164, 165, 166 - https://dgi.cgici.com/V2026/page-41.html
+      '2014-01-01':
+      - DGI, Le système fiscal ivoirien (2024) — impôts fonciers, p. 36-43 du PDF
+        (IRF p. 39 ; IPF bâti p. 39-40 ; non bâti p. 41 ; TVHA p. 43) - https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
+      - Annexe fiscale à la loi n° 2019-1080 du 18 décembre 2019 (budget 2020), art.
+        8 (SCI de copropriété ; taux de 15 % des entreprises), p. 36-37 du PDF (pages
+        imprimées 16-17) - https://budget.gouv.ci/doc/loi/ANNEXE%20FISCALE%202020.pdf
+      - Annexe fiscale à la loi de finances n° 2021-899 du 21 décembre 2021 (budget
+        2022), art. 16 (constructions inachevées 15 % → 10 % ; art. 158, 161 bis,
+        165, 177, 179 bis), p. 51-53 du PDF (pages imprimées 32-34) - https://budget.gouv.ci/doc/loi/An2022.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
+        antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11
+        ; loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
+      '2026-01-01':
+      - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
+        antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11
+        ; loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
+      - Annexe fiscale à la loi de finances n° 2025-987 du 19 décembre 2025 (budget
+        2026), art. 34 (art. 158, 164, 165, 166 CGI), p. 119-123 du PDF (pages imprimées
+        77-81) ; note de présentation p. 13-14 - https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf
+      - 'Annexe fiscale pour 2026, art. 18 (correction technique : rétablissement
+        du taux de 11 %, art. 153 et 158) et art. 16 (TVHA due par les possesseurs),
+        p. 75 et 78-79 du PDF (pages imprimées 33 et 36-37) - https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf'
+      - Code général des impôts (version HTML DGI 2026), art. 158, 164, 165, 166 -
+        https://dgi.cgici.com/V2026/page-41.html
   taxe-fonciere.ipf_productif_entreprises:
     reference:
-    - DGI, Le système fiscal ivoirien (2024) — impôts fonciers, p. 36-43 du PDF (IRF
-      p. 39 ; IPF bâti p. 39-40 ; non bâti p. 41 ; TVHA p. 43) - https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
-    - Annexe fiscale à la loi n° 2019-1080 du 18 décembre 2019 (budget 2020), art.
-      8 (SCI de copropriété ; taux de 15 % des entreprises), p. 36-37 du PDF (pages
-      imprimées 16-17) - https://budget.gouv.ci/doc/loi/ANNEXE%20FISCALE%202020.pdf
-    - Annexe fiscale à la loi de finances n° 2021-899 du 21 décembre 2021 (budget
-      2022), art. 16 (constructions inachevées 15 % → 10 % ; art. 158, 161 bis, 165,
-      177, 179 bis), p. 51-53 du PDF (pages imprimées 32-34) - https://budget.gouv.ci/doc/loi/An2022.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
-      antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11 ;
-      loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
-    - Annexe fiscale à la loi de finances n° 2024-1109 du 18 décembre 2024 (budget
-      2025), art. 29 du PDF (art. 28 selon le CGI) — aménagement des dispositions
-      du CGI en matière d'impôt foncier, p. 118-123 du PDF (pages imprimées 74-79)
-      - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
-    - DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 — impôts fonciers, p. 23-29
-      du PDF - https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
-    - Annexe fiscale à la loi de finances n° 2025-987 du 19 décembre 2025 (budget
-      2026), art. 34 (art. 158, 164, 165, 166 CGI), p. 119-123 du PDF (pages imprimées
-      77-81) ; note de présentation p. 13-14 - https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf
-    - 'Annexe fiscale pour 2026, art. 18 (correction technique : rétablissement du
-      taux de 11 %, art. 153 et 158) et art. 16 (TVHA due par les possesseurs), p.
-      75 et 78-79 du PDF (pages imprimées 33 et 36-37) - https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf'
-    - Code général des impôts (version HTML DGI 2026), art. 158, 164, 165, 166 - https://dgi.cgici.com/V2026/page-41.html
+      '2014-01-01':
+      - DGI, Le système fiscal ivoirien (2024) — impôts fonciers, p. 36-43 du PDF
+        (IRF p. 39 ; IPF bâti p. 39-40 ; non bâti p. 41 ; TVHA p. 43) - https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
+      - Annexe fiscale à la loi n° 2019-1080 du 18 décembre 2019 (budget 2020), art.
+        8 (SCI de copropriété ; taux de 15 % des entreprises), p. 36-37 du PDF (pages
+        imprimées 16-17) - https://budget.gouv.ci/doc/loi/ANNEXE%20FISCALE%202020.pdf
+      - Annexe fiscale à la loi de finances n° 2021-899 du 21 décembre 2021 (budget
+        2022), art. 16 (constructions inachevées 15 % → 10 % ; art. 158, 161 bis,
+        165, 177, 179 bis), p. 51-53 du PDF (pages imprimées 32-34) - https://budget.gouv.ci/doc/loi/An2022.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
+        antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11
+        ; loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
+      '2025-01-01':
+      - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
+        antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11
+        ; loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
+      - Annexe fiscale à la loi de finances n° 2024-1109 du 18 décembre 2024 (budget
+        2025), art. 29 du PDF (art. 28 selon le CGI) — aménagement des dispositions
+        du CGI en matière d'impôt foncier, p. 118-123 du PDF (pages imprimées 74-79)
+        - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
+      - DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 — impôts fonciers, p.
+        23-29 du PDF - https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+      '2026-01-01':
+      - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
+        antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11
+        ; loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
+      - Annexe fiscale à la loi de finances n° 2025-987 du 19 décembre 2025 (budget
+        2026), art. 34 (art. 158, 164, 165, 166 CGI), p. 119-123 du PDF (pages imprimées
+        77-81) ; note de présentation p. 13-14 - https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf
+      - 'Annexe fiscale pour 2026, art. 18 (correction technique : rétablissement
+        du taux de 11 %, art. 153 et 158) et art. 16 (TVHA due par les possesseurs),
+        p. 75 et 78-79 du PDF (pages imprimées 33 et 36-37) - https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf'
+      - Code général des impôts (version HTML DGI 2026), art. 158, 164, 165, 166 -
+        https://dgi.cgici.com/V2026/page-41.html
   taxe-fonciere.ipf_productif_personnes_physiques:
     reference:
+    - ? Annexe fiscale à la loi n° 2013-908 du 26 décembre 2013 portant Budget de
+        l'État pour l'année 2014, art. 9 (art. 156 du CGI, alinéa 2 supprimé), 10
+        et 11 (art. 158
+      : l'impôt sur le patrimoine foncier porte sur « des immeubles bâtis productifs
+        de revenus fonciers »), JORCI du 27 décembre 2013, p. 335 (copie Droit-Afrique,
+        archive web du 29/06/2024, scan, lu par OCR) ; aucun taux d'impôt foncier
+        n'y est fixé - http://web.archive.org/web/20240629200046/http://droit-afrique.com/upload/doc/cote-divoire/RCI-Annexe-fiscale-2014.pdf
     - DGI, Le système fiscal ivoirien (2024) — impôts fonciers, p. 36-43 du PDF (IRF
       p. 39 ; IPF bâti p. 39-40 ; non bâti p. 41 ; TVHA p. 43) - https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
     - Annexe fiscale à la loi n° 2019-1080 du 18 décembre 2019 (budget 2020), art.
@@ -658,25 +801,37 @@ _metadonnees:
       loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
   taxe-fonciere.ipf_vacants_entreprises:
     reference:
-    - DGI, Le système fiscal ivoirien (2024) — impôts fonciers, p. 36-43 du PDF (IRF
-      p. 39 ; IPF bâti p. 39-40 ; non bâti p. 41 ; TVHA p. 43) - https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
-    - Annexe fiscale à la loi n° 2019-1080 du 18 décembre 2019 (budget 2020), art.
-      8 (SCI de copropriété ; taux de 15 % des entreprises), p. 36-37 du PDF (pages
-      imprimées 16-17) - https://budget.gouv.ci/doc/loi/ANNEXE%20FISCALE%202020.pdf
-    - Annexe fiscale à la loi de finances n° 2021-899 du 21 décembre 2021 (budget
-      2022), art. 16 (constructions inachevées 15 % → 10 % ; art. 158, 161 bis, 165,
-      177, 179 bis), p. 51-53 du PDF (pages imprimées 32-34) - https://budget.gouv.ci/doc/loi/An2022.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
-      antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11 ;
-      loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
-    - Annexe fiscale à la loi de finances n° 2024-1109 du 18 décembre 2024 (budget
-      2025), art. 29 du PDF (art. 28 selon le CGI) — aménagement des dispositions
-      du CGI en matière d'impôt foncier, p. 118-123 du PDF (pages imprimées 74-79)
-      - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
-    - DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 — impôts fonciers, p. 23-29
-      du PDF - https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+      '2014-01-01':
+      - DGI, Le système fiscal ivoirien (2024) — impôts fonciers, p. 36-43 du PDF
+        (IRF p. 39 ; IPF bâti p. 39-40 ; non bâti p. 41 ; TVHA p. 43) - https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
+      - Annexe fiscale à la loi n° 2019-1080 du 18 décembre 2019 (budget 2020), art.
+        8 (SCI de copropriété ; taux de 15 % des entreprises), p. 36-37 du PDF (pages
+        imprimées 16-17) - https://budget.gouv.ci/doc/loi/ANNEXE%20FISCALE%202020.pdf
+      - Annexe fiscale à la loi de finances n° 2021-899 du 21 décembre 2021 (budget
+        2022), art. 16 (constructions inachevées 15 % → 10 % ; art. 158, 161 bis,
+        165, 177, 179 bis), p. 51-53 du PDF (pages imprimées 32-34) - https://budget.gouv.ci/doc/loi/An2022.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
+        antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11
+        ; loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
+      '2025-01-01':
+      - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
+        antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11
+        ; loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
+      - Annexe fiscale à la loi de finances n° 2024-1109 du 18 décembre 2024 (budget
+        2025), art. 29 du PDF (art. 28 selon le CGI) — aménagement des dispositions
+        du CGI en matière d'impôt foncier, p. 118-123 du PDF (pages imprimées 74-79)
+        - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
+      - DGI, Impôts et taxes en Côte d'Ivoire, édition 2025 — impôts fonciers, p.
+        23-29 du PDF - https://dgi.gouv.ci/assets/documents/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
   taxe-fonciere.irf_entreprises:
     reference:
+    - ? Annexe fiscale à la loi n° 2013-908 du 26 décembre 2013 portant Budget de
+        l'État pour l'année 2014, art. 9 (art. 156 du CGI, alinéa 2 supprimé), 10
+        et 11 (art. 158
+      : l'impôt sur le patrimoine foncier porte sur « des immeubles bâtis productifs
+        de revenus fonciers »), JORCI du 27 décembre 2013, p. 335 (copie Droit-Afrique,
+        archive web du 29/06/2024, scan, lu par OCR) ; aucun taux d'impôt foncier
+        n'y est fixé - http://web.archive.org/web/20240629200046/http://droit-afrique.com/upload/doc/cote-divoire/RCI-Annexe-fiscale-2014.pdf
     - DGI, Le système fiscal ivoirien (2024) — impôts fonciers, p. 36-43 du PDF (IRF
       p. 39 ; IPF bâti p. 39-40 ; non bâti p. 41 ; TVHA p. 43) - https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
     - Annexe fiscale à la loi n° 2019-1080 du 18 décembre 2019 (budget 2020), art.
@@ -690,6 +845,13 @@ _metadonnees:
       loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
   taxe-fonciere.irf_personnes_physiques:
     reference:
+    - ? Annexe fiscale à la loi n° 2013-908 du 26 décembre 2013 portant Budget de
+        l'État pour l'année 2014, art. 9 (art. 156 du CGI, alinéa 2 supprimé), 10
+        et 11 (art. 158
+      : l'impôt sur le patrimoine foncier porte sur « des immeubles bâtis productifs
+        de revenus fonciers »), JORCI du 27 décembre 2013, p. 335 (copie Droit-Afrique,
+        archive web du 29/06/2024, scan, lu par OCR) ; aucun taux d'impôt foncier
+        n'y est fixé - http://web.archive.org/web/20240629200046/http://droit-afrique.com/upload/doc/cote-divoire/RCI-Annexe-fiscale-2014.pdf
     - DGI, Le système fiscal ivoirien (2024) — impôts fonciers, p. 36-43 du PDF (IRF
       p. 39 ; IPF bâti p. 39-40 ; non bâti p. 41 ; TVHA p. 43) - https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
     - Annexe fiscale à la loi n° 2019-1080 du 18 décembre 2019 (budget 2020), art.
@@ -703,24 +865,30 @@ _metadonnees:
       loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
   taxe-fonciere.tvha:
     reference:
-    - DGI, Le système fiscal ivoirien (2024) — impôts fonciers, p. 36-43 du PDF (IRF
-      p. 39 ; IPF bâti p. 39-40 ; non bâti p. 41 ; TVHA p. 43) - https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
-    - Annexe fiscale à la loi n° 2019-1080 du 18 décembre 2019 (budget 2020), art.
-      8 (SCI de copropriété ; taux de 15 % des entreprises), p. 36-37 du PDF (pages
-      imprimées 16-17) - https://budget.gouv.ci/doc/loi/ANNEXE%20FISCALE%202020.pdf
-    - Annexe fiscale à la loi de finances n° 2021-899 du 21 décembre 2021 (budget
-      2022), art. 16 (constructions inachevées 15 % → 10 % ; art. 158, 161 bis, 165,
-      177, 179 bis), p. 51-53 du PDF (pages imprimées 32-34) - https://budget.gouv.ci/doc/loi/An2022.pdf
-    - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
-      antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11 ;
-      loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
-    - Annexe fiscale à la loi de finances n° 2025-987 du 19 décembre 2025 (budget
-      2026), art. 34 (art. 158, 164, 165, 166 CGI), p. 119-123 du PDF (pages imprimées
-      77-81) ; note de présentation p. 13-14 - https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf
-    - 'Annexe fiscale pour 2026, art. 18 (correction technique : rétablissement du
-      taux de 11 %, art. 153 et 158) et art. 16 (TVHA due par les possesseurs), p.
-      75 et 78-79 du PDF (pages imprimées 33 et 36-37) - https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf'
-    - Code général des impôts (version HTML DGI 2026), art. 158, 164, 165, 166 - https://dgi.cgici.com/V2026/page-41.html
+      '2014-01-01':
+      - DGI, Le système fiscal ivoirien (2024) — impôts fonciers, p. 36-43 du PDF
+        (IRF p. 39 ; IPF bâti p. 39-40 ; non bâti p. 41 ; TVHA p. 43) - https://dgi.gouv.ci/assets/documents/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
+      - Annexe fiscale à la loi n° 2019-1080 du 18 décembre 2019 (budget 2020), art.
+        8 (SCI de copropriété ; taux de 15 % des entreprises), p. 36-37 du PDF (pages
+        imprimées 16-17) - https://budget.gouv.ci/doc/loi/ANNEXE%20FISCALE%202020.pdf
+      - Annexe fiscale à la loi de finances n° 2021-899 du 21 décembre 2021 (budget
+        2022), art. 16 (constructions inachevées 15 % → 10 % ; art. 158, 161 bis,
+        165, 177, 179 bis), p. 51-53 du PDF (pages imprimées 32-34) - https://budget.gouv.ci/doc/loi/An2022.pdf
+      - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
+        antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11
+        ; loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
+      '2026-01-01':
+      - Code général des impôts (version HTML DGI 2026), art. 156, 158, 165 — versions
+        antérieures et notes d'historique (loi n° 2013-908, an. fiscale, art. 9-11
+        ; loi n° 2015-840, art. 10) - https://dgi.cgici.com/V2026/page-41.html
+      - Annexe fiscale à la loi de finances n° 2025-987 du 19 décembre 2025 (budget
+        2026), art. 34 (art. 158, 164, 165, 166 CGI), p. 119-123 du PDF (pages imprimées
+        77-81) ; note de présentation p. 13-14 - https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf
+      - 'Annexe fiscale pour 2026, art. 18 (correction technique : rétablissement
+        du taux de 11 %, art. 153 et 158) et art. 16 (TVHA due par les possesseurs),
+        p. 75 et 78-79 du PDF (pages imprimées 33 et 36-37) - https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-1-Annexe-Fiscale-2026.pdf'
+      - Code général des impôts (version HTML DGI 2026), art. 158, 164, 165, 166 -
+        https://dgi.cgici.com/V2026/page-41.html
   travaux-himo.remuneration_journaliere:
     reference:
     - Banque mondiale, Implementation Completion and Results Report, Emergency Youth
@@ -731,24 +899,30 @@ _metadonnees:
   tva.taux_normal:
     attestee_le: '1982-01-01'
     reference:
-    - Banque mondiale, DRD-227, Heian et Monson, The Value-Added Tax in the Côte d'Ivoire,
-      février 1987, p. 12 (taux TTC, p. 19 du PDF) et tableau 6 (p. 27 du PDF) - https://documents1.worldbank.org/curated/en/632961468770351612/pdf/multi-page.pdf
-    - Banque mondiale, rapport 13115-CI, 7 juin 1994, p. 11 du PDF (réforme de janvier
-      1994, 25 % → 20 %) - https://documents1.worldbank.org/curated/en/794961468244804646/pdf/multi-page.pdf
-    - FMI, SCR 98/46, Summary of the Tax System as of December 31, 1997, 5.1.1 VAT
-      (20 %), p. 44 (p. 46 du PDF) - https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf
-    - Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (Budget 2012),
-      art. 2, exposé des motifs, p. 34 du PDF (18 %) - https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
-    - Ministère du Budget, DGI, Impôts et taxes en Côte d'Ivoire (tableau synoptique),
-      édition 2022, TVA (art. 339 et suivants du CGI), 18 % sur une base hors taxe,
-      p. 47 du PDF - https://www.ccge-ci.com/nos-ressources/item/download/8_029539181e06212e20f87a24cd712043
-    - Loi n° 2001-338 du 14 juin 2001 portant Budget de l'État pour la gestion 2001,
-      annexe fiscale, art. 6 (taux unique de 20 % sur une base hors taxe), p. 8 du
-      PDF (scanné) - https://finances.gouv.ci/lois-des-finances/category/175-2001?download=16
-    - Annexe fiscale à la loi de finances n° 2024-1109 du 18 décembre 2024 portant
-      Budget de l'État pour l'année 2025, art. 1-4° (art. 359 du CGI modifié, alinéa
-      2, champ du taux réduit limité à la viande de luxe ; taux de 18 % et 9 % inchangés),
-      p. 48 du PDF - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
+      '1982-01-01':
+      - Banque mondiale, DRD-227, Heian et Monson, The Value-Added Tax in the Côte
+        d'Ivoire, février 1987, p. 12 (taux TTC, p. 19 du PDF) et tableau 6 (p. 27
+        du PDF) - https://documents1.worldbank.org/curated/en/632961468770351612/pdf/multi-page.pdf
+      - Banque mondiale, rapport 13115-CI, 7 juin 1994, p. 11 du PDF (réforme de janvier
+        1994, 25 % → 20 %) - https://documents1.worldbank.org/curated/en/794961468244804646/pdf/multi-page.pdf
+      '1994-01-01':
+      - Banque mondiale, rapport 13115-CI, 7 juin 1994, p. 11 du PDF (réforme de janvier
+        1994, 25 % → 20 %) - https://documents1.worldbank.org/curated/en/794961468244804646/pdf/multi-page.pdf
+      - FMI, SCR 98/46, Summary of the Tax System as of December 31, 1997, 5.1.1 VAT
+        (20 %), p. 44 (p. 46 du PDF) - https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf
+      - Loi n° 2001-338 du 14 juin 2001 portant Budget de l'État pour la gestion 2001,
+        annexe fiscale, art. 6 (taux unique de 20 % sur une base hors taxe), p. 8
+        du PDF (scanné) - https://finances.gouv.ci/lois-des-finances/category/175-2001?download=16
+      '2003-01-01':
+      - Annexe fiscale à l'ordonnance n° 2011-480 du 28 décembre 2011 (Budget 2012),
+        art. 2, exposé des motifs, p. 34 du PDF (18 %) - https://www.dgbf.ci/wp-content/uploads/2022/03/ANNEXE-FISCALE-2012.pdf
+      - Ministère du Budget, DGI, Impôts et taxes en Côte d'Ivoire (tableau synoptique),
+        édition 2022, TVA (art. 339 et suivants du CGI), 18 % sur une base hors taxe,
+        p. 47 du PDF - https://www.ccge-ci.com/nos-ressources/item/download/8_029539181e06212e20f87a24cd712043
+      - Annexe fiscale à la loi de finances n° 2024-1109 du 18 décembre 2024 portant
+        Budget de l'État pour l'année 2025, art. 1-4° (art. 359 du CGI modifié, alinéa
+        2, champ du taux réduit limité à la viande de luxe ; taux de 18 % et 9 % inchangés),
+        p. 48 du PDF - https://www.dgbf.ci/wp-content/uploads/2025/01/Annexe1-Annexe-Fiscale.pdf
   tva.taux_reduit:
     reference:
     - Annexe fiscale à l'ordonnance n° 2008-381 du 18 décembre 2008 portant Budget
@@ -897,7 +1071,7 @@ droits-enregistrement.droit_fixe:
   '1950-01-01': 18000
   '2024-01-01': 25000
 droits-enregistrement.droits_sociaux:
-  '2016-01-01': 0.01
+  '2016-01-04': 0.01
 droits-enregistrement.echange_avec_retour:
   '1950-01-01': 0.05
   '2019-01-01': 0.02

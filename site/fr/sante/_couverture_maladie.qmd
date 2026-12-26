@@ -14,8 +14,7 @@ La **Couverture maladie universelle** (CMU) est le régime obligatoire d'assuran
 - **Prise en charge** : 70 % du tarif des actes et des médicaments par la CNAM, ticket modérateur de 30 % à la charge de l'assuré du régime général de base [@cnam-tarification-cmu-2019, p. 10; @servicepublic-cmu-ticket-moderateur]. Au régime d'assistance médicale, la couverture est totale.
 - **Tarifs des consultations** (arrêté interministériel du 4 janvier 2019 [@arrete-003-mshp-meps-2019], présenté par la CNAM [@cnam-tarification-cmu-2019, pp. 3, 10]) : 100 FCFA en établissement sanitaire de premier contact rural, 500 FCFA en centre de santé urbain, 1 000 ou 2 000 FCFA (généraliste ou spécialiste) en hôpital général, 1 500 ou 2 500 FCFA en centre hospitalier régional, 5 000 FCFA (spécialiste) en centre hospitalier universitaire.
 
-Les cotisations ne sont effectivement recouvrées qu'à partir de la phase active lancée le 1er octobre 2024 [@wikipedia-cmu-ci].
-<!-- TODO (documentaliste) : date du 1er octobre 2024 sourcée par la seule Wikipédia (section « 2019 - 2024 »), dont la référence (Seri, avril 2023) est antérieure à l'événement ; chercher une source primaire datée (communiqué CNAM, CNPS ou MEPS). -->
+La CMU est entrée dans sa phase active avec le début des prélèvements de cotisations le 1er juillet 2019 et celui des prestations le 1er octobre 2019 [@p4h-point-cmu-2020, p. 2; @aip-cmu-prestations-2024]. Le début des cotisations, d'abord prévu au 1er avril 2019, avait été repoussé au 1er juillet par un décret modifiant celui du 22 février 2017 [@koaci-cmu-cotisations-2019].
 
 ## Base législative {.unnumbered}
 
