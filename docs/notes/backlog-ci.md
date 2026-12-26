@@ -1431,7 +1431,7 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
 
 Passe de contrôles systématiques (rien d'autre n'étant actionnable) :
 - `ppg-verify-all --no-render` : OK. Catalogue, caches et plan : cohérents (0 série orpheline) ; 8 caches non tracés, tous
-  des contrôles ou des séries longues documentées (`ci-tva-dgi-2015-2019`, `ci-its-dgi`… non : ITS DGI en contrôle, `ci-airsi-dgi`,
+  des contrôles ou des séries longues documentées (`ci-tva-dgi-2015-2019`, `ci-airsi-dgi`,
   `ci-recettes-dgi`, `ci-bdsm-ere-agregats`, `ci-fmi-gfs-s13`, PIB EDEN long, WDI, WEO).
 - Recoupements chiffrés : TVA OCDE SDMX = PDF 2022 (9 ans, 0 écart) ; ITS OCDE contre DGI 2015-2019 < 3 % ; PIB base 2015
   contre WEO < 2 % sauf 1990, 1993, 1994 (−8 %) ; contre **WDI : rupture de base en 1996** (1990-1995 = ancienne base du FMI,
