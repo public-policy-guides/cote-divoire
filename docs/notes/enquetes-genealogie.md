@@ -362,10 +362,9 @@ sur `pdftoppm -r 200`), non conservés. Identifiant ménage vérifié : `hhid = 
 
 ### EHCVM 2021 : les 898 lignes vides de `ehcvm_menage` (report 2) — expliqué
 
-> **À confirmer (recontrôle du 26/12)** : avec la clé `hhid = grappe × 100 + menage` (forme observée dans `ehcvm_menage`,
-> ex. 102 = grappe 1, ménage 2), l'égalité d'ensembles ci-dessous n'est pas reproduite (898 contre 9 830 ménages de `s14b_me`
-> hors `welfare` ; 282 des 898 trouvés dans `s00_me`, tous à `s00q08 = 3`). Préciser la clé employée avant de reprendre les
-> comptes 702/196.
+> **Confirmé (recontrôle du 26/12, clé `hhid = grappe × 100 + menage` en entiers, vérifiée à 100 % sur `ehcvm_welfare`)** :
+> les 898 lignes = ménages de `s14b_me` hors `welfare` (égalité d'ensembles) ; 702 dans `s00_me`, tous à `s00q08 = 3` ;
+> 196 hors `s00_me`. Un premier recontrôle discordant venait d'une conversion des flottants (erreur de calcul, non de la note).
 
 - **Les 898 `hhid` sont exactement les ménages de la section `s14b_me` (chocs) absents de `ehcvm_welfare`** (égalité
   d'ensembles vérifiée). `s14b_me` (306 812 lignes, remplacée en v02) a une ligne par ménage × choc (22 chocs
