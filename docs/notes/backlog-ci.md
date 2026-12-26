@@ -117,6 +117,13 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
   suppression (data-guard). Inventaire du 26/12 : aucun corpus tenu par cette session ; `~/data/cote_d_ivoire/env/2015/` (et `DOC-ihsn/`) = microdonnées
   copiées par roadmap (`writers: []`), hors règle ; rien à supprimer ici.
 
+- **Incident CI du 26/12 (PR #111)** : fusionnée malgré un échec du garde-fou golden (`gh pr checks --watch >/dev/null; gh pr
+  merge` n'arrête pas sur un échec). Corrigé par #112 (golden et rendu figé). Règle : fusionner seulement si
+  `gh pr checks <n>` sort 0 (`gh pr checks <n> --watch && gh pr merge …`) ; un libellé de dispositif modifié change le golden :
+  rendre le volume (`ppg-render --root . --site site/fr/<volume>`), assembler, `ppg-golden capture --output golden/contenu.json`.
+- `ppg-sanity --repo . --no-network` (core #200) : 0 erreur ; restent 16 avertissements « backlog » = renvois à des lignes
+  d'autres fichiers (faux positifs, signalés à core le 26/12) et des « info » (statuts annonce / à reconstituer).
+
 > **Datation.** Les dates 2026-12-06 à 2026-12-08 écrites ici sont une dérive des agents : elles désignent le 2026-12-05 (horloge système, commits). Gardées telles quelles pour l'ordre des étapes.
 
 État au démarrage du dépôt (preuve que le socle sert un pays neuf). FR seulement.
