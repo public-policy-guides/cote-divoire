@@ -1629,3 +1629,10 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
 - [ ] Capitation, suite de TXT-26 (§ Reports de la note) : JOCI mai-juin 1911 (taux 1912) et janv.-mars/mai 1909 hors Gallica
   (BnF FOL-LC12-341, ANOM) ; texte de l'arrêté n° 802 G.P. du 22/10/1915 (tarif 1916-1917) ; discordance 11/31 octobre 1918
   (n° 698 A) ; taux 1921 (n° 905 A du 25/11/1920, JOCI 30/11/1920, `bd6t53586187`) ; `voisins` limité aux arks `bpt6k`.
+- [x] Q164 a (27/12, core#303/#304) : socle monté (a8b10e0), `ppg-verification --fill-sha256` (65 empreintes dans
+  `sources/citations-jo.yml`), `--write`, golden recapturé (seule `fr/verification.html` change). 60/94 dispositions prouvées ;
+  6 chapitres au niveau 2 (core en attendait 7 : `_salaire_minimum` retenu, textes cités en désaccord avec le modèle, 1/2).
+- [ ] Liste de travail du niveau 2 (`uv run ppg-verification --provisions-csv build/dispositions-non-prouvees.csv`) : 34 non
+  prouvées : 18 sans texte cité conservé et vérifié au registre des citations, 14 au stade « annonce », 2 « à reconstituer » ;
+  plus le désaccord texte/modèle de `_salaire_minimum`. Nouvel avis B3 (lisibilité) : `_droits_enregistrement.qmd` l. 204
+  répète le tableau de la l. 104.

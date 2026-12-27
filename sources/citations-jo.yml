@@ -18,6 +18,7 @@ citations:
   - dispositifs/impot-revenu.yml
   - site/fr/fiscalite/_impot_revenu.qmd
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2024/N%C2%B0%2000026%20MFB%20DGI%20DLCD%20DU%2003%20JAN%202024%20Pr%C3%A9cisions%20relatives%20aux%20am%C3%A9nagements%20...%20des%20salari%C3%A9s.pdf
+  sha256: 2d5fb314fd259b5fabe347b886aeede34d471c8bf914ec14b3835bea7ec72e93
   statut: verifie
   page_constatee: 1-3 ; 5
   verifie_le: '2026-12-03'
@@ -38,6 +39,7 @@ citations:
   fichiers:
   - dispositifs/impot-revenu.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2023/ANNEXE-1-ANNEXE-FISCALE.pdf
+  sha256: f3ea75ccb4a51525c5c2ca804af7fc80373631f8cfc16e213893ae80b196160a
   statut: verifie
   page_constatee: 31
   verifie_le: '2026-12-03'
@@ -51,6 +53,7 @@ citations:
   - dispositifs/impot-revenu.yml
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2024/Annexe1-Annexe-Fiscale.pdf
+  sha256: d218c5dd9f52568239e6e5e76659e5628ddac81ac1d6f3ab28750b8bb54acd64
   statut: verifie
   page_constatee: 78-79 (art. 16) ; 48 (art. 1-4°)
   verifie_le: '2026-12-03'
@@ -62,6 +65,7 @@ citations:
   fichiers:
   - dispositifs/impot-revenu.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2022/ANNEXE-1-ANNEXE-FISCALE-2023.pdf
+  sha256: 3708a3885105e2230b07089315c416e1109659d476e0ae825297410e7db614b9
   statut: verifie
   page_constatee: 36
   verifie_le: '2026-12-03'
@@ -73,6 +77,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2011/ANNEXE-FISCALE-2012.pdf
+  sha256: f4bddc8932d5fc7c1598c161dc46f7f71bbc760aeeda0028c09ad37b286ec081
   statut: verifie
   page_constatee: 34-35
   verifie_le: '2026-12-03'
@@ -86,6 +91,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2025/Annexe-1-Annexe-Fiscale-2026.pdf
+  sha256: 389d981c6b7e46f1b42b13450149147a2bd5a81d51c2b06d5d67477b7f814765
   statut: verifie
   page_constatee: 51 (texte) ; 7 (note de présentation)
   verifie_le: '2026-12-03'
@@ -97,6 +103,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2026/pdf_696e12da46ae5_COMMUNIQUE_TAUX_REDUIT.pdf
+  sha256: 9ef13059b87d1dade06186208d0bc8812d73ba44d29d544202406816178742c2
   statut: verifie
   page_constatee: 1
   verifie_le: '2026-12-03'
@@ -111,6 +118,7 @@ citations:
   - dispositifs/impot-revenu.yml
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2025/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+  sha256: 708b86d7165bfc748dbe133f17dd378a38a3a71448875396797ac64941ee2b2c
   statut: verifie
   page_constatee: 16-18 (ITS) ; 48-49 (TVA)
   verifie_le: '2026-12-03'
@@ -123,6 +131,7 @@ citations:
   - dispositifs/droits-douane.yml
   - site/fr/fiscalite/_impots_indirects.qmd
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2014/2488.pdf
+  sha256: b45b26fb93cfc41d53a87f1c04d33d8cef58709ba04f354a70e6335785bf5d6c
   statut: verifie
   page_constatee: 1-2
   verifie_le: '2026-12-03'
@@ -137,6 +146,7 @@ citations:
   - dispositifs/droits-douane.yml
   - site/fr/fiscalite/_impots_indirects.qmd
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2017/3786.pdf
+  sha256: b1887e8f6560c6877416f9bf26c2e591ce23decc78c5d0e49f5654f38a70451c
   statut: verifie
   page_constatee: 1-2
   verifie_le: '2026-12-03'
@@ -151,6 +161,7 @@ citations:
   - dispositifs/droits-douane.yml
   - site/fr/fiscalite/_impots_indirects.qmd
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2023/c_2258.pdf
+  sha256: c83ecbf1ec9b7cbcc64a733ae881076d5605495fa87d13062710e571f35042aa
   statut: verifie
   page_constatee: 1-2
   verifie_le: '2026-12-03'
@@ -166,6 +177,7 @@ citations:
   fichiers:
   - dispositifs/cotisations-sociales.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/1999/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf
+  sha256: 05dd128bd5f85293c940374444001f6162ac3f1dcb343d31b920715b9931c978
   statut: verifie
   page_constatee: 2 (art. 10, 12 ; JO p. 706) ; 3 (art. 13, 17, 21 ; JO p. 707) ; 4 (art. 23 ; JO p. 708)
   verifie_le: '2026-12-03'
@@ -180,6 +192,7 @@ citations:
   fichiers:
   - dispositifs/cotisations-sociales.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2012/1372331568CCM_11_01_2012.pdf
+  sha256: ea774fb81b3f3b19458fde75d9b980171b8090b721db1b2f56896945ae9356b0
   statut: verifie
   page_constatee: 2-3
   verifie_le: '2026-12-03'
@@ -191,6 +204,7 @@ citations:
   fichiers:
   - dispositifs/cotisations-sociales.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2012/ordonnance_code_prevoyance_sociale_225.pdf
+  sha256: b14d3375a78d47c3a3e0de49ba3a4d72dcff33596e6608b5aa9fc66c340bd987
   statut: verifie
   page_constatee: 1-2
   verifie_le: '2026-12-03'
@@ -209,6 +223,7 @@ citations:
   - dispositifs/smig.yml
   - data/smig.csv
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2021/GUIDE-EMPLOYEUR.pdf
+  sha256: f8e9a23882c029cf6da9b16818427751997fb7bbe78ac2be0edb195855cee08b
   statut: verifie
   page_constatee: 12
   verifie_le: '2026-12-03'
@@ -223,6 +238,7 @@ citations:
   fichiers:
   - dispositifs/cotisations-sociales.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2021/GUIDE-ASSURE-SOCIAL.pdf
+  sha256: 8133f261a3ef93bbf46984241a342c9035d5aaeb12fa4514c074e29fe0cdaadd
   statut: verifie
   page_constatee: 9
   verifie_le: '2026-12-03'
@@ -233,6 +249,7 @@ citations:
   fichiers:
   - dispositifs/cotisations-sociales.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2020/Recouvrement.pdf
+  sha256: c388f2d9e0784d0f9e66a565a721394a9048fcb8183f44ffbf41593ce2a1870e
   statut: verifie
   page_constatee: 1
   verifie_le: '2026-12-03'
@@ -247,6 +264,7 @@ citations:
   - dispositifs/smig.yml
   - data/smig.csv
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2023/NOUVEAU-PLAFOND-DES-COTISATIONS-SOCIALES-DE-LA-CNPS.pdf
+  sha256: 13c0730d6a078a5b3e7c1794ee34fea2df46833f9fd4bed275fa924c1fb96d64
   statut: verifie
   page_constatee: 1
   verifie_le: '2026-12-03'
@@ -258,6 +276,7 @@ citations:
   fichiers:
   - dispositifs/cotisations-sociales.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2019/ORDON-N-%C2%A6-2019-636-DU-17-07-2019-TRAVAILLEUR-INDEP.pdf
+  sha256: 0a8eaa1b6b94ecc3049672919055f908c0ea4b1715afdaf2685eb7b3a6f6f4f6
   statut: verifie
   page_constatee: 2 (art. 2) ; 5 (art. 17)
   verifie_le: '2026-12-03'
@@ -269,6 +288,7 @@ citations:
   fichiers:
   - dispositifs/cotisations-sociales.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2020/Decret-n-%C2%A62020-308-du-4-mars-2020-fixant-les-modalit%C3%A9s-de-fonctionnement-des-r%C3%A9gimes-de-pr%C3%A9voyance-sociale-des-travailleurs-2.pdf
+  sha256: c4a41b44f83c001fc11054aafe08ae46a17614530b1ec46d9a246ef72a70b18f
   statut: verifie
   page_constatee: 1 (JO p. 581)
   verifie_le: '2026-12-03'
@@ -280,6 +300,7 @@ citations:
   fichiers:
   - dispositifs/cotisations-sociales.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2020/Arr%C3%AAt%C3%A9-revenu-plancher-RSTI.pdf
+  sha256: b7ec8e5da07c0ded50cd370193d7196902e39022c253913956973a61074cf3f9
   statut: verifie
   page_constatee: 1 (numéro et date) ; 3 (art. 4-5, tableau) ; 3-4 (art. 8-10)
   verifie_le: '2026-12-03'
@@ -294,6 +315,7 @@ citations:
   fichiers:
   - dispositifs/cotisations-sociales.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2012/1373647429Decret%20N_2012-303.pdf
+  sha256: fed1275df18fe235fe8d77465b49376aa45e0a201e3e7870f7dac8913d8750bf
   statut: verifie
   page_constatee: 13 (art. 55) ; 43 (art. 214)
   verifie_le: '2026-12-03'
@@ -306,6 +328,7 @@ citations:
   fichiers:
   - dispositifs/cotisations-sociales.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2012/1373647016Decret%20N_2012-365.pdf
+  sha256: 3dd41caf9aadcc6a55ce17f762b41a6d8ce518ad08c67efff212173eaedc54a4
   statut: verifie
   page_constatee: 5 (art. 18-19) ; 9 (art. 37) ; 10 (art. 44) ; 13 (art. 61)
   verifie_le: '2026-12-03'
@@ -321,6 +344,7 @@ citations:
   - dispositifs/smig.yml
   - data/smig.csv
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2013/1399281753Decret_N_2013_711_du_18_octobre_2013.pdf
+  sha256: 0247fefb3bb6068c455bc262e3e426567eaea74fba5472b2463757476f727549
   statut: verifie
   page_constatee: 1 (titre) ; 2 (art. 1, signature)
   verifie_le: '2026-12-03'
@@ -335,6 +359,7 @@ citations:
   fichiers:
   - dispositifs/smig.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2016/4-ANNEXE-FISCALE-2017.pdf
+  sha256: f83ecc8a20c3e55baa2b0dc50788290cb24efa1e01b24b98d5fa23cfaf109867
   statut: verifie
   page_constatee: 25 (page imprimée 4)
   verifie_le: '2026-12-03'
@@ -360,6 +385,7 @@ citations:
   fichiers:
   - dispositifs/prestations-familiales.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/1999/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf
+  sha256: 05dd128bd5f85293c940374444001f6162ac3f1dcb343d31b920715b9931c978
   statut: verifie
   page_constatee: 5 (JO p. 709), 6 (JO p. 710), 7 (JO p. 711)
   verifie_le: '2026-12-03'
@@ -375,6 +401,7 @@ citations:
   fichiers:
   - dispositifs/prestations-familiales.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2021/GUIDE-ASSURE-SOCIAL.pdf
+  sha256: 8133f261a3ef93bbf46984241a342c9035d5aaeb12fa4514c074e29fe0cdaadd
   statut: verifie
   page_constatee: 6, 10-14
   verifie_le: '2026-12-03'
@@ -386,6 +413,7 @@ citations:
   fichiers:
   - dispositifs/prestations-familiales.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2018/Prestations-Familiales.pdf
+  sha256: e7d12b3d743f35be468f4ede4447f69ebb08d54723977cb7373b70d94ecd14d3
   statut: verifie
   page_constatee: 1-2
   verifie_le: '2026-12-03'
@@ -397,6 +425,7 @@ citations:
   fichiers:
   - dispositifs/prestations-familiales.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2022/ALLOCATIONS-FAMILIALES-V2.pdf
+  sha256: c37c0bdcc3500d5a5db36faa123784d8879572d3bb02c40db86826764c0eb5dd
   statut: verifie
   page_constatee: '1'
   verifie_le: '2026-12-03'
@@ -409,6 +438,7 @@ citations:
   fichiers:
   - dispositifs/prestations-familiales.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2022/BULLETIN-DINFORMATIONS-STATISTIQUES-SUR-LES-PRESTATIONS-FAMILIALES-JUIN-2022.pdf
+  sha256: 652a06c92f9cc8bc0428acd6a8e5ff096ac03a8fe2cf6fdc0b9b78c492b9388c
   statut: verifie
   page_constatee: '1'
   verifie_le: '2026-12-03'
@@ -420,6 +450,7 @@ citations:
   fichiers:
   - dispositifs/prestations-familiales.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2024/LES-ALLOCATIONS-DE-MATERNITRE.pdf
+  sha256: b43409d33ab95f2e7f3151c13070ecfdeef3a2eb0fd7f457ba9dfd2eabec7629
   statut: verifie
   page_constatee: 1-4
   verifie_le: '2026-12-03'
@@ -431,6 +462,7 @@ citations:
   fichiers:
   - dispositifs/prestations-familiales.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2017/1501147088CCM%20du%2026%2007%2017-V4%20DEF%20(1).pdf
+  sha256: 0434b09f9b787542264b900685d893a7b457c7f9fb509d79f722bd046683737a
   statut: verifie
   page_constatee: 2-3
   verifie_le: '2026-12-03'
@@ -443,6 +475,7 @@ citations:
   fichiers:
   - dispositifs/droits-enregistrement.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2011/ANNEXE-FISCALE-2012.pdf
+  sha256: f4bddc8932d5fc7c1598c161dc46f7f71bbc760aeeda0028c09ad37b286ec081
   statut: verifie
   page_constatee: 75 et 77 (pages imprimées 42 et 43)
   verifie_le: '2026-12-03'
@@ -456,6 +489,7 @@ citations:
   fichiers:
   - dispositifs/taxe-fonciere.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2011/ANNEXE-FISCALE-2012.pdf
+  sha256: f4bddc8932d5fc7c1598c161dc46f7f71bbc760aeeda0028c09ad37b286ec081
   statut: verifie
   page_constatee: 14-15 (note) ; 66-67 (art. 17, pages imprimées 34-35)
   verifie_le: '2026-12-03'
@@ -469,6 +503,7 @@ citations:
   fichiers:
   - dispositifs/droits-enregistrement.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2016/4-ANNEXE-FISCALE-2017.pdf
+  sha256: f83ecc8a20c3e55baa2b0dc50788290cb24efa1e01b24b98d5fa23cfaf109867
   statut: verifie
   page_constatee: 26-29 (pages imprimées 5-8)
   verifie_le: '2026-12-03'
@@ -482,6 +517,7 @@ citations:
   fichiers:
   - dispositifs/droits-enregistrement.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2016/4-ANNEXE-FISCALE-2017.pdf
+  sha256: f83ecc8a20c3e55baa2b0dc50788290cb24efa1e01b24b98d5fa23cfaf109867
   statut: verifie
   page_constatee: 34-37 (pages imprimées 13-16)
   verifie_le: '2026-12-03'
@@ -494,6 +530,7 @@ citations:
   fichiers:
   - dispositifs/droits-enregistrement.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2018/Annexe_fiscale_2019-1.pdf
+  sha256: f549ec8599c70d0aaf0f85a47cfa9b8d88c2cb703696e0f1671b78d2d6a36091
   statut: verifie
   page_constatee: 30 (page imprimée 6)
   verifie_le: '2026-12-03'
@@ -506,6 +543,7 @@ citations:
   fichiers:
   - dispositifs/droits-enregistrement.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2015/1429777206CCM_220415_Vf.pdf
+  sha256: 4b9590b921007ca42520d78a8ea74949cf496c38616ca89370e2b57fb416f22d
   statut: verifie
   page_constatee: '3'
   verifie_le: '2026-12-03'
@@ -518,6 +556,7 @@ citations:
   fichiers:
   - dispositifs/droits-enregistrement.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2020/Bareme_couts_matiere_enregistrement_actes.pdf
+  sha256: b53193f226fd7094155b5977e428de17523f17b76598efd11435c0f9f05fc62a
   statut: verifie
   page_constatee: '1'
   verifie_le: '2026-12-03'
@@ -530,6 +569,7 @@ citations:
   fichiers:
   - dispositifs/droits-enregistrement.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2022/DOCTRINE_FISCALE_2022.pdf
+  sha256: 21f9168964890aab056fdbbc09c499cc44b4b3d41fce113192f975c19f7f2c4a
   statut: verifie
   page_constatee: '349'
   verifie_le: '2026-12-03'
@@ -542,6 +582,7 @@ citations:
   fichiers:
   - dispositifs/droits-enregistrement.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2023/ANNEXE-1-ANNEXE-FISCALE.pdf
+  sha256: f3ea75ccb4a51525c5c2ca804af7fc80373631f8cfc16e213893ae80b196160a
   statut: verifie
   page_constatee: 25-27 (art. 2) ; 10 (note)
   verifie_le: '2026-12-03'
@@ -554,6 +595,7 @@ citations:
   fichiers:
   - dispositifs/taxe-fonciere.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2023/ANNEXE-1-ANNEXE-FISCALE.pdf
+  sha256: f3ea75ccb4a51525c5c2ca804af7fc80373631f8cfc16e213893ae80b196160a
   statut: verifie
   page_constatee: 34-37 (pages imprimées 12-15)
   verifie_le: '2026-12-03'
@@ -567,6 +609,7 @@ citations:
   fichiers:
   - dispositifs/taxe-fonciere.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2024/Annexe1-Annexe-Fiscale.pdf
+  sha256: d218c5dd9f52568239e6e5e76659e5628ddac81ac1d6f3ab28750b8bb54acd64
   statut: verifie
   page_constatee: 118-123 (pages imprimées 74-79) ; répartition du produit p. 113
   verifie_le: '2026-12-03'
@@ -581,6 +624,7 @@ citations:
   fichiers:
   - dispositifs/taxe-fonciere.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2025/Annexe-1-Annexe-Fiscale-2026.pdf
+  sha256: 389d981c6b7e46f1b42b13450149147a2bd5a81d51c2b06d5d67477b7f814765
   statut: verifie
   page_constatee: 13-14 (note) ; 75 (art. 16) ; 78-79 (art. 18) ; 119-123 (art. 34)
   verifie_le: '2026-12-03'
@@ -593,6 +637,7 @@ citations:
   fichiers:
   - dispositifs/taxe-fonciere.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2019/ANNEXE%20FISCALE%202020.pdf
+  sha256: 3301705be3b14f6490153aeb674abfc52eb75f355a56343b12b982c5fd186747
   statut: verifie
   page_constatee: 36-37 (pages imprimées 16-17)
   verifie_le: '2026-12-03'
@@ -605,6 +650,7 @@ citations:
   fichiers:
   - dispositifs/taxe-fonciere.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2021/An2022.pdf
+  sha256: 1c75d2ea9b7eb886791d044813ac784d5e352305c82206e01fafdf679be22acf
   statut: verifie
   page_constatee: 51-53 (pages imprimées 32-34)
   verifie_le: '2026-12-03'
@@ -619,6 +665,7 @@ citations:
   - dispositifs/taxe-fonciere.yml
   - dispositifs/droits-enregistrement.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2024/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
+  sha256: 582c758f869b790d212ccdc42f184dc41a8156dab5e07dcab867f0b61c63d991
   statut: verifie
   page_constatee: 36-43 (foncier) ; 55-62 (enregistrement)
   verifie_le: '2026-12-03'
@@ -633,6 +680,7 @@ citations:
   - dispositifs/taxe-fonciere.yml
   - dispositifs/droits-enregistrement.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2025/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+  sha256: 708b86d7165bfc748dbe133f17dd378a38a3a71448875396797ac64941ee2b2c
   statut: verifie
   page_constatee: 23-29 (foncier) ; 66, 70-78 (enregistrement)
   verifie_le: '2026-12-03'
@@ -659,6 +707,7 @@ citations:
   fichiers:
   - dispositifs/retraites.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/1999/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf
+  sha256: 05dd128bd5f85293c940374444001f6162ac3f1dcb343d31b920715b9931c978
   statut: verifie
   page_constatee: 14 (JO p. 718, art. 149-155) ; 15 (JO p. 719, art. 155 in fine-160)
   verifie_le: '2026-12-03'
@@ -674,6 +723,7 @@ citations:
   fichiers:
   - dispositifs/retraites.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2012/ordonnance_code_prevoyance_sociale_225.pdf
+  sha256: b14d3375a78d47c3a3e0de49ba3a4d72dcff33596e6608b5aa9fc66c340bd987
   statut: verifie
   page_constatee: 2-6
   verifie_le: '2026-12-03'
@@ -685,6 +735,7 @@ citations:
   fichiers:
   - dispositifs/retraites.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2021/GUIDE-ASSURE-SOCIAL.pdf
+  sha256: 8133f261a3ef93bbf46984241a342c9035d5aaeb12fa4514c074e29fe0cdaadd
   statut: verifie
   page_constatee: 21-26 ; 40-43
   verifie_le: '2026-12-03'
@@ -696,6 +747,7 @@ citations:
   fichiers:
   - dispositifs/retraites.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2022/ASSURANCE-VIEILLESSE-V2.pdf
+  sha256: c789e5c62f766cd4cfa43d3582ab0b359160141047bdf19a0022af9e0d496001
   statut: verifie
   page_constatee: 1
   verifie_le: '2026-12-03'
@@ -707,6 +759,7 @@ citations:
   fichiers:
   - dispositifs/retraites.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2012/1373647429Decret%20N_2012-303.pdf
+  sha256: fed1275df18fe235fe8d77465b49376aa45e0a201e3e7870f7dac8913d8750bf
   statut: verifie
   page_constatee: 1-4 ; 43 (art. 214)
   verifie_le: '2026-12-03'
@@ -720,6 +773,7 @@ citations:
   fichiers:
   - dispositifs/retraites.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2012/1373647016Decret%20N_2012-365.pdf
+  sha256: 3dd41caf9aadcc6a55ce17f762b41a6d8ce518ad08c67efff212173eaedc54a4
   statut: verifie
   page_constatee: 2-3 ; 7 ; 10
   verifie_le: '2026-12-03'
@@ -734,6 +788,7 @@ citations:
   fichiers:
   - dispositifs/retraites.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2012/1373646924Decret%20N_2012-652.pdf
+  sha256: fde5ea29b45f45c2cc1b9df7df8b9f7ec51df1bcb3a6c379402de4402bd2471a
   statut: verifie
   page_constatee: 2
   verifie_le: '2026-12-03'
@@ -746,6 +801,7 @@ citations:
   fichiers:
   - dispositifs/droits-accises.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2017/11-ANNEXE-FISCALE-2018.pdf
+  sha256: 5efdcc47b360b79c951ec73ba4e455deb4da254f4c9a48db04ed3eb65d51a031
   statut: verifie
   page_constatee: 7-8, 12 (note) ; 42 (art. 8) ; 45 (art. 9) ; 115-116 (art. 40)
   verifie_le: '2026-12-03'
@@ -759,6 +815,7 @@ citations:
   fichiers:
   - dispositifs/droits-accises.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2018/Annexe_fiscale_2019-1.pdf
+  sha256: f549ec8599c70d0aaf0f85a47cfa9b8d88c2cb703696e0f1671b78d2d6a36091
   statut: verifie
   page_constatee: 8 (note) ; 37 (art. 9) ; 38 (art. 10)
   verifie_le: '2026-12-03'
@@ -769,6 +826,7 @@ citations:
   fichiers:
   - dispositifs/droits-accises.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2019/ANNEXE%20FISCALE%202020.pdf
+  sha256: 3301705be3b14f6490153aeb674abfc52eb75f355a56343b12b982c5fd186747
   statut: verifie
   page_constatee: 8 (note) ; 49 (art. 14)
   verifie_le: '2026-12-03'
@@ -781,6 +839,7 @@ citations:
   fichiers:
   - dispositifs/droits-accises.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2021/An2022.pdf
+  sha256: 1c75d2ea9b7eb886791d044813ac784d5e352305c82206e01fafdf679be22acf
   statut: verifie
   page_constatee: 5 (note) ; 31 (art. 5, page imprimée 12)
   verifie_le: '2026-12-03'
@@ -791,6 +850,7 @@ citations:
   fichiers:
   - dispositifs/droits-accises.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2022/ANNEXE-1-ANNEXE-FISCALE-2023.pdf
+  sha256: 3708a3885105e2230b07089315c416e1109659d476e0ae825297410e7db614b9
   statut: verifie
   page_constatee: 8 (note) ; 18 (art. 4, page imprimée 4)
   verifie_le: '2026-12-03'
@@ -802,6 +862,7 @@ citations:
   fichiers:
   - dispositifs/droits-accises.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2023/ANNEXE-1-ANNEXE-FISCALE.pdf
+  sha256: f3ea75ccb4a51525c5c2ca804af7fc80373631f8cfc16e213893ae80b196160a
   statut: verifie
   page_constatee: 9-10 (note) ; 33 (art. 6) ; 39 (art. 8)
   verifie_le: '2026-12-03'
@@ -813,6 +874,7 @@ citations:
   fichiers:
   - dispositifs/droits-accises.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2024/Annexe1-Annexe-Fiscale.pdf
+  sha256: d218c5dd9f52568239e6e5e76659e5628ddac81ac1d6f3ab28750b8bb54acd64
   statut: verifie
   page_constatee: 8 (note) ; 85-87 (art. 19)
   verifie_le: '2026-12-03'
@@ -827,6 +889,7 @@ citations:
   fichiers:
   - dispositifs/droits-accises.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2025/Annexe-1-Annexe-Fiscale-2026.pdf
+  sha256: 389d981c6b7e46f1b42b13450149147a2bd5a81d51c2b06d5d67477b7f814765
   statut: verifie
   page_constatee: 11 (note) ; 100-101 (art. 26, pages imprimées 58-59)
   verifie_le: '2026-12-03'
@@ -840,6 +903,7 @@ citations:
   fichiers:
   - dispositifs/droits-accises.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2025/IMPOTS%20ET%20TAXES%20EN%20COTE%20D'IVOIRE%20.pdf
+  sha256: 708b86d7165bfc748dbe133f17dd378a38a3a71448875396797ac64941ee2b2c
   statut: verifie
   page_constatee: 52-56 ; 87 ; 94
   verifie_le: '2026-12-03'
@@ -851,6 +915,7 @@ citations:
   fichiers:
   - dispositifs/droits-accises.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2024/LE%20SYSTEME%20FISCAL%20IVOIRIEN.pdf
+  sha256: 582c758f869b790d212ccdc42f184dc41a8156dab5e07dcab867f0b61c63d991
   statut: verifie
   page_constatee: 53-55
   verifie_le: '2026-12-03'
