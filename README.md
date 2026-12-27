@@ -41,7 +41,7 @@ modifier et monte une première page (l'impôt sur le revenu).
 ### Installation
 
 ```bash
-uv sync            # tire le cœur ppg-core et ppg-core-uemoa
+uv sync            # tire le cœur ppg-core (zone UEMOA comprise : ppg_core.regions.uemoa)
 ```
 
 ### Build du site
