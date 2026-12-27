@@ -1611,7 +1611,11 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
 - [x] Fiche données CI migrée au schéma fiche-donnees/1 : roadmap#32 (fusionnée par roadmap), puis roadmap#35 (clés régionales
   afristat, phmecv, bceao de core#284 ; `schema:` activé, `check --strict` 0/0) — fusion par roadmap. Génériques manquants versés au
   fichier commun : core#283 (fusionnée). Six retours sur le schéma transmis à core par roadmap (v1.1).
-- [ ] Retirer le worktree `~/projets/public-policy-guides/roadmap-fiche-ci2` (branche `fiche-ci-schema`) après la fusion de roadmap#35.
+- [x] roadmap#35 fusionnée ; worktree `roadmap-fiche-ci2` retiré.
+- [x] GUI-21 : aucun commit local non poussé (27/12), signalé à roadmap.
+- [x] Manques de la fiche : roadmap#38 (licence PHMECV indécidable en ligne, MICS 2016 et EDS 2021 : producteurs et conditions du DDI).
+- [ ] Retirer le worktree `~/projets/public-policy-guides/roadmap-fiche-ci3` (branche `fiche-ci-manques`) après la fusion de roadmap#38.
+- [ ] Conditions UNICEF MICS (mics.unicef.org, 403 pour les automates) : à lire par navigateur humain.
 - [x] SOC-22 : cote-divoire#144 fusionnée (imports `ppg_core.regions.*`, dépendance `ppg-core-uemoa` retirée, sous-socle
   `../core/regions/uemoa`) ; sorties des annexes identiques ; core prévenu (retour : `ppg-agents --configure` ne retire pas l'ancien
   paquet de `.pi/settings.json` ni de `.claude/settings.local.json`, nettoyés à la main).
