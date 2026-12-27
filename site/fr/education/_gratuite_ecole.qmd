@@ -8,7 +8,7 @@ from IPython.display import Markdown
 disp = dispositif.charger(racine() / "dispositifs" / "gratuite-education-primaire.yml")
 ```
 
-La loi de 2015 rend l'école **obligatoire de 6 à 16 ans** et pose le principe de la **gratuité de l'enseignement public** [@loi-2015-635, art. 2-1]. Depuis janvier 2021, l'État et les collectivités locales prennent en charge les frais dits « COGES », auparavant perçus par les comités de gestion des établissements scolaires auprès des parents. S'y ajoutent des transferts en nature récurrents : distribution gratuite de **kits scolaires** à chaque rentrée, et approvisionnement des **cantines scolaires**.
+La loi de 2015 rend l'école **obligatoire de 6 à 16 ans** et charge l'État d'ouvrir progressivement, avant la fin de 2025, les écoles et les postes d'enseignants nécessaires ; elle ne dit rien de la gratuité [@loi-2015-635, art. 2-1 et 17-2]. Depuis janvier 2021, l'État et les collectivités locales prennent en charge les frais dits « COGES », auparavant perçus par les comités de gestion des établissements scolaires auprès des parents. S'y ajoutent des transferts en nature récurrents : distribution gratuite de **kits scolaires** à chaque rentrée, et approvisionnement des **cantines scolaires**.
 
 ## L'état du droit
 

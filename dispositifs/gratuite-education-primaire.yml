@@ -5,19 +5,20 @@
 id: gratuite-education-primaire
 titre: Gratuité de l'enseignement public et transferts en nature (frais d'inscription, kits scolaires, cantines)
 etapes:
-  - periode: école obligatoire et gratuite, loi de 2015
+  - periode: école obligatoire, loi de 2015
     nature: >
       La loi n° 2015-635 du 17 septembre 2015 modifiant la loi n° 95-696 du 7 septembre 1995 relative à
       l'enseignement rend l'école obligatoire pour tout enfant ivoirien ou résidant en Côte d'Ivoire des
-      deux sexes âgé de 6 à 16 ans, et pose le principe de la gratuité de l'enseignement public. Texte lu
-      au Journal officiel (« la scolarisation est obligatoire pour tous les enfants des deux sexes âgés de
-      six à seize ans ») ; la loi ne fixe aucun montant.
+      deux sexes âgé de 6 à 16 ans (art. 2-1 : « la scolarisation est obligatoire pour tous les enfants des
+      deux sexes âgés de six à seize ans ») et charge l'État de mettre progressivement en place les
+      infrastructures et les enseignants nécessaires avant la fin de 2025 (art. 17-2). Texte lu au Journal
+      officiel en entier (art. 1 à 4) : la loi ne dit rien de la gratuité et ne fixe aucun montant.
     date_effet: "2015-09-17"
     rupture: true
     statut: verifie
     textes:
       - titre: "Loi n° 2015-635 du 17 septembre 2015 portant modification de la loi n° 95-696 du 7 septembre 1995 relative à l'enseignement"
-        article: "art. 2-1"
+        article: "art. 2-1, 17-2"
         jo: "JORCI n° 15 du 25 septembre 2015, p. 153-154"
         url: http://web.archive.org/web/20240408032556id_/https://www.enseignement.gouv.ci/files/Loi2015enseignementobligatoire.pdf
         lecture: "scan OCR ; corpus JO cote_ivoire-2015-02 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2015/Loi2015enseignementobligatoire.pdf)"
