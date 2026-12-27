@@ -5,6 +5,12 @@
 Index des points encore ouverts. Les renvois se font par **titre de section** (§ « … »), jamais par numéro de ligne
 (périmés à chaque insertion ; corrigé le 26/12) ; la section citée donne le détail.
 
+- **Veille données (demande de l'auteur, 27/12)** : proposition `docs/notes/veille-donnees-proposition.md` (emplacement
+  à trancher, Q-veille : recommandé A, fiches par pays dans roadmap à côté de `demandes-donnees.yml`) ; pilote
+  `docs/notes/paysage-donnees-ci.yml`. Objectif de l'auteur : par enquête, la plus brute, la plus accessible
+  (redistribuable dans l'app ouverte, sinon chemin le plus simple), la plus complète. Reports : loi 2013-537/2020-950,
+  licences PHMECV/EPAM/MICS/DHS, convention du centre de calcul ANStat ; clause BM « no upstream research » à examiner.
+  **Décision 2 (27/12) : oui** : envoi groupé aux tiers après la visio TaxIneQ, par l'auteur (relations et roadmap prévenues).
 - [x] **Fait (25/12, décision B de l'utilisateur)** — impôt sur le revenu 1989-1992 tiré de SM/96/276 (`ci-ir-personnes-1989-1992` :
   55,2 / 60,5 / 53,9 / 56,4, PIB du même document 3 112,8 / 2 939,3 / 2 960,0 / 2 952,1), 1987-1988 de SM/92/224
   (`ci-its-cns-igr-1987-1988`) ; `ci-its-cns-igr-1987-1991` gardé en contrôle (non tracé) ; rupture déplacée en 1989.
