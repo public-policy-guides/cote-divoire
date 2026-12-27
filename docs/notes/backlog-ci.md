@@ -802,9 +802,9 @@ changes » en impôts directs (SM/89/230). Reste :
 `ihpc-bceao-ci` (`ci-ipc`) au 2025-03-19, `recettes-tofe-bceao-ci` (`ci-tofe-recettes`) et
 `recettes-fiscales-tofe-bceao-ci` (`ci-recettes-fiscales`) au 2026-11-27 (export EDEN direct, partiel
 2018-2022, que le cache reprend). Contrôle : `uv run --project ../../socle-socio-fiscal ppg-pivots --status`.
-- [ ] `depenses-tofe-bceao-ci` « en retard » sur l'export du 2026-11-27 : 2022 = 9 666,3 contre 9 666,4
+- [x] *(périmé : pivots TOFE au millésime EDEN 2026-12-26, 1960-2025, commit 1f72d0e, Q114 a)* `depenses-tofe-bceao-ci` « en retard » sur l'export du 2026-11-27 : 2022 = 9 666,3 contre 9 666,4
   (arrondi) ; rester au 2025-03-19 (épingler le partiel retirerait 1960-2017 et 2023-2024 du contrôle).
-- [ ] `ci-tofe-recettes` et `ci-recettes-fiscales` s'arrêtent en 2022 ; le miroir 2025-03-19 va à 2024
+- [x] *(périmé, GUI-63 : caches prolongés à 2025 par l'export EDEN direct du 2026-12-26, 1f72d0e ; ratios 1990-2024 ; vérifié le 27/12)* `ci-tofe-recettes` et `ci-recettes-fiscales` s'arrêtent en 2022 ; le miroir 2025-03-19 va à 2024
   (R1 2023-2024, recettes fiscales 2023 = 6 508,0) : prolonger le cache le jour où une page l'emploie.
 
 ## Convention de date
