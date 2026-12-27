@@ -36,7 +36,7 @@ correction ou un point daté du backlog.
 
 - **Données d'enquêtes** : avant tout choix de lot, établir la généalogie (producteur, diffuseurs, versions, retraitements,
   liste officielle des fichiers contre fichiers détenus, horodatages internes, programmes) ; partir du lot le plus en amont et
-  dire ce qui manque (notes `env-2015-genealogie.md`, `enquetes-genealogie.md`).
+  dire ce qui manque (notes privées : `roadmap/docs/notes/donnees/cote-divoire/`).
 - **Séries compilées** (WDI, WEO, OCDE, DBnomics) : les rapprocher des documents d'origine pour dater leurs bases et leurs
   raccords (WDI 1990-1995 = ancienne base du FMI) ; ne jamais raccorder deux bases sans le dire.
 

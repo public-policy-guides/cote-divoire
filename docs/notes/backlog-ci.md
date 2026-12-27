@@ -5,12 +5,17 @@
 Index des points encore ouverts. Les renvois se font par **titre de section** (§ « … »), jamais par numéro de ligne
 (périmés à chaque insertion ; corrigé le 26/12) ; la section citée donne le détail.
 
-- **Veille données (demande de l'auteur, 27/12)** : proposition `docs/notes/veille-donnees-proposition.md` (emplacement
-  à trancher, Q-veille : recommandé A, fiches par pays dans roadmap à côté de `demandes-donnees.yml`) ; pilote
-  `docs/notes/paysage-donnees-ci.yml`. Objectif de l'auteur : par enquête, la plus brute, la plus accessible
-  (redistribuable dans l'app ouverte, sinon chemin le plus simple), la plus complète. Reports : loi 2013-537/2020-950,
-  licences PHMECV/EPAM/MICS/DHS, convention du centre de calcul ANStat ; clause BM « no upstream research » à examiner.
-  **Décision 2 (27/12) : oui** : envoi groupé aux tiers après la visio TaxIneQ, par l'auteur (relations et roadmap prévenues).
+- **Données d'enquête : notes déplacées dans le dépôt privé roadmap (décision 3 b de l'auteur, 27/12)** :
+  `roadmap/docs/notes/donnees/cote-divoire/` (généalogie des lots EHCVM, EPAM, ENV 2015 ; choix du lot ; note pour la réunion
+  TaxIneQ ; fiche pilote `paysage-donnees-ci.yml` ; contenu livré → microsimulation). Motif : clause de la Banque mondiale
+  (« no reverse engineering or "upstream research" into the sources of the data ») ; lecture de l'auteur : elle vise
+  l'anonymat, mais prudence. Aucune analyse de lot dans ce dépôt public ; l'historique git antérieur n'est pas purgé (purge =
+  réécriture d'historique, accord requis). Suivi et reports de ces notes : là-bas.
+- **Veille données (demande de l'auteur, 27/12)** : proposition `docs/notes/veille-donnees-proposition.md` (emplacement :
+  Q-veille, recommandé A = roadmap, de fait amorcé par la décision 3 b). Objectif de l'auteur : par enquête, la plus brute,
+  la plus accessible (redistribuable dans l'app ouverte, sinon chemin le plus simple), la plus complète ; contenu livré et
+  histoire de chaque version (reversements LIS, BM…), conditions d'accès citées ; surtout : ce que le contenu permet dans la
+  microsimulation. **Décision 2 (27/12) : oui** : envoi groupé aux tiers après la visio TaxIneQ, par l'auteur.
 - [x] **Fait (25/12, décision B de l'utilisateur)** — impôt sur le revenu 1989-1992 tiré de SM/96/276 (`ci-ir-personnes-1989-1992` :
   55,2 / 60,5 / 53,9 / 56,4, PIB du même document 3 112,8 / 2 939,3 / 2 960,0 / 2 952,1), 1987-1988 de SM/92/224
   (`ci-its-cns-igr-1987-1988`) ; `ci-its-cns-igr-1987-1991` gardé en contrôle (non tracé) ; rupture déplacée en 1989.
@@ -22,27 +27,9 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 - [x] **Fait (25/12)** : relevés TVA 1986-1996 (`ci-tva-1986-1988`, `-1987-1991`, `-1989-1992`, `-1993`, `-1994-1996`) réécrits en
   `composantes:` (core #169, socle monté à 3065b4a) ; `valeur` gardée en contrôle de la somme ; valeurs et golden inchangés,
   colonne `source` du cache complétée par « somme de : … ».
-- **ENV 2015 : feu vert reçu (Q36 = a, 26/12)** ; note `docs/notes/env-2015-choix-du-lot.md` (option C recommandée : AFD
-  `baseindividu.apure` + `pauv` pour poids et agrégat, WB en contrôle, LIS en oracle ; P0 46,34 % recalculé et vérifié) transmise à
-  roadmap. **Q44 reportée (26/12), puis rouverte** avec la règle de l'auteur (remonter aux données brutes les plus en amont,
-  enquêter sur leur histoire avant tout choix de lot) : `docs/notes/env-2015-genealogie.md` (amont = bases apurées INS de mai
-  2015, en partie dans le dossier « AFD » ; diffusion officielle = lot « WB », 36/38 fichiers ; manquent `Section M`,
-  `weight_original`, `aliment_apureT`…). PROVENANCE.md corrigé par roadmap (Q45 = a) ; recherche de `Section M` /
-  `aliment_apureT` / `weight_original` sans solliciter personne confiée à roadmap (Q47 = a), puis demandes rédigées par
-  relations, envoyées par l'auteur. Q44 reste reportée. **Décision de l'auteur (26/12) : attendre la visio TaxIneQ** ;
-  ensuite, envoi groupé des demandes aux tiers (ANStat, BM, TaxIneQ ; accès au catalogue ANStat joint), par l'auteur.
-- **Généalogie EHCVM 2018/2021 et EPAM 1985-1988 (26/12)** : `docs/notes/enquetes-genealogie.md`. Lots détenus = diffusion
-  complète de la Banque mondiale, dernière version, extraits identiques aux archives (revérifié sur `ehcvm_menage` 2021) ;
-  aucun n'est l'amont absolu. Reports : (1) cohérence des fichiers construits `ehcvm_*` avec les sections remplacées (7 en
-  2018 v03, 15 en 2021 v02) ; (2) 898 lignes de `ehcvm_menage` 2021 sans grappe ni ménage, absentes de `ehcvm_welfare` ;
-  (3) catalogues ANStat : nada.anstat.ci hors DNS (copie Wayback 12/2025 sans ENV ni EHCVM), centre de calcul 403, à
-  ouvrir dans un navigateur ; UEMOA (n° 45, 61 : connexion) ; compléments du 26/12 dans les deux notes (EPAM : F02BN =
-  renommage probable ; 898 lignes : explication confirmée le 26/12 (702 non remplis + 196 fiches de s14b_me seules) ; ehcvm_* non périmés sur composition, revenus et
-  emplois non testés ; ENV : apure01 endommagé au-delà de la ligne 4 532, H2 et identifiant_H1 = produits TaxIneQ 2017) ; (4) avec accord (envoi à un tiers) :
-  demander à l'ANStat ou à la BM les bases NSU et PRIX 2018, les programmes de construction des `ehcvm_*` et les notes de
-  version ; (5) EPAM : `cot22.pdf`, `CIFRINFO.pdf` pour l'énigme `F02BN` et les agrégats (Oh et Venkataraman, 1992). Historique : (message du 25/12) : ENV 2015, lots bruts AFD, LIS et WB copiés en lecture seule dans
-  ~/data/cote_d_ivoire/env/2015/ (SHA256SUMS, PROVENANCE.md) ; Q36 (défaut le 30/12) : comparer les lots et proposer le lot de
-  référence (fichier alimentation absent). Ne pas commencer avant le feu vert.
+- **ENV 2015 (Q44) et généalogie EHCVM/EPAM** : détail et reports dans le dépôt privé (ci-dessus). Q44 attend l'auteur
+  (recommandé : B, bases apurées INS de mai 2015 + `pauv`, pour l'analyse, sous réserve de la visio TaxIneQ) ; envoi groupé des
+  demandes aux tiers après la visio, par l'auteur.
 - [x] **Fait (26/12, PR #94)** : TVA OCDE 1997-2025 (Q42 = A) et ITS OCDE 2002-2025 (Q43 = A, remplace la DGI 2015-2019
   gardée en contrôle) branchés par `ppg-sdmx` (core #170 ; fiches data/sdmx/, millésime 2026-11-24), PIB base 2015 par
   `pib_segments`, ruptures TVA 1997 et 2005, IR 2002 ; textes et légendes mis à jour ; clé `ocde2022rsa` ; golden.
