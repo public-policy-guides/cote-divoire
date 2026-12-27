@@ -1118,6 +1118,148 @@ citations:
   verifie_le: '2026-12-27'
   note: Scan à couche texte dégradée ; articles lus sur l'image des pages (120 dpi). Pas de date d'effet dans le décret.
 
+# --- Niveau 2, lot 3 (27/12/2026, Q180 a) : copies officielles ou institutionnelles collectées (ppg-capture) ou déjà
+#     au corpus west-africa ; chaque citation relue sur la copie.
+- jo: 'Rapport du Fonds mondial (Bureau de l''Inspecteur général) — hors JO'
+  texte_cite: 'Fonds mondial, BIG, rapport d''audit GF-OIG-23-018, Côte d''Ivoire, 4 décembre 2023 — « 15.9 million and 18.5 million of LLINs distributed respectively in 2018 and 2021 » (note 23)'
+  url: 'https://www.theglobalfund.org/media/13520/oig_gf-oig-23-018_report_en.pdf'
+  fichiers:
+  - dispositifs/moustiquaires-milda.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/fonds-mondial/gf-oig-23-018.pdf
+  sha256: c6dadbb4001a6bea9618deb3e6ce26340cba40ba7ac9c9af477e471e7f14c014
+  statut: verifie
+  page_constatee: '13'
+  verifie_le: '2026-12-27'
+- jo: 'Page du PNLP (ministère de la Santé), archivée par Internet Archive le 13/03/2024 — hors JO'
+  texte_cite: 'PNLP, « Fin de la campagne de distribution gratuite des moustiquaires en Côte d''Ivoire » — « dix neuf millions (19.000.000) de moustiquaires à un peu plus de vingt six millions (26.000.000) d''habitants »'
+  url: 'http://web.archive.org/web/20240313033717/https://www.pnlpcotedivoire.org/article-detail/8/82/fin-de-la-campagne-de-distribution-gratuite-des-moustiquaires-en-cote-d-ivoire'
+  fichiers:
+  - dispositifs/moustiquaires-milda.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2021/pnlp-fin-campagne-milda-2021.html
+  sha256: 33eb5936b1d962258de1181eb7a1da33646ca33da48bc58c7bae471bd6c13ffd
+  statut: verifie
+  page_constatee: 'page HTML'
+  verifie_le: '2026-12-27'
+  note: 'Capture ppg-capture du 27/12/2026 (version archivée).'
+- jo: 'Document du Fonds mondial, archivé par Internet Archive le 03/07/2021 — hors JO'
+  texte_cite: 'Fonds mondial, Pooled Procurement Mechanism Reference Pricing: LLINs, Q2 2021 — standard 1,89 à 2,69 USD ; PBO 2,65 à 3,37 USD selon la dimension'
+  url: 'http://web.archive.org/web/20210703071015/https://www.theglobalfund.org/media/5861/psm_llinreferenceprices_table_en.pdf'
+  fichiers:
+  - dispositifs/moustiquaires-milda.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2021/gf-ppm-llin-reference-prices-q2-2021.pdf
+  sha256: 90327a0ffa9c2c44540fd62e3d390b61a9854597554387deb5f21765b5c901cb
+  statut: verifie
+  page_constatee: '1'
+  verifie_le: '2026-12-27'
+- jo: 'Rapport de la Banque mondiale — hors JO'
+  texte_cite: 'Banque mondiale, ICR du PEJEDEC (P122546), 29 juin 2021 — « The jobs were paid FCFA 2,500 (approximately $5) per workday »'
+  url: 'http://documents.worldbank.org/curated/en/695651626689625495/pdf/Cote-dIvoire-Emergency-Youth-Employment-and-Skills-Development-Project.pdf'
+  fichiers:
+  - dispositifs/travaux-himo.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/banque-mondiale/bm_P122546_PEJEDEC_ICR_2021.pdf
+  sha256: d4e36642ce82cb6889dafd9624eb1822edb9406d09126874acf5ca6d29cd0b4c
+  statut: verifie
+  page_constatee: '23'
+  verifie_le: '2026-12-27'
+  note: 'Page 23 du PDF (page imprimée 18, note 20).'
+- jo: 'Note de l''unité de coordination du projet (UCP-PEJEDEC) — hors JO'
+  texte_cite: 'UCP-PEJEDEC, Résultats à court terme — THIMO, note de politique — « 55 000 FCFA par mois »'
+  url: 'http://www.pejedec.org/content/download/policy_note_thimo_pejedec_pdf.pdf'
+  fichiers:
+  - dispositifs/travaux-himo.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/pejedec/pejedec_policy_note_thimo.pdf
+  sha256: 1a66b8ca55420f2f3d85b7471115317ce3f6ae6f2f102b4386ac34ce4eb6c7b5
+  statut: verifie
+  page_constatee: '3'
+  verifie_le: '2026-12-27'
+- jo: 'Rapport de la Banque mondiale — hors JO'
+  texte_cite: 'Banque mondiale, rapport 13115-CI, 7 juin 1994 — réforme de la TVA de janvier 1994 : « eliminated the top rate of 35 percent and reduced the standard VAT rate from 25 to 20 percent »'
+  url: 'https://documents1.worldbank.org/curated/en/794961468244804646/pdf/multi-page.pdf'
+  fichiers:
+  - dispositifs/tva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/historique/bm-1994-13115-ci-cas.pdf
+  sha256: 901165c60b77db8a2c0d410eb21eeb7707e18d48b34ee87e8eb10f1d2770ca88
+  statut: verifie
+  page_constatee: '11'
+  verifie_le: '2026-12-27'
+- jo: 'Rapport du FMI — hors JO'
+  texte_cite: 'FMI, SCR 98/46, Summary of the Tax System as of December 31, 1997, 5.1.1 VAT — taux normal 20 %, taux réduit 11 %'
+  url: 'https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf'
+  fichiers:
+  - dispositifs/tva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/historique/fmi-cr-98-46-selected-issues.pdf
+  sha256: 719b8d9670277ebeb0f97fd0d9cfb27f6b6eb5c6dbc50c8ed2428313f23186ed
+  statut: verifie
+  page_constatee: '46'
+  verifie_le: '2026-12-27'
+  note: 'Scan pivoté ; page lue sur OCR tesseract le 27/12/2026.'
+- jo: 'JORCI n° 26 du 28 juin 2001 (copie du ministère des Finances)'
+  texte_cite: 'Loi n° 2001-338 du 14 juin 2001 portant Budget de l''État pour 2001, annexe fiscale, art. 6 — « Adoption du taux unique » : « taux de 20 % sur une base hors taxe »'
+  url: 'https://finances.gouv.ci/lois-des-finances/category/175-2001?download=16'
+  fichiers:
+  - dispositifs/tva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/historique/jo-2001-26-loi-2001-338-lf-2001.pdf
+  sha256: b84588c3727a7e6c94dd27a248602aac8f2a1eba2f32ba67c8257a8a3d58aa97
+  statut: verifie
+  page_constatee: '8'
+  verifie_le: '2026-12-27'
+  note: 'Scan ; page lue sur OCR tesseract le 27/12/2026.'
+- jo: 'JORCI numéro spécial du 16 avril 2009 (copie tierce, fichier-pdf.fr)'
+  texte_cite: 'Annexe fiscale à l''ordonnance n° 2008-381 du 18 décembre 2008 (budget 2009), art. 2 — art. 359 du CGI complété : taux « réduit à 9% » pour le lait et les pâtes alimentaires à base de semoule de blé dur à 100 % ; art. 382 complété'
+  url: 'https://www.fichier-pdf.fr/2015/09/08/rci-annexe-fiscale-2009/'
+  fichiers:
+  - dispositifs/tva.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2009/rci-annexe-fiscale-2009.pdf
+  sha256: 205bb5deb0daf887e5d818127e37a80859db1a6bdee9ac5092210b10949d1442
+  statut: verifie
+  page_constatee: '5'
+  verifie_le: '2026-12-27'
+  note: 'Copie tierce du fascicule (hébergeur fichier-pdf.fr) ; couche texte du producteur. Capture du 27/12/2026.'
+- jo: 'Code général des impôts, version HTML de la DGI (édition 2026) — hors JO'
+  texte_cite: 'CGI 2026, art. 411 (ord. n° 2025-406 du 18 juin 2025, art. 1) — part de la TSU affectée au secteur de l''électricité : 20 F/l super et essence auto, 5 F/l gas-oil, 20 F/kg DDO et fuel-oils ; « entrent en vigueur a compter du 1er juillet 2025 »'
+  url: 'https://dgi.cgici.com/V2026/page-118.html'
+  fichiers:
+  - dispositifs/droits-accises.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2026/cgi-v2026-page-118-art-411.html
+  sha256: e0a3f017936ffab67a0acab1edf3bf16b828cb23ae3fd23351ca8776480f1f6d
+  statut: verifie
+  page_constatee: 'art. 411'
+  verifie_le: '2026-12-27'
+  note: 'Capture ppg-capture du 27/12/2026.'
+- jo: 'Portail officiel du Programme social du gouvernement (psgouv.ci) — hors JO'
+  texte_cite: 'PSGouv, « Gratuité ciblée des soins » — prestations aux femmes enceintes (CPN/CPON, accouchements, césariennes, paludisme grave) et aux enfants de 0 à 5 ans ; tableau des actes pris en charge 2022-2024 (1 588 658 accouchements et césariennes, 14 271 paludismes graves…)'
+  url: 'https://psgouv.ci/v2/welcome/details_sous_menu/gratuit-cible-des-soins297'
+  fichiers:
+  - dispositifs/gratuite-ciblee-soins.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2024/psgouv-gratuite-ciblee-soins.html
+  sha256: 30fde719068e75a27b3cd73c32e9f5a7d68e76cf6b88e22453bde26d671a3d44
+  statut: verifie
+  page_constatee: 'page HTML'
+  verifie_le: '2026-12-27'
+  note: 'Accès direct refusé (HTTP 403) ; capture par la voie de repli de ppg-capture le 27/12/2026.'
+- jo: 'Site de l''UGP Filets sociaux (ministère de la Solidarité) — hors JO'
+  texte_cite: 'UGP Filets sociaux, « Lutte contre le Coronavirus : le Gouvernement accorde des transferts monétaires de 25 000 F CFA à des ménages vulnérables », 4 mai 2020 — « transferts monétaires mensuels d''un montant de 25 000 F CFA […] sur une période de trois (03) mois ; soit un montant cumulé de 75 000 F CFA »'
+  url: 'https://filetsociaux-ci.org/lutte-contre-le-coronavirus-le-gouvernement-accorde-des-transferts-monetaires-de-25-000-f-cfa-a-des-menages-vulnerables/'
+  fichiers:
+  - dispositifs/soutien-covid-19.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2020/filetsociaux-covid-transferts-25000.html
+  sha256: 167d20fe3b98f1c0b1637c942f52c9b0d9eb7d998df81c107259fa81efc06e91
+  statut: verifie
+  page_constatee: 'page HTML'
+  verifie_le: '2026-12-27'
+  note: 'Capture ppg-capture du 27/12/2026.'
+- jo: 'Jeu de données du MENA sur data.gouv.ci — hors JO'
+  texte_cite: 'data.gouv.ci, « Informations sur le renouvellement des bourses scolaires » (MENA) — demi-bourse 18 000 F/an, bourse entière 36 000 F/an ; seuils de moyenne 11 / 12 (1er cycle) et 10 / 11 (2e cycle)'
+  url: 'https://data.gouv.ci/data-fair/api/v1/datasets/informations-sur-le-renouvellement-des-bourses-scolaires/lines?size=100&format=csv'
+  fichiers:
+  - dispositifs/bourses-scolaires.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2021/data-gouv-ci-renouvellement-bourses-scolaires.csv
+  sha256: 63ec0dc06630bf11a95b1da0942c35cc5444db317a48bdc21ea514f9cfb429c7
+  statut: verifie
+  page_constatee: 'CSV, 4 lignes'
+  verifie_le: '2026-12-27'
+  note: 'Capture ppg-capture du 27/12/2026. C''est cette copie qui prouve le barème (la DPPD-PAP n''en porte que la ligne de crédit).'
+
 # Sources consultées en HTML (retraites, accises), sans PDF dans le corpus (citées par URL dans les dispositifs) :
 # - CGI, version HTML DGI 2026 (dgi.cgici.com/V2026/page-113, 114, 116, 124, 250, 284.html) : art. 403-408 (TSU),
 #   418-419 (taux en vigueur et versions 2022-2024 ; notes d'historique citant notamment la loi n° 2014-861, l'ord.

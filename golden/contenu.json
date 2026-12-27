@@ -151,11 +151,11 @@
    ]
   },
   "fr/fiscalite/_droits_accises.html": {
-   "empreinte": "c960f3dd664586ee5ed2329c49b5083c018db59b",
-   "empreinte_cellules": "a468974ac81a561d419c207cbad41e10e34076eb",
+   "empreinte": "ab8059adfaed504ef8bebcf0e3ea775398fc62b7",
+   "empreinte_cellules": "ac259d7f3f31ffdad833c5661b1c88b38db0e111",
    "empreinte_titres": "2ba8ac889a6537b7e138f8de4544cd619aad7aa2",
    "figures": 0,
-   "mots_prose": 1656,
+   "mots_prose": 1645,
    "n_cellules": 272,
    "titres": [
     "Table des matières",
@@ -503,8 +503,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "a289e18d9b5674b5c9447629b6c709efa25b4650",
-   "empreinte_cellules": "c49d9e9d3e007765e8ec865f1d0f42a0770a5143",
+   "empreinte": "0d0700faeba71d65ae62fdee585462dbbb16c39c",
+   "empreinte_cellules": "b8275d900540605afb3f46f51e2a9521443b226d",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,
