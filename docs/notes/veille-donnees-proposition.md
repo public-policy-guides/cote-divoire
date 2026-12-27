@@ -2,14 +2,14 @@
 
 Demande de l'auteur (27/12) : organiser et stocker une veille sur les données, par pays, avec la situation générale
 (système statistique, organismes, conditions d'utilisation, etc.). Pilote : Côte d'Ivoire
-(`docs/notes/paysage-donnees-ci.yml`). Statut : **proposition, emplacement à trancher par l'auteur** (Q-veille).
+(`roadmap/docs/notes/donnees/cote-divoire/paysage-donnees-ci.yml`, dépôt privé depuis la décision 3 b du 27/12). Statut : **proposition, emplacement à trancher par l'auteur** (Q-veille).
 
 ## 1. Ce qui existe déjà (ne pas doubler)
 
 | Où | Contenu | Limite |
 |---|---|---|
 | roadmap, `docs/notes/demandes-donnees.yml` (+ rendus `demandes-donnees*.md`, `etat-des-lieux-instituts*.md`) | registre tous pays des **données manquantes** : demandes (classe 1-4, statut, procédure), instituts (ce que nous avons, question aux coauteurs, correspondance sans noms) | centré sur ce qui **manque** ; rien sur le système statistique, la loi, les catalogues en tant que tels, les conditions générales d'accès |
-| dépôts-pays, `docs/notes/enquetes-genealogie.md`, `env-2015-genealogie.md`… | généalogie détaillée des lots d'enquête détenus | prose, une enquête à la fois, pas de vue d'ensemble |
+| dépôts-pays (pour la CI : déplacées dans roadmap, privé, le 27/12), notes de généalogie des enquêtes | généalogie détaillée des lots d'enquête détenus | prose, une enquête à la fois, pas de vue d'ensemble |
 | `~/data/MANIFEST.yml`, `PROVENANCE.md`, `SHA256SUMS` | ce qui est détenu sous `~/data`, provenance | rien sur ce qui existe ailleurs ni sur les droits |
 | relations, `~/relations-donnees/instituts/etat-des-lieux.md` (hors git) | contacts nominatifs | confidentiel, jamais dans git |
 
@@ -22,7 +22,15 @@ Microdata Library de la Banque mondiale, LIS, DHS, MICS, AFRISTAT, ERF…), déc
 **Objectif fixé par l'auteur (27/12)** : pour chaque enquête, trois choix, distincts s'il le faut :
 (1) la version **la plus brute** (en amont) ; (2) la **plus accessible** : redistribuable dans l'application ouverte
 si elle est accessible à tous, sinon le chemin le plus simple pour l'obtenir ; (3) la **plus complète**, pour l'analyse
-la plus poussée. D'où, par diffusion, les champs `redistribution` (clause de licence citée) et `chemin_le_plus_simple`,
+la plus poussée.
+
+**Complément de l'auteur (27/12)** : pour chaque jeu, consigner aussi **ce qu'il contient** et **son histoire** : les
+données nationales sont souvent retravaillées puis reversées à des organismes tiers (harmonisations LIS, ERF, Banque
+mondiale, OCDE/PARIS21…), chaque version ayant ses propres **conditions d'accès**, à relever avec soin (clause citée,
+URL, date de lecture). D'où, par enquête, une `lignee` : liste des versions (brute, apurée, diffusée, harmonisée,
+dérivée), chacune avec `parent`, `produit_par`, `date`, `detenteur`, `contenu` (unités, sections, effectifs, variables
+clés, ce qui manque), `conditions` (classe, licence, redistribution + clause, procédure, chemin le plus simple) et
+`lot_detenu` le cas échéant. D'où, par diffusion, les champs `redistribution` (clause de licence citée) et `chemin_le_plus_simple`,
 et par enquête un bloc `choix: {plus_brute, plus_accessible, plus_complete}`.
 
 `pays`, `releve_le` ; `systeme_statistique` (organisme central : statut, tutelle, texte de création, prédécesseurs ; loi
@@ -64,7 +72,7 @@ pays restent rédactrices de leur fiche (par PR dans roadmap), roadmap tient le 
 
 ## 5. Retour du pilote Côte d'Ivoire (27/12)
 
-Fiche `docs/notes/paysage-donnees-ci.yml` (sous-agent documentaliste, relue) : 8 catalogues, 6 enquêtes (EHCVM 2018 et
+Fiche `paysage-donnees-ci.yml` (désormais dans roadmap, privé ; sous-agent documentaliste, relue) : 8 catalogues, 6 enquêtes (EHCVM 2018 et
 2021, EPAM, ENV 2015 avec choix établis ; EDS 2021, MICS 2016 sans lot détenu). Faits clés vérifiés : Microdata Library
 de la Banque mondiale, EHCVM 2018 (cat. 4292) et 2021 (cat. 6273) en « Public use data files » ; **redistribution
 interdite sans accord écrit** ; clause « no upstream research into the sources of the data » (portée pour nos notes de
