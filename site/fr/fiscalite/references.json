@@ -781,6 +781,76 @@
       "title-short": "Arrêté n° 698 A du 31 octobre 1918"
     },
     {
+      "id": "ci-arrete-capitation-1911-mai",
+      "type": "legislation",
+      "title": "Arrêté n° 337 ter du 8 mai 1911 fixant le taux de l'impôt de capitation par cercle pour l'année 1912",
+      "author": [
+        {
+          "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+        }
+      ],
+      "container-title": "Journal officiel de la Côte d'Ivoire",
+      "issued": {
+        "date-parts": [
+          [
+            1911
+          ]
+        ]
+      },
+      "page": "226",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358499r/f14.item",
+      "note": "Connu par la table chronologique du JOCI de 1911, p. X (Gallica, vue 14 ; série cb32802066f ; OCR) : « 8 mai. 337 ter. — Arrêté fixant le taux de l'impôt de capitation par Cercle pour l'année 1912 … 226 ». Le fascicule qui porte la p. 226 n'est pas numérisé : texte et taux non lus.",
+      "title-short": "Arrêté n° 337 ter du 8 mai 1911"
+    },
+    {
+      "id": "ci-arrete-roles-capitation-1917",
+      "type": "legislation",
+      "title": "Arrêté n° 652 A du 16 août 1917 portant approbation de 57 rôles de l'impôt de capitation, exercice 1917",
+      "author": [
+        {
+          "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+        }
+      ],
+      "container-title": "Journal officiel de la Côte d'Ivoire",
+      "issued": {
+        "date-parts": [
+          [
+            1917,
+            8,
+            31
+          ]
+        ]
+      },
+      "page": "345",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358607h/f3.item",
+      "note": "Signé M. Lapalud, LG p. i., Bingerville, 16 août 1917. JOCI du 31 août 1917, p. 345 (Gallica, vue 3 ; série cb32802066f). Vise « l'arrêté du 22 octobre 1915 fixant le taux de l'impôt de capitation pour l'année 1916, dont les dispositions sont maintenues pour l'année 1917 ». Lu à l'image.",
+      "title-short": "Arrêté n° 652 A du 16 août 1917"
+    },
+    {
+      "id": "ci-arrete-impot-personnel-1919",
+      "type": "legislation",
+      "title": "Arrêté n° 1073 A du 18 décembre 1919 fixant le taux de l'impôt personnel indigène pour l'année 1920",
+      "author": [
+        {
+          "literal": "Lieutenant-gouverneur de la Côte d'Ivoire"
+        }
+      ],
+      "container-title": "Journal officiel de la Côte d'Ivoire",
+      "issued": {
+        "date-parts": [
+          [
+            1920,
+            1,
+            15
+          ]
+        ]
+      },
+      "page": "24-26",
+      "URL": "https://gallica.bnf.fr/ark:/12148/bd6t5358584t/f54.item",
+      "note": "Signé R. Antonetti, Bingerville, 18 décembre 1919. JOCI du 15 janvier 1920, p. 24-26 (Gallica, vues 54-56 ; série cb32802066f). Abroge, en ce qu'ils fixent le taux, les arrêtés des 22 octobre 1915 et 30 novembre 1917. Approuvé par arrêté du GG du 31 décembre 1919. Lu à l'image.",
+      "title-short": "Arrêté n° 1073 A du 18 décembre 1919"
+    },
+    {
       "id": "ci-arrete-roles-capitation-1914",
       "type": "legislation",
       "title": "Arrêté n° 1226 du 12 novembre 1914 portant approbation de 49 rôles de l'impôt de capitation, exercice 1914",

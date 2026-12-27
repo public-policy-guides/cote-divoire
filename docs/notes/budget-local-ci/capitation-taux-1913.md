@@ -145,7 +145,8 @@ capitation population flottante » (rôle, non lu).
   le district de Tombougou, non lu).
 
 ## Reports
-- Taux 1909 (JOCI 1908, sommaires sans arrêté de taux) et 1912 (JOCI 1911) ; taux 1916, 1917, 1920 ; arrêtés du
+- Taux 1909, 1912, 1917, 1920 : traités le 2026-12-27 dans `capitation-taux-1909-1920.md` (1920 trouvé, 1917 reconduction,
+  1912 identifié non numérisé, 1909 indécidable) ; taux 1916 (texte de l'arrêté du 22/10/1915) ; arrêtés du
   n° 624 G.P. du 14/08/1915 et n° 802 G.P. du 22/10/1915 (JOCI 31/12/1915, p. 453-454, non numérisé) ; arrêté GG n° 1311 du
   30/12/1908 (texte, plafond) ; capitation du district de Tombougou (JOCI 30/06/1912, p. 347).
 
