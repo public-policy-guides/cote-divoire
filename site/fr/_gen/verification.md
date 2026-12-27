@@ -6,7 +6,7 @@
 | cotisations-sociales | [Les cotisations — les non-salariés et les régimes universels](cotisations-sociales/_cotisations_sociales_non_salaries_et_regimes_universels.html) | contrôlé contre les textes (6/6) |
 | cotisations-sociales | [Les cotisations — les agents publics](cotisations-sociales/_cotisations_sociales_agents_publics.html) | contrôlé contre les textes (6/6) |
 | cotisations-sociales | [Les prestations familiales](cotisations-sociales/_prestations_familiales.html) | contrôlé contre les textes (3/3) |
-| education | [La gratuité de l'école et les transferts en nature](education/_gratuite_ecole.html) | premier jet — 2/4 dispositions datées prouvées par un texte conservé |
+| education | [La gratuité de l'école et les transferts en nature](education/_gratuite_ecole.html) | premier jet — 3/4 dispositions datées prouvées par un texte conservé |
 | education | [Les bourses scolaires](education/_bourses_scolaires.html) | premier jet — 1/3 dispositions datées prouvées par un texte conservé |
 | fiscalite | [L'impôt sur le revenu](fiscalite/_impot_revenu.html) | contrôlé contre les textes (1/1) |
 | fiscalite | [Les impôts indirects](fiscalite/_impots_indirects.html) | premier jet — 2/5 dispositions datées prouvées par un texte conservé |
@@ -20,6 +20,6 @@
 | protection-sociale | [Les travaux à haute intensité de main-d'œuvre](protection-sociale/_travaux_himo.html) | premier jet — 1/3 dispositions datées prouvées par un texte conservé |
 | retraites | [Les retraites — les salariés du secteur privé](retraites/_retraites_salaries_du_secteur_prive.html) | premier jet — 3/5 dispositions datées prouvées par un texte conservé |
 | retraites | [Les retraites — les agents publics](retraites/_retraites_agents_publics.html) | premier jet — 3/5 dispositions datées prouvées par un texte conservé |
-| sante | [La couverture maladie universelle](sante/_couverture_maladie.html) | premier jet — 2/4 dispositions datées prouvées par un texte conservé |
+| sante | [La couverture maladie universelle](sante/_couverture_maladie.html) | contrôlé contre les textes (4/4) |
 | sante | [La gratuité ciblée des soins](sante/_gratuite_ciblee.html) | premier jet — 1/3 dispositions datées prouvées par un texte conservé |
 | sante | [Les moustiquaires imprégnées](sante/_moustiquaires.html) | premier jet — 0/1 dispositions datées prouvées par un texte conservé |

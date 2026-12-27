@@ -37,17 +37,20 @@ etapes:
       antérieur des cotisations n'est pas fixé par le décret. Subvention de l'État aux COGES : 1,55
       milliard FCFA prévus pour 3 488 COGES en 2021, 1 527 741 260 FCFA exécutés ; à partir de 2022,
       3 000 FCFA par élève du primaire et 5 000 FCFA par élève du secondaire. Le droit d'inscription au
-      secondaire public est maintenu (6 000 FCFA, constaté pour 2023-2024 seulement). Les articles du décret
-      sont cités d'après une transcription, en attendant la copie officielle ; les montants budgétaires
-      proviennent des rapports d'exécution.
+      secondaire public est maintenu (6 000 FCFA, constaté pour 2023-2024 seulement). Le décret (art. 27 et 28
+      nouveaux ; art. 2 : abrogation des art. 30 et 31 du décret n° 2012-488) est cité d'après une copie
+      certifiée conforme par le Secrétariat général du Gouvernement. Le décret,
+      signé le 30 décembre 2020, ne porte pas de date d'effet et son JO n'est pas identifié : janvier 2021
+      est la date annoncée par le président de la République. Les montants budgétaires proviennent des
+      rapports d'exécution.
     date_effet: "2021-01-01"
     rupture: true
-    statut: annonce
+    statut: verifie
     textes:
       - titre: "Décret n° 2020-997 du 30 décembre 2020 modifiant le décret relatif aux comités de gestion des établissements scolaires publics (COGES)"
         article: "art. 27 et 28 nouveaux"
         url: https://www.droitci.info/files/510.12.20-Decret-du-30-decembre-2020_Comite-de-gestion-scolaire_modifications.pdf
-        lecture: "scan peu lisible ; extraits relevés sur la transcription loidici.biz, à recouper sur le scan ; copie : ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/droitci/decret-2020-997-coges.pdf"
+        lecture: "scan d'une copie certifiée conforme (SGG), lu sur l'image le 27/12/2026 ; copie : ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/droitci/decret-2020-997-coges.pdf"
       - titre: "DGBF, loi de finances 2022, annexe 14 « Subventions aux COGES » (« En 2021, le nombre de COGES subventionnés est passé à 3.488 pour une subvention globale de 1.550.000.000 FCFA » ; 3 000 et 5 000 FCFA par élève à partir de 2022)"
         article: "p. 1-2"
         url: https://www.dgbf.ci/wp-content/uploads/2022/03/10-ANNEXE-14-COGES.pdf

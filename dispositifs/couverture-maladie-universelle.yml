@@ -4,8 +4,8 @@
 # (décrets de 2014 et 2017) ne sont identifiés ici que par leur numéro et leur objet, rapportés par une
 # synthèse secondaire (Wikipédia, sourcée elle-même sur gouv.ci et ipscnam.ci) ; le texte intégral n'a
 # pas été ouvert, qui n'a pas eu accès aux PDF cités par la synthèse dans le temps imparti.
-# Statut donc « annonce » pour les décrets non lus directement ; seul le repérage (numéro, date, objet)
-# est repris. Dispositif utile à l'imputation des transferts non monétaires de santé (programme s15
+# Mise à jour du 27/12/2026 : décrets n° 2017-47, 2017-123 et 2019-244 lus sur les copies ERIS du JO
+# (NATLEX, corpus west-africa) ; le décret sur l'assujettissement du 25/01/2017 reste à trouver. Dispositif utile à l'imputation des transferts non monétaires de santé (programme s15
 # « soins des moins de 5 ans » recoupe la gratuité ciblée, dispositif séparé ; la CMU fournit le taux de
 # prise en charge 70/30 et la cotisation forfaitaire, utiles pour tout ménage affilié au régime général).
 
@@ -57,21 +57,32 @@ etapes:
 
   - periode: à partir du 25 janvier 2017 (textes d'application) puis du 22 février 2017 (cotisation)
     nature: >
-      Deux décrets du 25 janvier 2017 fixent les conditions et modalités d'assujettissement,
-      d'affiliation et d'immatriculation au régime général de base, et les modalités d'accès aux
-      prestations de soins (décret n° 2017-47 du 25 janvier 2017). Un décret du 22 février 2017 (décret
-      n° 2017-123) fixe le montant et les modalités de recouvrement des cotisations dues au titre du
-      régime général de base et du régime d'assistance médicale : c'est ce texte qui institue la
-      cotisation mensuelle forfaitaire. Textes non ouverts (non trouvés en libre accès dans
-      le temps imparti) ; numéros et objets rapportés par Wikipédia et par la CNAM.
+      Deux décrets du 25 janvier 2017 fixent les conditions d'assujettissement, d'affiliation et
+      d'immatriculation au régime général de base, et les modalités d'accès aux prestations de soins. Le
+      second (décret n° 2017-47, JO du 8 juin 2017) impose un délai de carence de trois mois pour les
+      personnes de nationalité ivoirienne et de six mois pour les étrangers, à compter du paiement de la
+      première cotisation (art. 4). Le décret n° 2017-123 du 22 février 2017 (JO du 30 mai 2017) fixe la
+      cotisation des deux régimes « à mille (1.000) francs CFA par mois et par personne, quel que soit
+      l'âge » (art. 3) ; celle des personnes économiquement faibles ou démunies est prise en charge par le
+      budget de l'État (art. 3) ; dans le secteur privé, elle est répartie « à raison de 50 % à la charge de
+      l'employeur et 50 % à la charge du salarié » (art. 10) ; les cotisations « sont dues à compter du
+      1er octobre 2017 » (art. 30, rédaction d'origine). Le texte du décret sur l'assujettissement n'est pas
+      cité ici. La date retenue est celle de la signature du décret n° 2017-47 ; les textes ont été publiés au JO fin mai
+      et début juin 2017.
     date_effet: "2017-01-25"
     rupture: true
-    statut: annonce
+    statut: verifie
     textes:
-      - titre: Décret n° 2017-47 du 25 janvier 2017 fixant les modalités d'accès aux prestations de soins de santé de la CMU (texte non ouvert ici)
-        article: ""
-      - titre: Décret n° 2017-123 du 22 février 2017 fixant le montant et les modalités de recouvrement des cotisations dues au titre du régime général de base et du régime d'assistance médicale (texte non ouvert ici)
-        article: ""
+      - titre: Décret n° 2017-47 du 25 janvier 2017 fixant les modalités d'accès aux prestations de soins de santé de la Couverture maladie universelle
+        article: "art. 4"
+        jo: "JORCI du 8 juin 2017, p. 701-703"
+        url: https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/107284/CIV-107284.pdf
+        lecture: "copie du JO (ERIS) diffusée par NATLEX ; scan, OCR tesseract"
+      - titre: Décret n° 2017-123 du 22 février 2017 fixant le montant et les modalités de recouvrement des cotisations dues au titre du régime général de base et du régime d'assistance médicale de la Couverture maladie universelle
+        article: "art. 3, 10, 30"
+        jo: "JORCI du 30 mai 2017, p. 22-24"
+        url: https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/107275/CIV-107275.pdf
+        lecture: "copie du JO (ERIS) diffusée par NATLEX ; scan, OCR tesseract"
       - titre: "Wikipédia, « Couverture maladie universelle (Côte d'Ivoire) », section « Textes »"
         article: ""
         url: https://fr.wikipedia.org/wiki/Couverture_maladie_universelle_(C%C3%B4te_d'Ivoire)
@@ -107,22 +118,32 @@ etapes:
       régimes gérés par l'IPS-CNAM à mille (1000) francs CFA par personne et par mois. Ainsi, le décret
       entérine ce montant » ; les personnes « économiquement faibles ou démunies » sont affiliées au régime
       d'assistance médicale, « leurs cotisations sont prises en charge par l'État ». Le décret n° 2017-123
-      lui-même n'a pas été ouvert (non trouvé en libre accès). Partage pour les salariés du secteur privé,
+      (JO du 30 mai 2017) fixe ce montant (art. 3). Partage pour les salariés du secteur privé,
       selon la fiche du portail du service public (antérieure aux décrets de 2017, pied de page « mis à jour
       le 08/11/2016 ») : l'employeur prend en charge les cotisations du salarié, de son conjoint et de six
       enfants au plus de moins de 21 ans, « réparties en raison de 50 % à la charge de l'employeur et 50 % à
       la charge du salarié » ; au-delà de six enfants, tout est dû par le salarié ; prélèvement par la CNPS
-      (privé), les directions des soldes (agents de l'État) et la CGRAE (retraités de l'État). Ce partage
-      n'est confirmé par aucun texte réglementaire lu : il reste à l'état d'annonce.
+      (privé), les directions des soldes (agents de l'État) et la CGRAE (retraités de l'État). Le décret
+      n° 2017-123 confirme le partage à parts égales (art. 10) et le plafond de six enfants (art. 9).
       La CMU « est entrée dans sa phase active avec le début des prélèvements le 1er juillet 2019 et celui
-      des prestations le 1er octobre 2019 » (note « Point sur la CMU en Côte d'Ivoire », mai 2020, p. 2) ;
-      le début des cotisations, d'abord prévu au 1er avril 2019, a été repoussé au 1er juillet par un décret
-      modifiant celui du 22 février 2017 (presse, mars 2019). Enrôlement rendu
+      des prestations le 1er octobre 2019 » (note « Point sur la CMU en Côte d'Ivoire », mai 2020, p. 2).
+      Le décret n° 2017-123 rendait les cotisations dues à compter du 1er octobre 2017 (art. 30) ; le décret
+      n° 2019-244 du 20 mars 2019 (JO du 6 mai 2019) remplace cet article : « Les cotisations
+      du régime d'assistance médicale de la Couverture Maladie universelle sont dues à compter du 1er juillet
+      2019 ». La nouvelle rédaction ne date plus les cotisations du régime général de base. Enrôlement rendu
       obligatoire pour l'accès à certains services publics (concours, inscriptions universitaires) par
       décret du 28 septembre 2022 (texte non ouvert ici).
     date_effet: "2017-02-22"
     statut: verifie
     textes:
+      - titre: Décret n° 2017-123 du 22 février 2017 fixant le montant et les modalités de recouvrement des cotisations dues au titre du régime général de base et du régime d'assistance médicale de la Couverture maladie universelle
+        article: "art. 3, 9, 10, 30"
+        jo: "JORCI du 30 mai 2017, p. 22-24"
+        url: https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/107275/CIV-107275.pdf
+      - titre: Décret n° 2019-244 du 20 mars 2019 modifiant le décret n° 2017-123 du 22 février 2017
+        article: "art. 1 (art. 30 nouveau)"
+        jo: "JORCI du 6 mai 2019, p. 453-454"
+        url: https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/114820/CIV-114820.pdf
       - titre: "Communiqué du Conseil des ministres du 22 février 2017 (copie Ivoire-Juriste) : décret fixant le montant et les modalités de recouvrement des cotisations du régime général de base et du régime d'assistance médicale"
         article: "Ministère de la Santé et de l'Hygiène publique"
         url: https://blog.ivoire-juriste.com/2017/02/les-differents-projets-de-decrets-adoptes-en-conseil-des-ministres-cote-divoire.html
@@ -161,8 +182,8 @@ parametres:
     etapes: {"2017-02-22": cmu-cotisation#1}
   - id: cotisation_part
     libelle: Part de la cotisation à la charge du salarié et part à la charge de l'employeur (chacune)
-    champ: salarié du secteur privé, par mois (partage 50/50 annoncé par le service public, non confirmé par un texte lu)
+    champ: salarié du secteur privé, par mois (partage 50/50, décret n° 2017-123, art. 10)
     unite: FCFA
     chemin: prelevements_obligatoires.prelevements_sociaux.cmu_obligatoire
     valeurs: {"2017-02-22": 500}
-    etapes: {"2017-02-22": cmu-cotisation#2}
+    etapes: {"2017-02-22": cmu-cotisation#1}

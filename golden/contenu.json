@@ -101,8 +101,8 @@
    ]
   },
   "fr/education/_gratuite_ecole.html": {
-   "empreinte": "ccc7a6b427e8dbf721e50c5592c6ff847283c852",
-   "empreinte_cellules": "72cdf2a5f0d091fe06c14d63d0ca46a90f1cdc82",
+   "empreinte": "cd8e6f8e0df2ea331b3587b4f11472d37a0f1dfc",
+   "empreinte_cellules": "15ff494299ea3af3e80a0dc7c4dc482d0ebc69d2",
    "empreinte_titres": "66d78c0e70e29e82e00c9f8a7a47f7cdd11144e8",
    "figures": 0,
    "mots_prose": 1147,
@@ -442,11 +442,11 @@
    ]
   },
   "fr/sante/_couverture_maladie.html": {
-   "empreinte": "e465758c01b2784663b9fe75de96dbe789ea86d9",
-   "empreinte_cellules": "2d392f5887b13bd096623e52d2a1bf3f234833c6",
+   "empreinte": "c1473dc1b64b36769b0b7c00067dbde7e7ef1d1d",
+   "empreinte_cellules": "39fd3a2f8f64f8e1675a10237548e08a578940c3",
    "empreinte_titres": "77a5bc9a19fd9482b453e0266a5b395df6eab120",
    "figures": 0,
-   "mots_prose": 1031,
+   "mots_prose": 1150,
    "n_cellules": 39,
    "titres": [
     "Table des matières",
@@ -503,8 +503,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "6e6d94300168c9e69875964108f066d82602b570",
-   "empreinte_cellules": "cd10f01dfccaee50f176c795f0d7b6bd50665b6e",
+   "empreinte": "a289e18d9b5674b5c9447629b6c709efa25b4650",
+   "empreinte_cellules": "c49d9e9d3e007765e8ec865f1d0f42a0770a5143",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,

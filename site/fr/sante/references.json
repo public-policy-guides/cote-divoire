@@ -32,7 +32,30 @@
         ]
       },
       "jurisdiction": "Côte d'Ivoire",
-      "note": "Texte non trouvé en libre accès."
+      "URL": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/107275/CIV-107275.pdf",
+      "container-title": "Journal officiel de la République de Côte d'Ivoire",
+      "page": "22-24",
+      "note": "JO du 30 mai 2017 ; copie ERIS diffusée par NATLEX."
+    },
+    {
+      "id": "decret-2019-244",
+      "type": "legislation",
+      "title": "Décret n° 2019-244 du 20 mars 2019 modifiant le décret n° 2017-123 du 22 février 2017 fixant le montant et les modalités de recouvrement des cotisations dues au titre du régime général de base et du régime d'assistance médicale de la Couverture maladie universelle",
+      "title-short": "Décret n° 2019-244 du 20 mars 2019",
+      "issued": {
+        "date-parts": [
+          [
+            2019,
+            3,
+            20
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "container-title": "Journal officiel de la République de Côte d'Ivoire",
+      "page": "453-454",
+      "URL": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/114820/CIV-114820.pdf",
+      "note": "JO du 6 mai 2019 ; copie ERIS diffusée par NATLEX."
     },
     {
       "id": "cigouv-ccm-2017-02-22",
