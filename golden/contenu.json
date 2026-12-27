@@ -101,11 +101,11 @@
    ]
   },
   "fr/education/_gratuite_ecole.html": {
-   "empreinte": "76cd79af2d35018c8e9606a767e6140b7e0cd17f",
-   "empreinte_cellules": "f1ab7fb2758554809e9abd920ef0cb00f924c90f",
+   "empreinte": "ccc7a6b427e8dbf721e50c5592c6ff847283c852",
+   "empreinte_cellules": "72cdf2a5f0d091fe06c14d63d0ca46a90f1cdc82",
    "empreinte_titres": "66d78c0e70e29e82e00c9f8a7a47f7cdd11144e8",
    "figures": 0,
-   "mots_prose": 1129,
+   "mots_prose": 1147,
    "n_cellules": 39,
    "titres": [
     "Table des matières",
@@ -503,8 +503,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "3a8246be6bbc0d9bdd8b398b45362fe8c2548c63",
-   "empreinte_cellules": "0b2f271f9c266752569e921a4e2178f0507df7cc",
+   "empreinte": "6e6d94300168c9e69875964108f066d82602b570",
+   "empreinte_cellules": "cd10f01dfccaee50f176c795f0d7b6bd50665b6e",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,

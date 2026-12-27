@@ -7,7 +7,7 @@ chacun rattaché à sa source au *Journal officiel* —, et les **chiffres** qua
 
 ## Ce que couvre ce guide
 
-- [La gratuité de l'école et les transferts en nature](_gratuite_ecole.html#sec-education-gratuite) : l'école obligatoire et gratuite, la suppression des frais COGES, les kits scolaires et les cantines.
+- [La gratuité de l'école et les transferts en nature](_gratuite_ecole.html#sec-education-gratuite) : l'école obligatoire, la suppression des frais COGES, les kits scolaires et les cantines.
 - [Les bourses scolaires](_bourses_scolaires.html#sec-education-bourses) : le barème de la bourse du secondaire général.
 
 ## Périmètre {.unnumbered}

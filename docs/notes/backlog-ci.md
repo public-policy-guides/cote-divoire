@@ -1636,3 +1636,15 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   prouvées : 18 sans texte cité conservé et vérifié au registre des citations, 14 au stade « annonce », 2 « à reconstituer » ;
   plus le désaccord texte/modèle de `_salaire_minimum`. Nouvel avis B3 (lisibilité) : `_droits_enregistrement.qmd` l. 204
   répète le tableau de la l. 104.
+- [x] Niveau 2, lot 1 (27/12, attribué par roadmap) : 10 documents déjà conservés au corpus inscrits au registre des
+  citations (relus à la page, SHA256) : 9 des 18 dispositions « sans texte conservé » prouvées (34 → 25 non prouvées).
+  Correction de fond : la loi n° 2015-635 (lue en entier, art. 1-4) ne dit rien de la gratuité ; la fiche et le chapitre
+  `_gratuite_ecole` lui attribuaient « le principe de la gratuité de l'enseignement public » (corrigé ; étape renommée
+  « école obligatoire, loi de 2015 »). Socle monté à e445b81 (core#309 : `act_ids` ne traverse plus un autre acte) :
+  `_salaire_minimum` passe au niveau 2 (7 chapitres).
+- [ ] Niveau 2, reste des « sans texte conservé » (9) : copie à collecter dans ~/data (accord requis pour écrire) :
+  kits 2024-2025 (presse seulement), TVA 1994-2002 (BM 13115-CI au registre WA, FMI 98/46, loi 2001-338), TVA 2009
+  (annexe fiscale 2009, copie fichier-pdf.fr), accises pétroliers-électricité (CGI HTML art. 411), covid 2020 (page
+  filetsociaux-ci.org), PEJEDEC (BM ICR, note UCP), PSGouv 2022-2024 (page html), MILDA 2021 (PNLP, OIG), CMU 2017
+  (communiqué, servicepublic). Bourses barème 2021 : seule copie conservée = DPPD-PAP (une ligne de crédit, pas le
+  barème) ; le CSV data.gouv.ci du barème est à conserver.

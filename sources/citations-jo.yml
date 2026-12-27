@@ -924,6 +924,142 @@ citations:
     brochure 2025 : non retenus. Tableau des tabacs mal aligné à l'extraction (le « 42 % » ne s'attache qu'à une
     ligne) : non utilisé pour les taux.
 
+# --- Niveau 2 (27/12/2026) : textes déjà conservés au corpus, cités par des étapes datées non prouvées.
+#     Pages du PDF (le guide cite parfois la page imprimée : décalage indiqué dans la note).
+- jo: JORCI n° 15 du 25 septembre 2015, p. 153-154 (copie du ministère de l'Éducation nationale)
+  texte_cite: Loi n° 2015-635 du 17 septembre 2015 portant modification de la loi n° 95-696 du 7 septembre 1995
+    relative à l'enseignement — art. 2-1 (scolarisation obligatoire de 6 à 16 ans), art. 17-2 (offre scolaire
+    mise en place progressivement avant la fin de 2025)
+  url: http://web.archive.org/web/20240408032556id_/https://www.enseignement.gouv.ci/files/Loi2015enseignementobligatoire.pdf
+  fichiers:
+  - dispositifs/gratuite-education-primaire.yml
+  - site/fr/education/_gratuite_ecole.qmd
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2015/Loi2015enseignementobligatoire.pdf
+  sha256: fefdeadb97ec5b010b8ad72819da8479a06adafc10785750024fed0bb52236a4
+  statut: verifie
+  page_constatee: fascicule p. 153-154 (OCR corpus cote_ivoire-2015-02)
+  verifie_le: '2026-12-27'
+  note: >
+    Scan sans couche texte ; lu sur l'OCR du corpus (art. 1 à 4, loi entière). La loi ne dit RIEN de la
+    gratuité : la phrase du guide qui lui attribuait « le principe de la gratuité de l'enseignement public » a
+    été corrigée le 27/12/2026.
+- jo: Copie officielle MENA, DSPS (mena-desps.org) — hors JO
+  texte_cite: MENA, DSPS, Rapport d'analyse statistique du système éducatif 2020-2021 — kits scolaires
+    (« NATIONAL 3 307 236 … 99,1 % ») ; écoles sans cantine
+  url: https://mena-desps.org/static/docs/statistics/rapport/rap_ana_20202021.pdf
+  fichiers:
+  - dispositifs/gratuite-education-primaire.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2021/rap_ana_20202021.pdf
+  sha256: c4abc4616fa9503d1913b8c7fb8e1d513c0881f8435ec44f2ada9b0f695e7c27
+  statut: verifie
+  page_constatee: '39'
+  verifie_le: '2026-12-27'
+  note: Couche texte native. 3 307 236 et 99,1 % lus p. 39 du PDF (page imprimée 38).
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: DGBF, DPPD-PAP 2021-2023, annexe 4 — activités 22061010474 « Acquerir et distribuer les kits
+    scolaires » (12 000 000 000) et 22061010472 « Programme Intégré de Pérennisation des Cantines Scolaires/PAM-CI »
+    (3 166 500 000)
+  url: https://www.dgbf.ci/wp-content/uploads/2024/04/annexe-4_DPPD-PAP-2021-2023.pdf
+  fichiers:
+  - dispositifs/gratuite-education-primaire.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2021/annexe-4_DPPD-PAP-2021-2023.pdf
+  sha256: e8383d603fd20aef172204756d721cf86c281600448e47d344e5825e6919eb98
+  statut: verifie
+  page_constatee: 371-377
+  verifie_le: '2026-12-27'
+  note: >
+    Couche texte native. Kits p. 371-376, cantines p. 377 du PDF. La ligne des bourses (p. 405) n'est pas un
+    barème : elle ne prouve pas l'étape « barème publié en juillet 2021 » des bourses scolaires (non rattachée).
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: DGBF, Rapports annuels de performance 2021 (consolidés) — MENA prog. 2 (cantines PAM-CI, mandaté
+    3 164 230 569 ; 18 jours pris en charge sur 120 ; 5 162 730 kits) ; Santé prog. 2 (gratuité ciblée, 352 210
+    kits d'accouchement ; activité 78074000695, 819 997 942) ; Jeunesse prog. 3 (THIMO, 5 977 jeunes,
+    572 701 939 FCFA) ; Solidarité prog. 3 (filets sociaux, 192 000 ménages sur 227 000, transferts de 36 000 FCFA)
+  url: https://www.dgbf.ci/wp-content/uploads/2024/04/Rapport-Annuel-de-Performance-2021.pdf
+  fichiers:
+  - dispositifs/gratuite-education-primaire.yml
+  - dispositifs/gratuite-ciblee-soins.yml
+  - dispositifs/travaux-himo.yml
+  - dispositifs/filets-sociaux-productifs.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2022/Rapport-Annuel-de-Performance-2021.pdf
+  sha256: b16dd87c78c1c09bc2fece0e26025dcbe33422aa983b5110dc60dd78d7af26e7
+  statut: verifie
+  page_constatee: 569-572 ; 713-717 ; 1287 ; 1512-1519
+  verifie_le: '2026-12-27'
+  note: >
+    Couche texte native ; pages du PDF (le guide cite les pages imprimées, environ 4 de moins : 565-568, 709-713,
+    1283, 1508-1515).
+- jo: Copie officielle du Gouvernement (bilan2011-2020.gouv.ci) — hors JO
+  texte_cite: Gouvernement de Côte d'Ivoire, Bilan 2011-2020, fiche Solidarité — « 36 000 FCFA d'allocation
+    trimestrielle par ménage » ; 127 000 ménages bénéficiaires
+  url: https://bilan2011-2020.gouv.ci/fichier/theme/1602507980Fiche-SOLIDARITE.pdf
+  fichiers:
+  - dispositifs/filets-sociaux-productifs.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2020/1602507980Fiche-SOLIDARITE.pdf
+  sha256: a31a9c7e2cbdd9a835a488b85bce4c8507ef93c3754c741f4e06f292e59f5e1d
+  statut: verifie
+  page_constatee: '4'
+  verifie_le: '2026-12-27'
+- jo: Copie officielle du ministère de la Solidarité (solidarite.gouv.ci) — hors JO
+  texte_cite: Rapport d'activités du Fonds spécial de solidarité et de soutien (FSS COVID-19), décembre 2021 —
+    136 810 ménages pris en charge en 2021, pour 10 260 750 000 FCFA
+  url: https://solidarite.gouv.ci/uploads/doc/Rapport_dactivit%C3%A9s_du_Fonds_Sp%C3%A9cial_de_Solidarit%C3%A9_et_de_Soutien_(FSS_COVID-19)_DECEMBRE_2021.pdf
+  fichiers:
+  - dispositifs/soutien-covid-19.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2021/Rapport_dactivit%C3%A9s_du_Fonds_Sp%C3%A9cial_de_Solidarit%C3%A9_et_de_Soutien_(FSS_COVID-19)_DECEMBRE_2021.pdf
+  sha256: 172dd3cc462a27378b1e765ac65034c097e261d7d1b94c5dfc95655131f5480a
+  statut: verifie
+  page_constatee: '6'
+  verifie_le: '2026-12-27'
+- jo: Copie officielle CNAM (ipscnam.ci) — publication au JO non consultée
+  texte_cite: Loi n° 2014-131 du 24 mars 2014 instituant la Couverture maladie universelle — art. 3 (régime général
+    de base, contributif ; régime d'assistance médicale, non contributif), art. 11 (prise en charge partielle),
+    art. 40 (taux et assiettes des cotisations fixés par décret)
+  url: https://ipscnam.ci/wp-content/uploads/2023/09/Loi-N%C2%B02014-131-dinstituant-la-Couverture-Maladie-Universelle.pdf
+  fichiers:
+  - dispositifs/couverture-maladie-universelle.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2014/Loi-N%C2%B02014-131-dinstituant-la-Couverture-Maladie-Universelle.pdf
+  sha256: 5105314ffc5cf2fd21e930b7411b60ebfb02e32972503fe1a8a7786a4f918fcc
+  statut: verifie
+  page_constatee: art. 3, 11, 40 (OCR corpus cote_ivoire-2014-03)
+  verifie_le: '2026-12-27'
+  note: Scan de 15 p. sans couche texte ; articles lus sur l'OCR tesseract du corpus.
+- jo: Copie officielle (dap.ci) d'un document de la CNAM — hors JO
+  texte_cite: CNAM, Actes et tarification de la Couverture maladie universelle (CMU), 13 juin 2019 — « Le taux de
+    couverture de la CMU fixé par la loi est de 70% » ; « Accouchement normal avec kit gratuit — Gratuité ciblée »
+  url: https://dap.ci/wp-content/uploads/2021/06/CMU_Actes-et-tarification_13-Juin-2019.pdf
+  fichiers:
+  - dispositifs/couverture-maladie-universelle.yml
+  - dispositifs/gratuite-ciblee-soins.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2019/CMU_Actes-et-tarification_13-Juin-2019.pdf
+  sha256: 53281bb8cb7d2a04e9dcc73410d991e143cd82f089491d499ff84c99c9e00e56
+  statut: verifie
+  page_constatee: 10 ; 11-12
+  verifie_le: '2026-12-27'
+- jo: Copie officielle du ministère du Budget (budget.gouv.ci) — hors JO
+  texte_cite: Ministère du Budget, Budget citoyen 2021 — « 18 milliards concernant la gratuité ciblée des soins de
+    paludisme, d'accouchement et de césarienne aux populations »
+  url: https://budget.gouv.ci/doc/Budget_Citoyen_2021_VERSIONF.pdf
+  fichiers:
+  - dispositifs/gratuite-ciblee-soins.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2021/Budget_Citoyen_2021_VERSIONF.pdf
+  sha256: c334b0d9c8245a4bb464f6c2d1040713d7b9d30c064ac709f986dad816158412
+  statut: verifie
+  page_constatee: '40'
+  verifie_le: '2026-12-27'
+- jo: Copie officielle DGBF (dgbf.ci) — hors JO
+  texte_cite: DGBF, projet de rapport de présentation du projet de loi de règlement 2021 — « la gratuité des soins
+    ciblés pour un montant de 11 344 137 792 FCFA »
+  url: https://www.dgbf.ci/wp-content/uploads/2022/11/PROJET-DE-RAPPORT-DE-PRESENTATION-DU-PROJET-DE-LOIS-DE-REGLEMENT-POUR-LANNEE-2021.pdf
+  fichiers:
+  - dispositifs/gratuite-ciblee-soins.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2022/PROJET-DE-RAPPORT-DE-PRESENTATION-DU-PROJET-DE-LOIS-DE-REGLEMENT-POUR-LANNEE-2021.pdf
+  sha256: 1e405393e41cc05cbb389d5012318670c3b8ce30d1dcba33a944cd9f9c8659e3
+  statut: verifie
+  page_constatee: '20'
+  verifie_le: '2026-12-27'
+  note: Montant lu p. 20 du PDF (page imprimée 15).
+
 # Sources consultées en HTML (retraites, accises), sans PDF dans le corpus (citées par URL dans les dispositifs) :
 # - CGI, version HTML DGI 2026 (dgi.cgici.com/V2026/page-113, 114, 116, 124, 250, 284.html) : art. 403-408 (TSU),
 #   418-419 (taux en vigueur et versions 2022-2024 ; notes d'historique citant notamment la loi n° 2014-861, l'ord.

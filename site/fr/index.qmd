@@ -58,7 +58,7 @@ Les transferts sociaux en nature : soins et école que l'État fournit ou prend 
 
 - [L'éducation](./education/)
 
-  L'école obligatoire et gratuite, la suppression des frais COGES, les kits scolaires, les cantines et les bourses du secondaire.
+  L'école obligatoire, la suppression des frais COGES, les kits scolaires, les cantines et les bourses du secondaire.
 
 :::
 
