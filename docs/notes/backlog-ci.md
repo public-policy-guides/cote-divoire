@@ -1648,3 +1648,17 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   filetsociaux-ci.org), PEJEDEC (BM ICR, note UCP), PSGouv 2022-2024 (page html), MILDA 2021 (PNLP, OIG), CMU 2017
   (communiqué, servicepublic). Bourses barème 2021 : seule copie conservée = DPPD-PAP (une ligne de crédit, pas le
   barème) ; le CSV data.gouv.ci du barème est à conserver.
+- [x] Niveau 2, lot 2 (27/12) : étapes « annonce ». CMU 2017 : décrets n° 2017-47 et 2017-123 (copies ERIS du JO via NATLEX,
+  corpus west-africa) et n° 2019-244 lus ; cotisation 1 000 F (art. 3), partage 50/50 (art. 10) désormais confirmé par le texte ;
+  art. 30 : cotisations dues au 1er octobre 2017, réécrit par le 2019-244 (régime d'assistance médicale seul, 1er juillet 2019 ;
+  la nouvelle rédaction ne date plus le régime général de base). La date « d'abord prévue au 1er avril 2019 » (presse) est retirée
+  du chapitre. COGES : décret n° 2020-997 lu sur une copie certifiée conforme SGG (art. 27-28 nouveaux). 4 entrées au registre ;
+  25 → 22 non prouvées ; chapitre CMU au niveau 2 (8 chapitres). Les rangs `#n` des paramètres pointent vers un texte d'étape :
+  ajouter un texte en tête décale ces rangs (piège constaté, corrigé).
+- [ ] Niveau 2, étapes « annonce » restantes (documentaliste, 27/12) : textes introuvables en libre accès : arrêté n° 0048/MEN/DOB
+  (bourses, 21/05/2012), décret n° 2019-498 (gratuité ciblée, JORCI n° 66 du 19/08/2019 p. 875 d'après Codinorm ; PDF p4h.world
+  en 404), ord. 2013-280 et 2015-206 (droits de mutation ; 2014-163 seulement en copie de notaire), ord. 2020-382 (fonds Covid),
+  ord. 2025-407 (prime CGRAE), loi 2003-206 (TVA, citée par le CGI art. 359), barème filets sociaux 2026, réforme CNPS d'oct. 2025.
+  Pistes : annexe fiscale 2014 au corpus (`droit-afrique/annexe-fiscale-2014-jorci-2013-12-27.pdf`) pour l'ord. 2013-280 ;
+  décret AEJ 2015 (droitci, numéro discordant 2015-451 / 2015-996) pour le mandat THIMO ; décret CMU d'assujettissement du
+  25/01/2017 ; publications ANStat (rebasage PIB 2015).
