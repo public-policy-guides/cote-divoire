@@ -141,7 +141,7 @@ française, dont la Côte d'Ivoire faisait partie.
 ```{python}
 #| echo: false
 #| output: asis
-from ppg_core_uemoa.aof import aof_finances
+from ppg_core.regions.aof import aof_finances
 print(aof_finances("de la Côte d'Ivoire"))
 ```
 
