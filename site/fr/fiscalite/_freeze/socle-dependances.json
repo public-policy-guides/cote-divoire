@@ -1,12 +1,12 @@
 {
  "#resultats": {
-  "_annexe_comptes_nation.qmd": "9a184388caf57400702f028b092ceb0a99746eba",
+  "_annexe_comptes_nation.qmd": "9b842416d34e4565715e4c98ec45b955982708d1",
   "_droits_enregistrement.qmd": "7640edf248535ac95dbe81160855ca6b926a1990",
-  "_impot_revenu.qmd": "ca39e6e234d596bc9c196944b6c78fa862c13b09",
-  "_impots_indirects.qmd": "faa03eb864f4643c34fd222aab9d89da79b48211"
+  "_impot_revenu.qmd": "8d6cd79a89da92198d812aa822fd3fdb20a5677b",
+  "_impots_indirects.qmd": "030a8644532e86bae7cf1bcd157514dd9dad53c6"
  },
  "_annexe_comptes_nation.qmd": {
-  "catalog.yml": "c0d37fca8f50595bc53fb6f518a94b9daedb9ab6",
+  "catalog.yml": "8e5a9a8d64069f21f2f8f2b7970cf97e48683d4a",
   "data/seriescache/ci-pib-nominal-undata-scn68.csv": "52e9b64b8215a0af2e8e9189b300f98a698ae433",
   "data/seriescache/ci-pib-nominal-undata-scn93.csv": "9acc3ae66e0109a1e3c6a49263524cdcc45ab5c5",
   "data/seriescache/ci-pib-nominal.csv": "fb235046aada22489340940ea3eca95ca4a8524f",
@@ -26,7 +26,7 @@
   "dispositifs/droits-enregistrement.yml": "51e587bb774d01da359789214effd15b5a9ac6c8"
  },
  "_impot_revenu.qmd": {
-  "catalog.yml": "c0d37fca8f50595bc53fb6f518a94b9daedb9ab6",
+  "catalog.yml": "8e5a9a8d64069f21f2f8f2b7970cf97e48683d4a",
   "data/instantanes.yml": "58e976f0040948dbfca46583c7cacfd4b612697c",
   "data/seriescache/ci-ipc.csv": "07689c780cb4486d857a375f212dd81d7032d839",
   "dispositifs/impot-revenu.yml": "7c8a665fc95d4532a1ddcd872baea3961cc31716",
@@ -39,7 +39,7 @@
   "site/fr/fiscalite/figdata/rendement-ir.csv.yml": "s1:05e9a00a26f55a6cb659446e7efbeb8d5a2f9eaa"
  },
  "_impots_indirects.qmd": {
-  "catalog.yml": "c0d37fca8f50595bc53fb6f518a94b9daedb9ab6",
+  "catalog.yml": "8e5a9a8d64069f21f2f8f2b7970cf97e48683d4a",
   "dispositifs/droits-douane.yml": "d67b3dae094a6a5a3f597643bef6744024cfda54",
   "dispositifs/tva.yml": "3f18941369714348046c18115ef5d815747fb4d3",
   "plan-macro.yml": "b3e6607c31b21f44499c65b0f064e279de63444c",

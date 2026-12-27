@@ -314,7 +314,7 @@ Ces deux séries débloqueront `ratios_prelevements_md` et `structure_recettes_m
   « Relever le défi de la mobilisation fiscale » (2019, sous réserve), annuaires INS ; 2002 : seul CR/04/157 (« Est. », non retenue).
   1986 manque ; question ouverte : « Individual income taxes » ≠ « ITS » stricto sensu (inclut IGR et autres impôts sur les personnes,
   hors contributions patronales).
-- [ ] Piste socle (core) : relevé « composé » (valeur = somme de composantes lues, chacune avec sa ligne) pour ne plus calculer
+- [x] *(périmé : existe au socle depuis core#169, `composantes:` de ppg-manual-series, déjà employé pour la TVA 1986-1996 ; SOC-24 fait, 27/12)* Piste socle (core) : relevé « composé » (valeur = somme de composantes lues, chacune avec sa ligne) pour ne plus calculer
   la somme à la main ; avec la piste `serie_pib` en segments, éviterait les relevés de PIB propres à un rattachement.
 
 ## Modèle openfisca-cote-d-ivoire en retard sur la loi (2026-11-30) — *périmé (vérifié 2026-12-25 : le modèle porte `impot_revenu/bareme_its.yaml` daté du 2024-01-01 avec la note DGI 00026 ; modèle en 2.3.8, `CHANGELOG.md`)*
@@ -1615,6 +1615,7 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
 - [x] GUI-21 : aucun commit local non poussé (27/12), signalé à roadmap.
 - [x] Manques de la fiche : roadmap#38 (licence PHMECV indécidable en ligne, MICS 2016 et EDS 2021 : producteurs et conditions du DDI).
 - [x] roadmap#38 fusionnée ; worktree `roadmap-fiche-ci3` retiré.
+- [x] GUI-61 : `[parametres] source = "modele"` (27/12) ; ppg-contribute --references 0 écart ; rendu complet, golden OK, pages identiques (hors identifiants itables).
 - [x] Q158 a : 5 chantiers proposés à roadmap (27/12) : bascule `[parametres] source = "modele"` (ppg-contribute --references : 0 écart, bascule possible) ; cotisations sociales du raccord guide-modèle (84/113) ; séries TOFE et recettes fiscales prolongées à 2024 ; relevé « composé » au socle ; taux de capitation 1909-1920 (JOCI Gallica). Attendre leur inscription et l'attribution par roadmap.
 - [ ] Conditions UNICEF MICS (mics.unicef.org, 403 pour les automates) : à lire par navigateur humain.
 - [x] SOC-22 : cote-divoire#144 fusionnée (imports `ppg_core.regions.*`, dépendance `ppg-core-uemoa` retirée, sous-socle
