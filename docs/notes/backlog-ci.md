@@ -1662,3 +1662,14 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   Pistes : annexe fiscale 2014 au corpus (`droit-afrique/annexe-fiscale-2014-jorci-2013-12-27.pdf`) pour l'ord. 2013-280 ;
   décret AEJ 2015 (droitci, numéro discordant 2015-451 / 2015-996) pour le mandat THIMO ; décret CMU d'assujettissement du
   25/01/2017 ; publications ANStat (rebasage PIB 2015).
+- [x] Niveau 2, lot 3 (27/12, Q180 a) : 7 copies collectées par `ppg-capture` dans `official-gazettes/cote-divoire` (CGI HTML
+  art. 411, PSGouv gratuité ciblée par la voie de repli, page UGP Filets sociaux covid 2020, page PNLP MILDA archivée, prix de
+  référence MILDA du Fonds mondial, CSV data.gouv.ci des bourses, annexe fiscale 2009 en copie tierce fichier-pdf.fr) et 6
+  documents déjà au corpus west-africa (OIG GF-OIG-23-018, ICR PEJEDEC, note UCP-PEJEDEC, BM 13115-CI, FMI 98/46, loi
+  2001-338 : les deux scans relus par OCR page à page) ; 13 entrées au registre. 22 → 15 non prouvées ; reste « sans texte
+  conservé » : kits 2024-2025 (presse seule, exclue par Q180 a). Bourses 2021 : le barème est maintenant prouvé par le CSV
+  (et non plus par la seule ligne de crédit de la DPPD-PAP, que l'appariement par URL comptait à tort). Accises : rangs `#1`
+  pour tabacs 2018 et 2024 (le texte qui fixe la valeur) ; désaccord texte/modèle levé, 10 chapitres au niveau 2.
+- [ ] Appariement par URL du socle (`measure_provisions`) : un document cité par une étape pour un autre objet (DPPD-PAP pour
+  les bourses) suffit à la « prouver ». À proposer à core : lier la preuve au rang du texte, ou exiger que le registre
+  nomme le dispositif (`fichiers`). Constaté le 27/12.
