@@ -10,7 +10,9 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
   TaxIneQ ; fiche pilote `paysage-donnees-ci.yml` ; contenu livré → microsimulation). Motif : clause de la Banque mondiale
   (« no reverse engineering or "upstream research" into the sources of the data ») ; lecture de l'auteur : elle vise
   l'anonymat, mais prudence. Aucune analyse de lot dans ce dépôt public ; l'historique git antérieur n'est pas purgé (purge =
-  réécriture d'historique, accord requis). Suivi et reports de ces notes : là-bas.
+  réécriture d'historique, accord requis). Suivi et reports de ces notes : là-bas. 27/12 : manuel de l'agent EHCVM phase 2
+  (version ANSD, CC BY 4.0) lu et versé dans la note microsimulation (roadmap #12) ; reste la version ivoirienne (ANStat) et le
+  profil de pauvreté ANStat 2021, à ouvrir dans un navigateur.
 - **Veille données (demande de l'auteur, 27/12)** : proposition `docs/notes/veille-donnees-proposition.md` (**Q-veille = A, décision de l'auteur du 27/12** : fiches données
   par pays dans roadmap, rédigées par les sessions pays ; historique git public non purgé, décision du même jour). Objectif de l'auteur : par enquête, la plus brute,
   la plus accessible (redistribuable dans l'app ouverte, sinon chemin le plus simple), la plus complète ; contenu livré et
