@@ -26,7 +26,7 @@ correction ou un point daté du backlog.
 ## 3. Vérifier les vérifications
 
 - Tout résultat d'un sous-agent est **recalculé indépendamment** sur un point clé avant d'être repris.
-- **Un contrôle discordant se résout avant d'être consigné.** Le 26/12, mon recontrôle des 898 lignes de l'EHCVM contredisait
+- **Un contrôle discordant se résout avant d'être consigné.** Le 26/12, mon recontrôle d'un comptage sur un lot d'enquête contredisait
   l'agent ; la cause était une conversion de flottants dans mon calcul. Consigner « à confirmer », jamais « faux », tant que
   la discordance n'est pas expliquée ; puis refaire le calcul avec des clés en entiers.
 - Clés d'identifiants : toujours les reconstruire en entiers et vérifier la règle de construction sur un fichier où elle est
