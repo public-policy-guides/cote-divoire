@@ -1673,3 +1673,11 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
 - [ ] Appariement par URL du socle (`measure_provisions`) : un document cité par une étape pour un autre objet (DPPD-PAP pour
   les bourses) suffit à la « prouver ». À proposer à core : lier la preuve au rang du texte, ou exiger que le registre
   nomme le dispositif (`fichiers`). Constaté le 27/12.
+
+## 2026-12-27 — TXT-06 (journaux officiels, volet CI)
+
+- [ ] EN ATTENTE Q187 : `~/projets/jo-cote-ivoire` est un lien vers `~/data/policy-guides-sources/official-gazettes/cote-divoire`
+  (100 fichiers, 209 Mo). Choix selon donnees.md/M3 : migration vers un dépôt de sources `~/data/policy-guides-sources/cote-divoire`
+  (ppg-init --sources, essayé dans /tmp/pgs-cote-divoire), `ppg-move` vers `corpus/jo`, `ppg-repath` (148 citations, 17 dispositifs,
+  corpus.yml `destination`, notes, west-africa : `docs/inventaire.md`, `sources/registre.yml`). Ancien chemin et lien gardés jusqu'à
+  la passe A restic et l'accord de l'auteur. Ne plus collecter dans official-gazettes/cote-divoire une fois la copie faite.
