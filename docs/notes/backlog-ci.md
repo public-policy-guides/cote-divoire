@@ -1614,7 +1614,8 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
 - [x] roadmap#35 fusionnée ; worktree `roadmap-fiche-ci2` retiré.
 - [x] GUI-21 : aucun commit local non poussé (27/12), signalé à roadmap.
 - [x] Manques de la fiche : roadmap#38 (licence PHMECV indécidable en ligne, MICS 2016 et EDS 2021 : producteurs et conditions du DDI).
-- [ ] Retirer le worktree `~/projets/public-policy-guides/roadmap-fiche-ci3` (branche `fiche-ci-manques`) après la fusion de roadmap#38.
+- [x] roadmap#38 fusionnée ; worktree `roadmap-fiche-ci3` retiré.
+- [x] Q158 a : 5 chantiers proposés à roadmap (27/12) : bascule `[parametres] source = "modele"` (ppg-contribute --references : 0 écart, bascule possible) ; cotisations sociales du raccord guide-modèle (84/113) ; séries TOFE et recettes fiscales prolongées à 2024 ; relevé « composé » au socle ; taux de capitation 1909-1920 (JOCI Gallica). Attendre leur inscription et l'attribution par roadmap.
 - [ ] Conditions UNICEF MICS (mics.unicef.org, 403 pour les automates) : à lire par navigateur humain.
 - [x] SOC-22 : cote-divoire#144 fusionnée (imports `ppg_core.regions.*`, dépendance `ppg-core-uemoa` retirée, sous-socle
   `../core/regions/uemoa`) ; sorties des annexes identiques ; core prévenu (retour : `ppg-agents --configure` ne retire pas l'ancien
