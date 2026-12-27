@@ -22,3 +22,4 @@ Renvois seulement : le contenu vit dans le README, les notes et le socle.
 - Python : toujours `uv run` ; tests en local par `uv run python -m pytest` (`uv run pytest` prend le pytest global).
 - Règles générales (sources, rendre compte, autonomie, commits, décisions à l'auteur) : `~/.pi/agent/AGENTS.md` et
   `../core/docs/conventions/rendre-compte.md`, sans copie ici.
+- **Nouvelle version du modèle OpenFisca publiée** : prévenir `deploy` par intercom (avec réveil), en plus de roadmap (règle de roadmap du 27/12).

@@ -1606,3 +1606,12 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   en 2026, date d'effet inconnue (la note cite 87-260, 2007-488, 2012-1179, 2018-984 sans dire lequel l'a introduit) :
   à faire dans le modèle avec `attestee_le`, une PR. Textes de 1987, 2007-488, 2008-381 : JO hors libre accès.
 
+## 2026-12-27 — SOC-21 (fiche données) et SOC-22 (core-uemoa → core)
+
+- [x] Fiche données CI migrée au schéma fiche-donnees/1 : roadmap#32 (fusionnée par roadmap), puis roadmap#35 (clés régionales
+  afristat, phmecv, bceao de core#284 ; `schema:` activé, `check --strict` 0/0) — fusion par roadmap. Génériques manquants versés au
+  fichier commun : core#283 (fusionnée). Six retours sur le schéma transmis à core par roadmap (v1.1).
+- [ ] Retirer le worktree `~/projets/public-policy-guides/roadmap-fiche-ci2` (branche `fiche-ci-schema`) après la fusion de roadmap#35.
+- [x] SOC-22 : cote-divoire#144 fusionnée (imports `ppg_core.regions.*`, dépendance `ppg-core-uemoa` retirée, sous-socle
+  `../core/regions/uemoa`) ; sorties des annexes identiques ; core prévenu (retour : `ppg-agents --configure` ne retire pas l'ancien
+  paquet de `.pi/settings.json` ni de `.claude/settings.local.json`, nettoyés à la main).
