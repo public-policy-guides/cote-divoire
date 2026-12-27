@@ -1622,3 +1622,10 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
 - [x] SOC-22 : cote-divoire#144 fusionnée (imports `ppg_core.regions.*`, dépendance `ppg-core-uemoa` retirée, sous-socle
   `../core/regions/uemoa`) ; sorties des annexes identiques ; core prévenu (retour : `ppg-agents --configure` ne retire pas l'ancien
   paquet de `.pi/settings.json` ni de `.claude/settings.local.json`, nettoyés à la main).
+- [x] TXT-26 (27/12) : taux de capitation 1909-1920, note `docs/notes/budget-local-ci/capitation-taux-1909-1920.md`. 1920 :
+  arrêté n° 1073 A du 18/12/1919, 2 à 15 F (JOCI 15/01/1920 p. 24-26, vues 54-56 relues à l'image) ; 1917 : tarif du 22/10/1915
+  maintenu (n° 652 A, lu à l'image) ; 1912 : n° 337 ter du 8/05/1911 connu par la table, fascicule non numérisé ; 1909 :
+  indécidable par le JOCI numérisé. Trois phrases dans `#sec-ir-colonial`, trois références.
+- [ ] Capitation, suite de TXT-26 (§ Reports de la note) : JOCI mai-juin 1911 (taux 1912) et janv.-mars/mai 1909 hors Gallica
+  (BnF FOL-LC12-341, ANOM) ; texte de l'arrêté n° 802 G.P. du 22/10/1915 (tarif 1916-1917) ; discordance 11/31 octobre 1918
+  (n° 698 A) ; taux 1921 (n° 905 A du 25/11/1920, JOCI 30/11/1920, `bd6t53586187`) ; `voisins` limité aux arks `bpt6k`.
