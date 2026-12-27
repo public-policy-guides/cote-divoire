@@ -11,8 +11,8 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
   (« no reverse engineering or "upstream research" into the sources of the data ») ; lecture de l'auteur : elle vise
   l'anonymat, mais prudence. Aucune analyse de lot dans ce dépôt public ; l'historique git antérieur n'est pas purgé (purge =
   réécriture d'historique, accord requis). Suivi et reports de ces notes : là-bas.
-- **Veille données (demande de l'auteur, 27/12)** : proposition `docs/notes/veille-donnees-proposition.md` (emplacement :
-  Q-veille, recommandé A = roadmap, de fait amorcé par la décision 3 b). Objectif de l'auteur : par enquête, la plus brute,
+- **Veille données (demande de l'auteur, 27/12)** : proposition `docs/notes/veille-donnees-proposition.md` (**Q-veille = A, décision de l'auteur du 27/12** : fiches données
+  par pays dans roadmap, rédigées par les sessions pays ; historique git public non purgé, décision du même jour). Objectif de l'auteur : par enquête, la plus brute,
   la plus accessible (redistribuable dans l'app ouverte, sinon chemin le plus simple), la plus complète ; contenu livré et
   histoire de chaque version (reversements LIS, BM…), conditions d'accès citées ; surtout : ce que le contenu permet dans la
   microsimulation. **Décision 2 (27/12) : oui** : envoi groupé aux tiers après la visio TaxIneQ, par l'auteur.
@@ -27,8 +27,8 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 - [x] **Fait (25/12)** : relevés TVA 1986-1996 (`ci-tva-1986-1988`, `-1987-1991`, `-1989-1992`, `-1993`, `-1994-1996`) réécrits en
   `composantes:` (core #169, socle monté à 3065b4a) ; `valeur` gardée en contrôle de la somme ; valeurs et golden inchangés,
   colonne `source` du cache complétée par « somme de : … ».
-- **ENV 2015 (Q44) et généalogie EHCVM/EPAM** : détail et reports dans le dépôt privé (ci-dessus). Q44 attend l'auteur
-  (recommandé : B, bases apurées INS de mai 2015 + `pauv`, pour l'analyse, sous réserve de la visio TaxIneQ) ; envoi groupé des
+- **ENV 2015 (Q44) et généalogie EHCVM/EPAM** : détail et reports dans le dépôt privé (ci-dessus). **Q44 = B (décision de l'auteur, 27/12)** : bases apurées INS de mai 2015 + `pauv` pour l'analyse, sous réserve de la
+  visio TaxIneQ ; enjeu secondaire (base de la microsimulation : EHCVM 2021) ; envoi groupé des
   demandes aux tiers après la visio, par l'auteur.
 - [x] **Fait (26/12, PR #94)** : TVA OCDE 1997-2025 (Q42 = A) et ITS OCDE 2002-2025 (Q43 = A, remplace la DGI 2015-2019
   gardée en contrôle) branchés par `ppg-sdmx` (core #170 ; fiches data/sdmx/, millésime 2026-11-24), PIB base 2015 par

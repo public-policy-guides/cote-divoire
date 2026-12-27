@@ -2,7 +2,7 @@
 
 Demande de l'auteur (27/12) : organiser et stocker une veille sur les données, par pays, avec la situation générale
 (système statistique, organismes, conditions d'utilisation, etc.). Pilote : Côte d'Ivoire
-(`roadmap/docs/notes/donnees/cote-divoire/paysage-donnees-ci.yml`, dépôt privé depuis la décision 3 b du 27/12). Statut : **proposition, emplacement à trancher par l'auteur** (Q-veille).
+(`roadmap/docs/notes/donnees/cote-divoire/paysage-donnees-ci.yml`, dépôt privé depuis la décision 3 b du 27/12). Statut : **Q-veille = A (décision de l'auteur, 27/12)** : fiches dans roadmap.
 
 ## 1. Ce qui existe déjà (ne pas doubler)
 
