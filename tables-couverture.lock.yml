@@ -1,0 +1,11 @@
+# Feuilles du modèle montrées nulle part, par branche (socle.inventaire, D14 T3).
+# Réécrit par `ppg-coverage --arbre … --ecrire-cliquet` ; une hausse est un avertissement.
+impot_revenu.abattement: 1
+impot_revenu.abattement_igr: 1
+impot_revenu.abattement_pension_its: 1
+impot_revenu.bareme_pwc: 1
+impot_revenu.creances: 9
+impot_revenu.foncier: 1
+impot_revenu.reduction_retraites_its: 2
+impot_revenu.ricf: 1
+impot_revenu.valeurs_mobilières: 3

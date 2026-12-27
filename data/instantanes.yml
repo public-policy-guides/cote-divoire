@@ -15,6 +15,106 @@ _metadonnees:
       de l'affectation et des bourses scolaires un levier d'équité et de mérite (36
       000 FCFA la bourse entière, 18 000 FCFA la demi-bourse, versés en une fois)
       - https://news.abidjan.net/articles/747765/education-nationale-le-ministere-engage-a-faire-de-lorientation-de-laffectation-et-des-bourses-scolaires-un-levier-dequite-et-de-merite
+  cotisations-sociales.accidents_travail_taux_maximal:
+    reference:
+      '1999-09-06':
+      - Loi n° 99-477 du 2 août 1999 portant modification du Code de prévoyance sociale
+        (JORCI du 2 septembre 1999), art. 13 et 17, p. 3 du PDF (JO p. 707) - https://www.cnps.ci/wp-content/uploads/2020/08/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf
+      - Décret n° 61-175 du 18 mai 1961 fixant les modes de publication des lois et
+        actes réglementaires (JORCI du 8 juin 1961), art. 1er (exécution trois jours
+        francs après la publication au JO) - https://lexterra.ci/data/textes_autres/Publication/1961-05-18_D61-175_Publication.pdf
+      - CNPS, Guide de l'assuré social (2021), p. 9 du PDF (AT 2 à 5 %) - https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-ASSURE-SOCIAL.pdf
+  cotisations-sociales.accidents_travail_taux_minimal:
+    reference:
+      '1999-09-06':
+      - Loi n° 99-477 du 2 août 1999 portant modification du Code de prévoyance sociale
+        (JORCI du 2 septembre 1999), art. 13 et 17, p. 3 du PDF (JO p. 707) - https://www.cnps.ci/wp-content/uploads/2020/08/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf
+      - Décret n° 61-175 du 18 mai 1961 fixant les modes de publication des lois et
+        actes réglementaires (JORCI du 8 juin 1961), art. 1er (exécution trois jours
+        francs après la publication au JO) - https://lexterra.ci/data/textes_autres/Publication/1961-05-18_D61-175_Publication.pdf
+      - CNPS, Guide de l'assuré social (2021), p. 9 du PDF (AT 2 à 5 %) - https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-ASSURE-SOCIAL.pdf
+  cotisations-sociales.cgrae_agent:
+    reference:
+    - Ordonnance n° 2012-303 du 4 avril 2012 portant organisation des régimes de pensions
+      gérés par la CGRAE, art. 55 (p. 13 du PDF) et art. 214 (entrée en vigueur au
+      1er janvier 2012, p. 43) - https://web.sgg.gouv.ci/uploads/publications/1373647429Decret%20N_2012-303.pdf
+    - Décret n° 2012-365 du 18 avril 2012 fixant les modalités d'application de l'ordonnance
+      n° 2012-303, art. 18 (p. 5 du PDF), 37 (p. 9), 44 (p. 10), 61 (p. 13) - https://web.sgg.gouv.ci/uploads/publications/1373647016Decret%20N_2012-365.pdf
+    - Ministère de la Fonction publique, « Comment vite percevoir sa pension » (6
+      % / 12 % jusqu'en 2011) - https://www.fonctionpublique.gouv.ci/index.php/front-page/navigator/viewpage/_alaune/223
+  cotisations-sociales.cgrae_etat:
+    reference:
+    - Ordonnance n° 2012-303 du 4 avril 2012 portant organisation des régimes de pensions
+      gérés par la CGRAE, art. 55 (p. 13 du PDF) et art. 214 (entrée en vigueur au
+      1er janvier 2012, p. 43) - https://web.sgg.gouv.ci/uploads/publications/1373647429Decret%20N_2012-303.pdf
+    - Décret n° 2012-365 du 18 avril 2012 fixant les modalités d'application de l'ordonnance
+      n° 2012-303, art. 18 (p. 5 du PDF), 37 (p. 9), 44 (p. 10), 61 (p. 13) - https://web.sgg.gouv.ci/uploads/publications/1373647016Decret%20N_2012-365.pdf
+    - Ministère de la Fonction publique, « Comment vite percevoir sa pension » (6
+      % / 12 % jusqu'en 2011) - https://www.fonctionpublique.gouv.ci/index.php/front-page/navigator/viewpage/_alaune/223
+  cotisations-sociales.prestations_familiales:
+    attestee_le: '1986-01-01'
+    reference:
+      '1986-01-01':
+      - FMI, SM/86/128, Côte d'Ivoire - Recent Economic Developments (10 juin 1986),
+        Appendix I « Summary of the Tax System, as at January 1986 », 2 « Social Security
+        contributions », p. 84 du PDF (5,5 %, plafond de 840 000 F par an) - https://archivescatalog.imf.org/Details/ArchiveExecutive/125080507
+      '1999-09-06':
+      - Loi n° 99-477 du 2 août 1999 portant modification du Code de prévoyance sociale
+        (JORCI du 2 septembre 1999), art. 12, p. 2 du PDF (JO p. 706) - https://www.cnps.ci/wp-content/uploads/2020/08/Loi-n%C2%B0-99-477-du-02-ao%C3%BBt-1999-portant-modification-du-Code-de-Pr%C3%A9voyance-Sociale-Amendment-to-the-Social-Security-Code.pdf
+      - Décret n° 61-175 du 18 mai 1961 fixant les modes de publication des lois et
+        actes réglementaires (JORCI du 8 juin 1961), art. 1er (exécution trois jours
+        francs après la publication au JO) - https://lexterra.ci/data/textes_autres/Publication/1961-05-18_D61-175_Publication.pdf
+      - CNPS, Guide de l'assuré social (2021), p. 9 du PDF (5,75 % dont 0,75 % maternité
+        sous plafond de 70 000 F) - https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-ASSURE-SOCIAL.pdf
+      '2023-01-01':
+      - CNPS, communiqué « Nouveau plafond des cotisations sociales de la CNPS » (janvier
+        2023), p. 1 du PDF (plafond de 75 000 F au 1er janvier 2023) - https://www.cnps.ci/wp-content/uploads/2023/01/NOUVEAU-PLAFOND-DES-COTISATIONS-SOCIALES-DE-LA-CNPS.pdf
+  cotisations-sociales.retraite_employeur:
+    attestee_le: '2013-01-01'
+    reference:
+      '2012-01-11':
+      - Ordonnance n° 2012-03 du 11 janvier 2012 modifiant les articles 22, 50, 95,
+        149 à 163 ter et complétant l'article 168 de la loi n° 99-477, art. 22 nouveau,
+        p. 1-2 du PDF (copie ressaisie, portail eRegulations Côte d'Ivoire) - https://cotedivoire.eregulations.org/media/ordonnance_code_prevoyance_sociale_225.pdf
+      - Communiqué du Conseil des ministres du 11 janvier 2012 (8 % avant la réforme,
+        12 % en 2012, 14 % dès janvier 2013), p. 2-3 du PDF - https://www.gouv.ci/uploads/publications/1372331568CCM_11_01_2012.pdf
+      '2013-01-01':
+      - Ordonnance n° 2012-03 du 11 janvier 2012 modifiant les articles 22, 50, 95,
+        149 à 163 ter et complétant l'article 168 de la loi n° 99-477, art. 22 nouveau,
+        p. 1-2 du PDF (copie ressaisie, portail eRegulations Côte d'Ivoire) - https://cotedivoire.eregulations.org/media/ordonnance_code_prevoyance_sociale_225.pdf
+      - Communiqué du Conseil des ministres du 11 janvier 2012 (8 % avant la réforme,
+        12 % en 2012, 14 % dès janvier 2013), p. 2-3 du PDF - https://www.gouv.ci/uploads/publications/1372331568CCM_11_01_2012.pdf
+      - CNPS, Guide de l'assuré social (2021), p. 9 du PDF (14 %, 7,7 % / 6,3 %) -
+        https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-ASSURE-SOCIAL.pdf
+      - CNPS, Guide de l'employeur (2021), p. 12 du PDF (répartition 55/45 ; plafond
+        de 1 647 315 F) - https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-EMPLOYEUR.pdf
+      '2023-01-01':
+      - CNPS, communiqué « Nouveau plafond des cotisations sociales de la CNPS » (janvier
+        2023), p. 1 du PDF (plafond retraite de 3 375 000 F au 1er janvier 2023) -
+        https://www.cnps.ci/wp-content/uploads/2023/01/NOUVEAU-PLAFOND-DES-COTISATIONS-SOCIALES-DE-LA-CNPS.pdf
+  cotisations-sociales.retraite_salarie:
+    attestee_le: '2013-01-01'
+    reference:
+      '2012-01-11':
+      - Ordonnance n° 2012-03 du 11 janvier 2012 modifiant les articles 22, 50, 95,
+        149 à 163 ter et complétant l'article 168 de la loi n° 99-477, art. 22 nouveau,
+        p. 1-2 du PDF (copie ressaisie, portail eRegulations Côte d'Ivoire) - https://cotedivoire.eregulations.org/media/ordonnance_code_prevoyance_sociale_225.pdf
+      - Communiqué du Conseil des ministres du 11 janvier 2012 (8 % avant la réforme,
+        12 % en 2012, 14 % dès janvier 2013), p. 2-3 du PDF - https://www.gouv.ci/uploads/publications/1372331568CCM_11_01_2012.pdf
+      '2013-01-01':
+      - Ordonnance n° 2012-03 du 11 janvier 2012 modifiant les articles 22, 50, 95,
+        149 à 163 ter et complétant l'article 168 de la loi n° 99-477, art. 22 nouveau,
+        p. 1-2 du PDF (copie ressaisie, portail eRegulations Côte d'Ivoire) - https://cotedivoire.eregulations.org/media/ordonnance_code_prevoyance_sociale_225.pdf
+      - Communiqué du Conseil des ministres du 11 janvier 2012 (8 % avant la réforme,
+        12 % en 2012, 14 % dès janvier 2013), p. 2-3 du PDF - https://www.gouv.ci/uploads/publications/1372331568CCM_11_01_2012.pdf
+      - CNPS, Guide de l'assuré social (2021), p. 9 du PDF (14 %, 7,7 % / 6,3 %) -
+        https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-ASSURE-SOCIAL.pdf
+      - CNPS, Guide de l'employeur (2021), p. 12 du PDF (répartition 55/45 ; plafond
+        de 1 647 315 F) - https://www.cnps.ci/wp-content/uploads/2021/04/GUIDE-EMPLOYEUR.pdf
+      '2023-01-01':
+      - CNPS, communiqué « Nouveau plafond des cotisations sociales de la CNPS » (janvier
+        2023), p. 1 du PDF (plafond retraite de 3 375 000 F au 1er janvier 2023) -
+        https://www.cnps.ci/wp-content/uploads/2023/01/NOUVEAU-PLAFOND-DES-COTISATIONS-SOCIALES-DE-LA-CNPS.pdf
   couverture-maladie-universelle.cotisation_mensuelle:
     reference:
     - Communiqué du Conseil des ministres du 22 février 2017 (décret n° 2017-123 fixant
@@ -638,6 +738,33 @@ _metadonnees:
       - Ordonnance n° 2023-719 du 13 septembre 2023 portant réforme des impôts sur
         les traitements et salaires (fusion de l'IS, de la CN et de l'IGR sur salaires
         dans l'ITS à partir des revenus de 2024, paramètre clos au 2024-01-01) - https://cotedivoirepaie.ci/wp-content/uploads/2023/10/ORDONNANCE-2023-719-DU-13-09-23-REFORME-DES-IMPOTS.pdf
+  prestations-familiales.allocation_familiale:
+    reference:
+      '2015-01-01':
+      - Communiqué du Conseil des ministres du 26 juillet 2017 (décret portant revalorisation
+        du montant des allocations familiales versées par la CNPS), p. 2-3 du PDF
+        - https://www.gouv.ci/uploads/publications/1501147088CCM%20du%2026%2007%2017-V4%20DEF%20(1).pdf
+      - Décret n° 2017-486 du 26 juillet 2017 portant revalorisation du montant des
+        allocations familiales versées par la CNPS (numéro relevé sur NATLEX, texte
+        non retrouvé en libre accès)
+      '2016-07-01':
+      - Communiqué du Conseil des ministres du 26 juillet 2017 (décret portant revalorisation
+        du montant des allocations familiales versées par la CNPS), p. 2-3 du PDF
+        - https://www.gouv.ci/uploads/publications/1501147088CCM%20du%2026%2007%2017-V4%20DEF%20(1).pdf
+      - Décret n° 2017-486 du 26 juillet 2017 portant revalorisation du montant des
+        allocations familiales versées par la CNPS (numéro relevé sur NATLEX, texte
+        non retrouvé en libre accès)
+      - CNPS, Bulletin d'informations statistiques sur les prestations familiales,
+        juin 2022, p. 1 du PDF - https://www.cnps.ci/wp-content/uploads/2023/04/BULLETIN-DINFORMATIONS-STATISTIQUES-SUR-LES-PRESTATIONS-FAMILIALES-JUIN-2022.pdf
+      - CNPS, fiche « Allocations familiales », p. 1 du PDF - https://www.cnps.ci/wp-content/uploads/2022/11/ALLOCATIONS-FAMILIALES-V2.pdf
+  smig.smig_mensuel:
+    reference:
+      '2013-11-20':
+      - Décret n° 2013-791 du 20 novembre 2013 portant revalorisation du salaire minimum
+        interprofessionnel garanti, en abrégé SMIG, art. 1er - https://www.sgg.gouv.ci/photo_doc/1399281753Decret_N_2013_711_du_18_octobre_2013.pdf
+      '2023-01-01':
+      - Décret n° 2022-986 du 21 décembre 2022 portant revalorisation du SMIG (non
+        lu) - https://wagetable.com/minimum-wage/c-te-divoire/2026/
   soutien-covid-19.transfert_menage:
     reference:
     - UGP Filets sociaux (ministère de la Solidarité), « Lutte contre le Coronavirus
@@ -944,6 +1071,74 @@ bourses-scolaires.bourse_entiere:
   '2021-07-15': 36000
 bourses-scolaires.demi_bourse:
   '2021-07-15': 18000
+cotisations-sociales.accidents_travail_taux_maximal:
+  '1950-01-01': 0.05
+  '1999-09-06': 0.05
+cotisations-sociales.accidents_travail_taux_minimal:
+  '1950-01-01': 0.02
+  '1999-09-06': 0.02
+cotisations-sociales.cgrae_agent:
+  '2012-01-01': 0.0833
+cotisations-sociales.cgrae_etat:
+  '2012-01-01': 0.1667
+cotisations-sociales.prestations_familiales:
+  '1950-01-01':
+  - - 0
+    - 0.055
+  - - 70000.0
+    - 0
+  '1999-09-06':
+  - - 0
+    - 0.0575
+  - - 70000.0
+    - 0
+  '2023-01-01':
+  - - 0
+    - 0.0575
+  - - 75000.0
+    - 0
+cotisations-sociales.retraite_employeur:
+  '1950-01-01':
+  - - 0.0
+    - 0.077
+  - - 1647315.0
+    - 0.0
+  '2012-01-11':
+  - - 0.0
+    - 0.066
+  - - 1647315.0
+    - 0.0
+  '2013-01-01':
+  - - 0.0
+    - 0.077
+  - - 1647315.0
+    - 0.0
+  '2023-01-01':
+  - - 0.0
+    - 0.077
+  - - 3375000.0
+    - 0.0
+cotisations-sociales.retraite_salarie:
+  '1950-01-01':
+  - - 0.0
+    - 0.063
+  - - 1647315.0
+    - 0.0
+  '2012-01-11':
+  - - 0.0
+    - 0.054
+  - - 1647315.0
+    - 0.0
+  '2013-01-01':
+  - - 0.0
+    - 0.063
+  - - 1647315.0
+    - 0.0
+  '2023-01-01':
+  - - 0.0
+    - 0.063
+  - - 3375000.0
+    - 0.0
 couverture-maladie-universelle.cotisation_mensuelle:
   '2017-02-22': 1000
 couverture-maladie-universelle.cotisation_part:
@@ -1188,6 +1383,13 @@ impot-revenu.bareme_its:
 impot-revenu.taux_is:
   '1950-01-01': 0.015
   '2024-01-01': null
+prestations-familiales.allocation_familiale:
+  '2015-01-01': 2500
+  '2016-07-01': 5000
+smig.smig_mensuel:
+  '1994-01-01': 36607
+  '2013-11-20': 60000
+  '2023-01-01': 75000
 soutien-covid-19.transfert_menage:
   '2020-05-01': 75000
 taxe-fonciere.exploitations_agricoles:

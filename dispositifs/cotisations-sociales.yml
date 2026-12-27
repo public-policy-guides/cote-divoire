@@ -203,3 +203,66 @@ etapes:
         article: art. 18-19 (p. 5 du PDF), art. 37 (p. 9), art. 44 (p. 10), art. 61 (p. 13)
         url: https://web.sgg.gouv.ci/uploads/publications/1373647016Decret%20N_2012-365.pdf
         cle: decret-2012-365
+
+# Paramètres raccordés au modèle openfisca-cote-d-ivoire (GUI-62, 27/12/2026). Valeurs saisies d'après
+# les textes des étapes ; le modèle fait foi au rendu ([parametres] source = "modele"), la saisie contrôle.
+# Taux en fraction ; barèmes mensuels [[seuil, taux], …] (plafond = seuil où le taux tombe à 0).
+parametres:
+  - id: prestations_familiales
+    type: bareme
+    regime: salariés du secteur privé
+    libelle: Cotisation de prestations familiales et d'assurance maternité (employeur)
+    champ: barème mensuel, rémunérations soumises à cotisation, sous plafond ; entièrement à la charge de l'employeur
+    unite: FCFA
+    chemin: prelevements_obligatoires.prelevements_sociaux.prestations_familiales
+    valeurs:
+      "2013-01-01": [[0, 0.0575], [70000, 0.0]]
+      "2023-01-01": [[0, 0.0575], [75000, 0.0]]
+  - id: accidents_travail_taux_minimal
+    regime: salariés du secteur privé
+    libelle: Cotisation accidents du travail et maladies professionnelles, taux minimal (employeur)
+    champ: selon le risque de l'activité (fourchette de 2 % à 5 %)
+    unite: "%"
+    chemin: prelevements_obligatoires.prelevements_sociaux.accidents_du_travail.taux_minimal
+    valeurs: {"1999-09-06": 0.02}
+  - id: accidents_travail_taux_maximal
+    regime: salariés du secteur privé
+    libelle: Cotisation accidents du travail et maladies professionnelles, taux maximal (employeur)
+    champ: selon le risque de l'activité (fourchette de 2 % à 5 %)
+    unite: "%"
+    chemin: prelevements_obligatoires.prelevements_sociaux.accidents_du_travail.taux_maximal
+    valeurs: {"1999-09-06": 0.05}
+  - id: retraite_salarie
+    type: bareme
+    regime: salariés du secteur privé
+    libelle: Cotisation de retraite, part du salarié
+    champ: barème mensuel, sous le plafond de 45 fois le SMIG
+    unite: FCFA
+    chemin: prelevements_obligatoires.prelevements_sociaux.retraite.salarie
+    valeurs:
+      "2013-01-01": [[0, 0.063], [1647315, 0.0]]
+      "2023-01-01": [[0, 0.063], [3375000, 0.0]]
+  - id: retraite_employeur
+    type: bareme
+    regime: salariés du secteur privé
+    libelle: Cotisation de retraite, part de l'employeur
+    champ: barème mensuel, sous le plafond de 45 fois le SMIG
+    unite: FCFA
+    chemin: prelevements_obligatoires.prelevements_sociaux.retraite.employeur
+    valeurs:
+      "2013-01-01": [[0, 0.077], [1647315, 0.0]]
+      "2023-01-01": [[0, 0.077], [3375000, 0.0]]
+  - id: cgrae_agent
+    regime: agents publics
+    libelle: Retenue pour pension sur le traitement indiciaire (agent)
+    champ: fonctionnaires civils, militaires, agents non titulaires, ambassadeurs
+    unite: "%"
+    chemin: prelevements_obligatoires.prelevements_sociaux.cgrae.agent
+    valeurs: {"2012-01-01": 0.0833}
+  - id: cgrae_etat
+    regime: agents publics
+    libelle: Contribution de l'État employeur aux pensions (CGRAE)
+    champ: même champ que la retenue de l'agent
+    unite: "%"
+    chemin: prelevements_obligatoires.prelevements_sociaux.cgrae.etat
+    valeurs: {"2012-01-01": 0.1667}

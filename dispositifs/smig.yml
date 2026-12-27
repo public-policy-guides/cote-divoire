@@ -60,3 +60,11 @@ etapes:
         article: p. 1 du PDF
         url: https://www.cnps.ci/wp-content/uploads/2023/01/NOUVEAU-PLAFOND-DES-COTISATIONS-SOCIALES-DE-LA-CNPS.pdf
         cle: cnps-plafond-cotisations-2023
+
+# Paramètre raccordé au modèle openfisca-cote-d-ivoire (GUI-62, 27/12/2026).
+parametres:
+  - id: smig_mensuel
+    libelle: Salaire minimum interprofessionnel garanti, mensuel
+    unite: FCFA
+    chemin: marche_travail.smig_mensuel
+    valeurs: {"2013-11-20": 60000, "2023-01-01": 75000}
