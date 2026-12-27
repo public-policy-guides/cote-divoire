@@ -25,14 +25,12 @@ working_notes_blocking = true
 index = "${POLICY_GUIDES_SOURCES}/west-africa/corpus/index.db"
 pays = ["cote_ivoire", "uemoa", "bceao"]
 
-# Source des chiffres des paramètres de dispositif (lu par `socle.repere`) : « reconcilie » =
-# valeurs du modèle OpenFisca Côte d'Ivoire (data/instantanes.yml) là où elles concordent avec
-# la saisie d'après la loi (dispositifs/*.yml) ; en cas de conflit, la mieux référencée (texte
-# officiel > source secondaire paginée), conflit signalé et à corriger à la source
-# (ppg-contribute --references). Cible : source = "modele" (valeurs du modèle, la loi en contrôle),
-# dès que ppg-contribute --references compte zéro écart restant.
+# Source des chiffres des paramètres de dispositif (lu par `socle.repere`) : « modele » depuis le 27/12/2026
+# (GUI-61) = valeurs du modèle OpenFisca Côte d'Ivoire (data/instantanes.yml) ; la saisie d'après la loi
+# (dispositifs/*.yml) sert de contrôle (conflit = erreur dans ppg-verify-all) et de repli là où le modèle ne dit rien.
+# Bascule faite quand ppg-contribute --references a compté zéro écart restant ; un conflit se corrige à la source.
 [parametres]
-source = "reconcilie"
+source = "modele"
 
 [publication]
 optimiser = true
