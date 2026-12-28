@@ -1,3 +1,5 @@
 # Présentation {.unnumbered}
 
 Ce volume présente les **retraites** : conditions d'âge et de durée, mode de calcul des pensions, pension minimale et revalorisations, pour les salariés et pour les agents publics. Chaque règle est rattachée au texte officiel qui la fixe ; ce qui n'a pu être établi sur un texte national est signalé comme non établi.
+
+Deux chapitres suivent les deux grands régimes. Le premier traite des [salariés du secteur privé](_retraites_salaries_du_secteur_prive.html), dont la pension est servie par la Caisse nationale de prévoyance sociale : le Code de prévoyance sociale de 1999, puis la réforme de 2012 qui relève l'âge de départ et allonge la période de référence du salaire. Le second traite des [agents publics](_retraites_agents_publics.html), dont la caisse est la CGRAE, avec les textes de la même année qui fixent le taux d'annuité et relèvent la limite d'âge.

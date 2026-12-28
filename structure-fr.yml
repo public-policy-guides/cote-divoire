@@ -53,11 +53,8 @@ parties:
   volumes:
   - slug: fiscalite
     titre: Fiscalité
-    resume: 'L''impôt sur les traitements et salaires — barème progressif issu de la réforme de 2024
-      qui a fusionné trois anciens impôts cédulaires — et les impôts indirects — taxe sur la valeur
-      ajoutée et droits de douane sous le tarif extérieur commun de la CEDEAO. Chaque chapitre indique
-      le rendement du dispositif quand une série est en cache ; une annexe replace les recettes dans
-      les comptes nationaux (pression fiscale, PIB et ses bases successives).'
+    resume: 'Cinq prélèvements de l''État, de la colonie à 2026 : salaires, consommation,
+      actes, propriétés, accises.'
     chapitres:
     - index.qmd
     - _impot_revenu.qmd

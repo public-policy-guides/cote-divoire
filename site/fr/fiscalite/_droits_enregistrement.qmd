@@ -205,27 +205,18 @@ Note de lecture : la colonne « Portée » classe chaque texte en rupture (chang
 
 ## L'état du droit au 1^er^ janvier 2026 {#sec-enr-etat-du-droit}
 
-Au 1^er^ janvier 2026, la vente d'un immeuble paie 4 % du prix, l'échange 3 % ou 2 %, les baux 2,5 % ou 10 % des loyers, la cession d'un fonds de commerce 10 %, la cession de parts sociales 1 %, et les successions un barème de 1 % à 12 % selon le lien de parenté (@tbl-enr-etat-2026).
+Au 1^er^ janvier 2026, la vente d'un immeuble paie 4 % du prix, l'échange 3 % ou 2 %, les baux 2,5 % ou 10 % des loyers, la cession d'un fonds de commerce 10 %, la cession de parts sociales 1 %, et les successions un barème de 1 % à 12 % selon le lien de parenté : ce sont les tarifs de droit commun du tableau de calcul (@tbl-enr-calcul). Le code y ajoute des taux réduits pour certains acquéreurs ou certaines opérations, et un droit sur les partages (@tbl-enr-etat-2026).
 
-: Les tarifs des droits d'enregistrement au 1^er^ janvier 2026 {#tbl-enr-etat-2026}
+: Les tarifs particuliers des droits d'enregistrement au 1^er^ janvier 2026 {#tbl-enr-etat-2026}
 
 | Acte | Tarif | Article du code |
 |---|---|---|
-| Vente d'immeubles, droit commun (y compris cessions de terrains hors notaire) | 4 % | 760 |
 | Vente d'immeubles situés à l'étranger | 1,5 % | 764 |
 | Acquisition par une association caritative reconnue d'utilité publique | 2 % | 760-3° |
 | Acquisition par un crédit-bailleur / par le preneur à la levée d'option | 2 % / 1 % | 760 |
-| Échange d'immeubles, sans retour / avec retour | 3 % / 2 % | 720 |
-| Bail d'immeuble ou de fonds à durée limitée / en crédit-bail | 2,5 % / 1,5 % des loyers | 713 |
-| Bail à vie ou à durée illimitée (immeubles, fonds de commerce) | 10 % | 715 |
-| Vente ou bail de meubles | 25 000 F | 765, 703 |
-| Cession de fonds de commerce | 10 % | 721 |
 | Partage | 1 % | 670 |
-| Constitution, augmentation de capital ou prorogation de société | 0,3 % jusqu'à 5 milliards de capital ; 0,1 % au-delà | 754 |
-| Cession de droits sociaux | 1 % | 764 bis |
-| Successions et donations | 1 % à 12 % selon le lien de parenté, après abattement | 735, 737 |
 
-Note de lecture : taux en pourcentage du prix, de la valeur ou des loyers ; montants en francs CFA. Sources : Code général des impôts, édition 2026 [@cicgi2026] ; Direction générale des impôts, *Impôts et taxes en Côte d'Ivoire*, édition 2025 [@dgi2024impotstaxes, p. 66 et 70-78]. Le prélèvement sur les plus-values immobilières des particuliers est présenté à part (@sec-enr-plus-value).
+Note de lecture : taux en pourcentage du prix ou de la valeur. Sources : Code général des impôts, édition 2026 [@cicgi2026] ; Direction générale des impôts, *Impôts et taxes en Côte d'Ivoire*, édition 2025 [@dgi2024impotstaxes, p. 66 et 70-78]. Le prélèvement sur les plus-values immobilières des particuliers est présenté à part (@sec-enr-plus-value).
 
 - **Un tarif immobilier unifié autour de 4 %**, avec des taux réduits pour des acquéreurs ou des opérations ciblés (crédit-bail, associations, immeubles à l'étranger).
 - **Les baux de longue durée et les fonds de commerce restent à 10 %**, taux que les notes du code rattachent à la loi de 1991.

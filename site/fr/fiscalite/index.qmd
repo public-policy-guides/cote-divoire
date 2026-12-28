@@ -1,16 +1,21 @@
 # Présentation {.unnumbered}
 
-Ce volume présente les principaux prélèvements de la Côte d'Ivoire : l'impôt sur les traitements et
-salaires, puis les impôts indirects — la taxe sur la valeur ajoutée et les droits de douane. Chaque
-dispositif est présenté dans sa durée, de ses origines à son état actuel, avec les textes qui le
-régissent et les chiffres quand des barèmes existent.
+Ce volume présente les principaux prélèvements de la Côte d'Ivoire. Chaque dispositif est présenté dans
+sa durée, de ses origines à son état actuel, avec les textes qui le régissent et les chiffres quand des
+barèmes existent.
 
 L'[impôt sur le revenu](_impot_revenu.html) ouvre le volume : le barème progressif de l'impôt sur les
 traitements et salaires (ITS), issu de la réforme de 2024 qui a fusionné trois anciens impôts
-cédulaires, et son héritage. Les [impôts indirects](_impots_indirects.html) suivent, avec la taxe sur
-la valeur ajoutée et les droits de douane encadrés par le tarif extérieur commun de la CEDEAO.
-Chaque chapitre indique, dans un encart « Le rendement », le rattachement du dispositif au Tableau
-des opérations financières de l'État et son rendement quand une série chiffrée est disponible. Une
+cédulaires, et son héritage depuis la capitation coloniale. Les [impôts indirects](_impots_indirects.html)
+suivent, avec la taxe sur la valeur ajoutée et les droits de douane encadrés par le tarif extérieur
+commun de la CEDEAO. Trois chapitres plus courts traitent des
+[droits d'enregistrement](_droits_enregistrement.html), dus sur les ventes d'immeubles, les baux, les
+sociétés et les successions, de la [taxe foncière](_taxe_fonciere.html) sur les propriétés bâties et
+non bâties, et des [droits d'accises](_droits_accises.html) sur les tabacs, les boissons et les produits
+pétroliers.
+
+Un encart « Le rendement » rattache chaque dispositif au Tableau des opérations financières de l'État
+et donne son produit quand une série chiffrée existe. Une
 [annexe comptes nationaux](_annexe_comptes_nation.html) replace ces recettes dans le cadre
 macro-économique — pression fiscale et produit intérieur brut avec ses bases successives — et un
 [glossaire](_glossaire.html) réunit les notions employées.

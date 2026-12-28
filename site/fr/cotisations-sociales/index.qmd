@@ -1,3 +1,5 @@
 # Présentation {.unnumbered}
 
 Ce volume présente les **cotisations sociales** : ce que versent employeurs, salariés et agents publics au titre de la retraite, des prestations familiales, de la maternité et des accidents du travail. Chaque taux est rattaché au texte officiel qui le fixe.
+
+Il suit les régimes un à un. Les [salariés du secteur privé](_cotisations_sociales_salaries_du_secteur_prive.html), affiliés à la Caisse nationale de prévoyance sociale (CNPS), ouvrent le volume, avec les taux par branche, leurs parts patronale et salariale et les plafonds de salaire. Viennent ensuite les [non-salariés](_cotisations_sociales_non_salaries_et_regimes_universels.html), couverts depuis 2019 par le régime social des travailleurs indépendants, puis les [agents publics](_cotisations_sociales_agents_publics.html), dont la caisse est la CGRAE. Le dernier chapitre décrit les [prestations familiales](_prestations_familiales.html) que financent les cotisations patronales.
