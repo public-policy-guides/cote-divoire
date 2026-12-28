@@ -12,13 +12,18 @@ etapes:
       Le Gouvernement de Côte d'Ivoire initie en 2015 le Projet de filets sociaux productifs (PFSP), avec
       l'appui technique et financier de la Banque mondiale, dans le cadre de sa Stratégie nationale de
       protection sociale (SNPS 2014-2015). Le projet met en place les bases d'un système de filets
-      sociaux au bénéfice des ménages les plus pauvres. Texte juridique de création (décret portant
-      création de l'Unité de gestion du projet, UGP-PFSP) non identifié dans le temps imparti ; repéré
-      seulement par des documents de projet de la Banque mondiale, qui ne citent pas le décret.
+      sociaux au bénéfice des ménages les plus pauvres. Le financement de la Banque mondiale (P143332)
+      est approuvé le 29 mai 2015 et entre en vigueur le 27 octobre 2015 (ICR, dates clés). Texte
+      juridique de création (décret portant création de l'Unité de gestion du projet, UGP-PFSP) non
+      identifié ; la date et l'objet du projet sont établis par les documents de la Banque mondiale.
     date_effet: "2015-01-01"
     rupture: true
-    statut: a_reconstituer
+    statut: verifie
     textes:
+      - titre: "Banque mondiale, Implementation Completion and Results Report, Côte d'Ivoire Productive Social Safety Net Project (P143332), 25 juin 2024 (dates clés : « Approval 29-May-2015 », « Effectiveness 27-Oct-2015 »)"
+        article: "dates clés, PDF p. 7"
+        url: https://documents.worldbank.org/curated/en/099070324080526823/pdf/BOSIB-b370c194-1f21-4147-ac7d-07dcbd2e5ace.pdf
+        lecture: "PDF p. 7 ; copie : ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/banque-mondiale/bm_P143332_ICR_2024.pdf"
       - titre: "Banque mondiale, document de sauvegarde environnementale et sociale (PGES), « ... le Gouvernement a mis en place les bases d'un système de filets sociaux en initiant le Projet de Filets Sociaux Productifs (PFSP) depuis 2015 »"
         article: ""
         url: https://documents1.worldbank.org/curated/en/099255002162232876/pdf/Draft0Environm0ngthening000P175594.pdf
