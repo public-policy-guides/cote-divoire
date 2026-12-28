@@ -116,19 +116,16 @@
    ]
   },
   "fr/education/index.html": {
-   "empreinte": "c855e56d57ac26b78826a83b428b8d4af8230184",
+   "empreinte": "7ea64ba7a7231e9955ebd2b071f9c71838b8933e",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "86206604562d69f33d1db913ca1402a174aea06b",
+   "empreinte_titres": "a649c80cf54da9dc4115cf504663ab42c01c7544",
    "figures": 0,
-   "mots_prose": 135,
+   "mots_prose": 144,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
     "L'éducation",
-    "L'éducation",
-    "Ce que couvre ce guide",
-    "Périmètre",
-    "En savoir plus"
+    "L'éducation"
    ]
   },
   "fr/fiscalite/_annexe_comptes_nation.html": {
@@ -296,47 +293,43 @@
    ]
   },
   "fr/index.html": {
-   "empreinte": "ddacc8a6ad33f01ab5d0caf3a0ddbc3944f86ed9",
+   "empreinte": "eca4ce377b388df28c81dcdfea409c9d2d569e1a",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "c53e6973abef17520ab93b6cc1420038d9038d1a",
+   "empreinte_titres": "66fda3ac20420960fd5674b21eb3cedcef0c242f",
    "figures": 0,
-   "mots_prose": 366,
+   "mots_prose": 351,
    "n_cellules": 0,
    "titres": [
     "Guide des politiques publiques — Côte d'Ivoire",
     "Les parties",
-    "III. Les revenus du travail et de l'activité",
     "IV. Impôts, cotisations et prestations",
     "V. Santé et éducation",
     "Autres pages"
    ]
   },
   "fr/marche-travail/_salaire_minimum.html": {
-   "empreinte": "b610ffa787775ffffa4e891730a8dbd4238e6715",
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 9,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "fr/marche-travail/index.html": {
+   "empreinte": "794c5f63af638ab7366c27d5a6c87b2fde9ec456",
    "empreinte_cellules": "03cef0d9f69ae2ec1fa09028294c4a48e54f2471",
-   "empreinte_titres": "9f3b69abbdee0a66139bbb9d88dcb714404a03d6",
+   "empreinte_titres": "c4f577d3d10f4560f8378f5b962400e893880c7f",
    "figures": 1,
-   "mots_prose": 544,
+   "mots_prose": 522,
    "n_cellules": 82,
    "titres": [
     "Table des matières",
+    "Le marché du travail",
     "1 Le salaire minimum",
     "1.1 Le montant dans le temps",
     "1.2 L'état du droit",
     "Base législative"
-   ]
-  },
-  "fr/marche-travail/index.html": {
-   "empreinte": "0dc73cc0e0954f85126bfd05fc3ff5f83186d564",
-   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "6ed857cc1e1d5d19444ef80a9669dc4f92aaa912",
-   "figures": 0,
-   "mots_prose": 51,
-   "n_cellules": 0,
-   "titres": [
-    "Table des matières",
-    "Le marché du travail",
-    "Présentation"
    ]
   },
   "fr/protection-sociale/_filets_sociaux.html": {
@@ -385,19 +378,16 @@
    ]
   },
   "fr/protection-sociale/index.html": {
-   "empreinte": "fd79cf1498a92ade7e06958d444e72e9effb9d17",
+   "empreinte": "268f59f5857e2f710d26c48cd5a30fd5e5b9bfb9",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "1758af3a1ddf1fb54bf6a5bcb1e5c3165d15fec8",
+   "empreinte_titres": "e12a50ff6d906f93d22936aaaaec3d0cfcd17c8e",
    "figures": 0,
-   "mots_prose": 173,
+   "mots_prose": 184,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
     "La protection sociale",
-    "La protection sociale",
-    "Ce que couvre ce guide",
-    "Périmètre",
-    "En savoir plus"
+    "La protection sociale"
    ]
   },
   "fr/retraites/_retraites_agents_publics.html": {
@@ -487,19 +477,16 @@
    ]
   },
   "fr/sante/index.html": {
-   "empreinte": "fcd76e649ce9f06d1f9def23006d2c033266d41a",
+   "empreinte": "fd2c20895d083c45fdc90b8270fa2f83ef64ada7",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "c5413e7f22aa969001192e0ed1addd4eaf09d949",
+   "empreinte_titres": "3b013453e70f137f943af643b3042b951bf4591b",
    "figures": 0,
-   "mots_prose": 176,
+   "mots_prose": 187,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
     "La santé",
-    "La santé",
-    "Ce que couvre ce guide",
-    "Périmètre",
-    "En savoir plus"
+    "La santé"
    ]
   },
   "fr/verification.html": {

@@ -14,15 +14,11 @@ Ce guide documente, dispositif par dispositif, la fiscalité de la Côte d'Ivoir
 
 ::: {.sommaire-parties}
 
-### III. Les revenus du travail et de l'activité {#partie-1}
-
-[Formation et affectation primaire des revenus]{.etiquette-compte}
-
-Le salaire minimum interprofessionnel garanti : ses montants successifs et les textes qui les fixent.
-
 - [Le marché du travail](./marche-travail/)
 
   Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.
+
+  [Formation et affectation primaire des revenus]{.etiquette-compte}
 
 ### IV. Impôts, cotisations et prestations {#partie-2}
 
@@ -58,7 +54,7 @@ Les transferts sociaux en nature : soins et école que l'État fournit ou prend 
 
 - [L'éducation](./education/)
 
-  L'école obligatoire, la suppression des frais COGES, les kits scolaires, les cantines et les bourses du secondaire.
+  L'école obligatoire et gratuite, la suppression des frais COGES, les kits scolaires, les cantines et les bourses du secondaire.
 
 :::
 

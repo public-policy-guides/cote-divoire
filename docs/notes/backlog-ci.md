@@ -1790,3 +1790,18 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   https://www.aip.ci/336350/...) ; date et texte à établir avant de l'écrire au guide.
 - Restent 11 non prouvées, toutes liées à un texte payant (JORCI/CNDJ), à un téléchargement au navigateur (anstat) ou à
   un texte non identifié (bourse 1964, arrêté 2012, CNPS oct. 2025, prime CGRAE) : plus rien de prêt sans l'auteur.
+
+## 2026-12-28 — GUI-30, lisibilité (attribué par roadmap)
+
+- [x] Constats `ppg-check-layout` : 72 à la calibration du 26/12, 67 au départ, 50 après (A1 1 → 0, A2 1 → 0, A3 3 → 2,
+  C1 49 → 42, C2 6 → 3, D1 4 → 0, C4 0 → 0 ; B1, B3 et C6 inchangés). D1 : les quatre paragraphes de plus de 250 mots
+  (`_droits_enregistrement` l. 50 et 52, `_impot_revenu` l. 44 et 404) découpés aux changements de sujet. Manifeste :
+  `volume_mono_chapitre: entree` (le SMIG devient la page d'entrée du volume marché du travail ;
+  `_salaire_minimum.html` redirige) et `parties_mono_volume: aplatir`. Pages de volume éducation, protection sociale et
+  santé : les trois intertitres courts (« Ce que couvre ce guide », « Périmètre », « En savoir plus ») fondus en un texte
+  continu. Cliquet amorcé : `lisibilite.lock.yml` (50 constats admis), contrôlé par `ppg-verify-all`.
+- [ ] Reste, constats discutables : les 3 C2 et la plupart des 42 C1 portent sur des sections dont le contenu est produit
+  par du code (figure, « L'état du droit », « Base législative »), que le contrôle ne compte pas comme texte ; signalé à
+  core. Vrais restes : A3 (pages de présentation des volumes cotisations sociales et retraites, 40 et 52 mots en propre),
+  B1 (résumé et présentation de « Fiscalité », 0,97), B3 (`_droits_enregistrement` l. 212, redite du tableau l. 104),
+  C6 (`_impot_revenu`, section coloniale 10 fois la médiane).
