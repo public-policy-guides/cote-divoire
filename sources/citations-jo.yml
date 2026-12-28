@@ -1331,6 +1331,39 @@ citations:
   verifie_le: '2026-12-28'
   note: 'Couche texte native (31 p.). Dernier rapport publié sur la page FSS du ministère. Capture ppg-capture du 28/12/2026,
     catalogue policy-guides-sources-cote-divoire#3. Réconcilie 512 177 = 331 055 + 180 852 + 270.'
+- jo: 'Site du ministère de la Solidarité, rubrique Actualités — hors JO'
+  texte_cite: 'Ministère de la Solidarité, « Guibéroua : Des chèques de plus de 14 millions de FCFA remis à 120 jeunes », 17 avril 2023 — « Les THIMO sont rémunérés à hauteur de 55000 FCFA par mois dont 20000 FCFA sont épargnés, à l''issue du contrat de 6 mois »'
+  url: 'https://solidarite.gouv.ci/actualite/actudetail/guibroua-des-chques-de-plus-de-14-millions-remis-120-jeunes815'
+  fichiers:
+  - dispositifs/travaux-himo.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2023/msolidarite-thimo-guiberoua-2023-04-17.html
+  sha256: ab3d0abcfb31f94f247eb3f7853786e029ad598f8ffae123ccd2e897ba914832
+  statut: verifie
+  page_constatee: 'page HTML'
+  verifie_le: '2026-12-28'
+  note: 'Capture ppg-capture (HTML) du 28/12/2026, catalogue policy-guides-sources-cote-divoire#4.'
+- jo: 'Site du ministère de la Solidarité, rubrique Actualités — hors JO'
+  texte_cite: 'Ministère de la Cohésion nationale, de la Solidarité et de la Lutte contre la pauvreté, « Lutte contre la Pauvreté : 100 000 nouveaux ménages rejoignent les Filets Sociaux Productifs », 26 novembre 2026 — cohorte 10 ; « 36 000 FCFA par trimestre » ; « le nombre total de bénéficiaires atteint désormais 627 000 »'
+  url: 'https://solidarite.gouv.ci/actualite/actudetail/lutte-contre-la-pauvret-100-000-nouveaux-mnages-re'
+  fichiers:
+  - dispositifs/filets-sociaux-productifs.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2026/msolidarite-fsp-100000-menages-2026-11.html
+  sha256: 7195429cc810e411c36d7b4844fa44abd35b74daf06982737c16f0d7869abffa
+  statut: verifie
+  page_constatee: 'page HTML'
+  verifie_le: '2026-12-28'
+  note: 'Capture ppg-capture (HTML) du 28/12/2026, catalogue policy-guides-sources-cote-divoire#4.'
+- jo: 'Site du BCP Filets sociaux (ministère de la Solidarité) — hors JO'
+  texte_cite: 'BCP Filets sociaux, page « Présentation » — « soutien financier trimestriel de 36 000 FCFA sur une période de trois ans » ; « subvention de sortie d''un montant de 72 000 FCFA »'
+  url: 'https://filetsociaux-ci.org/filets-sociaux/presentation/'
+  fichiers:
+  - dispositifs/filets-sociaux-productifs.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2026/bcp-filets-sociaux-presentation.html
+  sha256: 6b01f2774db0afccd0941b00579e69cf9a4996369dbac9d1c6eb163473bc159d
+  statut: verifie
+  page_constatee: 'page HTML'
+  verifie_le: '2026-12-28'
+  note: 'Page non datée, consultée et capturée le 28/12/2026 (ppg-capture), catalogue policy-guides-sources-cote-divoire#4.'
 
 # Sources consultées en HTML (retraites, accises), sans PDF dans le corpus (citées par URL dans les dispositifs) :
 # - CGI, version HTML DGI 2026 (dgi.cgici.com/V2026/page-113, 114, 116, 124, 250, 284.html) : art. 403-408 (TSU),
