@@ -1,6 +1,6 @@
 # Relevé documentaire (socle.releves) : TVA totale lue à la main dans un rapport du FMI.
 # Cache : `ppg-manual-series refresh` écrit data/seriescache/ci-tva-1987-1991.csv.
-# PDF : sources-afrique-ouest/corpus/cote_ivoire/historique/ (capture.txt). Rattachement `tva` du plan.
+# PDF : sources-afrique-ouest/corpus/national-sources/historique/ (capture.txt). Rattachement `tva` du plan.
 serie: ci-tva-1987-1991
 titre: TVA totale, recettes de l'État (FMI, SM/92/224 tabl. 20)
 unite: Md FCFA

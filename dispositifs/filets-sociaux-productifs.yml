@@ -23,7 +23,7 @@ etapes:
       - titre: "Banque mondiale, Implementation Completion and Results Report, Côte d'Ivoire Productive Social Safety Net Project (P143332), 25 juin 2024 (dates clés : « Approval 29-May-2015 », « Effectiveness 27-Oct-2015 »)"
         article: "dates clés, PDF p. 7"
         url: https://documents.worldbank.org/curated/en/099070324080526823/pdf/BOSIB-b370c194-1f21-4147-ac7d-07dcbd2e5ace.pdf
-        lecture: "PDF p. 7 ; copie : ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/banque-mondiale/bm_P143332_ICR_2024.pdf"
+        lecture: "PDF p. 7 ; copie : ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/banque-mondiale/bm_P143332_ICR_2024.pdf"
       - titre: "Banque mondiale, document de sauvegarde environnementale et sociale (PGES), « ... le Gouvernement a mis en place les bases d'un système de filets sociaux en initiant le Projet de Filets Sociaux Productifs (PFSP) depuis 2015 »"
         article: ""
         url: https://documents1.worldbank.org/curated/en/099255002162232876/pdf/Draft0Environm0ngthening000P175594.pdf
@@ -50,7 +50,7 @@ etapes:
       - titre: "Banque mondiale, Implementation Completion and Results Report, Côte d'Ivoire Productive Social Safety Net Project (P143332), 25 juin 2024 (« The transfer was set as a quarterly amount of F CFA 36,000 […] for three years » ; forfait de sortie « F CFA 72,000 »)"
         article: "§ 15 (i), p. 9 ; § 23, p. 10 ; tableau 2 (cohortes)"
         url: https://documents.worldbank.org/curated/en/099070324080526823/pdf/BOSIB-b370c194-1f21-4147-ac7d-07dcbd2e5ace.pdf
-        lecture: "PDF p. 13, 16, 18 ; copie : ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/banque-mondiale/bm_P143332_ICR_2024.pdf"
+        lecture: "PDF p. 13, 16, 18 ; copie : ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/banque-mondiale/bm_P143332_ICR_2024.pdf"
       - titre: "Gouvernement de Côte d'Ivoire, Bilan 2011-2020, fiche Solidarité (« 36 000 FCFA d'allocation trimestrielle par ménage » ; 127 000 ménages bénéficiaires)"
         article: "p. 4"
         url: https://bilan2011-2020.gouv.ci/fichier/theme/1602507980Fiche-SOLIDARITE.pdf
@@ -58,12 +58,12 @@ etapes:
       - titre: "Banque mondiale, ISR n° 13 du projet P143332, 19 novembre 2021 (« 127,000 beneficiary households (representing 766,253 individuals) »)"
         article: "p. 1 et 3"
         url: http://documents.worldbank.org/curated/en/500291637342520066/pdf/Disclosable-Version-of-the-ISR-CI-Productive-Social-Safety-Net-P143332-Sequence-No-13.pdf
-        lecture: "copie : ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/banque-mondiale/bm_P143332_ISR13_2021-11.pdf"
+        lecture: "copie : ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/banque-mondiale/bm_P143332_ISR13_2021-11.pdf"
       - titre: "Décret n° 2018-102 du 24 janvier 2018 autorisant le traitement de données à caractère personnel pour la mise en œuvre du Projet Filets sociaux productifs"
         article: "art. 1 (définition du transfert monétaire ; aucun montant)"
         jo: "JORCI du 12 avril 2018, p. 362"
         url: https://faolex.fao.org/docs/pdf/IVC187382.pdf
-        lecture: "copie FAOLEX du JO ; ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/faolex/faolex_IVC187382_UGP-filets-sociaux.pdf"
+        lecture: "copie FAOLEX du JO ; ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/faolex/faolex_IVC187382_UGP-filets-sociaux.pdf"
       - titre: "DGBF, Rapports annuels de performance 2021, ministère de la Solidarité, programme 3 (« 192 000 ménages ont reçu les transferts monétaires des quatre (04) trimestres de l'année 2021 sur les 227 000 ménages prévus » ; « quatre versements trimestriels de 36 000 FCFA »)"
         article: "p. 1508-1515 (tableau 15 ; indicateur IP2)"
         url: https://www.dgbf.ci/wp-content/uploads/2024/04/Rapport-Annuel-de-Performance-2021.pdf

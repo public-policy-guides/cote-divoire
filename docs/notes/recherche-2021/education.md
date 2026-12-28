@@ -5,7 +5,7 @@ Recherche documentaire du 2026-12-21, en complément du pilote `docs/notes/sante
 Objet : donner, pour chaque programme éducation repéré par l'EHCVM 2021 (module s15) ou utile à
 l'incidence CEQ, un **barème ou une valeur unitaire 2021** lu dans une pièce officielle.
 
-Pièces téléchargées : les textes listés dans `sources/textes-officiels.yml` sont au corpus JO (`${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/<année>/`, `provenance.csv`, `ppg-corpus`) ; les autres pièces sont dans `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/<producteur>/` (provenance dans `capture.txt`) ; rangement du 2026-12-21.
+Pièces téléchargées : les textes listés dans `sources/textes-officiels.yml` sont au corpus JO (`${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/<année>/`, `provenance.csv`, `ppg-corpus`) ; les autres pièces sont dans `${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/<producteur>/` (provenance dans `capture.txt`) ; rangement du 2026-12-21.
 Rangs des sources : 1 = texte juridique ; 2 = document budgétaire ou administratif ivoirien ;
 3 = bailleur ; 4 = presse (repérage seulement).
 Statuts : `verifie` = lu sur pièce ; `annonce` = cité par une source officielle sans le texte qui le fixe ;
@@ -89,7 +89,7 @@ N.B. : les 63 219 304 483 FCFA de « bourses d'études et de formation » exécu
 | Référence | Objet | URL du PDF | Chemin local |
 |---|---|---|---|
 | Loi n° 2015-635 du 17 septembre 2015, JORCI n° 15 (numéro spécial) du 25 septembre 2015, p. 153-154 | Modification de la loi n° 95-696 du 7 septembre 1995 relative à l'enseignement : scolarisation obligatoire de 6 à 16 ans (art. 2-1, 2-2), obligation d'inscription par les parents (art. 17 nouveau) | http://web.archive.org/web/20240408032556id_/https://www.enseignement.gouv.ci/files/Loi2015enseignementobligatoire.pdf (archive de l'URL MESRS citée par NATLEX ; l'original et NATLEX sont bloqués) | `corpus JO cote_ivoire-2015-02 (${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2015/Loi2015enseignementobligatoire.pdf)` (+ OCR `loi-2015-635.ocr.txt`) |
-| Décret n° 2020-997 du 30 décembre 2020 | Modifie le décret n° 2012-488 du 7 juin 2012 (attributions, organisation et fonctionnement des COGES) : suppression des cotisations exceptionnelles, ressources du COGES (art. 27-28 nouveaux), abrogation des art. 30 et 31 | https://www.droitci.info/files/510.12.20-Decret-du-30-decembre-2020_Comite-de-gestion-scolaire_modifications.pdf | `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/droitci/decret-2020-997-coges.pdf` |
+| Décret n° 2020-997 du 30 décembre 2020 | Modifie le décret n° 2012-488 du 7 juin 2012 (attributions, organisation et fonctionnement des COGES) : suppression des cotisations exceptionnelles, ressources du COGES (art. 27-28 nouveaux), abrogation des art. 30 et 31 | https://www.droitci.info/files/510.12.20-Decret-du-30-decembre-2020_Comite-de-gestion-scolaire_modifications.pdf | `${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/droitci/decret-2020-997-coges.pdf` |
 | Loi de finances n° 2021-899 du 21 décembre 2021 (budget 2022), annexe 14 | Subventions aux COGES : historique 2020-2021, barème par élève 2022 | https://www.dgbf.ci/wp-content/uploads/2022/03/10-ANNEXE-14-COGES.pdf | `.../dgbf-lf2022-annexe14-coges.pdf` |
 | Loi de finances n° 2025-987 du 19 décembre 2025 (budget 2026), annexe 14 | Idem pour 2026 (rappel : 1,3 Md jusqu'en 2020, 1,55 Md en 2021) | https://www.dgbf.ci/wp-content/uploads/2025/12/Annexe-14-Subventions-aux-Comites-de-Gestion-des-Etablissements-Secondaires-Publics-COGES-2026.pdf | `.../dgbf-lf2026-annexe14-subventions-coges.pdf` |
 | Arrêté n° 0048/MEN/DOB du 21 mai 2012 | Conditions d'attribution et de renouvellement de la bourse scolaire | non trouvé en PDF | — |
@@ -134,7 +134,7 @@ jeu data.gouv.ci des bourses (`datagouvci-renouvellement-bourses-scolaires.csv`)
 
 ## Passe du 2026-12-22 : effectif des boursiers et coût des cantines
 
-Pièces ajoutées à `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/mena/` (provenance dans `capture.txt`).
+Pièces ajoutées à `${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/mena/` (provenance dans `capture.txt`).
 
 ### 1. Effectif des boursiers du secondaire : indécidable pour 2020-2021 / 2021-2022
 
@@ -242,7 +242,7 @@ Pièces ajoutées à `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/me
   students […] over 120 days […] The government of Côte d'Ivoire supplied 4,809 canteen schools, or
   88.69%, for 888,000 students for 18 days out of 120 days of canteen operation over 160 school days. »
   URL : `https://web.archive.org/web/20210511171323/https://www.opengovpartnership.org/members/cote-divoire/commitments/CI0035/`
-  (original 403) ; fichier `corpus/cote_ivoire/ogp/ogp-ci0035-cantines-2018-2019-en.html`. La page
+  (original 403) ; fichier `corpus/national-sources/ogp/ogp-ci0035-cantines-2018-2019-en.html`. La page
   française est une traduction automatique aux nombres déplacés (« 88.69 888,000 cantines … 120 160
   élèves pendant 102 jours ») : ne pas la citer.
   - Les **18 jours** de 2018-2019 coïncident avec les « vivres pour 18 jours sur 120 » du RAP 2021 et

@@ -88,7 +88,7 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 - **Comptes nationaux longs (core-uemoa, 26/12, décision Q63 a ; rôle D4 du guide, à notre rythme, après outils et nettoyage)** :
   outils `ppg-undata-sna` (core #185) et `ppg-splice` (core #186 : base récente fait foi, rétropolations officielles d'abord,
   coefficient et années de calage tracés). Captures UNdata tables 1.1 et 1.2 sous
-  `~/data/policy-guides-sources/west-africa/corpus/cote_ivoire/undata/` (code 384). Méthode :
+  `~/data/policy-guides-sources/cote-divoire/corpus/national-sources/undata/` (code 384). Méthode :
   `../core-uemoa/docs/notes/comptes-nationaux-longs.md` § 6. CI : UNdata 1.1 donne SCN 1968 (1970-2000), SCN 1993 (2005-2014),
   SCN 2008 (2015-2023), **aucun chevauchement 2001-2004** : pont par la rétropolation ANStat de la BDSM (2000-2014). Table 4.5
   (S13) : 1989-2000 seulement, non capturée. À faire : instantanés et annexe PIB du guide (remplacer ou compléter
@@ -633,7 +633,7 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
 
 - Liste : `${POLICY_GUIDES_SOURCES}/west-africa/docs/notes/natlex-securite-sociale-avant-2000.csv` (colonne
   `pays` = `cote_ivoire`) : 39 textes 1968-1999 (dont 11 accords internationaux), texte intégral
-  pour 3 seulement (`corpus/cote_ivoire/natlex/`). Repères : modifications du code de prévoyance
+  pour 3 seulement (`corpus/national-sources/natlex/`). Repères : modifications du code de prévoyance
   sociale (lois 71-332, 88-1115, 94-436), plafond de cotisation retraite (décret 85-320 du
   23/04/1985), allocations familiales (décret 78-119), statut CNPS (décret 82-332).
 - Le code de prévoyance sociale lui-même (loi 68-595 du 20/12/1968) n'a pas de notice NATLEX :
@@ -645,7 +645,7 @@ Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « É
 
 Sources : (1) Ministère du Budget, DGI, *Impôts et taxes en Côte d'Ivoire* (tableau synoptique),
 **édition 2022** (113 p., PDF du 18/05/2022), URL publique ccge-ci.com, copie au corpus
-`sources-afrique-ouest/corpus/cote_ivoire/dgi/dgi-2022-impots-et-taxes-synoptique.pdf` (capture.txt
+`sources-afrique-ouest/corpus/national-sources/dgi/dgi-2022-impots-et-taxes-synoptique.pdf` (capture.txt
 et SHA256SUMS du dossier `dgi/`) ; (2) Banque mondiale DRD-227 (1987), déjà au corpus. Pages =
 pages du PDF.
 
@@ -707,7 +707,7 @@ ITS 2024 compris) ; valeurs datées 1950 avec `attestee_le: 1997-12-31`. Reste :
 ## Imposition des salaires 1979-1997 (dépouillement du 09/12/2026)
 
 Note : `${POLICY_GUIDES_SOURCES}/west-africa/docs/notes/civ-imposition-salaires-1980-1997.md` ; 13 PDF (FMI 1981-1996, BM 3113)
-dans `corpus/cote_ivoire/historique/` (non versionné). Barème IGR de la loi de finances 1979, attesté de déc. 1980
+dans `corpus/national-sources/historique/` (non versionné). Barème IGR de la loi de finances 1979, attesté de déc. 1980
 à janv. 1986 (seuils sur revenu net d'IGR : 300 000 / 525 000 / 900 000 / 1 350 000 / 2 250 000 / 3 750 000 /
 7 500 000), équivalent exact au barème 1992-2022 (réécrit sur le revenu avant IGR) ; 1987-1988 : « only minor
 changes » en impôts directs (SM/89/230). Reste :
@@ -971,7 +971,7 @@ Reste :
       ccge 2022 resté absent) rapatriés par `ppg-corpus download` (clés cote_ivoire-2014-03, 2015-02, 2019-03,
       2020-06, 2021-04 à 07, 2022-06 à 08), indexés, OCR des deux scans (2014-03, 2015-02) ; copies `_a_verser`
       identiques (sha256) supprimées. 24 pièces hors manifeste versées dans
-      `west-africa/corpus/cote_ivoire/<producteur>/` (banque-mondiale, pam, fonds-mondial, gcnf, mena, solidarite,
+      `cote-divoire/corpus/national-sources/<producteur>/` (banque-mondiale, pam, fonds-mondial, gcnf, mena, solidarite,
       sante, pejedec, gouv, data-gouv-ci, faolex, dgbf, droitci, ccesp ; `capture.txt`). Chemins `lecture` des
       dispositifs et notes mis à jour. `_a_verser/` retiré.
 - [x] Chapitres `site/fr/sante/` et `site/fr/education/` : reprendre le texte d'après les étapes 2021 ;
@@ -1077,7 +1077,7 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   date d'application de la circulaire des douanes n° 66 du 30/04/1970, douanes.ci 2708.pdf, lue). Étape
   `cartouches-1970` du dispositif ; modèle 1.8.1, PR openfisca-cote-d-ivoire#106 (ouverte).
 - [x] **Eau** : tarifs 0/27/165/221/108 F/m³ au **9 janvier 1995** (décret n° 94-657, art. 1er, JO du 05/01/1995
-  p. 17-18, copie FAOLEX `corpus/cote_ivoire/faolex/ivc195652.pdf`, lue ; JO + 3 jours francs). Étape `eau-1995`.
+  p. 17-18, copie FAOLEX `corpus/national-sources/faolex/ivc195652.pdf`, lue ; JO + 3 jours francs). Étape `eau-1995`.
 - [x] **Convention de délai revue** (2026-12-22) : décret 61-175 relu ; art. 1er = trois jours francs uniformes ; art. 2 =
   jour de publication constaté sur un registre du ministère de l'Intérieur (peut suivre la date imprimée). Les dates
   « JO + 3 jours francs » sont des bornes inférieures ; préférer la date administrative quand elle existe. Consigné
@@ -1570,7 +1570,7 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   pression fiscale et recettes/PIB désormais 1990-2024 (au lieu de 2018-2022) ; golden recapturé. Révisions : D1 2024
   10 896,5 → 10 757,2, R1 2024 8 775,9 → 8 663,5. **IHPC d'EDEN rebasé (2023 = 100)** : `ci-ipc` reste en base 2014
   (millésime 2025-03-19) ; à déclarer comme pivot distinct le jour où les prix constants doivent aller au-delà de 2024.
-  Annexe fiscale 2014 capturée (`corpus/cote_ivoire/droit-afrique/`). Q-pwc = a (Q113) : `bareme_pwc` supprimé, modèle
+  Annexe fiscale 2014 capturée (`corpus/national-sources/droit-afrique/`). Q-pwc = a (Q113) : `bareme_pwc` supprimé, modèle
   #130 (2.4.7).
 
 ## Modèle : test par année (Q62, 26/12)

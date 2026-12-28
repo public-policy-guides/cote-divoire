@@ -2,7 +2,7 @@
 
 > Recherche du 2026-12-21, budget 40 min, web ouvert. Complète le pilote
 > `docs/notes/sante-education-sources.md` (sources secondaires) en cherchant des pièces officielles.
-> Pièces téléchargées : les textes listés dans `sources/textes-officiels.yml` sont au corpus JO (`${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/<année>/`, `provenance.csv`, `ppg-corpus`) ; les autres pièces sont dans `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/<producteur>/` (provenance dans `capture.txt`) ; rangement du 2026-12-21. Rang : 1 = texte juridique ; 2 = document budgétaire/administratif ivoirien ;
+> Pièces téléchargées : les textes listés dans `sources/textes-officiels.yml` sont au corpus JO (`${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/<année>/`, `provenance.csv`, `ppg-corpus`) ; les autres pièces sont dans `${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/<producteur>/` (provenance dans `capture.txt`) ; rangement du 2026-12-21. Rang : 1 = texte juridique ; 2 = document budgétaire/administratif ivoirien ;
 > 3 = bailleur ; 4 = presse/Wikipédia. Statut : `verifie` = lu sur pièce par moi ; `annonce` = cité par
 > une source officielle sans le texte ; `a_reconstituer`.
 
@@ -51,7 +51,7 @@ le RASS 2020 ne cite la gratuité qu'une fois, sans chiffre) ne le publient.
 
 **Exécution 2021, total (passe du 2026-12-22, suite 5).** Projet de rapport de présentation du projet de loi
 de règlement 2021 (DGBF, nov. 2022, `cote-divoire/corpus/official-gazettes/2022/PROJET-DE-RAPPORT-DE-PRESENTATION-DU-PROJET-DE-LOIS-DE-REGLEMENT-POUR-LANNEE-2021.pdf`,
-copie `west-africa/corpus/cote_ivoire/dgbf/lr-2021-rapport-presentation.pdf`), § I.2.1.1.1.3, p. 15
+copie `cote-divoire/corpus/national-sources/dgbf/lr-2021-rapport-presentation.pdf`), § I.2.1.1.1.3, p. 15
 imprimée (PDF p. 20), parmi les dépenses d'acquisition de biens et services : « la gratuité des soins ciblés
 pour un montant de 11 344 137 792 FCFA » (statut `verifie`, rang 1-2 : **projet** de rapport, dépense
 exécutée). Pas de prévision associée dans la phrase ; le rattachement aux trois lignes DAF (17,3 Mds

@@ -10,7 +10,7 @@ la valeur à imputer, sa source et son degré de preuve.
 Détail, extraits et pages : `docs/notes/recherche-2021/{sante,education,transferts}.md`. Dispositifs :
 `dispositifs/*.yml` (étapes 2020-2021 ajoutées le 2026-12-21). Pièces téléchargées : textes de
 `sources/textes-officiels.yml` au corpus JO (`${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/<année>/`,
-`provenance.csv`) ; autres pièces dans `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/<producteur>/`
+`provenance.csv`) ; autres pièces dans `${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/<producteur>/`
 (`capture.txt`).
 
 Rangs de source : 1 texte juridique ; 2 document budgétaire ou administratif ivoirien ; 3 document de

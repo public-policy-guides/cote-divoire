@@ -64,7 +64,7 @@ etapes:
       - titre: "data.gouv.ci, « Informations sur le renouvellement des bourses scolaires » (MENA, service statistique), jeu créé le 15 juillet 2021, Licence ouverte"
         article: ""
         url: https://data.gouv.ci/data-fair/api/v1/datasets/informations-sur-le-renouvellement-des-bourses-scolaires/lines?size=100&format=csv
-        lecture: "copie : ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/data-gouv-ci/datagouvci-renouvellement-bourses-scolaires.csv"
+        lecture: "copie : ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/data-gouv-ci/datagouvci-renouvellement-bourses-scolaires.csv"
       - titre: "DGBF, DPPD-PAP 2021-2023, annexe 4 (activité 22062011189, transfert à la DOB pour les bourses du secondaire général : 1 100 000 000 FCFA)"
         article: "p. 405 sur 1017"
         url: https://www.dgbf.ci/wp-content/uploads/2024/04/annexe-4_DPPD-PAP-2021-2023.pdf

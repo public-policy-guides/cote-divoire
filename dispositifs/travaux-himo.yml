@@ -20,11 +20,11 @@ etapes:
       - titre: "Banque mondiale, Implementation Completion and Results Report, Emergency Youth Employment and Skills Development Project (PEJEDEC, P122546), 29 juin 2021 (« The jobs were paid FCFA 2,500 […] per workday »)"
         article: "p. 18, note 20"
         url: http://documents.worldbank.org/curated/en/695651626689625495/pdf/Cote-dIvoire-Emergency-Youth-Employment-and-Skills-Development-Project.pdf
-        lecture: "PDF p. 23 ; copie : ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/banque-mondiale/bm_P122546_PEJEDEC_ICR_2021.pdf"
+        lecture: "PDF p. 23 ; copie : ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/banque-mondiale/bm_P122546_PEJEDEC_ICR_2021.pdf"
       - titre: "UCP-PEJEDEC, Résultats à court terme — THIMO, note de politique (« environ 55 000 FCFA par mois »)"
         article: "p. 1 et 3"
         url: http://www.pejedec.org/content/download/policy_note_thimo_pejedec_pdf.pdf
-        lecture: "copie : ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/pejedec/pejedec_policy_note_thimo.pdf"
+        lecture: "copie : ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/pejedec/pejedec_policy_note_thimo.pdf"
 
   - periode: THIMO de l'Agence Emploi Jeunes, exécution 2021
     nature: >

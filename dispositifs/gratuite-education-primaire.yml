@@ -50,7 +50,7 @@ etapes:
       - titre: "Décret n° 2020-997 du 30 décembre 2020 modifiant le décret relatif aux comités de gestion des établissements scolaires publics (COGES)"
         article: "art. 27 et 28 nouveaux"
         url: https://www.droitci.info/files/510.12.20-Decret-du-30-decembre-2020_Comite-de-gestion-scolaire_modifications.pdf
-        lecture: "scan d'une copie certifiée conforme (SGG), lu sur l'image le 27/12/2026 ; copie : ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/droitci/decret-2020-997-coges.pdf"
+        lecture: "scan d'une copie certifiée conforme (SGG), lu sur l'image le 27/12/2026 ; copie : ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/droitci/decret-2020-997-coges.pdf"
       - titre: "DGBF, loi de finances 2022, annexe 14 « Subventions aux COGES » (« En 2021, le nombre de COGES subventionnés est passé à 3.488 pour une subvention globale de 1.550.000.000 FCFA » ; 3 000 et 5 000 FCFA par élève à partir de 2022)"
         article: "p. 1-2"
         url: https://www.dgbf.ci/wp-content/uploads/2022/03/10-ANNEXE-14-COGES.pdf
@@ -93,15 +93,15 @@ etapes:
       - titre: "Global Child Nutrition Foundation, Enquête mondiale sur les programmes d'alimentation scolaire 2021, Côte d'Ivoire (questionnaire rempli par la Direction des cantines scolaires : « École primaire 899 401 »)"
         article: "p. 1, 3, 4"
         url: https://gcnf.org/wp-content/uploads/2022/10/Cote-dIvoire_FRENCH_2021_r2.pdf
-        lecture: "copie : ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/gcnf/gcnf-enquete-alimentation-scolaire-civ-2021.pdf"
+        lecture: "copie : ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/gcnf/gcnf-enquete-alimentation-scolaire-civ-2021.pdf"
       - titre: "PAM, Côte d'Ivoire Annual Country Report 2021 (« over 119,300 primary school children […] received daily nutritious meals » ; repas servis 95 jours sur 120)"
         article: "p. 3 et 11"
         url: https://docs.wfp.org/api/documents/WFP-0000137855/download/
-        lecture: "copie : ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/pam/wfp-acr-2021-cote-divoire.pdf"
+        lecture: "copie : ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/pam/wfp-acr-2021-cote-divoire.pdf"
       - titre: "MENA, discours de rentrée 2022-2023 du 5 septembre 2022 (« 5 319 679 kits scolaires. Le coût budgétaire […] est de 10,5 milliards FCFA »)"
         article: "p. 3"
         url: https://www.education.gouv.ci/assets/pdf/Ministere/Discours/Discours_1.pdf
-        lecture: "copie : ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/mena/mena-discours-rentree-2022-2023.pdf"
+        lecture: "copie : ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/mena/mena-discours-rentree-2022-2023.pdf"
       - titre: "DGBF, Rapports annuels de performance 2021, MENA, programme 2 (tableau 122, projet 78091200190 « Programme Intégré de Pérennisation des Cantines Scolaires/PAM-CI », mandaté 3 164 230 569 ; « Sur 120 jours de fonctionnement l'Etat prend en charge 18 jours » ; « 5.162.730 kits scolaires distribués »)"
         article: "p. 565-568"
         url: https://www.dgbf.ci/wp-content/uploads/2024/04/Rapport-Annuel-de-Performance-2021.pdf

@@ -58,8 +58,8 @@ etapes:
       - titre: "Fonds mondial, Bureau de l'Inspecteur général, rapport d'audit GF-OIG-23-018, Côte d'Ivoire, 4 décembre 2023 (« 15.9 million and 18.5 million of LLINs distributed respectively in 2018 and 2021 »)"
         article: "p. 13, note 23"
         url: https://www.theglobalfund.org/media/13520/oig_gf-oig-23-018_report_en.pdf
-        lecture: "copie : ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/fonds-mondial/gf-oig-23-018.pdf"
+        lecture: "copie : ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/fonds-mondial/gf-oig-23-018.pdf"
       - titre: "Fonds mondial, Pooled Procurement Mechanism Reference Pricing: LLINs, version Quarter 2 2021"
         article: "p. 1"
         url: http://web.archive.org/web/20210703071015/https://www.theglobalfund.org/media/5861/psm_llinreferenceprices_table_en.pdf
-        lecture: "copie : ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/fonds-mondial/gf-llin-reference-prices-2021-07.pdf"
+        lecture: "copie : ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/fonds-mondial/gf-llin-reference-prices-2021-07.pdf"
