@@ -1,26 +1,8 @@
 # Admitted layout findings (ratchet of `ppg-check-layout`, ppg_core.readability): {file: {code: n}}.
 # A count may only go down: rewrite with `ppg-check-layout --lock` after fixing sections. _codes: codes under the ratchet.
 _codes: [A1, A2, A3, B1, B2, B3, C1, C2, C3, C4, C5, C6, D1, D2]
-site/fr/cotisations-sociales/_cotisations_sociales_agents_publics.qmd: {C1: 2}
-site/fr/cotisations-sociales/_cotisations_sociales_non_salaries_et_regimes_universels.qmd: {
-  C1: 2}
-site/fr/cotisations-sociales/_cotisations_sociales_salaries_du_secteur_prive.qmd: {
-  C1: 2}
-site/fr/cotisations-sociales/_prestations_familiales.qmd: {C1: 2}
-site/fr/education/_bourses_scolaires.qmd: {C1: 2}
-site/fr/education/_gratuite_ecole.qmd: {C1: 2}
 site/fr/fiscalite/_droits_accises.qmd: {C1: 2}
-site/fr/fiscalite/_droits_enregistrement.qmd: {C1: 2}
-site/fr/fiscalite/_impot_revenu.qmd: {C1: 3, C2: 1}
+site/fr/fiscalite/_droits_enregistrement.qmd: {C1: 1}
 site/fr/fiscalite/_impots_indirects.qmd: {C1: 2}
 site/fr/fiscalite/_taxe_fonciere.qmd: {C1: 2}
-site/fr/marche-travail/_salaire_minimum.qmd: {C1: 3, C2: 1}
-site/fr/protection-sociale/_filets_sociaux.qmd: {C1: 2}
-site/fr/protection-sociale/_soutien_covid.qmd: {C1: 2}
-site/fr/protection-sociale/_travaux_himo.qmd: {C1: 2}
-site/fr/retraites/_retraites_agents_publics.qmd: {C1: 2}
-site/fr/retraites/_retraites_salaries_du_secteur_prive.qmd: {C1: 2}
-site/fr/retraites/index.qmd: {A3: 1}
 site/fr/sante/_couverture_maladie.qmd: {C1: 2}
-site/fr/sante/_gratuite_ciblee.qmd: {C1: 2}
-site/fr/sante/_moustiquaires.qmd: {C1: 2, C2: 1}
