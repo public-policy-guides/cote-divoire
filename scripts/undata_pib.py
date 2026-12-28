@@ -36,7 +36,7 @@ RACINE = Path(__file__).resolve().parent.parent
 CACHE = RACINE / "data" / "seriescache"
 CONTROLES = RACINE / "data" / "controles"
 SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()
-DEFAUT = SOURCES / "west-africa" / "corpus" / "cote_ivoire" / "undata"
+DEFAUT = SOURCES / "cote-divoire" / "corpus" / "national-sources" / "undata"
 SOURCE = ("UNdata, National Accounts Official Country Data, table 1.1, Côte d'Ivoire, série {s} ({sna}), "
           "capture du 2026-12-26")
 SNA = {"10": "SCN 1968", "100": "SCN 1993", "1000": "SCN 2008"}
