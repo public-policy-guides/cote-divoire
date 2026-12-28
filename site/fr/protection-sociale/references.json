@@ -250,6 +250,44 @@
         ]
       },
       "URL": "https://tresor.gouv.ci/tres/fonds-de-soutien-a-la-covid-19-le-ministre-adama-coulibaly-explique-leur-dissolution-devant-les-parlementaires/"
+    },
+    {
+      "id": "fss-covid19-rapport-2022-12",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère de la Solidarité et de la Lutte contre la pauvreté"
+        }
+      ],
+      "title": "Rapport d'activités du Fonds spécial de solidarité et de soutien (FSS COVID-19), décembre 2022",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            12
+          ]
+        ]
+      },
+      "URL": "https://solidarite.gouv.ci/uploads/doc/Rapport_dactivit%C3%A9s_du_Fonds_Sp%C3%A9cial_de_Solidarit%C3%A9_et_de_Soutien_(FSS_COVID-19)DECEMBRE_2022.pdf"
+    },
+    {
+      "id": "fss-covid19-rapport-2023-11",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère de la Solidarité et de la Lutte contre la pauvreté"
+        }
+      ],
+      "title": "Rapport d'activités du Fonds spécial de solidarité et de soutien (FSS COVID-19), novembre 2023",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            11
+          ]
+        ]
+      },
+      "URL": "https://solidarite.gouv.ci/uploads/doc/Rapport_dactivit%C3%A9s_du_Fonds_de_Solidarit%C3%A9_et_de_Soutien_FSS_COVID-19_Novembre_2023.pdf"
     }
   ]
 }

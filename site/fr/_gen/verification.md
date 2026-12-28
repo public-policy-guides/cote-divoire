@@ -16,7 +16,7 @@
 | fiscalite | [Annexe — Les comptes nationaux](fiscalite/_annexe_comptes_nation.html) | premier jet — 0/1 dispositions datées prouvées par un texte conservé |
 | marche-travail | [Le salaire minimum](marche-travail/_salaire_minimum.html) | contrôlé contre les textes (2/2) |
 | protection-sociale | [Les filets sociaux productifs](protection-sociale/_filets_sociaux.html) | premier jet — 2/3 dispositions datées prouvées par un texte conservé |
-| protection-sociale | [Le soutien d'urgence COVID-19](protection-sociale/_soutien_covid.html) | premier jet — 2/4 dispositions datées prouvées par un texte conservé |
+| protection-sociale | [Le soutien d'urgence COVID-19](protection-sociale/_soutien_covid.html) | premier jet — 3/5 dispositions datées prouvées par un texte conservé |
 | protection-sociale | [Les travaux à haute intensité de main-d'œuvre](protection-sociale/_travaux_himo.html) | premier jet — 2/3 dispositions datées prouvées par un texte conservé |
 | retraites | [Les retraites — les salariés du secteur privé](retraites/_retraites_salaries_du_secteur_prive.html) | premier jet — 3/5 dispositions datées prouvées par un texte conservé |
 | retraites | [Les retraites — les agents publics](retraites/_retraites_agents_publics.html) | premier jet — 3/5 dispositions datées prouvées par un texte conservé |
