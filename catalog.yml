@@ -171,7 +171,7 @@
   famille: pib_nominal_long
   sources:
     - nom: FMI, World Economic Outlook avril 2026 (NGDP), API SDMX
-      url: https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO_2026_APR_VINTAGE/
+      url: https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO_2026_APR_VINTAGE/+/CIV.NGDP.A
       consulte_le: 2026-12-04
   caveats:
     - 'Snapshot data/seriescache/ci-pib-nominal-weo.csv. 1980-2024 (prévisions exclues). Seule série sans saut sur 1980-2024 : avant 1990, rétropolation FMI de la base 2015 (1989 : 4 303 contre 3 110 dans EDEN) ; ensuite proche d''EDEN base 2015.'

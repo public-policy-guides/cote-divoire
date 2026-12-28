@@ -83,8 +83,7 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 - § « 2026-12-22 (suite 19) » : relecture `incertain` du budget 1937 sur un second scan ; § « 2026-12-25 (suite 38) » :
   6 000 000 F de la caisse de réserve.
 - Sources hors ligne (JOCI, JOAOF, JORCI, arrêtés coloniaux, textes juriafrica) : § « 2026-12-22 (suite 19) » et suivantes.
-- **Contrôles du 26/12** (ci-dessous, § « Contrôles de cohérence du 26/12 ») : bibliographies vides des volumes éducation,
-  protection sociale et santé ; lien WEO en 404.
+- [x] **Contrôles du 26/12** : faits le 28/12 (§ « 2026-12-28 — GUI-30, restes »).
 
 - **Comptes nationaux longs (core-uemoa, 26/12, décision Q63 a ; rôle D4 du guide, à notre rythme, après outils et nettoyage)** :
   outils `ppg-undata-sna` (core #185) et `ppg-splice` (core #186 : base récente fait foi, rétropolations officielles d'abord,
@@ -1786,8 +1785,13 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   « Présentation » du BCP Filets sociaux (trois ans, sortie 72 000 F) capturées et inscrites ; étape `verifie`, puce
   « cohorte 10 » au chapitre. Catalogue policy-guides-sources-cote-divoire#4. Deux chapitres de plus au niveau 2
   (14) ; 13 → 11 non prouvées.
-- [ ] THIMO : revalorisation annoncée de 55 000 à 100 000 FCFA par mois (AIP, responsable AEJ du Hambol,
-  https://www.aip.ci/336350/...) ; date et texte à établir avant de l'écrire au guide.
+- [ ] THIMO : revalorisation 2026 (recherche du 28/12, agent documentaliste) : **aucun texte officiel trouvé**. Annonce
+  ministérielle (M. Touré, vœux du 19/02/2026, connue par la presse : Koaci 19/02, Le Patriote 14/03) : 55 000 → 75 000 FCFA
+  par mois ; AIP Sarhala (13/03/2026, https://www.aip.ci/332627/) : 75 000 et âge limite 40 → 55 ans pour l'édition 2026 ;
+  le 100 000 de l'AIP Hambol (22/03/2026, https://www.aip.ci/336350/, propos oral d'un responsable régional) est isolé ;
+  AIP Haut-Sassandra dit « 75 000 contre 65 000 » (écart non expliqué). Date d'effet non établie ; maintien de la retenue
+  d'épargne de 20 000 F inconnu. Rien au guide tant qu'aucune source officielle (communiqué AEJ ou ministère, compte rendu
+  du Conseil des ministres) n'est lue ; pistes : jeunesse.gouv.ci, agenceemploijeunes.ci au navigateur.
 - Restent 11 non prouvées, toutes liées à un texte payant (JORCI/CNDJ), à un téléchargement au navigateur (anstat) ou à
   un texte non identifié (bourse 1964, arrêté 2012, CNPS oct. 2025, prime CGRAE) : plus rien de prêt sans l'auteur.
 
@@ -1805,3 +1809,14 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   core. Vrais restes : A3 (pages de présentation des volumes cotisations sociales et retraites, 40 et 52 mots en propre),
   B1 (résumé et présentation de « Fiscalité », 0,97), B3 (`_droits_enregistrement` l. 212, redite du tableau l. 104),
   C6 (`_impot_revenu`, section coloniale 10 fois la médiane).
+
+## 2026-12-28 — GUI-30, restes (PR #164)
+
+- [x] 50 → 46 constats : B1 (résumé de « Fiscalité » raccourci ; page de présentation récrite, elle omettait les chapitres
+  enregistrement, taxe foncière et accises), B3 (tableau de l'état du droit des droits d'enregistrement réduit aux tarifs
+  particuliers, renvoi au tableau de calcul pour le droit commun), C6 (section coloniale de l'IR scindée en « la capitation »
+  et « l'impôt sur le revenu au budget de la colonie »), A3 cotisations sociales (paragraphe de plan avec liens). Cliquet abaissé.
+- [ ] A3 retraites : fenêtre vide (présentation ≥ 80 mots mais ≤ 25 % de chapitres d'environ 290 mots comptés, le reste étant
+  produit par code) ; constat passé de « trop maigre » à « trop lourd ». Même cause que les C1 : signalé à core.
+- [x] Contrôles du 26/12 : bibliographies des volumes éducation, protection sociale et santé non vides (25, 32, 33 entrées) ;
+  lien WEO du catalogue corrigé (`…/WEO_2026_APR_VINTAGE/+/CIV.NGDP.A`, 200, valeur 1989 = 4 302,6 Md comme le cache).
