@@ -167,7 +167,7 @@ Collection papier ancienne : registre régional, entrée CRL.
 1. **Ce dépôt** : `dispositifs/*.yml` (lignées), `sources/textes-officiels.yml` (manifeste des
    textes gratuits), `sources/citations-jo.yml` (champ `jo` = support réellement consulté, pas un
    fascicule du JO), `docs/notes/depouillement-*.md`, `docs/notes/backlog-ci.md`.
-2. **Corpus** `${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire` (hors git), piloté par `corpus.yml` et
+2. **Corpus** `${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes` (hors git), piloté par `corpus.yml` et
    `src/reperes_cote_ivoire/jo_corpus.py` ; recherche dans un PDF :
    `${POLICY_GUIDES_SOURCES}/west-africa/scripts/pdf_chercher.sh`.
 3. **Registre régional** `${POLICY_GUIDES_SOURCES}/west-africa/sources/registre.yml` (section

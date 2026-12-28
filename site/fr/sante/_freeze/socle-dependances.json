@@ -1,10 +1,10 @@
 {
  "#resultats": {
-  "_gratuite_ciblee.qmd": "5d4d2190195ed5eeca4e7d4daaf72f4a71f1b8bc",
+  "_gratuite_ciblee.qmd": "d149185da400ccaab8f07e87f8ae9de6865c21fb",
   "_moustiquaires.qmd": "e4827caa1107469fe01bf43ffb3d0d8b3f7ca12c"
  },
  "_gratuite_ciblee.qmd": {
-  "dispositifs/gratuite-ciblee-soins.yml": "6f58eb7fe65c13b870ee66a18dfcea1ebd13d5e9"
+  "dispositifs/gratuite-ciblee-soins.yml": "c5868aa2727d8e973016577e1160bcd8ac3acddd"
  },
  "_moustiquaires.qmd": {
   "dispositifs/moustiquaires-milda.yml": "ca65e3ce0a8ccf51217cd9a5fc1a76c2c5c6e860"

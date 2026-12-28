@@ -2,7 +2,7 @@
 
 > Recherche du 2026-12-21, budget 40 min, web ouvert. Complète le pilote
 > `docs/notes/sante-education-sources.md` (sources secondaires) en cherchant des pièces officielles.
-> Pièces téléchargées : les textes listés dans `sources/textes-officiels.yml` sont au corpus JO (`${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/<année>/`, `provenance.csv`, `ppg-corpus`) ; les autres pièces sont dans `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/<producteur>/` (provenance dans `capture.txt`) ; rangement du 2026-12-21. Rang : 1 = texte juridique ; 2 = document budgétaire/administratif ivoirien ;
+> Pièces téléchargées : les textes listés dans `sources/textes-officiels.yml` sont au corpus JO (`${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/<année>/`, `provenance.csv`, `ppg-corpus`) ; les autres pièces sont dans `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/<producteur>/` (provenance dans `capture.txt`) ; rangement du 2026-12-21. Rang : 1 = texte juridique ; 2 = document budgétaire/administratif ivoirien ;
 > 3 = bailleur ; 4 = presse/Wikipédia. Statut : `verifie` = lu sur pièce par moi ; `annonce` = cité par
 > une source officielle sans le texte ; `a_reconstituer`.
 
@@ -29,7 +29,7 @@
 | idem | Contexte : RASS 2020 (MSHPCMU/DIIS) mentionne le « renforcement du cadre règlementaire et législatif de la mesure de gratuité » ; comptes d'activité par district (MILDA en CPN, etc.) sans coûts | — | RASS 2020, <https://www.snisdiis.com/wp-content/uploads/2022/03/Rapport-Annuel-sur-la-Situation-Sanitaire-RASS-2020-VF.pdf>, rang 2 | — | (contexte) |
 
 **Répartition des 18 Mds de 2021 par activité (passe du 2026-12-22).** DPPD-PAP 2021-2023 (annexe 4 de la
-loi n° 2020-972 du 23 décembre 2020, `official-gazettes/cote-divoire/2021/annexe-4_DPPD-PAP-2021-2023.pdf`,
+loi n° 2020-972 du 23 décembre 2020, `cote-divoire/corpus/official-gazettes/2021/annexe-4_DPPD-PAP-2021-2023.pdf`,
 rang 1), crédits programmés 2021 du ministère de la Santé (statut `verifie`, crédit programmé, pas l'exécution) :
 
 | Activité | Code | Crédit 2021 (FCFA) | Page imprimée | Extrait |
@@ -42,7 +42,7 @@ rang 1), crédits programmés 2021 du ministère de la Santé (statut `verifie`,
 
 Mêmes montants reconduits en 2022 (DPPD-PAP 2022-2024, `dgbf-annexe4-dppd-pap-2022-2024.pdf`, p. 522 sur
 985 pour les trois lignes DAF, codes 78074000505/527/528 ; FAS 78074000570). **Exécution 2021** : le RAP 2021
-(`official-gazettes/cote-divoire/2022/Rapport-Annuel-de-Performance-2021.pdf`) ne la donne que pour le Fonds
+(`cote-divoire/corpus/official-gazettes/2022/Rapport-Annuel-de-Performance-2021.pdf`) ne la donne que pour le Fonds
 d'action sanitaire (819 997 942 FCFA, activité 78074000695) ; les trois lignes DAF n'y figurent pas (recherche
 par code et par libellé, 2026-12-22). Les volumes du RAP (352 210 kits d'accouchement, 32 809 de césarienne,
 734 580 accouchements, 1 176 109 produits antipaludiques) correspondent à ces trois volets. Le nombre total
@@ -50,7 +50,7 @@ d'actes 2021 reste **indécidable** : ni le RAP ni le RASS (snisdiis.com/rass/ s
 le RASS 2020 ne cite la gratuité qu'une fois, sans chiffre) ne le publient.
 
 **Exécution 2021, total (passe du 2026-12-22, suite 5).** Projet de rapport de présentation du projet de loi
-de règlement 2021 (DGBF, nov. 2022, `official-gazettes/cote-divoire/2022/PROJET-DE-RAPPORT-DE-PRESENTATION-DU-PROJET-DE-LOIS-DE-REGLEMENT-POUR-LANNEE-2021.pdf`,
+de règlement 2021 (DGBF, nov. 2022, `cote-divoire/corpus/official-gazettes/2022/PROJET-DE-RAPPORT-DE-PRESENTATION-DU-PROJET-DE-LOIS-DE-REGLEMENT-POUR-LANNEE-2021.pdf`,
 copie `west-africa/corpus/cote_ivoire/dgbf/lr-2021-rapport-presentation.pdf`), § I.2.1.1.1.3, p. 15
 imprimée (PDF p. 20), parmi les dépenses d'acquisition de biens et services : « la gratuité des soins ciblés
 pour un montant de 11 344 137 792 FCFA » (statut `verifie`, rang 1-2 : **projet** de rapport, dépense
@@ -88,7 +88,7 @@ un article académique (PMC13042240) indique un mélange standard + nouvelle gé
 
 | Référence | Objet | PDF | Local | Lu ? |
 |---|---|---|---|---|
-| Loi n° 2014-131 du 24 mars 2014 | instituant la Couverture maladie universelle (publication au JO non vérifiée ; biblio.cndj.ci affiche « JO n° 15 du 10/04/2014, p. 297 » dans une liste, rattachement à cette loi non confirmé) | <https://ipscnam.ci/wp-content/uploads/2023/09/Loi-N%C2%B02014-131-dinstituant-la-Couverture-Maladie-Universelle.pdf> | `corpus JO cote_ivoire-2014-03 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2014/Loi-N%C2%B02014-131-dinstituant-la-Couverture-Maladie-Universelle.pdf)` (scan 15 p., OCR tesseract) | oui (art. 2, 3, 4, 11, 12, 39-41) |
+| Loi n° 2014-131 du 24 mars 2014 | instituant la Couverture maladie universelle (publication au JO non vérifiée ; biblio.cndj.ci affiche « JO n° 15 du 10/04/2014, p. 297 » dans une liste, rattachement à cette loi non confirmé) | <https://ipscnam.ci/wp-content/uploads/2023/09/Loi-N%C2%B02014-131-dinstituant-la-Couverture-Maladie-Universelle.pdf> | `corpus JO cote_ivoire-2014-03 (${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2014/Loi-N%C2%B02014-131-dinstituant-la-Couverture-Maladie-Universelle.pdf)` (scan 15 p., OCR tesseract) | oui (art. 2, 3, 4, 11, 12, 39-41) |
 | Décret n° 2017-46 du 25 janvier 2017 | conditions d'assujettissement, affiliation, immatriculation au régime général de base | non trouvé | — | non (listé dans compilation CCESP) |
 | Décret n° 2017-47 du 25 janvier 2017 | modalités d'accès aux prestations de soins de la CMU | non trouvé (fiche NATLEX p3_isn=107284) | — | non |
 | Décret n° 2017-123 du 22 février 2017 | montant et modalités de recouvrement des cotisations (régime général et RAM) | non trouvé (fiche NATLEX p_isn=107275) | — | non |

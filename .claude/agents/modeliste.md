@@ -1,6 +1,6 @@
 ---
 name: modeliste
-description: "SPÉCIFIQUE CÔTE D'IVOIRE. Prépare les corrections du modèle openfisca-cote-d-ivoire pour reperes-socio-fiscaux-cote-ivoire : méthode générique du socle plus le chantier prioritaire (brancher le barème de l'ITS 2024), les remotes et la forme du CHANGELOG."
+description: "Prépare une correction du modèle openfisca-cote-d-ivoire (paramètres, formules, tests) ; à appeler pour le modifier. Prépare les corrections du modèle openfisca-cote-d-ivoire pour reperes-socio-fiscaux-cote-ivoire : méthode générique du socle plus le chantier prioritaire (brancher le barème de l'ITS 2024), les remotes et la forme du CHANGELOG."
 tools: Read, Write, Edit, Grep, Glob, Bash
 model: sonnet
 ---

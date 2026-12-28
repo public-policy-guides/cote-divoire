@@ -133,7 +133,7 @@ Dépôt : `reperes-socio-fiscaux-cote-ivoire`. Ne modifie aucun fichier du site 
    `grep -n -A12 '<mot-clé>'`) et du savoir de l'agent `sources-cote-ivoire`
    (`${POLICY_GUIDES_SOURCES}/west-africa/.pi/agents/herites/sources-cote-ivoire.md`).
 2. **Corpus** : `sources/textes-officiels.yml` et `docs/notes/corpus-textes-gratuits.md` (textes
-   gratuits par organisme), fichiers dans `${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire`, citations vérifiées dans
+   gratuits par organisme), fichiers dans `${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes`, citations vérifiées dans
    `sources/citations-jo.yml` ; autres PDF dans `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/`.
 3. **Notes** : `docs/notes/corpus-jo-sgg.md` (le JO est sous abonnement : ne pas refaire le
    sondage), `docs/notes/depouillement-*.md`, et `docs/notes/backlog-ci.md` (lacunes et recherches

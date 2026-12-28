@@ -38,7 +38,7 @@ etapes:
       - titre: "DGBF, Rapports annuels de performance 2021, ministère de la Promotion de la jeunesse, programme 3 (« Programme Travaux à Haute Intensité de Main d'œuvre (THIMO) : 5 977 jeunes ont été mis en activités pour un montant global de 572 701 939 FCFA »)"
         article: "p. 1283 (bilan des activités, II.3)"
         url: https://www.dgbf.ci/wp-content/uploads/2024/04/Rapport-Annuel-de-Performance-2021.pdf
-        lecture: "copie : corpus JO cote_ivoire-2022-09 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2022/Rapport-Annuel-de-Performance-2021.pdf) ; pagination imprimée = page PDF − 4"
+        lecture: "copie : corpus JO cote_ivoire-2022-09 (${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2022/Rapport-Annuel-de-Performance-2021.pdf) ; pagination imprimée = page PDF − 4"
 
   - periode: THIMO de l'Agence Emploi Jeunes (programme social du Gouvernement), constaté en 2023
     nature: >

@@ -68,7 +68,7 @@ etapes:
       - titre: "DGBF, DPPD-PAP 2021-2023, annexe 4 (activité 22062011189, transfert à la DOB pour les bourses du secondaire général : 1 100 000 000 FCFA)"
         article: "p. 405 sur 1017"
         url: https://www.dgbf.ci/wp-content/uploads/2024/04/annexe-4_DPPD-PAP-2021-2023.pdf
-        lecture: "copie : corpus JO cote_ivoire-2021-05 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2021/annexe-4_DPPD-PAP-2021-2023.pdf)"
+        lecture: "copie : corpus JO cote_ivoire-2021-05 (${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2021/annexe-4_DPPD-PAP-2021-2023.pdf)"
 parametres:
   - id: bourse_entiere
     chemin: prestations.bourses_scolaires.bourse_entiere

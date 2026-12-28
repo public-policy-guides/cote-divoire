@@ -54,19 +54,19 @@ etapes:
       - titre: "Ministère du Budget, Budget citoyen 2021 (« 18 milliards concernant la gratuité ciblée des soins de paludisme, d'accouchement et de césarienne aux populations »)"
         article: "p. 40"
         url: https://budget.gouv.ci/doc/Budget_Citoyen_2021_VERSIONF.pdf
-        lecture: "copie : corpus JO cote_ivoire-2021-04 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2021/Budget_Citoyen_2021_VERSIONF.pdf)"
+        lecture: "copie : corpus JO cote_ivoire-2021-04 (${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2021/Budget_Citoyen_2021_VERSIONF.pdf)"
       - titre: "CNAM, Actes et tarification de la Couverture maladie universelle, 13 juin 2019 (« Accouchement normal avec kit gratuit — Gratuité ciblée »)"
         article: "p. 11-12"
         url: https://dap.ci/wp-content/uploads/2021/06/CMU_Actes-et-tarification_13-Juin-2019.pdf
-        lecture: "copie : corpus JO cote_ivoire-2019-03 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2019/CMU_Actes-et-tarification_13-Juin-2019.pdf)"
+        lecture: "copie : corpus JO cote_ivoire-2019-03 (${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2019/CMU_Actes-et-tarification_13-Juin-2019.pdf)"
       - titre: "DGBF, Rapports annuels de performance 2021, ministère de la Santé, programme 2 (« Au titre de la gratuité ciblée […] trois cent cinquante-deux mille deux cent dix (352 210) kits d'accouchement » ; activité 78074000695 « Appui au Fonds d'action sanitaire/gratuité ciblée », mandaté 819 997 942)"
         article: "p. 709 et 713"
         url: https://www.dgbf.ci/wp-content/uploads/2024/04/Rapport-Annuel-de-Performance-2021.pdf
-        lecture: "copie : corpus JO cote_ivoire-2022-09 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2022/Rapport-Annuel-de-Performance-2021.pdf) ; pagination imprimée = page PDF − 4"
+        lecture: "copie : corpus JO cote_ivoire-2022-09 (${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2022/Rapport-Annuel-de-Performance-2021.pdf) ; pagination imprimée = page PDF − 4"
       - titre: "DGBF, projet de rapport de présentation du projet de loi de règlement 2021 (« la gratuité des soins ciblés pour un montant de 11 344 137 792 FCFA »)"
         article: "p. 15"
         url: https://www.dgbf.ci/wp-content/uploads/2022/11/PROJET-DE-RAPPORT-DE-PRESENTATION-DU-PROJET-DE-LOIS-DE-REGLEMENT-POUR-LANNEE-2021.pdf
-        lecture: "PDF p. 20 ; copie : corpus JO cote_ivoire-2022-08 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2022/PROJET-DE-RAPPORT-DE-PRESENTATION-DU-PROJET-DE-LOIS-DE-REGLEMENT-POUR-LANNEE-2021.pdf)"
+        lecture: "PDF p. 20 ; copie : corpus JO cote_ivoire-2022-08 (${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2022/PROJET-DE-RAPPORT-DE-PRESENTATION-DU-PROJET-DE-LOIS-DE-REGLEMENT-POUR-LANNEE-2021.pdf)"
 
   - periode: contenu constaté 2022-2024 (Programme social du gouvernement, PS-Gouv 2022-2024)
     nature: >

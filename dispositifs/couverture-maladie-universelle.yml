@@ -47,7 +47,7 @@ etapes:
       - titre: Loi n° 2014-131 du 24 mars 2014 instituant la Couverture maladie universelle
         article: "art. 3, 11, 40"
         url: https://ipscnam.ci/wp-content/uploads/2023/09/Loi-N%C2%B02014-131-dinstituant-la-Couverture-Maladie-Universelle.pdf
-        lecture: "scan de 15 p., OCR tesseract ; copie : corpus JO cote_ivoire-2014-03 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2014/Loi-N%C2%B02014-131-dinstituant-la-Couverture-Maladie-Universelle.pdf)"
+        lecture: "scan de 15 p., OCR tesseract ; copie : corpus JO cote_ivoire-2014-03 (${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2014/Loi-N%C2%B02014-131-dinstituant-la-Couverture-Maladie-Universelle.pdf)"
       - titre: "Wikipédia, « Couverture maladie universelle (Côte d'Ivoire) », sections « 2014-2017 : naissance et structuration » et « Cotisation »"
         article: ""
         url: https://fr.wikipedia.org/wiki/Couverture_maladie_universelle_(C%C3%B4te_d'Ivoire)
@@ -102,7 +102,7 @@ etapes:
       - titre: "CNAM, Actes et tarification de la Couverture maladie universelle (CMU), 13 juin 2019 (« Le taux de couverture de la CMU fixé par la loi est de 70% »)"
         article: "p. 3, 10-14"
         url: https://dap.ci/wp-content/uploads/2021/06/CMU_Actes-et-tarification_13-Juin-2019.pdf
-        lecture: "copie : corpus JO cote_ivoire-2019-03 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2019/CMU_Actes-et-tarification_13-Juin-2019.pdf)"
+        lecture: "copie : corpus JO cote_ivoire-2019-03 (${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2019/CMU_Actes-et-tarification_13-Juin-2019.pdf)"
 
   - id: cmu-cotisation
     periode: cotisation et prise en charge constatées depuis 2017 (barème en vigueur)

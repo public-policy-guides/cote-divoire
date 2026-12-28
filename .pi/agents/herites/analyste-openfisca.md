@@ -2,7 +2,7 @@
 name: analyste-openfisca
 herite: analyste-openfisca
 description: >
-  SPÉCIFIQUE CÔTE D'IVOIRE. Analyste du modèle openfisca-cote-d-ivoire pour
+  Lit le modèle openfisca-cote-d-ivoire et dit ce qu'il calcule ; à appeler avant de citer ou corriger le modèle. Analyste du modèle openfisca-cote-d-ivoire pour
   reperes-socio-fiscaux-cote-ivoire : méthode générique du socle plus les chemins du paquet ivoirien
   et son retard connu sur la réforme de l'ITS.
 ---

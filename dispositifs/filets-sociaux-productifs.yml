@@ -49,7 +49,7 @@ etapes:
       - titre: "Gouvernement de Côte d'Ivoire, Bilan 2011-2020, fiche Solidarité (« 36 000 FCFA d'allocation trimestrielle par ménage » ; 127 000 ménages bénéficiaires)"
         article: "p. 4"
         url: https://bilan2011-2020.gouv.ci/fichier/theme/1602507980Fiche-SOLIDARITE.pdf
-        lecture: "copie : corpus JO cote_ivoire-2020-06 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2020/1602507980Fiche-SOLIDARITE.pdf)"
+        lecture: "copie : corpus JO cote_ivoire-2020-06 (${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2020/1602507980Fiche-SOLIDARITE.pdf)"
       - titre: "Banque mondiale, ISR n° 13 du projet P143332, 19 novembre 2021 (« 127,000 beneficiary households (representing 766,253 individuals) »)"
         article: "p. 1 et 3"
         url: http://documents.worldbank.org/curated/en/500291637342520066/pdf/Disclosable-Version-of-the-ISR-CI-Productive-Social-Safety-Net-P143332-Sequence-No-13.pdf
@@ -62,7 +62,7 @@ etapes:
       - titre: "DGBF, Rapports annuels de performance 2021, ministère de la Solidarité, programme 3 (« 192 000 ménages ont reçu les transferts monétaires des quatre (04) trimestres de l'année 2021 sur les 227 000 ménages prévus » ; « quatre versements trimestriels de 36 000 FCFA »)"
         article: "p. 1508-1515 (tableau 15 ; indicateur IP2)"
         url: https://www.dgbf.ci/wp-content/uploads/2024/04/Rapport-Annuel-de-Performance-2021.pdf
-        lecture: "copie : corpus JO cote_ivoire-2022-09 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2022/Rapport-Annuel-de-Performance-2021.pdf) ; pagination imprimée = page PDF − 4"
+        lecture: "copie : corpus JO cote_ivoire-2022-09 (${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2022/Rapport-Annuel-de-Performance-2021.pdf) ; pagination imprimée = page PDF − 4"
 
   - periode: barème constaté en 2026 (phase d'extension, 100 000 nouveaux ménages)
     nature: >
