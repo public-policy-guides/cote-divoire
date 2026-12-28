@@ -8,7 +8,7 @@ from IPython.display import Markdown
 disp = dispositif.charger(racine() / "dispositifs" / "soutien-covid-19.yml")
 ```
 
-Le **Fonds spécial de solidarité et de soutien d'urgence humanitaire** (« Fonds spécial de solidarité COVID-19 », FSS), créé par l'ordonnance n° 2020-382 du 15 avril 2020 [@ordonnance-2020-382], a versé en 2020 et 2021 des transferts monétaires d'urgence aux ménages vulnérables touchés par la pandémie. Le montant de l'assistance est fixé par le comité de gestion du fonds, non par l'ordonnance [@fss-covid19-rapport-2021-12].
+Le **Fonds spécial de solidarité et de soutien d'urgence humanitaire** (« Fonds spécial de solidarité COVID-19 », FSS), créé par l'ordonnance n° 2020-382 du 15 avril 2020 [@ordonnance-2020-382], a versé en 2020 et 2021 des transferts monétaires d'urgence aux ménages vulnérables touchés par la pandémie. Le montant de l'assistance est fixé par le comité de gestion du fonds, non par l'ordonnance [@fss-covid19-rapport-2021-12]. L'ordonnance n° 2026-245 du 29 avril 2026 dissout le fonds, en même temps que les trois autres fonds de la riposte ; le solde est reversé au Trésor public [@ordonnance-2026-245; @dgtcp-dissolution-fonds-covid-2026]. Le texte de l'ordonnance n'est pas en libre accès : cette étape est reconstituée à partir du compte rendu du Trésor.
 
 ## L'état du droit
 
@@ -25,6 +25,8 @@ Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01") + "\n\n"
 - **Cumul 2020-2021** : 331 055 ménages pour 24 737 775 000 FCFA [@fss-covid19-rapport-2021-12].
 
 Le fonds a aussi pris en charge des travailleurs en chômage technique (1 899 en 2021, montant variable) et des factures d'électricité et d'eau au tarif social ; ces prises en charge ne sont pas des transferts monétaires aux ménages vulnérables.
+
+Le bilan présenté aux députés lors de la dissolution, en décembre 2026, porte sur un fonds doté de 62,9 milliards de FCFA et compte 512 177 ménages vulnérables bénéficiaires de transferts, 20 808 travailleurs mis au chômage, 1 052 589 abonnés au tarif social d'électricité et 472 972 abonnés au tarif social de la SODECI [@dgtcp-dissolution-fonds-covid-2026]. Le nombre de ménages dépasse le cumul 2020-2021 du rapport d'activités (331 055) ; le compte rendu ne précise ni la période ni le mode de décompte, et les deux chiffres ne sont pas réconciliés ici.
 
 ## Base législative {.unnumbered}
 

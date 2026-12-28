@@ -1720,7 +1720,7 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
 - [ ] Pistes manuelles (navigateur) : anstat.ci en 403 Cloudflare pour les trois publications du rebasage base 2015 (note
   « changement de l'année de base… SCN 2008 », méthodologie de rétropolation, comptes définitifs 2022) ; finances.gouv.ci
   en 403 (programme d'appui multisectoriel, filets sociaux 2026).
-- [ ] Faits nouveaux à intégrer au guide : le FSS COVID-19 est dissous par l'ord. n° 2026-245 du 29/04/2026 (JO n° 51 du
+- [ ] Faits nouveaux à intégrer au guide (FSS : fait le 28/12, section suivante) : le FSS COVID-19 est dissous par l'ord. n° 2026-245 du 29/04/2026 (JO n° 51 du
   25/06/2026, p. 1291, d'après la liste publique du CNDJ) ; le Conseil des ministres du 23/09/2026 a adopté une ordonnance
   modifiant la loi 99-477 (CNPS) et une modifiant l'ord. 2025-407 du 18/06/2025 (prime CGRAE), non numérotées ni publiées à
   cette date (communiqué gouv.ci 179019067632.pdf, p. 3-4). Le plafond « 100 % » de la réforme CNPS n'est pas retrouvé dans
@@ -1728,3 +1728,34 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
 - [ ] Copie tierce de l'ord. 2014-163 (étude notariale, via Wayback) : sa transcription cite l'ord. 2013-280 dans ses visas ;
   utile si la règle de preuve admet une copie tierce pour l'étape mutations.
 
+## 2026-12-28 — Dissolution du FSS et textes non libres (attribué par roadmap)
+
+- [x] Dissolution du FSS COVID-19 intégrée (`dispositifs/soutien-covid-19.yml`, `_soutien_covid.qmd`) : étape du 29/04/2026,
+  `a_reconstituer` (texte au JO n° 51 du 25/06/2026, p. 1291, non libre ; notice CNDJ : « abroge l'ordonnance n° 2020-382 »),
+  sourcée par le compte rendu DGTCP du 06/12/2026 (audition du ministre en CAEF le 02/12/2026). Les trois étapes antérieures
+  reçoivent `fin: 2026-04-28`. Deux références ajoutées à `references.json`. 13 → 14 non prouvées (l'étape nouvelle). Le bilan
+  ministériel (512 177 ménages) dépasse le cumul 2020-2021 du rapport d'activités (331 055) : non réconcilié, dit dans le texte.
+- [ ] À reprendre à leur publication : ordonnance modifiant la loi n° 99-477 (CNPS) et ordonnance modifiant l'ord. n° 2025-407
+  du 18/06/2025 (prime spéciale de retraite CGRAE), adoptées en Conseil des ministres le 23/09/2026, non numérotées ni publiées
+  au 28/12/2026 ; à guetter sur biblio.cndj.ci (recherche par numéro) ; chapitres `retraites/_retraites_salaries_du_secteur_prive.qmd`
+  et `retraites/_retraites_agents_publics.qmd` (étapes « CNPS — réforme d'octobre 2025 » et « CGRAE — 2025-2026 »).
+- [x] Liste des textes non libres transmise à relations (demande groupée, registre roadmap `docs/notes/demandes-donnees.yml`,
+  aucun envoi à un tiers) ; références JO lues dans les notices du CNDJ (`biblio.cndj.ci/search/textes?number=…`) le 28/12 :
+  1. Ord. n° 2013-280 du 24/04/2013 (réduction du droit de mutation immobilière), JO n° 03 sp. du 15/05/2013, p. 29 —
+     `fiscalite/_droits_enregistrement.qmd`, étape 2013-2015.
+  2. Ord. n° 2014-163 du 02/04/2014 (art. 760 du CGI), JO n° 04 sp. du 18/04/2014, p. 93 — idem.
+  3. Ord. n° 2015-206 du 24/03/2015 (art. 760 du CGI), JO n° 05 spécial du 10/04/2015, p. 64 — idem.
+  4. Loi n° 2003-206 du 07/07/2003 portant loi de finances pour 2003 (TVA 20 → 18 %), JO n° 01 du 14/07/2003, p. 1 —
+     `fiscalite/_impots_indirects.qmd`, étape « à partir de 2003 ».
+  5. Ord. n° 2020-382 du 15/04/2020 (création du FSS), JO n° 09 sp. du 08/05/2020, p. 77 — `protection-sociale/_soutien_covid.qmd`.
+  6. Ord. n° 2026-245 du 29/04/2026 (dissolution du FSS), JO n° 51 du 25/06/2026, p. 1291 — idem.
+  7. Ord. n° 2025-407 du 18/06/2025 (prime spéciale de retraite CGRAE), JO n° 10 spécial du 16/07/2025, p. 133 — deux chapitres
+     retraites.
+  8. Arrêté n° 0048/MEN/DOB du 21/05/2012 (conditions d'attribution de la bourse scolaire), référence JO inconnue (pas de notice
+     CNDJ cherchée pour les arrêtés) — `education/_bourses_scolaires.qmd`.
+  9. Texte instituant la bourse scolaire (1964), référence à identifier — idem, étape `a_reconstituer`.
+  10. Texte d'application de la réforme CNPS d'octobre 2025 (pension minimum, taux d'annuité), référence à identifier — deux
+     chapitres retraites.
+  Téléchargement au navigateur par l'auteur (403 Cloudflare) : anstat.ci, trois publications du rebasage base 2015
+  (`fiscalite/_annexe_comptes_nation.qmd`) ; finances.gouv.ci, programme d'appui multisectoriel (filets sociaux 2026,
+  `protection-sociale/_filets_sociaux.qmd`). Hors liste (pas de texte normatif) : kits 2024-2025, THIMO 2023.

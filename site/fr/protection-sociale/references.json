@@ -210,6 +210,46 @@
         ]
       },
       "URL": "https://solidarite.gouv.ci/actualite/actudetail/guibroua-des-chques-de-plus-de-14-millions-remis-120-jeunes815"
+    },
+    {
+      "id": "ordonnance-2026-245",
+      "type": "legislation",
+      "title": "Ordonnance n° 2026-245 du 29 avril 2026 portant dissolution du Fonds spécial de solidarité et de soutien d'urgence humanitaire",
+      "title-short": "Ordonnance n° 2026-245 du 29 avril 2026",
+      "container-title": "Journal officiel de la République de Côte d'Ivoire, n° 51 du 25 juin 2026",
+      "page": "1291",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            29
+          ]
+        ]
+      },
+      "jurisdiction": "Côte d'Ivoire",
+      "note": "Texte non libre d'accès (JO aux abonnés) ; référence lue dans la bibliothèque numérique du CNDJ.",
+      "URL": "https://biblio.cndj.ci/search/textes?number=2026-245"
+    },
+    {
+      "id": "dgtcp-dissolution-fonds-covid-2026",
+      "type": "webpage",
+      "author": [
+        {
+          "literal": "Direction générale du Trésor et de la Comptabilité publique"
+        }
+      ],
+      "title": "Fonds de soutien à la Covid-19 : le ministre Adama Coulibaly explique leur dissolution devant les parlementaires",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            6
+          ]
+        ]
+      },
+      "URL": "https://tresor.gouv.ci/tres/fonds-de-soutien-a-la-covid-19-le-ministre-adama-coulibaly-explique-leur-dissolution-devant-les-parlementaires/"
     }
   ]
 }

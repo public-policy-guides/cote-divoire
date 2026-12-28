@@ -355,12 +355,12 @@
    ]
   },
   "fr/protection-sociale/_soutien_covid.html": {
-   "empreinte": "578011b134ae0c62b9a4a056bac74610477b94a6",
-   "empreinte_cellules": "8fa82a77e4bf7148f8865522538fe3415c394dd0",
+   "empreinte": "ed034b895660db38d127e4c442de48013c82fce0",
+   "empreinte_cellules": "b7329711d138b3d1afd97f993587961cf9327520",
    "empreinte_titres": "5a15d4bc1cecbf41071e178a44e1a69ac9481165",
    "figures": 0,
-   "mots_prose": 484,
-   "n_cellules": 28,
+   "mots_prose": 774,
+   "n_cellules": 26,
    "titres": [
     "Table des matières",
     "2 Le soutien d'urgence COVID-19",
@@ -503,8 +503,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "935ccfa328634e9ed812859c964cc56b228c01d1",
-   "empreinte_cellules": "83f17ca1c31ed5c49d59d12fc6f27320fc10dd5a",
+   "empreinte": "3471130db0b1d8a14595b0bbb88838a1066eb00e",
+   "empreinte_cellules": "ded69bbd723f8e173007cd67609d2409faa56e3c",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,
