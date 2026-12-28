@@ -151,6 +151,11 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 
 ## Fait
 
+- GUI-30 socle (2026-12-28, PR #165) : ppg-core monté à 0dd3c65 (core#362, #367, #368) ; lisibilité 46 → 9
+  constats, tous C1 (accises 2, enregistrement 1, impôts indirects 2, taxe foncière 2, couverture maladie 2) ;
+  cliquet abaissé ; A3 retraites résolu côté core. Gel orphelin `marche-travail/_freeze/_salaire_minimum` retiré
+  (le chapitre est inclus dans la page d'entrée, résultats gelés sous `index`). À signaler à core : la
+  dépendance de gel de `index.qmd` ne liste que le `.qmd` inclus, pas ses données (catalog, smig.csv…).
 - Squelette du dépôt (pyproject dépendant du socle en git SSH, .gitignore, README, package pays).
 - Volume Quarto scaffoldé via `ppg-volume`.
 - Une page : l'impôt sur le revenu des salaires (ITS), barème 2024 à six tranches.
