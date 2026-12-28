@@ -1766,4 +1766,15 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   16/09/2024 (education.gouv.ci, Activite/details/191), capturée en HTML par `ppg-capture` (`cote-divoire/corpus/official-gazettes/2024/`,
   catalogue policy-guides-sources-cote-divoire#2), inscrite au registre. Chiffres 2023-2024 (3 769 663 kits, 7,58 Md) ajoutés.
   Chapitre `_gratuite_ecole` au niveau 2 (12 chapitres) ; 14 → 13 non prouvées.
-- [ ] Écart FSS 512 177 / 331 055 ménages : non traité (rapports FSS 2020 et 2022 sur solidarite.gouv.ci/beneficiaire/fss à lire).
+- [x] Écart FSS 512 177 / 331 055 ménages réconcilié (28/12, voir section suivante).
+
+## 2026-12-28 — Écart des ménages FSS (attribué par roadmap)
+
+- [x] Réconcilié par les rapports d'activités du FSS de décembre 2022 et novembre 2023 (le dernier publié), capturés par
+  `ppg-capture` (catalogue policy-guides-sources-cote-divoire#3), inscrits au registre : 512 177 = 331 055 (2020-2021)
+  + 180 852 (2022) + 270 (mai 2023), ménages *pris en charge* (listes retenues par le comité de gestion), cumul au
+  30/11/2023, 38 321 925 000 FCFA. Ménages payés : 418 363 (81,7 %) ; 78 170 appuis non retirés annulés et reversés.
+  Nouvelle étape « 2022-2023, dernières listes » (`verifie`) ; chapitre COVID 3/5 prouvées. L'électricité au tarif social
+  compte 1 052 749 ménages au rapport, 1 052 589 dans le compte rendu DGTCP (coquille probable, signalée dans le texte).
+- [ ] Les 36 rapports mensuels FSS 2020-2023 (solidarite.gouv.ci/beneficiaire/fss) ne sont pas tous au corpus ; inutile tant
+  qu'aucun chiffre mensuel n'est cité.

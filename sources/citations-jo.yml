@@ -1304,6 +1304,33 @@ citations:
   verifie_le: '2026-12-28'
   note: 'Capture ppg-capture (HTML) du 28/12/2026, catalogue policy-guides-sources-cote-divoire#2. Source officielle qui remplace
     la presse seule (Q180 a) pour l''étape « kits 2024-2025 ».'
+- jo: 'Site du ministère de la Solidarité (solidarite.gouv.ci/beneficiaire/fss) — hors JO'
+  texte_cite: 'Rapport d''activités du FSS COVID-19, décembre 2022 — « Au total, 180 852 ménages vulnérables au plan national
+    ont été pris en charge en 2022 » (13 563 900 000 FCFA) ; « Depuis l''opération en 2020, 511 907 ménages vulnérables au plan
+    national ont été pris en charge »'
+  url: 'https://solidarite.gouv.ci/uploads/doc/Rapport_dactivit%C3%A9s_du_Fonds_Sp%C3%A9cial_de_Solidarit%C3%A9_et_de_Soutien_(FSS_COVID-19)DECEMBRE_2022.pdf'
+  fichiers:
+  - dispositifs/soutien-covid-19.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2022/fss-covid19-rapport-2022-12.pdf
+  sha256: 066c895807a80c17a804637367db7bc04e9034e9d7987a9cd5597f21e8e988bf
+  statut: verifie
+  page_constatee: 6 ; 7
+  verifie_le: '2026-12-28'
+  note: 'Couche texte native (31 p.). Capture ppg-capture du 28/12/2026, catalogue policy-guides-sources-cote-divoire#3.'
+- jo: 'Site du ministère de la Solidarité (solidarite.gouv.ci/beneficiaire/fss) — hors JO'
+  texte_cite: 'Rapport d''activités du FSS COVID-19, novembre 2023 — « Depuis l''opération en 2020, 512 177 ménages vulnérables
+    au plan national ont été pris en charge » ; « 418 363 ménages ont eu leurs transferts monétaires effectués » ; 78 170
+    ménages aux appuis annulés (4 254 358 000 FCFA) ; tableau de bord par liste (dernière : mai 2023, 270 ménages)'
+  url: 'https://solidarite.gouv.ci/uploads/doc/Rapport_dactivit%C3%A9s_du_Fonds_de_Solidarit%C3%A9_et_de_Soutien_FSS_COVID-19_Novembre_2023.pdf'
+  fichiers:
+  - dispositifs/soutien-covid-19.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2023/fss-covid19-rapport-2023-11.pdf
+  sha256: 9a64d4b40ada7089e28fc6ca08fb25137633c17fce548726f0f83ee2c96ca48e
+  statut: verifie
+  page_constatee: 6 ; 7 ; 17
+  verifie_le: '2026-12-28'
+  note: 'Couche texte native (31 p.). Dernier rapport publié sur la page FSS du ministère. Capture ppg-capture du 28/12/2026,
+    catalogue policy-guides-sources-cote-divoire#3. Réconcilie 512 177 = 331 055 + 180 852 + 270.'
 
 # Sources consultées en HTML (retraites, accises), sans PDF dans le corpus (citées par URL dans les dispositifs) :
 # - CGI, version HTML DGI 2026 (dgi.cgici.com/V2026/page-113, 114, 116, 124, 250, 284.html) : art. 403-408 (TSU),
