@@ -1,3 +1,11 @@
-# Présentation {.unnumbered}
+<!-- Généré par ppg-structure (volume_mono_chapitre: entree) — ne pas éditer ; le texte est dans _salaire_minimum.qmd. -->
 
-Ce volume présente les institutions du **marché du travail**, à commencer par le **salaire minimum interprofessionnel garanti** (SMIG) : ses montants successifs et les textes qui les fixent.
+---
+title: "Le marché du travail"
+---
+
+{{< include _salaire_minimum.qmd >}}
+
+```{=html}
+<style>#title-block-header { display: none; }</style>
+```

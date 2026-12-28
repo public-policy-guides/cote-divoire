@@ -22,6 +22,8 @@ site:
     lecteur puisse la vérifier.'
   gabarit_parties: sequence-comptes
   comptes_vides: masquer
+  volume_mono_chapitre: entree   # GUI-30 : le chapitre unique est la page d'entrée du volume (A2, A3)
+  parties_mono_volume: aplatir   # GUI-30 : partie d'un seul volume en entrée simple sur l'accueil (A1)
   pages_generales:
   - index
   - comment-constitue
