@@ -1688,3 +1688,16 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
 - [ ] core#335 (28/12) : l'étape filets sociaux « barème du projet de décembre 2016 à 2023 » repasse non prouvée (rang #1 non
   conservé ; la preuve venait du Bilan 2011-2020) : conserver le texte de rang #1 ou revoir les rangs.
 - [x] Renvoi au script `scripts/g1_continuites_vers_registre.py` corrigé, renommé `g1_continuities_to_registry.py` (core#334).
+
+## 2026-12-28 — Impôt synthétique et régime de l'entreprenant (Q254 b, openfisca-cote-d-ivoire#133)
+
+- [x] Modèle 2.5.0 : impôt synthétique (CGI art. 77, barème relu à l'image sur la copie eregulations du CGI postérieur à 2007 ;
+  tranche 42-44 M = 3 400 000 F, valeurs imprimées arrondies, pas la règle des 81 900 F par million), TCE, TEE, IME 7 % (2021)
+  puis 6 % (2022). Variables d'entrée `chiffre_affaires`, `adherent_cga`, `activite_commerciale`. Explorateur CI : #132 (2.4.9).
+- [ ] Textes à lire : annexe fiscale 2021 (loi n° 2020-972), art. 33 (régime de l'entreprenant ; taux TEE 4 % commerce vu seulement
+  dans le synoptique DGI 2022) ; texte 2021 de l'IME (7 % vu dans l'exposé des motifs 2022) ; annexes fiscales 2014-2016 (barème 2014
+  attesté par continuité) ; ordonnance n° 2000-252 (date d'effet du tarif) ; loi n° 2001-338 (date d'effet de la réduction CGA) ;
+  date d'effet de l'IME à 6 % ; CGI HTML DGI 2026 (403 pour le juriste le 28/12) et ses notes d'historique.
+- [ ] Non modélisés : minimum de perception, exclusions d'activités, établissements multiples (art. 78-2°), part des collectivités,
+  taxe forfaitaire des petits commerçants et artisans (CA ≤ 5 M, avant 2021), périodicité trimestrielle (projet AF 2026, art. 36).
+- [ ] Le guide n'a pas de chapitre sur la fiscalité des petits contribuables : à proposer (dispositif `impot-synthetique`).
