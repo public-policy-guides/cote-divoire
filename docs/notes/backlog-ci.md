@@ -1778,3 +1778,15 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   compte 1 052 749 ménages au rapport, 1 052 589 dans le compte rendu DGTCP (coquille probable, signalée dans le texte).
 - [ ] Les 36 rapports mensuels FSS 2020-2023 (solidarite.gouv.ci/beneficiaire/fss) ne sont pas tous au corpus ; inutile tant
   qu'aucun chiffre mensuel n'est cité.
+
+## 2026-12-28 — Niveau 2 : THIMO 2023 et filets sociaux 2026 (choix laissé par roadmap)
+
+- [x] THIMO 2023 : page du ministère de la Solidarité (Guibéroua, 17/04/2023) capturée et inscrite au registre ; étape `verifie`.
+  Filets sociaux 2026 : page du ministère du 26/11/2026 (cohorte 10, 36 000 F/trimestre, 627 000 ménages) et page
+  « Présentation » du BCP Filets sociaux (trois ans, sortie 72 000 F) capturées et inscrites ; étape `verifie`, puce
+  « cohorte 10 » au chapitre. Catalogue policy-guides-sources-cote-divoire#4. Deux chapitres de plus au niveau 2
+  (14) ; 13 → 11 non prouvées.
+- [ ] THIMO : revalorisation annoncée de 55 000 à 100 000 FCFA par mois (AIP, responsable AEJ du Hambol,
+  https://www.aip.ci/336350/...) ; date et texte à établir avant de l'écrire au guide.
+- Restent 11 non prouvées, toutes liées à un texte payant (JORCI/CNDJ), à un téléchargement au navigateur (anstat) ou à
+  un texte non identifié (bourse 1964, arrêté 2012, CNPS oct. 2025, prime CGRAE) : plus rien de prêt sans l'auteur.

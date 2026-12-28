@@ -46,11 +46,12 @@ etapes:
       mois. Barème identique à celui du PEJEDEC ; aucune pièce datée de 2021 ne le confirme pour l'année
       de l'EHCVM (le RAP 2021 donne l'effectif et le montant, pas le barème).
     date_effet: "2023-04-17"
-    statut: annonce
+    statut: verifie
     textes:
       - titre: "Ministère de la Solidarité, « Guibéroua : Des chèques de plus de 14 millions de FCFA remis à 120 jeunes », 17 avril 2023 (« Les THIMO sont rémunérés à hauteur de 55000 FCFA par mois dont 20000 FCFA sont épargnés »)"
         article: ""
         url: https://solidarite.gouv.ci/actualite/actudetail/guibroua-des-chques-de-plus-de-14-millions-remis-120-jeunes815
+        lecture: "copie : ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2023/msolidarite-thimo-guiberoua-2023-04-17.html (ppg-capture du 28/12/2026)"
 parametres:
   - id: remuneration_journaliere
     libelle: Rémunération par jour de travail

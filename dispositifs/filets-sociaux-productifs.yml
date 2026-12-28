@@ -73,14 +73,24 @@ etapes:
     nature: >
       Transfert monétaire trimestriel de 36 000 FCFA par ménage bénéficiaire, versé via mobile money,
       pendant trois ans. Une extension de 100 000 nouveaux ménages porte le nombre cumulé de bénéficiaires
-      à 627 000 ménages (annonce gouvernementale rapportée fin novembre 2026). Montant et durée constatés
-      par plusieurs articles de presse convergents, mais aucun ne cite le décret ou l'arrêté fixant ce
-      barème ; le texte réglementaire (s'il existe) n'a pas été identifié dans le temps imparti. Les
+      à 627 000 ménages : c'est la cohorte 10, dont les transferts sont lancés le 26 novembre 2026 à
+      Agboville (ministère de la Solidarité). Montant de 36 000 FCFA par trimestre dit par la ministre ce
+      jour-là ; durée de trois ans et subvention de sortie de 72 000 FCFA donnés par la page de présentation
+      du programme (BCP Filets sociaux). Aucun décret ni arrêté fixant ce barème n'est identifié : le
+      montant relève des documents du programme. Les
       montants antérieurs (avant la phase relevée fin 2026) n'ont pas été reconstitués ici — ils peuvent
       différer, les filets sociaux productifs ayant eu plusieurs phases et bailleurs depuis 2015.
     date_effet: "2026-11-01"
-    statut: annonce
+    statut: verifie
     textes:
+      - titre: "Ministère de la Cohésion nationale, de la Solidarité et de la Lutte contre la pauvreté, « Lutte contre la Pauvreté : 100 000 nouveaux ménages rejoignent les Filets Sociaux Productifs », 26 novembre 2026 (cohorte 10 ; « 36 000 FCFA par trimestre » ; « le nombre total de bénéficiaires atteint désormais 627 000 »)"
+        article: "page HTML"
+        url: https://solidarite.gouv.ci/actualite/actudetail/lutte-contre-la-pauvret-100-000-nouveaux-mnages-re
+        lecture: "copie : ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2026/msolidarite-fsp-100000-menages-2026-11.html (ppg-capture du 28/12/2026)"
+      - titre: "BCP Filets sociaux (ministère de la Solidarité), page « Présentation » (« soutien financier trimestriel de 36 000 FCFA sur une période de trois ans » ; subvention de sortie de 72 000 FCFA), consultée le 28 décembre 2026"
+        article: "page HTML"
+        url: https://filetsociaux-ci.org/filets-sociaux/presentation/
+        lecture: "copie : ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2026/bcp-filets-sociaux-presentation.html (ppg-capture du 28/12/2026)"
       - titre: "L'Infodrome, « Côte d'Ivoire : 100 000 nouveaux ménages bénéficieront de 36 000 FCFA par trimestre pendant 3 ans via mobile money »"
         article: ""
         url: https://www.linfodrome.com/societe/128096-cote-d-ivoire-100-000-nouveaux-menages-beneficieront-de-36-000-fcfa-par-trimestre-pendant-3-ans-via-mobile-money

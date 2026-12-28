@@ -288,6 +288,46 @@
         ]
       },
       "URL": "https://solidarite.gouv.ci/uploads/doc/Rapport_dactivit%C3%A9s_du_Fonds_de_Solidarit%C3%A9_et_de_Soutien_FSS_COVID-19_Novembre_2023.pdf"
+    },
+    {
+      "id": "msolidarite-fsp-cohorte10-2026",
+      "type": "webpage",
+      "author": [
+        {
+          "literal": "Ministère de la Cohésion nationale, de la Solidarité et de la Lutte contre la pauvreté"
+        }
+      ],
+      "title": "Lutte contre la Pauvreté : 100 000 nouveaux ménages rejoignent les Filets Sociaux Productifs",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            26
+          ]
+        ]
+      },
+      "URL": "https://solidarite.gouv.ci/actualite/actudetail/lutte-contre-la-pauvret-100-000-nouveaux-mnages-re"
+    },
+    {
+      "id": "bcp-filets-sociaux-presentation",
+      "type": "webpage",
+      "author": [
+        {
+          "literal": "BCP Filets sociaux (ministère de la Solidarité)"
+        }
+      ],
+      "title": "Présentation du programme Filets sociaux",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            28
+          ]
+        ]
+      },
+      "URL": "https://filetsociaux-ci.org/filets-sociaux/presentation/"
     }
   ]
 }

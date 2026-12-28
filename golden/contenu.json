@@ -340,11 +340,11 @@
    ]
   },
   "fr/protection-sociale/_filets_sociaux.html": {
-   "empreinte": "af6f5e0f215ec63e2a22a44201d8eb9ab9a2f40c",
-   "empreinte_cellules": "833dc92016e1d390c7d6cd010696b0ec03f45cc2",
+   "empreinte": "3fb1a4ef682ede9527b241cc3d3ab553c775eb6e",
+   "empreinte_cellules": "6c3509e8aa9e17b1c122b7c6805954190ce2169c",
    "empreinte_titres": "cd13aaa8b410e1fd704704299f0f6e13b62b2100",
    "figures": 0,
-   "mots_prose": 778,
+   "mots_prose": 957,
    "n_cellules": 28,
    "titres": [
     "Table des matières",
@@ -503,8 +503,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "ed7f5545e8ff8c7b0813f4ecac98cb58bf773b79",
-   "empreinte_cellules": "b21ba46c77020df59e69982b02607f56a760208e",
+   "empreinte": "fef499aae9b97f738eb4dfbcf357cee7fe000e2f",
+   "empreinte_cellules": "4c269600b0dfd6c79715d33370442ecc87516347",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,
