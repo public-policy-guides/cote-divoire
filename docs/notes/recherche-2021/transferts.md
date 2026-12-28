@@ -6,7 +6,7 @@ autres ». Complète `dispositifs/filets-sociaux-productifs.yml` (barème relev�
 `docs/notes/sante-education-sources.md` (programmes COVID, HIMO, céréales, nourriture contre travail
 « non recherchés »).
 
-Pièces téléchargées : les textes listés dans `sources/textes-officiels.yml` sont au corpus JO (`${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/<année>/`, `provenance.csv`, `ppg-corpus`) ; les autres pièces sont dans `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/<producteur>/` (provenance dans `capture.txt`) ; rangement du 2026-12-21.
+Pièces téléchargées : les textes listés dans `sources/textes-officiels.yml` sont au corpus JO (`${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/<année>/`, `provenance.csv`, `ppg-corpus`) ; les autres pièces sont dans `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/<producteur>/` (provenance dans `capture.txt`) ; rangement du 2026-12-21.
 Les pages citées sont les **pages du PDF** (numérotation du lecteur), sauf mention « p. imprimée ».
 
 Rangs : 1 = texte juridique ; 2 = document budgétaire ou administratif ivoirien ; 3 = document de bailleur ;

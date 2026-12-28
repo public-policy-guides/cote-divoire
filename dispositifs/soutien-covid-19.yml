@@ -48,7 +48,7 @@ etapes:
       - titre: "Ministère de la Solidarité et de la Lutte contre la pauvreté, Rapport d'activités du Fonds spécial de solidarité et de soutien (FSS COVID-19), décembre 2021 (« Au total, 136 810 ménages vulnérables au plan national ont été pris en charge en 2021 […] Cette prise en charge correspond au montant de 10 260 750 000 FCFA »)"
         article: "p. 6 ; annexe p. 10-11"
         url: https://solidarite.gouv.ci/uploads/doc/Rapport_dactivit%C3%A9s_du_Fonds_Sp%C3%A9cial_de_Solidarit%C3%A9_et_de_Soutien_(FSS_COVID-19)_DECEMBRE_2021.pdf
-        lecture: "copie : corpus JO cote_ivoire-2021-07 (${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2021/Rapport_dactivit%C3%A9s_du_Fonds_Sp%C3%A9cial_de_Solidarit%C3%A9_et_de_Soutien_(FSS_COVID-19)_DECEMBRE_2021.pdf)"
+        lecture: "copie : corpus JO cote_ivoire-2021-07 (${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2021/Rapport_dactivit%C3%A9s_du_Fonds_Sp%C3%A9cial_de_Solidarit%C3%A9_et_de_Soutien_(FSS_COVID-19)_DECEMBRE_2021.pdf)"
       - titre: "Même ministère, Rapport à publier du FSS au 30 juin 2021"
         article: ""
         url: https://solidarite.gouv.ci/uploads/doc/RAPPORT_A_PUBLIER_DU_FSS_AU_30_JUIN_2021.pdf

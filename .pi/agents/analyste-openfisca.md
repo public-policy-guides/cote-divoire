@@ -1,8 +1,9 @@
 ---
 name: analyste-openfisca
-description: "SPÉCIFIQUE CÔTE D'IVOIRE. Analyste du modèle openfisca-cote-d-ivoire pour reperes-socio-fiscaux-cote-ivoire : méthode générique du socle plus les chemins du paquet ivoirien et son retard connu sur la réforme de l'ITS.\n"
+description: "Lit le modèle openfisca-cote-d-ivoire et dit ce qu'il calcule ; à appeler avant de citer ou corriger le modèle. Analyste du modèle openfisca-cote-d-ivoire pour reperes-socio-fiscaux-cote-ivoire : méthode générique du socle plus les chemins du paquet ivoirien et son retard connu sur la réforme de l'ITS.\n"
 model: claude-haiku-4-5
 tools: [read, grep, find, ls, bash]
+disallowed_tools: [intercom, handoff, git_commit, git_amend, plannotator_submit_plan, plannotator_mark_done, transcribe_file]
 exclude_extensions: datcrazy-handoff
 ---
 

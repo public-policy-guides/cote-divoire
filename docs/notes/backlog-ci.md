@@ -333,7 +333,7 @@ partir de copies ministérielles (finances.gouv.ci, famille.gouv.ci…), ce qui 
 `socle.corpus` un mode « liste d'URL explicites ».
 
 ## Corpus de textes gratuits et vérification des dispositifs (2026-12-03)
-Détail : `docs/notes/corpus-textes-gratuits.md`. Corpus `${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire` (35 textes
+Détail : `docs/notes/corpus-textes-gratuits.md`. Corpus `${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes` (35 textes
 officiels gratuits : DGBF, budget.gouv.ci, Trésor, DGI, Douanes, CNPS, SGG), connecteur
 `reperes_cote_ivoire.jo_corpus`, manifeste `corpus.yml`. Dispositifs ITS, TVA, douane revus
 (citations dans `sources/citations-jo.yml`). Reports :
@@ -679,7 +679,7 @@ pages du PDF.
 - **Page `site/fr/fiscalite/_impot_revenu.qmd`** (encadré l. 38-42 et l. 158) dit encore les
   barèmes 1960-2023 introuvables : à réécrire (1997-2023 désormais chiffrés). Golden
   (`golden/contenu.json`) et `_gen/` non régénérés : à recapturer après relecture.
-- Édition **2025** du même guide dans `${POLICY_GUIDES_SOURCES}/official-gazettes/cote-divoire/2025/` (129 p.), non touchée.
+- Édition **2025** du même guide dans `${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2025/` (129 p.), non touchée.
 - Modèle OpenFisca : écarts signalés dans `openfisca-cote-d-ivoire` (branche à créer
   `sources-dgi-2022`) — base de l'IGR sans déduction IS+CN ni facteur 85 %, IS et CN non modélisés
   avant 2024, taux de l'IGR arrondis (0,09 au lieu de 10/110…).
@@ -1176,7 +1176,7 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   PR : la fusion publie, décision de l'utilisateur). west-africa : entrées CI commitées à part (ab0807b, au-dessus de 828d876
   du Sénégal), **non poussé**.
 - [x] (2026-12-22, suite 20, non commité : git bloqué) **Purge des notes de travail** (G1 du socle, 18 chapitres) : script
-  `socle-socio-fiscal/scripts/g1_continuites_vers_registre.py` (+ `_impot_revenu` à la main) → « L'état du droit » au
+  `socle-socio-fiscal/scripts/g1_continuities_to_registry.py` (+ `_impot_revenu` à la main) → « L'état du droit » au
   1er décembre 2026 + registre ancré ; 23 tournures « à reconstituer » réécrites en constat neutre (règle 4) dans 9 YAML de
   dispositifs et 4 qmd ; socle-socio-fiscal → bb7dee3 ; `_gen` régénérés ; rendu : working_notes 0 ; `socle.toml`
   `working_notes_blocking = true` ; golden recapturé ; `ppg-verify-all` OK. À commiter sur `benjello/purge-notes-travail`
@@ -1662,7 +1662,7 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   Pistes : annexe fiscale 2014 au corpus (`droit-afrique/annexe-fiscale-2014-jorci-2013-12-27.pdf`) pour l'ord. 2013-280 ;
   décret AEJ 2015 (droitci, numéro discordant 2015-451 / 2015-996) pour le mandat THIMO ; décret CMU d'assujettissement du
   25/01/2017 ; publications ANStat (rebasage PIB 2015).
-- [x] Niveau 2, lot 3 (27/12, Q180 a) : 7 copies collectées par `ppg-capture` dans `official-gazettes/cote-divoire` (CGI HTML
+- [x] Niveau 2, lot 3 (27/12, Q180 a) : 7 copies collectées par `ppg-capture` dans `cote-divoire/corpus/official-gazettes` (CGI HTML
   art. 411, PSGouv gratuité ciblée par la voie de repli, page UGP Filets sociaux covid 2020, page PNLP MILDA archivée, prix de
   référence MILDA du Fonds mondial, CSV data.gouv.ci des bourses, annexe fiscale 2009 en copie tierce fichier-pdf.fr) et 6
   documents déjà au corpus west-africa (OIG GF-OIG-23-018, ICR PEJEDEC, note UCP-PEJEDEC, BM 13115-CI, FMI 98/46, loi
@@ -1676,8 +1676,15 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
 
 ## 2026-12-27 — TXT-06 (journaux officiels, volet CI)
 
-- [ ] EN ATTENTE Q187 : `~/projets/jo-cote-ivoire` est un lien vers `~/data/policy-guides-sources/official-gazettes/cote-divoire`
-  (100 fichiers, 209 Mo). Choix selon donnees.md/M3 : migration vers un dépôt de sources `~/data/policy-guides-sources/cote-divoire`
-  (ppg-init --sources, essayé dans /tmp/pgs-cote-divoire), `ppg-move` vers `corpus/jo`, `ppg-repath` (148 citations, 17 dispositifs,
-  corpus.yml `destination`, notes, west-africa : `docs/inventaire.md`, `sources/registre.yml`). Ancien chemin et lien gardés jusqu'à
-  la passe A restic et l'accord de l'auteur. Ne plus collecter dans official-gazettes/cote-divoire une fois la copie faite.
+- [x] TXT-06 (Q188 a, 27-28/12) : dépôt de sources `~/data/policy-guides-sources/cote-divoire` créé (`ppg-init --sources`,
+  remote privé benjello/policy-guides-sources-cote-divoire, entrées au manifeste) ; corpus copié par `ppg-move --apply`
+  (100 fichiers, mêmes inodes) de `official-gazettes/cote-divoire` vers `cote-divoire/corpus/official-gazettes` (nom anglais,
+  donnees.md après la note de l'auteur) ; `ppg-repath` : 196 citations dans 30 fichiers (guide, corpus.yml) et 2 dans west-africa
+  (PR west-africa#19). Les 536 « résidus » sont des noms de fichiers dans des URL, rien à reprendre.
+- [ ] TXT-06, suite : supprimer l'ancien chemin `official-gazettes/cote-divoire` après une passe A restic vérifiée (100 fichiers sous
+  le nouveau chemin) et l'accord de l'auteur ; repointer alors le lien `~/projets/jo-cote-ivoire`. Ne plus collecter dans l'ancien chemin.
+- [ ] Piste « annexe fiscale 2014 » pour l'ord. 2013-280 (droits de mutation) : négative. Le fascicule du corpus west-africa
+  (`droit-afrique/annexe-fiscale-2014-jorci-2013-12-27.pdf`, 12 p., relu par OCR le 28/12) ne touche pas l'art. 760 du CGI.
+- [ ] core#335 (28/12) : l'étape filets sociaux « barème du projet de décembre 2016 à 2023 » repasse non prouvée (rang #1 non
+  conservé ; la preuve venait du Bilan 2011-2020) : conserver le texte de rang #1 ou revoir les rangs.
+- [x] Renvoi au script `scripts/g1_continuites_vers_registre.py` corrigé, renommé `g1_continuities_to_registry.py` (core#334).
