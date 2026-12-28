@@ -21,17 +21,27 @@ etapes:
 
   - periode: à partir du 12 juin 2019
     nature: >
-      Le décret n° 2019-498 du 12 juin 2019 précise ce qui est gratuit dans les établissements sanitaires
-      à base communautaire (ESCOM) et les formations sanitaires urbaines à base communautaire, et institue
-      des comités de lutte contre le racket pour en garantir l'application. Texte non ouvert par cet
-      agent (rapporté par un article de presse citant le décret) ; numéro et date vérifiés par une seule
-      source secondaire.
+      Le décret n° 2019-498 du 12 juin 2019 institue des mesures d'exemption sélective de paiement des
+      frais de prise en charge médicale dans les établissements sanitaires publics et les établissements
+      privés investis d'une mission de service public (art. 1-2), au bénéfice des femmes enceintes et des
+      enfants de 0 à 5 ans révolus sans assurance privée (art. 3). Actes couverts (art. 4) : consultations
+      prénatales et postnatales, examens obligatoires du suivi de grossesse, deux échographies,
+      accouchement, césarienne et hospitalisations liées, paludisme grave ; pour l'enfant, consultation,
+      anémie, paludisme grave, maladies diarrhéiques, infections respiratoires aiguës et quatre causes de
+      morbidité du nouveau-né. Prise en charge immédiate des 48 premières heures des urgences, à paiement
+      différé (art. 7-8) ; commission nationale de coordination (CNGTC, art. 9-15) ; coût à la charge du
+      budget de l'État, dans la limite des ressources disponibles (art. 15-16). Le texte ne vise pas
+      spécifiquement les établissements à base communautaire (ESCOM) ni des comités anti-racket, comme
+      le rapportait la presse en 2023. Le décret ne fixe pas de date d'effet : celle de la signature est
+      retenue (publication au JORCI n° 66 du 19 août 2019 selon Codinorm, non vérifiée).
     date_effet: "2019-06-12"
     rupture: true
-    statut: annonce
+    statut: verifie
     textes:
-      - titre: Décret n° 2019-498 du 12 juin 2019 (gratuité ciblée dans les ESCOM et FSU-COM ; texte non ouvert ici)
-        article: ""
+      - titre: Décret n° 2019-498 du 12 juin 2019 instituant des mesures d'exemption sélective de paiement des frais de prise en charge médicale des usagers des établissements sanitaires publics et des établissements sanitaires privés investis d'une mission de service public
+        article: "art. 1-4 (p. 2-3), 7-8 (p. 4), 16 et 19 (p. 8)"
+        url: https://p4h.world/app/uploads/2023/02/Decret20gratuite.pdf
+        lecture: "copie certifiée conforme SGG (hébergée par P4H), scan lu par OCR page à page et à l'image (p. 2) ; copie : ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2019/decret-2019-498-gratuite-ciblee.pdf"
       - titre: "KOACI, « Côte d'Ivoire : Gratuité ciblée dans les établissements sanitaires à base communautaires... », 12 avril 2023 (cite le décret n° 2019-498 du 12 juin 2019)"
         article: ""
         url: https://www.koaci.com/article/2023/04/12/cote-divoire/societe/cote-divoire-gratuite-ciblee-dans-les-etablissements-sanitaires-a-base-communautaires-et-les-formations-sanitaires-urbaines-a-base-communautaires-creation-de-comites-de-lutte-contre-le-racket_168627.html

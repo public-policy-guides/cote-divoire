@@ -1685,7 +1685,7 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   le nouveau chemin) et l'accord de l'auteur ; repointer alors le lien `~/projets/jo-cote-ivoire`. Ne plus collecter dans l'ancien chemin.
 - [ ] Piste « annexe fiscale 2014 » pour l'ord. 2013-280 (droits de mutation) : négative. Le fascicule du corpus west-africa
   (`droit-afrique/annexe-fiscale-2014-jorci-2013-12-27.pdf`, 12 p., relu par OCR le 28/12) ne touche pas l'art. 760 du CGI.
-- [ ] core#335 (28/12) : l'étape filets sociaux « barème du projet de décembre 2016 à 2023 » repasse non prouvée (rang #1 non
+- [x] core#335 (28/12) : l'étape filets sociaux « barème du projet de décembre 2016 à 2023 » repasse non prouvée (rang #1 non
   conservé ; la preuve venait du Bilan 2011-2020) : conserver le texte de rang #1 ou revoir les rangs.
 - [x] Renvoi au script `scripts/g1_continuites_vers_registre.py` corrigé, renommé `g1_continuities_to_registry.py` (core#334).
 
@@ -1701,3 +1701,30 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
 - [ ] Non modélisés : minimum de perception, exclusions d'activités, établissements multiples (art. 78-2°), part des collectivités,
   taxe forfaitaire des petits commerçants et artisans (CA ≤ 5 M, avant 2021), périodicité trimestrielle (projet AF 2026, art. 36).
 - [ ] Le guide n'a pas de chapitre sur la fiscalité des petits contribuables : à proposer (dispositif `impot-synthetique`).
+
+## 2026-12-28 — Niveau 2, lot 4 (attribué par roadmap)
+
+- [x] Socle monté (core b7c15ce, avec core#335). ICR P143332 de la BM (déjà au corpus west-africa) inscrit au registre (p. 7,
+  13, 16) : l'étape « barème 2016-2023 » redevient prouvée ; l'étape « à partir de 2015 » passe de `a_reconstituer` à
+  `verifie` (approbation 29/05/2015, entrée en vigueur 27/10/2015 ; décret de création de l'UGP toujours non identifié).
+- [x] Décret n° 2019-498 (gratuité ciblée) : copie certifiée conforme SGG hébergée par P4H, collectée par `ppg-capture`
+  (`cote-divoire/corpus/official-gazettes/2019/`), lue par OCR page à page (p. 2 à l'image). Correction de fond : le texte ne
+  vise ni les ESCOM ni des comités anti-racket (presse 2023) ; il institue l'exemption pour femmes enceintes et enfants de
+  0 à 5 ans (art. 3-4), urgences 48 h (art. 7-8), CNGTC (art. 9-15), budget de l'État (art. 16). Étape `verifie` ; chapitre
+  gratuité ciblée au niveau 2 (11 chapitres). 15 → 13 non prouvées (16 avec le socle monté).
+- [ ] Reste (13) : kits 2024-2025 (presse seule, Q180 a) ; bourses 1964 (`a_reconstituer`) et arrêté 0048/MEN/DOB de 2012 ;
+  TVA 2003 (loi 2003-206) ; mutations 2013-2015 (ord. 2013-280, 2015-206 ; JORCI n° 03 spécial du 15/05/2013 p. 29 et n° 05
+  spécial du 10/04/2015 p. 64) ; PIB base 2015 ; filets sociaux 2026 ; fonds covid (ord. 2020-382) ; THIMO 2023 ; CNPS
+  oct. 2025 et prime CGRAE (ord. 2025-407), deux chapitres chacun. Recherche du documentaliste le 28/12 : aucun texte en
+  libre accès ; JORCI et CNDJ (biblio.cndj.ci) sous abonnement.
+- [ ] Pistes manuelles (navigateur) : anstat.ci en 403 Cloudflare pour les trois publications du rebasage base 2015 (note
+  « changement de l'année de base… SCN 2008 », méthodologie de rétropolation, comptes définitifs 2022) ; finances.gouv.ci
+  en 403 (programme d'appui multisectoriel, filets sociaux 2026).
+- [ ] Faits nouveaux à intégrer au guide : le FSS COVID-19 est dissous par l'ord. n° 2026-245 du 29/04/2026 (JO n° 51 du
+  25/06/2026, p. 1291, d'après la liste publique du CNDJ) ; le Conseil des ministres du 23/09/2026 a adopté une ordonnance
+  modifiant la loi 99-477 (CNPS) et une modifiant l'ord. 2025-407 du 18/06/2025 (prime CGRAE), non numérotées ni publiées à
+  cette date (communiqué gouv.ci 179019067632.pdf, p. 3-4). Le plafond « 100 % » de la réforme CNPS n'est pas retrouvé dans
+  le communiqué du 01/10/2025 : à relire avant tout usage.
+- [ ] Copie tierce de l'ord. 2014-163 (étude notariale, via Wayback) : sa transcription cite l'ord. 2013-280 dans ses visas ;
+  utile si la règle de preuve admet une copie tierce pour l'étape mutations.
+

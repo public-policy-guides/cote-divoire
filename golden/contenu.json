@@ -340,11 +340,11 @@
    ]
   },
   "fr/protection-sociale/_filets_sociaux.html": {
-   "empreinte": "af4ad3a884330ec03aa862d8f6c6748586dade7d",
-   "empreinte_cellules": "f2914095b65e0da6e0440e2da0481b32598ff7cf",
+   "empreinte": "af6f5e0f215ec63e2a22a44201d8eb9ab9a2f40c",
+   "empreinte_cellules": "833dc92016e1d390c7d6cd010696b0ec03f45cc2",
    "empreinte_titres": "cd13aaa8b410e1fd704704299f0f6e13b62b2100",
    "figures": 0,
-   "mots_prose": 744,
+   "mots_prose": 778,
    "n_cellules": 28,
    "titres": [
     "Table des matières",
@@ -457,11 +457,11 @@
    ]
   },
   "fr/sante/_gratuite_ciblee.html": {
-   "empreinte": "0ca094387edef63274e50650c46e27d67bbb37b5",
-   "empreinte_cellules": "3d12f7f8da9796dbeeb6815ee4a28a9e5514b689",
+   "empreinte": "cf14e0a67ebcad586984ad8d833c9e2b8488e3ef",
+   "empreinte_cellules": "9317e91ce7e18e5338305f5caa2c9085c3dd7170",
    "empreinte_titres": "54406eed73e3d85d707e6edb1d2e41f30dce5463",
    "figures": 0,
-   "mots_prose": 829,
+   "mots_prose": 849,
    "n_cellules": 39,
    "titres": [
     "Table des matières",
@@ -503,8 +503,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "0d0700faeba71d65ae62fdee585462dbbb16c39c",
-   "empreinte_cellules": "b8275d900540605afb3f46f51e2a9521443b226d",
+   "empreinte": "935ccfa328634e9ed812859c964cc56b228c01d1",
+   "empreinte_cellules": "83f17ca1c31ed5c49d59d12fc6f27320fc10dd5a",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,

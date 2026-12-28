@@ -1260,6 +1260,37 @@ citations:
   verifie_le: '2026-12-27'
   note: 'Capture ppg-capture du 27/12/2026. C''est cette copie qui prouve le barème (la DPPD-PAP n''en porte que la ligne de crédit).'
 
+# --- Niveau 2, lot 4 (28/12/2026) : documents déjà au corpus west-africa.
+- jo: 'Rapport de la Banque mondiale — hors JO'
+  texte_cite: 'Banque mondiale, ICR du projet Filets sociaux productifs (P143332), 25 juin 2024 — dates clés (approbation
+    29 mai 2015, entrée en vigueur 27 octobre 2015) ; « The transfer was set as a quarterly amount of F CFA 36,000 […] for
+    three years » ; forfait de sortie « F CFA 72,000 »'
+  url: https://documents.worldbank.org/curated/en/099070324080526823/pdf/BOSIB-b370c194-1f21-4147-ac7d-07dcbd2e5ace.pdf
+  fichiers:
+  - dispositifs/filets-sociaux-productifs.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/banque-mondiale/bm_P143332_ICR_2024.pdf
+  sha256: a3e463e39880985b44d1ef1ac55d433a72b1b4c442fb5d028b5391b73a5b23f6
+  statut: verifie
+  page_constatee: 7 ; 13 ; 16
+  verifie_le: '2026-12-28'
+  note: 'Couche texte native. Page 7 du PDF : « KEY DATES » (Approval 29-May-2015, Effectiveness 27-Oct-2015) ; p. 13 :
+    36 000 F par trimestre pendant trois ans ; p. 16 : forfait de sortie de 72 000 F. Rang #1 des étapes « à partir de
+    2015 » et « barème 2016-2023 » (core#335).'
+- jo: 'Copie certifiée conforme du SGG (hébergée par P4H) — JORCI n° 66 du 19 août 2019, p. 875 selon Codinorm (non vérifié)'
+  texte_cite: 'Décret n° 2019-498 du 12 juin 2019 instituant des mesures d''exemption sélective de paiement des frais de prise
+    en charge médicale — art. 3 (femmes enceintes, enfants de 0 à 5 ans révolus sans assurance privée), art. 4 (actes),
+    art. 16 (budget de l''État)'
+  url: https://p4h.world/app/uploads/2023/02/Decret20gratuite.pdf
+  fichiers:
+  - dispositifs/gratuite-ciblee-soins.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2019/decret-2019-498-gratuite-ciblee.pdf
+  sha256: f23433dd9822dfc16ade29a073cefde5b4ab5ca51cf366499ea7997022dc6f11
+  statut: verifie
+  page_constatee: 2 ; 3 ; 4 ; 8
+  verifie_le: '2026-12-28'
+  note: 'Scan sans couche texte (8 p.) ; OCR tesseract page à page, p. 2 relue à l''image. Capture ppg-capture du 28/12/2026.
+    Le texte ne parle ni des ESCOM ni de comités anti-racket (ce que rapportait la presse) ; pas de clause d''effet.'
+
 # Sources consultées en HTML (retraites, accises), sans PDF dans le corpus (citées par URL dans les dispositifs) :
 # - CGI, version HTML DGI 2026 (dgi.cgici.com/V2026/page-113, 114, 116, 124, 250, 284.html) : art. 403-408 (TSU),
 #   418-419 (taux en vigueur et versions 2022-2024 ; notes d'historique citant notamment la loi n° 2014-861, l'ord.
