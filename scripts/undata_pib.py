@@ -18,7 +18,7 @@ Aucun segment ne chevauche un autre (2001-2004 manquent). Le script écrit les d
 - identité PIB = P.3 + P.5 + P.6 − P.7 par série et par année.
 
 Pages lues dans le corpus régional (lecture seule) :
-`${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/undata/undata-sna-g101-c384-pNN.html`.
+`${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/undata/undata-sna-g101-c384-pNN.html`.
 
     uv run python scripts/undata_pib.py [--dossier CHEMIN]
 """

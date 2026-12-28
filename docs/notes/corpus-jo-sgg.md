@@ -20,7 +20,7 @@ Politesse : ~20 requêtes au total, espacées de 3 s, User-Agent `socle-socio-fi
   (ex. `17772994077.pdf`, horodatage 1777299407 = 2026-04-27) : **non déterministe**.
 - Les 5 PDF ont **le même SHA-256** (`4aae0d44…7b7c`, 1 040 274 octets, 20 pages) : un seul
   fascicule téléversé cinq fois (essais de mise en ligne). C'est aussi le fichier
-  `sources-afrique-ouest/corpus/cote_ivoire/ci-jo-recent-01.pdf` (même empreinte).
+  `sources-afrique-ouest/corpus/national-sources/ci-jo-recent-01.pdf` (même empreinte).
 - Format : **scan** (Acrobat 4.0 Scan Plug-in, 2005 ; images CCITT 1 bit, 200 dpi) ;
   `pdftotext -l 2` → 2 caractères. Statut moteur : `scan_sans_texte`.
 - Rubriques voisines (`/publications/Documents officiels`, `/publications/sous-categorie/1..5`) :

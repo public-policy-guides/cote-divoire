@@ -3,7 +3,7 @@
 # Sert de `serie_pib` au rattachement impot-revenu (plan-macro.yml) : pour chaque segment des
 # recettes, le PIB du même document (1981-1985 : SM/86/128 ; 1987-1988 : SM/92/224 ; 1989-1992 : SM/96/276 ; 1993 : SM/95/301 ; 1994-1996 : CR/98/46 ; 1997-2001 : CR/04/157) (décision de l'utilisateur du 25/12/2026 : PIB du document de période, pas le PIB
 # rebasé 2015 ; le ratio publié dans le tableau n'est pas repris).
-# PDF : sources-afrique-ouest/corpus/cote_ivoire/historique/fmi-sm-86-128-red-1986.pdf et fmi-sm-92-224-red-1992.pdf.
+# PDF : sources-afrique-ouest/corpus/national-sources/historique/fmi-sm-86-128-red-1986.pdf et fmi-sm-92-224-red-1992.pdf.
 # Un document par segment, sans recouvrement ; 1986 manque (comme dans les recettes). Les PIB de
 # CR/04/157 (1997-2001, entiers) suivent une révision des comptes nationaux : 1997 = 6 842 contre 5 984,4 dans CR/99/70 (rupture).
 serie: ci-pib-fmi-1981-2001

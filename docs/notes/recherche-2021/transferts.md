@@ -6,7 +6,7 @@ autres ». Complète `dispositifs/filets-sociaux-productifs.yml` (barème relev�
 `docs/notes/sante-education-sources.md` (programmes COVID, HIMO, céréales, nourriture contre travail
 « non recherchés »).
 
-Pièces téléchargées : les textes listés dans `sources/textes-officiels.yml` sont au corpus JO (`${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/<année>/`, `provenance.csv`, `ppg-corpus`) ; les autres pièces sont dans `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/<producteur>/` (provenance dans `capture.txt`) ; rangement du 2026-12-21.
+Pièces téléchargées : les textes listés dans `sources/textes-officiels.yml` sont au corpus JO (`${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/<année>/`, `provenance.csv`, `ppg-corpus`) ; les autres pièces sont dans `${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/<producteur>/` (provenance dans `capture.txt`) ; rangement du 2026-12-21.
 Les pages citées sont les **pages du PDF** (numérotation du lecteur), sauf mention « p. imprimée ».
 
 Rangs : 1 = texte juridique ; 2 = document budgétaire ou administratif ivoirien ; 3 = document de bailleur ;
@@ -44,7 +44,7 @@ microsimulation.
 
 | Référence | Objet | URL du PDF | Chemin local | Rang |
 |---|---|---|---|---|
-| **Décret n° 2018-102 du 24 janvier 2018** autorisant le traitement de données à caractère personnel pour la mise en œuvre du Projet Filets sociaux productifs (JORCI du 12 avril 2018, p. 362) | Autorise l'UGP-Filets sociaux à traiter les données des ménages ; définit « transfert monétaire » (art. 1) ; **ne fixe aucun montant** | https://faolex.fao.org/docs/pdf/IVC187382.pdf (copie du JO réalisée par ERIS, hébergée par FAOLEX) | `${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/faolex/faolex_IVC187382_UGP-filets-sociaux.pdf` | 1 |
+| **Décret n° 2018-102 du 24 janvier 2018** autorisant le traitement de données à caractère personnel pour la mise en œuvre du Projet Filets sociaux productifs (JORCI du 12 avril 2018, p. 362) | Autorise l'UGP-Filets sociaux à traiter les données des ménages ; définit « transfert monétaire » (art. 1) ; **ne fixe aucun montant** | https://faolex.fao.org/docs/pdf/IVC187382.pdf (copie du JO réalisée par ERIS, hébergée par FAOLEX) | `${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/faolex/faolex_IVC187382_UGP-filets-sociaux.pdf` | 1 |
 | **Décret n° 2015-637 du 18 septembre 2015** portant ratification de l'accord de prêt n° 5648-CI (36 300 000 DTS, ≈ 29 956 863 700 FCFA), conclu le 3 août 2015 entre l'AID et la République de Côte d'Ivoire pour le financement du Projet Filets sociaux productifs | Base juridique du financement initial ; cité dans les visas du décret 2018-102 — **texte non lu** | non trouvé | — | 1 (cité) |
 | **Décret n° 2019-759 du 18 septembre 2019** portant création, organisation et fonctionnement du Registre social unique des ménages pauvres et vulnérables | Cité par le bilan 2011-2020 p. 4 (« Cadre normatif ») — texte non lu | non trouvé | — | 1 (cité) |
 

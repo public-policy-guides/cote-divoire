@@ -8,7 +8,7 @@ Inventaire : `sources/citations-jo.yml` (balayage des `.qmd`, `references.json`,
   Les textes (ordonnance n°2023-719, loi de finances 2024…) sont cités via des copies tierces
   (cotedivoirepaie.ci, dgbf.ci, dgi.gouv.ci, douanes.ci), jamais via le JO.
 - **0 téléchargement**, **0 vérification** : rien à faire tant qu'aucun fascicule n'est cité.
-- Pour mémoire, le corpus voisin `sources-afrique-ouest/corpus/cote_ivoire/` contient un sondage
+- Pour mémoire, le corpus voisin `sources-afrique-ouest/corpus/national-sources/` contient un sondage
   `ci-jo-recent-01.pdf` **sans couche texte exploitable** (pdftotext ≈ 20 caractères :
   `scan_sans_texte`) ; il n'est pas cité par ce dépôt.
 

@@ -1,6 +1,6 @@
 # Relevé documentaire (socle.releves) : impôt sur le revenu des personnes lu à la main dans un rapport du FMI.
 # Cache : `ppg-manual-series refresh` écrit data/seriescache/ci-ir-personnes-1989-1992.csv.
-# PDF : sources-afrique-ouest/corpus/cote_ivoire/historique/fmi-sm-96-276-annexe-stat-1996.pdf.
+# PDF : sources-afrique-ouest/corpus/national-sources/historique/fmi-sm-96-276-annexe-stat-1996.pdf.
 # Rattachement `impot-revenu` du plan. Décision de l'utilisateur du 25/12/2026 : le document le plus récent
 # prime (même règle que la TVA) ; 1989-1991 remplacent les valeurs de SM/92/224 (relevé de contrôle
 # ci-its-cns-igr-1987-1991, non tracé). 1993-95 « Est. » non retenues dans ce document.

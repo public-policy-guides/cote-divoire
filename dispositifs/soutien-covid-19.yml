@@ -58,7 +58,7 @@ etapes:
       - titre: "Même ministère, Rapport à publier du FSS au 30 juin 2021"
         article: ""
         url: https://solidarite.gouv.ci/uploads/doc/RAPPORT_A_PUBLIER_DU_FSS_AU_30_JUIN_2021.pdf
-        lecture: "copie : ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/solidarite/msolidarite_FSS-COVID19_rapport_2021-06-30.pdf"
+        lecture: "copie : ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/solidarite/msolidarite_FSS-COVID19_rapport_2021-06-30.pdf"
 
   - periode: 2022-2023, dernières listes
     nature: >

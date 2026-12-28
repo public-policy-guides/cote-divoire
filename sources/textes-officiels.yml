@@ -464,11 +464,11 @@ textes:
       113 p., SHA-256 6c2840fb6847b0c5a71b5017461783a499191471094e87a9a9665d5c4d85d71c ; régime des
       salaires avant la réforme de 2024 (IS p. 18-19, CN p. 20, IGR p. 20-22), TVA p. 47-48 ; ajouté
       en fin de fichier le 2026-12-09 (rang 6 de 2022, clés existantes inchangées). Copie au corpus :
-      sources-afrique-ouest/corpus/cote_ivoire/dgi/dgi-2022-impots-et-taxes-synoptique.pdf.
+      sources-afrique-ouest/corpus/national-sources/dgi/dgi-2022-impots-et-taxes-synoptique.pdf.
 
   # --- Ajouts du 2026-12-21 (santé, éducation, transferts : docs/notes/ceq-baremes-2021-s15.md ; pièces
   # rapatriées au corpus par `ppg-corpus download` le 2026-12-21 ; pièces hors manifeste (bailleurs, etc.) dans
-  # ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/<producteur>/)
+  # ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/<producteur>/)
   - id: loi-2014-131-cmu
     titre: Loi n° 2014-131 du 24 mars 2014 instituant la Couverture maladie universelle
     nature: loi

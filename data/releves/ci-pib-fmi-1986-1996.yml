@@ -5,7 +5,7 @@
 # pour l'impôt sur le revenu (décision de l'utilisateur du 25/12/2026 : PIB du document de période).
 # Les deux documents donnent des PIB très différents pour 1989-1991 (SM/96/276 : 3 112,8 / 2 939,3 /
 # 2 960,0 ; SM/92/224 : 2 985 / 2 693 / 2 690) : d'où un relevé propre à la TVA.
-# PDF : sources-afrique-ouest/corpus/cote_ivoire/historique/fmi-sm-89-230-red-1989.pdf et
+# PDF : sources-afrique-ouest/corpus/national-sources/historique/fmi-sm-89-230-red-1989.pdf et
 # fmi-sm-96-276-annexe-stat-1996.pdf.
 serie: ci-pib-fmi-1986-1996
 titre: PIB nominal d'époque (FMI, SM/89/230 ; SM/96/276 ; SM/95/301 ; CR/98/46)

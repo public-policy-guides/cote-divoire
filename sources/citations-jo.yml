@@ -1067,7 +1067,7 @@ citations:
   url: https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/107284/CIV-107284.pdf
   fichiers:
   - dispositifs/couverture-maladie-universelle.yml
-  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/natlex/CIV-107284.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/natlex/CIV-107284.pdf
   sha256: ac4a3692e9cd37a2ab62ca1f2ee7bfaae0e08ce558461ab3bea25a6e1be255e6
   statut: verifie
   page_constatee: '1'
@@ -1082,7 +1082,7 @@ citations:
   fichiers:
   - dispositifs/couverture-maladie-universelle.yml
   - site/fr/sante/_couverture_maladie.qmd
-  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/natlex/CIV-107275.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/natlex/CIV-107275.pdf
   sha256: 0c71d3b51a8a16e1ce1902d43309c1466b3560ccdfd75220ca382d9ccb913ca0
   statut: verifie
   page_constatee: 1-3
@@ -1096,7 +1096,7 @@ citations:
   fichiers:
   - dispositifs/couverture-maladie-universelle.yml
   - site/fr/sante/_couverture_maladie.qmd
-  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/natlex/CIV-114820.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/natlex/CIV-114820.pdf
   sha256: 1d363e244d6e4eb319eb15da990aadf39b45d2f9d8655fbce98436091e30d9ec
   statut: verifie
   page_constatee: '2'
@@ -1111,7 +1111,7 @@ citations:
   url: https://www.droitci.info/files/510.12.20-Decret-du-30-decembre-2020_Comite-de-gestion-scolaire_modifications.pdf
   fichiers:
   - dispositifs/gratuite-education-primaire.yml
-  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/droitci/decret-2020-997-coges.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/droitci/decret-2020-997-coges.pdf
   sha256: 517567e8c9d85f547bddf0a54d897dad92346761f197fb86a0480e47993b0954
   statut: verifie
   page_constatee: 3-5
@@ -1125,7 +1125,7 @@ citations:
   url: 'https://www.theglobalfund.org/media/13520/oig_gf-oig-23-018_report_en.pdf'
   fichiers:
   - dispositifs/moustiquaires-milda.yml
-  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/fonds-mondial/gf-oig-23-018.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/fonds-mondial/gf-oig-23-018.pdf
   sha256: c6dadbb4001a6bea9618deb3e6ce26340cba40ba7ac9c9af477e471e7f14c014
   statut: verifie
   page_constatee: '13'
@@ -1156,7 +1156,7 @@ citations:
   url: 'http://documents.worldbank.org/curated/en/695651626689625495/pdf/Cote-dIvoire-Emergency-Youth-Employment-and-Skills-Development-Project.pdf'
   fichiers:
   - dispositifs/travaux-himo.yml
-  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/banque-mondiale/bm_P122546_PEJEDEC_ICR_2021.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/banque-mondiale/bm_P122546_PEJEDEC_ICR_2021.pdf
   sha256: d4e36642ce82cb6889dafd9624eb1822edb9406d09126874acf5ca6d29cd0b4c
   statut: verifie
   page_constatee: '23'
@@ -1167,7 +1167,7 @@ citations:
   url: 'http://www.pejedec.org/content/download/policy_note_thimo_pejedec_pdf.pdf'
   fichiers:
   - dispositifs/travaux-himo.yml
-  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/pejedec/pejedec_policy_note_thimo.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/pejedec/pejedec_policy_note_thimo.pdf
   sha256: 1a66b8ca55420f2f3d85b7471115317ce3f6ae6f2f102b4386ac34ce4eb6c7b5
   statut: verifie
   page_constatee: '3'
@@ -1177,7 +1177,7 @@ citations:
   url: 'https://documents1.worldbank.org/curated/en/794961468244804646/pdf/multi-page.pdf'
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/historique/bm-1994-13115-ci-cas.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/historique/bm-1994-13115-ci-cas.pdf
   sha256: 901165c60b77db8a2c0d410eb21eeb7707e18d48b34ee87e8eb10f1d2770ca88
   statut: verifie
   page_constatee: '11'
@@ -1187,7 +1187,7 @@ citations:
   url: 'https://www.imf.org/external/pubs/ft/scr/1998/cr9846.pdf'
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/historique/fmi-cr-98-46-selected-issues.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/historique/fmi-cr-98-46-selected-issues.pdf
   sha256: 719b8d9670277ebeb0f97fd0d9cfb27f6b6eb5c6dbc50c8ed2428313f23186ed
   statut: verifie
   page_constatee: '46'
@@ -1198,7 +1198,7 @@ citations:
   url: 'https://finances.gouv.ci/lois-des-finances/category/175-2001?download=16'
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/historique/jo-2001-26-loi-2001-338-lf-2001.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/historique/jo-2001-26-loi-2001-338-lf-2001.pdf
   sha256: b84588c3727a7e6c94dd27a248602aac8f2a1eba2f32ba67c8257a8a3d58aa97
   statut: verifie
   page_constatee: '8'
@@ -1268,7 +1268,7 @@ citations:
   url: https://documents.worldbank.org/curated/en/099070324080526823/pdf/BOSIB-b370c194-1f21-4147-ac7d-07dcbd2e5ace.pdf
   fichiers:
   - dispositifs/filets-sociaux-productifs.yml
-  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/cote_ivoire/banque-mondiale/bm_P143332_ICR_2024.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/banque-mondiale/bm_P143332_ICR_2024.pdf
   sha256: a3e463e39880985b44d1ef1ac55d433a72b1b4c442fb5d028b5391b73a5b23f6
   statut: verifie
   page_constatee: 7 ; 13 ; 16

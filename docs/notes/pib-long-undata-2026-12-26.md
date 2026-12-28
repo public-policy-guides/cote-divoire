@@ -1,13 +1,13 @@
 # PIB nominal long de la Côte d'Ivoire : UNdata, EDEN, FMI (26/12/2026)
 
 Rôle D4 du guide (comptes nationaux longs, décision Q63 a ; méthode : `../core-uemoa/docs/notes/comptes-nationaux-longs.md`
-§ 6). Aucune collecte neuve : pages UNdata déjà capturées (`WA/corpus/cote_ivoire/undata/`, table 1.1, groupe 101,
+§ 6). Aucune collecte neuve : pages UNdata déjà capturées (`WA/corpus/national-sources/undata/`, table 1.1, groupe 101,
 code 384), instantanés du guide (`data/seriescache/`), JSON DBnomics du corpus BCEAO (`WA/corpus/bceao/dbnomics/PIBN.json`).
 
 Reproduire (sorties dans `build/undata/`, non suivies) :
 
 ```sh
-C=~/data/policy-guides-sources/west-africa/corpus/cote_ivoire/undata
+C=~/data/policy-guides-sources/cote-divoire/corpus/national-sources/undata
 uv run ppg-undata-sna tidy -g 101 -c 384 --cache $C -o build/undata/ci-101-tidy.csv
 # entrée de ppg-splice : base 2015 (data/seriescache/ci-pib-nominal.csv, officielle) + séries UNdata 1000, 100, 10 (B.1*g)
 uv run ppg-splice build/undata/ci-pib-splice-in.csv --order base2015,undata-1000,undata-100,undata-10 \
