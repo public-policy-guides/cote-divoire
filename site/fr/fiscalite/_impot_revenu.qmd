@@ -25,7 +25,7 @@ _ir = _disp.charger(_racine() / "dispositifs" / "impot-revenu.yml")
 bareme_its = [tuple(t) for t in _ir.parametre("bareme_its").valeurs["2024-01-01"]]
 ```
 
-## Aux origines : la capitation et l'impôt sur le revenu de la colonie {#sec-ir-colonial}
+## Aux origines : la capitation {#sec-ir-colonial}
 
 **L'impôt direct de la colonie de Côte d'Ivoire commence par un impôt par tête, la
 [capitation](#g-impot-capitation), établie en 1901 ; un impôt sur le revenu apparaît au budget
@@ -83,6 +83,8 @@ la population flottante paie 10 francs, ou le plus haut taux du cercle quand cel
 n° 910 A crée, à compter du 1^er^ janvier 1918, un impôt personnel de 10 francs par an sur tout
 habitant « de statut européen ou assimilé », sans distinction de nationalité ni de sexe, qui jouit
 de ses droits civils et n'est pas réputé indigent [@ci-arrete-impot-personnel-europeens-1917].
+
+## L'impôt sur le revenu au budget de la colonie {#sec-ir-colonial-budget}
 
 Les recettes de la capitation entrent au [budget local](#g-budget-local) de la colonie. Ses comptes
 définitifs la rangent, sous le nom d'**impôt personnel**, en tête des « impôts perçus sur rôles ».
@@ -163,7 +165,7 @@ Jusqu'aux revenus de 2023, les salaires ivoiriens supportaient **trois
 sur salaire (IS), la contribution nationale (CN) et l'[impôt général sur le revenu](#g-igr) (IGR).
 L'IGR était calculé sur un système de parts, le [quotient familial](#g-quotient-familial), et la
 base salariale bénéficiait d'un abattement général de 20 % [@dgi2024doctrineits, p. 5]. Les impôts
-directs de la colonie qui l'ont précédée sont présentés plus haut (@sec-ir-colonial).
+directs de la colonie qui l'ont précédée sont présentés plus haut (@sec-ir-colonial et @sec-ir-colonial-budget).
 
 Les barèmes sont connus à partir de **janvier 1978**, grâce aux résumés du système fiscal publiés
 par la Banque mondiale et le FMI. La loi de finances pour 1979 relève les seuils d'exonération

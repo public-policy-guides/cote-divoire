@@ -7,15 +7,13 @@ site/fr/cotisations-sociales/_cotisations_sociales_non_salaries_et_regimes_unive
 site/fr/cotisations-sociales/_cotisations_sociales_salaries_du_secteur_prive.qmd: {
   C1: 2}
 site/fr/cotisations-sociales/_prestations_familiales.qmd: {C1: 2}
-site/fr/cotisations-sociales/index.qmd: {A3: 1}
 site/fr/education/_bourses_scolaires.qmd: {C1: 2}
 site/fr/education/_gratuite_ecole.qmd: {C1: 2}
 site/fr/fiscalite/_droits_accises.qmd: {C1: 2}
-site/fr/fiscalite/_droits_enregistrement.qmd: {B3: 1, C1: 2}
-site/fr/fiscalite/_impot_revenu.qmd: {C1: 3, C2: 1, C6: 1}
+site/fr/fiscalite/_droits_enregistrement.qmd: {C1: 2}
+site/fr/fiscalite/_impot_revenu.qmd: {C1: 3, C2: 1}
 site/fr/fiscalite/_impots_indirects.qmd: {C1: 2}
 site/fr/fiscalite/_taxe_fonciere.qmd: {C1: 2}
-site/fr/fiscalite/index.qmd: {B1: 1}
 site/fr/marche-travail/_salaire_minimum.qmd: {C1: 3, C2: 1}
 site/fr/protection-sociale/_filets_sociaux.qmd: {C1: 2}
 site/fr/protection-sociale/_soutien_covid.qmd: {C1: 2}
