@@ -6,7 +6,7 @@
 | cotisations-sociales | [Les cotisations — les non-salariés et les régimes universels](cotisations-sociales/_cotisations_sociales_non_salaries_et_regimes_universels.html) | contrôlé contre les textes (6/6) |
 | cotisations-sociales | [Les cotisations — les agents publics](cotisations-sociales/_cotisations_sociales_agents_publics.html) | contrôlé contre les textes (6/6) |
 | cotisations-sociales | [Les prestations familiales](cotisations-sociales/_prestations_familiales.html) | contrôlé contre les textes (3/3) |
-| education | [La gratuité de l'école et les transferts en nature](education/_gratuite_ecole.html) | premier jet — 3/4 dispositions datées prouvées par un texte conservé |
+| education | [La gratuité de l'école et les transferts en nature](education/_gratuite_ecole.html) | contrôlé contre les textes (4/4) — concordance non mesurée |
 | education | [Les bourses scolaires](education/_bourses_scolaires.html) | premier jet — 1/3 dispositions datées prouvées par un texte conservé |
 | fiscalite | [L'impôt sur le revenu](fiscalite/_impot_revenu.html) | contrôlé contre les textes (1/1) |
 | fiscalite | [Les impôts indirects](fiscalite/_impots_indirects.html) | premier jet — 4/5 dispositions datées prouvées par un texte conservé |

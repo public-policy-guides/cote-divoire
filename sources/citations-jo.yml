@@ -1290,6 +1290,20 @@ citations:
   verifie_le: '2026-12-28'
   note: 'Scan sans couche texte (8 p.) ; OCR tesseract page à page, p. 2 relue à l''image. Capture ppg-capture du 28/12/2026.
     Le texte ne parle ni des ESCOM ni de comités anti-racket (ce que rapportait la presse) ; pas de clause d''effet.'
+- jo: 'Site du ministère de l''Éducation nationale (MENA), rubrique Actualité — hors JO'
+  texte_cite: 'MENA, « Distribution et location de manuels scolaires : les initiatives du gouvernement pour soulager les familles »,
+    16 septembre 2024 — « Pour cette année, 4 116 957 kits scolaires seront distribués aux élèves de l''enseignement primaire
+    public pour plus de 8 milliards FCFA » ; 2023-2024 : 3 769 663 kits (7 584 779 763 FCFA) ; 2022-2023 : 5 319 679 kits'
+  url: 'https://www.education.gouv.ci/index.php/Activite/details/191'
+  fichiers:
+  - dispositifs/gratuite-education-primaire.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2024/mena-kits-scolaires-2024-09-16.html
+  sha256: 00352044aa518c65f8d8a20eed6081fe3d594d697c154cfe010f54fafc78e518
+  statut: verifie
+  page_constatee: 'page HTML'
+  verifie_le: '2026-12-28'
+  note: 'Capture ppg-capture (HTML) du 28/12/2026, catalogue policy-guides-sources-cote-divoire#2. Source officielle qui remplace
+    la presse seule (Q180 a) pour l''étape « kits 2024-2025 ».'
 
 # Sources consultées en HTML (retraites, accises), sans PDF dans le corpus (citées par URL dans les dispositifs) :
 # - CGI, version HTML DGI 2026 (dgi.cgici.com/V2026/page-113, 114, 116, 124, 250, 284.html) : art. 403-408 (TSU),

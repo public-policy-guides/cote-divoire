@@ -243,6 +243,26 @@
       "publisher": "DGBF, République de Côte d'Ivoire",
       "URL": "https://www.dgbf.ci/wp-content/uploads/2024/04/Rapport-Annuel-de-Performance-2021.pdf",
       "note": "Rapports consolidés de tous les ministères ; pagination imprimée = page PDF − 4."
+    },
+    {
+      "id": "mena-kits-manuels-2024",
+      "type": "webpage",
+      "author": [
+        {
+          "literal": "Ministère de l'Éducation nationale et de l'Alphabétisation (MENA)"
+        }
+      ],
+      "title": "Distribution et location de manuels scolaires : les initiatives du gouvernement pour soulager les familles",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            9,
+            16
+          ]
+        ]
+      },
+      "URL": "https://www.education.gouv.ci/index.php/Activite/details/191"
     }
   ]
 }

@@ -1759,3 +1759,11 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   Téléchargement au navigateur par l'auteur (403 Cloudflare) : anstat.ci, trois publications du rebasage base 2015
   (`fiscalite/_annexe_comptes_nation.qmd`) ; finances.gouv.ci, programme d'appui multisectoriel (filets sociaux 2026,
   `protection-sociale/_filets_sociaux.qmd`). Hors liste (pas de texte normatif) : kits 2024-2025, THIMO 2023.
+
+## 2026-12-28 — Niveau 2 : kits scolaires (choix laissé par roadmap)
+
+- [x] Étape « kits 2024-2025 » prouvée par une source officielle (Q180 a respectée, plus de presse seule) : actualité MENA du
+  16/09/2024 (education.gouv.ci, Activite/details/191), capturée en HTML par `ppg-capture` (`cote-divoire/corpus/official-gazettes/2024/`,
+  catalogue policy-guides-sources-cote-divoire#2), inscrite au registre. Chiffres 2023-2024 (3 769 663 kits, 7,58 Md) ajoutés.
+  Chapitre `_gratuite_ecole` au niveau 2 (12 chapitres) ; 14 → 13 non prouvées.
+- [ ] Écart FSS 512 177 / 331 055 ménages : non traité (rapports FSS 2020 et 2022 sur solidarite.gouv.ci/beneficiaire/fss à lire).

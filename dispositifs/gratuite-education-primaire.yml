@@ -110,13 +110,18 @@ etapes:
   - periode: distribution annuelle de kits scolaires, constatée pour 2024-2025
     nature: >
       Distribution gratuite de kits scolaires dans les écoles primaires publiques, à chaque rentrée. Pour
-      la rentrée 2024-2025 : 4 116 957 kits distribués, pour un montant annoncé de plus de 8 milliards de
-      FCFA. Mesure reconduite chaque année scolaire dans le cadre du
+      la rentrée 2024-2025 : 4 116 957 kits à distribuer aux élèves du primaire public, pour plus de 8 milliards
+      de FCFA (annonce du ministère au lancement, le 16 septembre 2024) ; 3 769 663 kits en 2023-2024
+      (7 584 779 763 FCFA) et 5 319 679 en 2022-2023 (10 496 807 814 FCFA). Mesure reconduite chaque année scolaire dans le cadre du
       Programme social du gouvernement (PSGouv), sans texte réglementaire fixant un montant par enfant
       identifié ; seuls des communiqués de lancement annuels ont été trouvés.
     date_effet: "2024-09-01"
     statut: verifie
     textes:
+      - titre: "MENA, « Distribution et location de manuels scolaires : les initiatives du gouvernement pour soulager les familles », 16 septembre 2024 (« Pour cette année, 4 116 957 kits scolaires seront distribués aux élèves de l'enseignement primaire public pour plus de 8 milliards FCFA »)"
+        article: "page HTML"
+        url: https://www.education.gouv.ci/index.php/Activite/details/191
+        lecture: "copie : ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2024/mena-kits-scolaires-2024-09-16.html (ppg-capture du 28/12/2026)"
       - titre: "KOACI, « Côte d'Ivoire : Rentrée scolaire 2024-2025, plus de 4 millions de kits scolaires seront distribués gratuitement... pour un montant de plus de 8 milliards FCFA », 18 septembre 2024"
         article: ""
         url: https://www.koaci.com/index.php/article/2024/09/18/cote-divoire/societe/cote-divoire-rentree-scolaire-2024-2025-plus-de-4-millions-de-kits-scolaires-seront-distribues-gratuitement-dans-les-ecoles-primaires-publiques-pour-un-montant-de-plus-de-8-milliards-fcfa_180935.html
