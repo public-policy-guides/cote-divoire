@@ -21,3 +21,10 @@ textes le permettent, l'époque coloniale comprise ; ce qui n'a pu être établi
 Les barèmes ne sont pas commentés hors de leur texte : ils sont saisis d'après la loi et rattachés à
 leur source. Un barème n'est jamais prolongé ni comparé à travers une rupture sans que celle-ci soit
 dite — en particulier, la réforme de 2024 crée une rupture nette avec le régime cédulaire antérieur.
+
+## La rédaction
+
+Ce guide est rédigé et programmé avec l'aide d'agents d'intelligence artificielle, sous la
+direction de son auteur. Les chiffres et les références juridiques renvoient à des sources
+conservées. Les textes qui n'ont pas encore été relus par un humain sont signalés comme premiers
+jets.
