@@ -295,15 +295,16 @@
    ]
   },
   "fr/index.html": {
-   "empreinte": "eca4ce377b388df28c81dcdfea409c9d2d569e1a",
+   "empreinte": "7846f6a1f7d76aefafde79c964b11e580fe8af91",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "66fda3ac20420960fd5674b21eb3cedcef0c242f",
+   "empreinte_titres": "36dff1abeda417435c51731e04be7fe412341eac",
    "figures": 0,
-   "mots_prose": 351,
+   "mots_prose": 287,
    "n_cellules": 0,
    "titres": [
     "Guide des politiques publiques — Côte d'Ivoire",
     "Les parties",
+    "III. Le marché du travail",
     "IV. Impôts, cotisations et prestations",
     "V. Santé et éducation",
     "Autres pages"
