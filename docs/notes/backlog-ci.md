@@ -1632,7 +1632,12 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   indécidable par le JOCI numérisé. Trois phrases dans `#sec-ir-colonial`, trois références.
 - [ ] Capitation, suite de TXT-26 (§ Reports de la note) : JOCI mai-juin 1911 (taux 1912) et janv.-mars/mai 1909 hors Gallica
   (BnF FOL-LC12-341, ANOM) ; texte de l'arrêté n° 802 G.P. du 22/10/1915 (tarif 1916-1917) ; discordance 11/31 octobre 1918
-  (n° 698 A) ; taux 1921 (n° 905 A du 25/11/1920, JOCI 30/11/1920, `bd6t53586187`) ; `voisins` limité aux arks `bpt6k`.
+  (n° 698 A) ; `voisins` limité aux arks `bpt6k`.
+- [x] Capitation 1921 (29/12, consigne de roadmap) : arrêté n° 905 A du 25/11/1920 (Antonetti), JOCI 30/11/1920 p. 448-449
+  (`bd6t53586187`, vues 8-9, lu à l'image) : abroge le n° 1073 A ; **4 à 15 F** au 1/01/1921 (2 à 15 F en 1920). Note
+  `capitation-taux-1909-1920.md` § 1921 ; `#sec-ir-colonial` : paragraphe scindé, phrase 1921, tableau
+  `tbl-ir-capitation-taux` (taux extrêmes 1901-1921) ; réf. `ci-arrete-impot-personnel-1920` ; golden recapturé (1 page).
+  Reste : approbation du GG (JOAOF fin 1920), non vue.
 - [x] Q164 a (27/12, core#303/#304) : socle monté (a8b10e0), `ppg-verification --fill-sha256` (65 empreintes dans
   `sources/citations-jo.yml`), `--write`, golden recapturé (seule `fr/verification.html` change). 60/94 dispositions prouvées ;
   6 chapitres au niveau 2 (core en attendait 7 : `_salaire_minimum` retenu, textes cités en désaccord avec le modèle, 1/2).
