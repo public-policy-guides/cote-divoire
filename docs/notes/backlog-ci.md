@@ -151,6 +151,12 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 
 ## Fait
 
+- Socle 1e7a66d (2026-12-29, PR #172, demande de core) : ppg-core 0dd3c65 → 1e7a66d. Seul effet : l'accueil, régénéré
+  depuis le manifeste par `ppg-assemble` (core#408) — partie III en intertitre comme IV et V, résumé de la fiscalité
+  repris du manifeste (« cinq prélèvements ») ; golden recapturé (fr/index.html seule, 351 → 287 mots). Lisibilité
+  inchangée (C1 9, la règle D2 de core#413 ne relève rien), tests 6/6. Non adopté : gabarit « À propos » (core#411),
+  la phrase IA vivant déjà dans « Comment ce guide est constitué » (#170). Golden local non recontrôlé sur rendu frais
+  (machine occupée) : la CI de la PR, qui rend, fait foi.
 - Q308 a, politique IA (2026-12-29, core#406, PR #170) : phrase type fr posée en § « La rédaction » de « Comment ce guide
   est constitué » (le guide n'a pas d'autre page « À propos » ni d'autre édition) ; commits produits avec un agent : trailer
   `Assisted-by: <modèle>` (depuis #169) ; case « relu » = `verification.yml`, inchangée.
