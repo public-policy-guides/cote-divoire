@@ -3,17 +3,18 @@
  "n_pages": 33,
  "pages": {
   "fr/comment-constitue.html": {
-   "empreinte": "b4b09bd2c22a0c84dd4a1446f239d4c64e171bb7",
+   "empreinte": "5496c74f71abe8b72a50498d369783ba9923e213",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "6af9a87ebde88e448e03f2ad8ea412b7b89f3747",
+   "empreinte_titres": "b18d32aa5693f1c251b043733f679db1175828fc",
    "figures": 0,
-   "mots_prose": 204,
+   "mots_prose": 248,
    "n_cellules": 0,
    "titres": [
     "Comment ce guide est constitué",
     "Les sources",
     "La datation : continuités et ruptures",
-    "Les barèmes chiffrés"
+    "Les barèmes chiffrés",
+    "La rédaction"
    ]
   },
   "fr/cotisations-sociales/_cotisations_sociales_agents_publics.html": {
