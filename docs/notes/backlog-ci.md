@@ -151,6 +151,9 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 
 ## Fait
 
+- Q308 a, politique IA (2026-12-29, core#406, PR #170) : phrase type fr posée en § « La rédaction » de « Comment ce guide
+  est constitué » (le guide n'a pas d'autre page « À propos » ni d'autre édition) ; commits produits avec un agent : trailer
+  `Assisted-by: <modèle>` (depuis #169) ; case « relu » = `verification.yml`, inchangée.
 - GUI-30 socle (2026-12-28, PR #165) : ppg-core monté à 0dd3c65 (core#362, #367, #368) ; lisibilité 46 → 9
   constats, tous C1 (accises 2, enregistrement 1, impôts indirects 2, taxe foncière 2, couverture maladie 2) ;
   cliquet abaissé ; A3 retraites résolu côté core. Gel orphelin `marche-travail/_freeze/_salaire_minimum` retiré
