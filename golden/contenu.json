@@ -225,12 +225,12 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "3777ed565f30601aa48a4f242344c57f306874cf",
-   "empreinte_cellules": "61e7e1a3476ad613682cf5bd513695396fbfedde",
+   "empreinte": "bc276d12f15aedab72ccfa5b986fb722067e8869",
+   "empreinte_cellules": "7ebe7fb88716851d701964f36819c9f77e21ee47",
    "empreinte_titres": "aa304e3c749c5212f97e95818d54a7e892397f3f",
    "figures": 4,
-   "mots_prose": 6192,
-   "n_cellules": 1262,
+   "mots_prose": 6286,
+   "n_cellules": 1306,
    "titres": [
     "Table des matières",
     "1 L'impôt sur le revenu",

@@ -1,6 +1,6 @@
-# Taux de capitation 1909, 1912, 1917, 1920 (chantier TXT-26)
+# Taux de capitation 1909, 1912, 1917, 1920, 1921 (chantier TXT-26)
 
-Statut : **1920 trouvé et lu à l'image ; 1917 reconduction établie (texte du tarif non vu) ; 1912 arrêté identifié par la table annuelle mais texte non numérisé ; 1909 indécidable** (passe du 2026-12-27 ; contrôle à l'image des vues 54-56 par la session principale). Suite de `capitation-taux-1913.md` (qui contient déjà 1910, 1911,
+Statut : **1921 trouvé et lu à l'image (2026-12-29) ; 1920 trouvé et lu à l'image ; 1917 reconduction établie (texte du tarif non vu) ; 1912 arrêté identifié par la table annuelle mais texte non numérisé ; 1909 indécidable** (passe du 2026-12-27 ; contrôle à l'image des vues 54-56 par la session principale). Suite de `capitation-taux-1913.md` (qui contient déjà 1910, 1911,
 1916, 1918, 1919). Contrôle à l'image noté pour chaque chiffre clé ; sinon « OCR seul ».
 
 ## En bref
@@ -10,6 +10,29 @@ Statut : **1920 trouvé et lu à l'image ; 1917 reconduction établie (texte du 
 | 1912 | **Arrêté identifié, texte non numérisé** : n° **337 ter du 8 mai 1911**, « fixant le taux de l'impôt de capitation par Cercle pour l'année 1912 », JOCI 1911 **p. 226** (table annuelle 1911, lue en OCR). Le fascicule (mi-mai/juin 1911) manque à Gallica : taux **non lus**. |
 | 1917 | **Pas d'arrêté propre** : le tarif de l'arrêté du **22 octobre 1915** (n° 802 G.P., pour 1916) « dont les dispositions sont maintenues pour l'année 1917 » (visa lu à l'image, JOCI 31/08/1917, p. 345). Texte du tarif non vu (JOCI 31/12/1915 absent de Gallica) ; modifié ensuite pour 1918 par n° 911 A. |
 | 1920 | **Trouvé, lu à l'image** : arrêté **n° 1073 A du 18 décembre 1919** (Antonetti), « fixant le taux de l'impôt personnel indigène pour l'année 1920 », JOCI du **15 janvier 1920**, p. 24-26. Taux de **2 F à 15 F**. |
+
+## 1921 — arrêté n° 905 A du 25 novembre 1920 (TXT-26, suite, 2026-12-29)
+- JOCI n° 22 du **30 novembre 1920**, p. 448-449, Gallica `bd6t53586187`, vues **8-9** (vue 1 = sommaire : « 25 novem.
+  905 a. — Arrêté fixant le taux de l'impôt personnel indigène »). OCR (ALTO) puis **lecture à l'image** des colonnes de
+  taux des deux pages (2026-12-29).
+- Signé **R. Antonetti**, Bingerville, 25/11/1920. Pris « sous réserve de l'approbation du Gouverneur général en
+  Commission permanente du Conseil du Gouvernement » ; approbation **non vue** (JOAOF 1920-1921 non consulté).
+- Visas : mêmes que n° 1073 A, plus « en ce qui concerne le taux, par les arrêtés 911 A, du 30 novembre 1917 et 1073 A, du
+  18 décembre 1919 ». **Art. 1er** : « L'arrêté n° 1073 a du 18 décembre 1919 sus-visé est abrogé » (abrogation entière,
+  non limitée au taux). **Art. 2** : « A compter du 1er janvier 1921, le taux de l'impôt personnel indigène sera fixé
+  ainsi qu'il suit ». Art. 3 : exécution.
+- **Fourchette** (population fixe) : **4 F** (Moyen-Cavally/Guiglo : tous cantons ; secteur de Duékoué ; Divo : autres
+  groupes ; Lakota : Lakota et Zikisso) à **15 F** (Tiassalé : Baoulés, Tiassalés ; Bassam : bande littorale ; Lagunes :
+  Ebriés pêcheurs, Alladians, Aïzié, M'Batos ; Lahou : toute la subdivision). Comparaison : 1920 de 2 F à 15 F.
+- **Population flottante** : règle de 1920 reconduite mot pour mot (10 F, ou le plus haut taux du cercle s'il dépasse 10 F).
+- **Changements par rapport à 1920** (image) : Haut-Cavally 2-4 F → 4-5 F (Dan-Guéré 3-3,50 → 5 ; Danané 2-3 → 5 ;
+  Guiglo 3,50-4 → 4 ; Duékoué 3 → 4 ; Buyo 3 → 5) ; Haut-Sassandra (Gagnoa 3-4 → 5 ; Soubré Bétés 5 → 6) ; Indénié 9 → 12 ;
+  Kong 5 → 6 ; Bondoukou sud 7 → 9 ; Baoulé (Bouaké-ville 10 → 12 ; Ahris 6,50 → 8 ; Tiébissou 6-8 → 8) ; Tiassalé
+  Memlé… 9 → 10 ; Lahou autres groupes 12 → 15 ; Lakota 3-4 → 4 ; N'Zi-Comoé autres 10 → 12 ; Touba Ouobés et Guérés
+  4,50 → 5. Inchangés : Agnéby (sauf Memlé), Assinie, Bas-Cavally, Bassam, Lagunes, Bouna, Gouros, Ouorodougou, Odienné,
+  Tagouanas, Divo.
+- Même fascicule, n° 906 A du 25/11/1920 : rachat des prestations fixé uniformément à **1 F** par journée pour 1921
+  (art. 2 de l'arrêté n° 1074 A du 18/12/1919 modifié). Non versé (prestations, hors capitation).
 
 ## 1920 — arrêté n° 1073 A du 18 décembre 1919
 - JOCI n° 1 du **15 janvier 1920**, p. 24 (titre et visas), p. 25-26 (tableau), Gallica `bd6t5358584t`, vues **54-56**
@@ -133,10 +156,12 @@ confrontées à l'OCR.)
 4. 1920 : visas de la p. 24 relus à l'image (fait) ; tableau recopié lu à l'image mais les rubriques
    Haut-Sassandra/Haut-Cavally contrôlées à l'œil, non par double saisie. Chercher l'arrêté d'approbation du GG du
    31/12/1919 (JOAOF 1920) pour confirmer l'entrée en vigueur au 1er janvier 1920.
-5. Prolongement : 1921 (arrêté n° 905 A du 25 novembre 1920, « fixant le taux de l'impôt personnel indigène », JOCI du
-   30/11/1920 `bd6t53586187`, vue 1 sommaire, p. ~442 ; non lu) ; comparer au tarif 1920 (hausse 1918 → 1920).
+5. 1921 : **fait le 2026-12-29** (n° 905 A, 4 à 15 F, § 1921). Reste : arrêté d'approbation du GG (JOAOF fin 1920),
+   double saisie du tableau (lu à l'image, non ressaisi).
 
 ## Versé au guide (2026-12-27)
 Trois phrases dans `#sec-ir-colonial` (`site/fr/fiscalite/_impot_revenu.qmd`) : 1912 (n° 337 ter, connu par la table), 1917
 (reconduction), 1920 (n° 1073 A, 2 à 15 F). Références : `ci-arrete-capitation-1911-mai`, `ci-arrete-roles-capitation-1917`,
 `ci-arrete-impot-personnel-1919`. 1909 non versé (indécidable).
+
+2026-12-29 : une phrase de plus pour 1921 (n° 905 A, 4 à 15 F), réf. `ci-arrete-impot-personnel-1920`.

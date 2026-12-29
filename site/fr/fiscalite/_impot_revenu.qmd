@@ -74,15 +74,37 @@ La capitation change de nom et d'échelle à la fin de la guerre. L'arrêté n°
 population flottante et pour les cercles de Bassam, des Lagunes et une partie de celui de Lahou,
 à 2 francs dans les cantons Koulinlé et Toulépleu (subdivision de Danané) et à Zikisso
 (subdivision de Lakota) ; il est maintenu tel quel pour 1919
-[@ci-arrete-impot-personnel-1917; @ci-arrete-impot-personnel-1918]. Pour 1920, l'arrêté n° 1073 A
-du 18 décembre 1919 relève l'échelle : de 2 francs dans les mêmes cantons de Danané à 15 francs
-pour les groupes baoulés et tiassalés de Tiassalé, la bande littorale de Bassam, les Ébriés
-pêcheurs, les Alladians, les Aïzié et les M'Batos des Lagunes et une partie du cercle de Lahou ;
-la population flottante paie 10 francs, ou le plus haut taux du cercle quand celui-ci dépasse
-10 francs [@ci-arrete-impot-personnel-1919]. Le même jour que l'arrêté n° 911 A, l'arrêté
+[@ci-arrete-impot-personnel-1917; @ci-arrete-impot-personnel-1918]. Le même jour, l'arrêté
 n° 910 A crée, à compter du 1^er^ janvier 1918, un impôt personnel de 10 francs par an sur tout
 habitant « de statut européen ou assimilé », sans distinction de nationalité ni de sexe, qui jouit
 de ses droits civils et n'est pas réputé indigent [@ci-arrete-impot-personnel-europeens-1917].
+
+Pour 1920, l'arrêté n° 1073 A du 18 décembre 1919 relève l'échelle : de 2 francs dans les mêmes
+cantons de Danané à 15 francs pour les groupes baoulés et tiassalés de Tiassalé, la bande littorale
+de Bassam, les Ébriés pêcheurs, les Alladians, les Aïzié et les M'Batos des Lagunes et une partie du
+cercle de Lahou ; la population flottante paie 10 francs, ou le plus haut taux du cercle quand
+celui-ci dépasse 10 francs [@ci-arrete-impot-personnel-1919]. Pour 1921, l'arrêté n° 905 A du
+25 novembre 1920 remplace ce tarif et en relève le bas : l'échelle va de 4 francs (cantons de
+Guiglo, secteur de Duékoué, subdivision de Lakota et une partie de celle de Divo) à 15 francs,
+désormais pour toute la subdivision de Lahou ; les cantons de Danané passent de 2 à 5 francs,
+l'Indénié de 9 à 12 francs, et la règle de la population flottante est reconduite
+[@ci-arrete-impot-personnel-1920]. Le tableau suivant résume l'échelle des taux connus
+(@tbl-ir-capitation-taux).
+
+: Taux extrêmes de la capitation (impôt personnel indigène), en francs par contribuable, selon l'année d'imposition ; « — » : texte non retrouvé ou non numérisé {#tbl-ir-capitation-taux}
+
+| Année | Taux le plus bas | Taux le plus haut | Texte |
+|---|---|---|---|
+| 1901-1908 | 2,50 | 2,50 | arrêté du 14 mai 1901 (taux uniforme) |
+| 1909 | — | — | aucun arrêté de taux retrouvé |
+| 1910-1911 | 1,50 | 4,50 | arrêtés de 1909 et 1910 |
+| 1912 | — | — | arrêté n° 337 ter du 8 mai 1911 |
+| 1913 | 2,50 | 5 | arrêtés n° 322 et n° 1009 bis de 1912 |
+| 1914-1915 | 2,50 | 5 | arrêtés n° 581 de 1913 et n° 1222 de 1914 |
+| 1916-1917 | — | — | arrêté du 22 octobre 1915 |
+| 1918-1919 | 2 | 10 | arrêté n° 911 A de 1917 |
+| 1920 | 2 | 15 | arrêté n° 1073 A de 1919 |
+| 1921 | 4 | 15 | arrêté n° 905 A de 1920 |
 
 ## L'impôt sur le revenu au budget de la colonie {#sec-ir-colonial-budget}
 
