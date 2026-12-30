@@ -19,10 +19,12 @@ editorial_bloquant = true
 # Notes de travail (« à reconstituer », « non consulté ») purgées le 2026-12-22 : cliquet bloquant.
 working_notes_blocking = true
 
-# Besoins documentaires (lu par `ppg-needs` et `ppg-verify-all`) : index du corpus
-# construit par `ppg-index` dans sources-afrique-ouest (scripts/session.sh index).
+# Besoins documentaires (lu par `ppg-needs` et `ppg-verify-all`) : index du dépôt de sources du pays
+# (corpus national depuis Q262/Q359) puis index régional west-africa (UEMOA, BCEAO), construits par
+# `ppg-index`. Le filtre `pays` vaut pour tous les index (code pays écrit par `ppg-index` d'après le dépôt de
+# sources, Q359 option c, core).
 [besoins]
-index = "${POLICY_GUIDES_SOURCES}/west-africa/corpus/index.db"
+index = ["${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/index.db", "${POLICY_GUIDES_SOURCES}/west-africa/corpus/index.db"]
 pays = ["cote_ivoire", "uemoa", "bceao"]
 
 # Source des chiffres des paramètres de dispositif (lu par `socle.repere`) : « modele » depuis le 27/12/2026
