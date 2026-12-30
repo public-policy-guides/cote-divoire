@@ -1,14 +1,8 @@
 {
  "#resultats": {
-  "index.qmd": "71c7a8e1376506137729abcab150df03d109185c"
+  "index.qmd": "5232a269c766399f1461eeefc362df7504743158"
  },
  "index.qmd": {
-  "catalog.yml": "745756bc43ffc2ad1e3d966bf257964d57467a38",
-  "data/seriescache/ci-ipc.csv": "07689c780cb4486d857a375f212dd81d7032d839",
-  "data/smig.csv": "e0966df3b11ce71c158fd34e9915ad0209d5980f",
-  "dispositifs/smig.yml": "27f2ef52b212e63046b2eb938654b99c59ff71ce",
-  "site/fr/marche-travail/_salaire_minimum.qmd": "c66d7e759ef35aad27426ee18add7a38006bfc31",
-  "site/fr/marche-travail/figdata/smig.csv": "s1:18cc94779eead4f687fec950069ce50404ce74d8",
-  "site/fr/marche-travail/figdata/smig.csv.yml": "s1:3d5812a83fe8f69c654278c9dffb9fba88c7c6b6"
+  "site/fr/marche-travail/_salaire_minimum.qmd": "c66d7e759ef35aad27426ee18add7a38006bfc31"
  }
 }
