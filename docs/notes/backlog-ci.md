@@ -151,6 +151,12 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 
 ## Fait
 
+- Q360 a (2026-12-30, consigne de roadmap) : part ivoirienne de west-africa versée dans le dépôt de sources
+  `cote-divoire` (sources-cote-divoire#8) et retirée de west-africa (west-africa#29) : registre `cote_d_ivoire`
+  (32 entrées), agent `sources-cote-ivoire`, scripts `ci_comptes_cache.py`/`ci_comptes_test.py` + tables SCN (sorties
+  identiques au cache du guide), notes `civ-incidence-decopol`, `civ-imposition-salaires-1980-1997`, `r112-ci-suite`.
+  Gardés en multi-pays : `bdsm_cn_ci_retropolation.py` (test régional), `natlex-securite-sociale-avant-2000.csv` (CI + Mali).
+  Renvois du guide repointés (agents documentaliste et juriste, relevés, catalogue, impot-revenu.yml).
 - Q359 a (2026-12-30, consigne de roadmap) : anciens chemins de corpus supprimés —
   `west-africa/corpus/cote_ivoire` (1 166 fichiers) et `official-gazettes/cote-divoire` (100) — et lien `~/projets/jo-cote-ivoire`
   retiré. Contrôles avant : tout fichier avait un second lien physique sauf trois CSV, dont chaque ligne figure dans le nouveau
@@ -725,7 +731,7 @@ ITS 2024 compris) ; valeurs datées 1950 avec `attestee_le: 1997-12-31`. Reste :
 
 ## Imposition des salaires 1979-1997 (dépouillement du 09/12/2026)
 
-Note : `${POLICY_GUIDES_SOURCES}/west-africa/docs/notes/civ-imposition-salaires-1980-1997.md` ; 13 PDF (FMI 1981-1996, BM 3113)
+Note : `${POLICY_GUIDES_SOURCES}/cote-divoire/docs/notes/civ-imposition-salaires-1980-1997.md` ; 13 PDF (FMI 1981-1996, BM 3113)
 dans `corpus/national-sources/historique/` (non versionné). Barème IGR de la loi de finances 1979, attesté de déc. 1980
 à janv. 1986 (seuils sur revenu net d'IGR : 300 000 / 525 000 / 900 000 / 1 350 000 / 2 250 000 / 3 750 000 /
 7 500 000), équivalent exact au barème 1992-2022 (réécrit sur le revenu avant IGR) ; 1987-1988 : « only minor
@@ -750,7 +756,7 @@ changes » en impôts directs (SM/89/230). Reste :
   inchangés, SM/89/230), `cedulaires-1992-2023` (ex-`cedulaires-1997-2023`, + SM/92/224 et SM/95/301).
   Paramètres `taux_is`, `bareme_cn`, `bareme_igr` datés 1978 et 1979 ; seuils IGR de 1978 convertis sur le
   revenu avant IGR (*interprété*). Page `_impot_revenu.qmd` : paragraphe et encadré mis à jour.
-  Relevé : `${POLICY_GUIDES_SOURCES}/west-africa/docs/notes/civ-imposition-salaires-1980-1997.md`.
+  Relevé : `${POLICY_GUIDES_SOURCES}/cote-divoire/docs/notes/civ-imposition-salaires-1980-1997.md`.
 - Complément (09/12, non commité), pages relues sur l'image (`pdftoppm`) :
   - `cedulaires-1979` : + SM/83/93 (p. 25, « as at January 1983 », barèmes identiques, OCR confirmé) et
     SM/84/81 (p. 69 pivotée ; la date coupée se lit « as at January 1984 »).
@@ -1192,7 +1198,8 @@ Recherche bornée (agent juriste, 30 min), cartouches et eau contrôlées sur pi
   7b8ca4d (golden recapturé avec socle-uemoa local par PYTHONPATH ; `ppg-verify-all --no-render` OK). Non poussée.
 - [ ] **EN ATTENTE** push de socle-uemoa b2295e8 (`aof.py`, commité par la session Sénégal, push soumis à l'accord de
   l'utilisateur) → `uv lock --upgrade-package socle-uemoa`, commit du lock, push de la branche, PR.
-- [ ] **EN ATTENTE relecture** Registre `west-africa`, section `cote_d_ivoire` : deux entrées CI (JOCI cb32802066f, budget
+- [ ] **EN ATTENTE relecture** Registre `west-africa`, section `cote_d_ivoire` (depuis le 30/12 : registre du dépôt de
+  sources `cote-divoire`, Q360 a ; les deux entrées y sont, commitées) : deux entrées CI (JOCI cb32802066f, budget
   local cb41280719z ; note budget local complétée des montants lus 1933, 1937) + phrase CI dans `docs/inventaire.md`
   (§ sources fédérales) : à commiter après relecture humaine, **commit séparé** (le Sénégal a commité le reste : 828d876).
 - [x] (2026-12-22, suite 20) socle-uemoa poussé (843f095..3d82817) ; lock CI sur 3d82817 ; **PR #30** ouverte (pas de CI de
