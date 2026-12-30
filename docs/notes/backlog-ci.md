@@ -151,6 +151,14 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 
 ## Fait
 
+- Lot B (2026-12-30, consigne de roadmap ; critères de palier core#455, `ppg-country criteria --online`) : `socle.toml [modele]`
+  déclaré (dépôt, distribution, explorateur https://parameters.ci.tax-benefit.org/, #179) ; carte.yml de roadmap réconciliée
+  (5bc95b6, publié avec la session mali) : textes 1→2, statistiques 2→3, modèle 2→3 (80/80 paramètres référencés),
+  explorateur 1→2 ; déclaré = proposé sur les 7 maillons. Restent pour 3 : catalogue du J.O. interrogeable (≥ 500 numéros),
+  traduction de l'explorateur (non mesurée), guide (86/114 étapes vérifiées).
+- Q359, manifeste (2026-12-30) : entrée gelée `official-gazettes/cote-divoire` de ~/data/MANIFEST.yml annotée « supprimé »
+  (benjello/machine-config#11).
+
 - Q360 a (2026-12-30, consigne de roadmap) : part ivoirienne de west-africa versée dans le dépôt de sources
   `cote-divoire` (sources-cote-divoire#8) et retirée de west-africa (west-africa#29) : registre `cote_d_ivoire`
   (32 entrées), agent `sources-cote-ivoire`, scripts `ci_comptes_cache.py`/`ci_comptes_test.py` + tables SCN (sorties
