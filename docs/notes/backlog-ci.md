@@ -151,6 +151,19 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 
 ## Fait
 
+- Bandeau de vérification lot B (2026-12-30, consigne de core ; core#453, Q379 c) : ppg-core → 2edc5dc,
+  `ppg-verification --write` (6 volumes, niveau 2 « comparé automatiquement aux textes (k/k) »), golden recapturé sur
+  l'artefact de la CI (seule fr/verification.html change) ; `sources/citations-jo.constat.yml` hors git (core#467) ;
+  `ppg-doctor --fix` : .gitignore canonique, workflow régénéré (étape sources cachées). PR #181. Rendu local abandonné
+  (`ppg-render` refuse un guide multi-volume ; l'assemblage local a échoué et touché des `_freeze`, rétablis) : pour un
+  golden, capturer sur l'artefact de la CI.
+- INF-19 (2026-12-30) : tables `ci_*_scn.csv` du dépôt de sources vers `sources/series/`
+  (benjello/policy-guides-sources-cote-divoire#9), sorties identiques.
+- Q390 a (2026-12-30) : validateur tax-benefit/actions sur le modèle, openfisca/openfisca-cote-d-ivoire#134,
+  tests verts, **non fusionnée** (attend la déclaration du dépôt par l'hébergeur ; consigne de roadmap).
+- Restés à traiter de `ppg-doctor` (avertissements) : version de Quarto non fixée, 34 `_freeze` suivis, section
+  `[rendu]` absente de socle.toml, pas de hook pre-push du golden.
+
 - Lot B (2026-12-30, consigne de roadmap ; critères de palier core#455, `ppg-country criteria --online`) : `socle.toml [modele]`
   déclaré (dépôt, distribution, explorateur https://parameters.ci.tax-benefit.org/, #179) ; carte.yml de roadmap réconciliée
   (5bc95b6, publié avec la session mali) : textes 1→2, statistiques 2→3, modèle 2→3 (80/80 paramètres référencés),
