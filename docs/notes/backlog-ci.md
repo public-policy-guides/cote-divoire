@@ -156,17 +156,11 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
   retiré. Contrôles avant : tout fichier avait un second lien physique sauf trois CSV, dont chaque ligne figure dans le nouveau
   (`natlex/notices.csv` 486 et `undata/catalogue.csv` 24 une fois le chemin absolu ramené à `corpus/national-sources/…` ;
   `provenance.csv` 71 lignes, toutes dans les 77 du nouveau). `_a_verser/` (cité plus bas, entrée du 2026-12-0x) n'existait plus.
-- [ ] Q359, suite : refaire l'index de `cote-divoire` (`ppg-long -- uv run ppg-index --repo ~/data/policy-guides-sources/cote-divoire
-  index`) au signal de roadmap (après mali), puis repointer `[besoins] index` de `socle.toml` (aujourd'hui
-  `west-africa/corpus/index.db`, construit sur l'ancien chemin).
-  Écueil : `ppg-needs` ne lit qu'un index (`needs.py`, `conf.get("index")`) et `pays` vaut `cote_ivoire, uemoa, bceao` ;
-  l'index du seul dépôt pays perdrait les documents UEMOA/BCEAO restés dans west-africa. Options : garder l'index west-africa
-  pour la zone et ajouter un second index (évolution core : `index` en liste), ou réindexer west-africa sans `cote_ivoire`
-  et chercher dans les deux. Roadmap (30/12) retient (a) : core ajoute une liste d'index ; attendre son signal pour l'index
-  et la syntaxe de core, puis `[besoins]` → [index du dépôt pays, index west-africa].
-  Syntaxe livrée (core#445, c70cc08) ; PR #176 en brouillon. Second écueil : `ppg-index` prend pour pays le premier dossier
-  sous `corpus/` (`national-sources`, `official-gazettes`), d'où un filtre `cote_ivoire` vide ; roadmap retient l'option (c) :
-  core fera écrire par `ppg-index` le code pays du dépôt de sources. Fusionner #176 après cela et l'index.
+- Q359, suite (2026-12-30) : `[besoins] index` = [dépôt cote-divoire, west-africa], `pays` = cote_ivoire, uemoa, bceao
+  (core#445 liste d'index ; core#446 code pays déclaré par le dépôt de sources, `[index] country = "cote_ivoire"`,
+  sources-cote-divoire#7). Index du dépôt pays : 1 083 documents (national-sources 1 017, official-gazettes 66), un seul pays,
+  2 min sous ppg-long. PR #176 (ppg-core 735b37f) ; golden recapturé pour le bandeau « premier jet » (core d6180d7 : page de
+  vérification et +2 mots dans 13 chapitres). Écueils signalés à core en chemin : index unique, pays = premier dossier.
 - Socle 1e7a66d (2026-12-29, PR #172, demande de core) : ppg-core 0dd3c65 → 1e7a66d. Seul effet : l'accueil, régénéré
   depuis le manifeste par `ppg-assemble` (core#408) — partie III en intertitre comme IV et V, résumé de la fiscalité
   repris du manifeste (« cinq prélèvements ») ; golden recapturé (fr/index.html seule, 351 → 287 mots). Lisibilité
