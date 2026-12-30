@@ -164,6 +164,9 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
   pour la zone et ajouter un second index (évolution core : `index` en liste), ou réindexer west-africa sans `cote_ivoire`
   et chercher dans les deux. Roadmap (30/12) retient (a) : core ajoute une liste d'index ; attendre son signal pour l'index
   et la syntaxe de core, puis `[besoins]` → [index du dépôt pays, index west-africa].
+  Syntaxe livrée (core#445, c70cc08) ; PR #176 en brouillon. Second écueil : `ppg-index` prend pour pays le premier dossier
+  sous `corpus/` (`national-sources`, `official-gazettes`), d'où un filtre `cote_ivoire` vide ; roadmap retient l'option (c) :
+  core fera écrire par `ppg-index` le code pays du dépôt de sources. Fusionner #176 après cela et l'index.
 - Socle 1e7a66d (2026-12-29, PR #172, demande de core) : ppg-core 0dd3c65 → 1e7a66d. Seul effet : l'accueil, régénéré
   depuis le manifeste par `ppg-assemble` (core#408) — partie III en intertitre comme IV et V, résumé de la fiscalité
   repris du manifeste (« cinq prélèvements ») ; golden recapturé (fr/index.html seule, 351 → 287 mots). Lisibilité
