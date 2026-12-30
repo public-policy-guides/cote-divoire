@@ -36,3 +36,27 @@ site/fr/*_files/
 # Inventaire des dénominateurs des figures (ppg_core.figures_denominateurs), sortie locale
 figures-denominateurs.csv
 figures-denominateurs.csv.lock
+
+# Canonical lines added by ppg-doctor --fix (source: ppg-init)
+site/_fig/
+site/.figcache/
+sources/*.constat.yml
+data/raw/
+donnees/
+*.sav
+*.dta
+*.sas7bdat
+*.parquet
+*.zip
+*.7z
+*.doc
+*.docx
+*.tif
+*.tiff
+.claude/settings.local.json
+local_site/
+**/_site/
+site/*/index.html
+site/*/index_files/
+.cache/
+data/diagnostics/
