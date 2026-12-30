@@ -151,6 +151,18 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 
 ## Fait
 
+- Q359 a (2026-12-30, consigne de roadmap) : anciens chemins de corpus supprimés —
+  `west-africa/corpus/cote_ivoire` (1 166 fichiers) et `official-gazettes/cote-divoire` (100) — et lien `~/projets/jo-cote-ivoire`
+  retiré. Contrôles avant : tout fichier avait un second lien physique sauf trois CSV, dont chaque ligne figure dans le nouveau
+  (`natlex/notices.csv` 486 et `undata/catalogue.csv` 24 une fois le chemin absolu ramené à `corpus/national-sources/…` ;
+  `provenance.csv` 71 lignes, toutes dans les 77 du nouveau). `_a_verser/` (cité plus bas, entrée du 2026-12-0x) n'existait plus.
+- [ ] Q359, suite : refaire l'index de `cote-divoire` (`ppg-long -- uv run ppg-index --repo ~/data/policy-guides-sources/cote-divoire
+  index`) au signal de roadmap (après mali), puis repointer `[besoins] index` de `socle.toml` (aujourd'hui
+  `west-africa/corpus/index.db`, construit sur l'ancien chemin).
+  Écueil : `ppg-needs` ne lit qu'un index (`needs.py`, `conf.get("index")`) et `pays` vaut `cote_ivoire, uemoa, bceao` ;
+  l'index du seul dépôt pays perdrait les documents UEMOA/BCEAO restés dans west-africa. Options : garder l'index west-africa
+  pour la zone et ajouter un second index (évolution core : `index` en liste), ou réindexer west-africa sans `cote_ivoire`
+  et chercher dans les deux. Signalé à roadmap avec le compte rendu.
 - Socle 1e7a66d (2026-12-29, PR #172, demande de core) : ppg-core 0dd3c65 → 1e7a66d. Seul effet : l'accueil, régénéré
   depuis le manifeste par `ppg-assemble` (core#408) — partie III en intertitre comme IV et V, résumé de la fiscalité
   repris du manifeste (« cinq prélèvements ») ; golden recapturé (fr/index.html seule, 351 → 287 mots). Lisibilité
@@ -1699,8 +1711,8 @@ A 9, B 63, C 36 ; 23 fichiers refusés par json-model, tous pour `metadata.attes
   (100 fichiers, mêmes inodes) de `official-gazettes/cote-divoire` vers `cote-divoire/corpus/official-gazettes` (nom anglais,
   donnees.md après la note de l'auteur) ; `ppg-repath` : 196 citations dans 30 fichiers (guide, corpus.yml) et 2 dans west-africa
   (PR west-africa#19). Les 536 « résidus » sont des noms de fichiers dans des URL, rien à reprendre.
-- [ ] TXT-06, suite : supprimer l'ancien chemin `official-gazettes/cote-divoire` après une passe A restic vérifiée (100 fichiers sous
-  le nouveau chemin) et l'accord de l'auteur ; repointer alors le lien `~/projets/jo-cote-ivoire`. Ne plus collecter dans l'ancien chemin.
+- [x] TXT-06, suite (Q359 a, 30/12) : anciens chemins `official-gazettes/cote-divoire` et `west-africa/corpus/cote_ivoire`
+  supprimés, lien `~/projets/jo-cote-ivoire` retiré (restic A du 29/12, instantané 038ffb38). Voir « Fait ».
 - [ ] Piste « annexe fiscale 2014 » pour l'ord. 2013-280 (droits de mutation) : négative. Le fascicule du corpus west-africa
   (`droit-afrique/annexe-fiscale-2014-jorci-2013-12-27.pdf`, 12 p., relu par OCR le 28/12) ne touche pas l'art. 760 du CGI.
 - [x] core#335 (28/12) : l'étape filets sociaux « barème du projet de décembre 2016 à 2023 » repasse non prouvée (rang #1 non
