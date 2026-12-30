@@ -130,10 +130,11 @@ Dépôt : `reperes-socio-fiscaux-cote-ivoire`. Ne modifie aucun fichier du site 
 
 ## Avant toute recherche web
 
-1. **Registre** : le dépôt n'en a pas ; pars de `${POLICY_GUIDES_SOURCES}/west-africa/sources/registre.yml`
+1. **Registre** : le dépôt n'en a pas ; pars de `${POLICY_GUIDES_SOURCES}/cote-divoire/sources/registre.yml`
    (section `cote_d_ivoire` : sites, statuts, blocages, abonnements ;
-   `grep -n -A12 '<mot-clé>'`) et du savoir de l'agent `sources-cote-ivoire`
-   (`${POLICY_GUIDES_SOURCES}/west-africa/.pi/agents/herites/sources-cote-ivoire.md`).
+   `grep -n -A12 '<mot-clé>'`), du registre régional `${POLICY_GUIDES_SOURCES}/west-africa/sources/registre.yml`
+   (section `commun` : BCEAO, UEMOA, CIPRES…) et du savoir de l'agent `sources-cote-ivoire`
+   (`${POLICY_GUIDES_SOURCES}/cote-divoire/.pi/agents/herites/sources-cote-ivoire.md`, Q360 a).
 2. **Corpus** : `sources/textes-officiels.yml` et `docs/notes/corpus-textes-gratuits.md` (textes
    gratuits par organisme), fichiers dans `${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes`, citations vérifiées dans
    `sources/citations-jo.yml` ; autres PDF dans `${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/`.

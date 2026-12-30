@@ -188,8 +188,8 @@ Collection papier ancienne : registre régional, entrée CRL.
 2. **Corpus** `${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes` (hors git), piloté par `corpus.yml` et
    `src/reperes_cote_ivoire/jo_corpus.py` ; recherche dans un PDF :
    `${POLICY_GUIDES_SOURCES}/west-africa/scripts/pdf_chercher.sh`.
-3. **Registre régional** `${POLICY_GUIDES_SOURCES}/west-africa/sources/registre.yml` (section
-   `cote_d_ivoire`).
+3. **Registre** `${POLICY_GUIDES_SOURCES}/cote-divoire/sources/registre.yml` (section `cote_d_ivoire`, Q360 a) ;
+   registre régional `${POLICY_GUIDES_SOURCES}/west-africa/sources/registre.yml` (section `commun`).
 
 ## Pièges
 
