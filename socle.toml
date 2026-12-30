@@ -34,6 +34,14 @@ pays = ["cote_ivoire", "uemoa", "bceao"]
 [parametres]
 source = "modele"
 
+# Modèle de microsimulation et explorateur de paramètres (lu par ppg-country criteria, generators, ppg-mcp) :
+# déclarés le 30/12 (lot B, critères de palier core#455) ; explorateur en ligne depuis le 30/12.
+[modele]
+systeme = "openfisca_cote_d_ivoire:CountryTaxBenefitSystem"
+distribution = "openfisca-cote-d-ivoire"
+depot = "../../openfisca-cote-d-ivoire"
+explorateur = "https://parameters.ci.tax-benefit.org{prefixe_langue}/parameters/{chemin}/table/"
+
 [publication]
 optimiser = true
 manifestes = ["structure-fr.yml"]   # assembly order (command-line order since socle 813a166); root redirect follows langue_defaut
