@@ -151,6 +151,25 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 
 ## Fait
 
+- Chapitres au niveau 1 du bandeau (2026-12-30 soir, consigne de roadmap) : **14/21 au niveau 2 avant et après**, aucun
+  monté. Cause par chapitre (`ppg-verification --provisions-csv`) et ce qui débloquerait :
+  - `fiscalite/_impots_indirects` : TVA 18 % à partir de 2003 (`annonce`) — loi de finances 2003 introuvable en copie
+    officielle ; finances.gouv.ci (rubrique lois des finances, qui a servi pour 2001-2002) répond **403** à ce poste le
+    30/12, même avec un user-agent de navigateur. À reprendre d'un autre réseau (catégorie 2003 du site).
+  - `fiscalite/_annexe_comptes_nation` : PIB base 2015 (`annonce`) — la publication ANStat répond **403**, ins.ci ne
+    répond pas ; la date du 11/03/2020 vient d'Agence Ecofin (tiers). Même reprise.
+  - `fiscalite/_droits_enregistrement` : baisse de 2013 (`annonce`) — ordonnances 2013-280, 2014-163, 2015-206 non
+    publiées par un site national ; date d'effet calculée d'après un numéro de J.O. relevé dans des index.
+    eRegulations et l'étude notariale sont des tiers (Q389 b). Attend le J.O. n° 03 spécial du 15/05/2013 (Q260 c).
+  - `protection-sociale/_soutien_covid` : ordonnances 2020-382 (création) et 2026-245 (dissolution, JO n° 51 du
+    25/06/2026) non libres ; seuls les rapports du fonds et des communiqués les citent. Attend le J.O.
+  - `retraites/*` (2 chapitres, mêmes étapes) : réforme CNPS d'octobre 2025 (date d'effet non publiée) et
+    ordonnance 2025-407 (prime spéciale, montants non identifiés) ; le communiqué officiel du 23/09/2026 (gouv.ci)
+    nomme l'ordonnance mais ne suffit pas à dater ni chiffrer l'étape.
+  - `education/_bourses_scolaires` : texte de 1964 non identifié, arrêté 0048/MEN/DOB du 21/05/2012 non publié.
+
+- Bandeau en volume mono-chapitre (core#472, 2026-12-30) : clé index.qmd pour marche-travail, #183 ; bandeau constaté
+  sur la branche site déployée.
 - Bandeau de vérification lot B (2026-12-30, consigne de core ; core#453, Q379 c) : ppg-core → 2edc5dc,
   `ppg-verification --write` (6 volumes, niveau 2 « comparé automatiquement aux textes (k/k) »), golden recapturé sur
   l'artefact de la CI (seule fr/verification.html change) ; `sources/citations-jo.constat.yml` hors git (core#467) ;
