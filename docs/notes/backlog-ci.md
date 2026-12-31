@@ -151,6 +151,9 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 
 ## Fait
 
+- Q444 b (2026-12-31, consigne de roadmap, core#499) : ppg-core → 4df77fc ; aucun niveau ne change. Seul effet :
+  bourses scolaires (hors noyau, déjà niveau 1) marqué « trop de lacunes » (1 lacune sur 3 étapes datées).
+
 - GUI-69, lacunes (2026-12-31, consigne courte de roadmap) : ppg-core → d160a0f ; `gap:` (Q442 b, core#496) sur trois
   étapes en milieu de série, textes au JO sous abonnement ou introuvables : TVA 2003 (loi 2003-206, noyau), mutations
   2013-2015 (ord. 2013-280, 2014-163, 2015-206), arrêté bourses 0048/MEN/DOB de 2012. Noyau : avant 9 niv. 3 + 4 niv. 1 ;
