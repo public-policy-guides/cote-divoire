@@ -151,6 +151,24 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 
 ## Fait
 
+- GUI-69 remontée (2026-12-31, consigne de roadmap, PR #187) : ppg-core → 13ce708 ; thème clair/sombre (Q441 a),
+  `ppg-check-contrast` 0 échec ; `[redistribution_core]` : 13 chapitres (Q436 a, Q439 a : retraites dedans ; taxe
+  foncière, enregistrement, comptes, SMIG, santé et éducation en nature hors noyau, « En préparation ») ; Q438 a
+  `before_series` (ITS, PF, CMU, retraites, création du FSS) ; Q435 b `source_checks` (une source par chapitre :
+  prospectus euro-obligataire 2021, REF LF 2014, synoptique DGI 2022, CNPS, PEJEDEC, FSS ; dépliant RSTI ajouté,
+  sources-cote-divoire#11) ; style du noyau 1,07 → 0,77 /1 000 mots ; golden recapturé (page verification).
+  **Niveaux du noyau : avant 9 au niveau 2 et 4 au niveau 1 ; après 9 au niveau 3 et 4 au niveau 1 (niveau 3 retenu).**
+  Points précis envoyés à relations (un par chapitre).
+- [ ] Noyau au niveau 1 (4 chapitres ; le niveau 3 attend le niveau 2) : `_impots_indirects` (LF 2003 ;
+  finances.gouv.ci : catégorie 2003 **vide** dans l'archive web du 10/07/2026, la catégorie 2004 est un scan de 48 p. à
+  passer en OCR, piste : CCM de fin 2002 sur diplomatie.gouv.ci) ; `_soutien_covid` (dissolution, ord. 2026-245 : JO
+  n° 51 non libre ; ordre du jour de l'Assemblée nationale, assnat.ci, à ouvrir) ; `retraites/*` (réforme CNPS
+  d'octobre 2025 : le communiqué du 01/10/2025 dit « 37.000 », bilan.gouv.ci « 37 500 » pour la pension
+  proportionnelle minimum, et l'entrée en vigueur « dès la fin du mois d'octobre 2025 » est une parole de ministre ;
+  prime spéciale CGRAE, ord. 2025-407 : montants seulement dans la presse, et ivoire.ci date l'annonce du 6 août 2024
+  alors que le communiqué officiel dit 6 août 2025). Un communiqué ne prouve pas une étape normative (choix maintenu).
+- [ ] Accises : `before_series` impossible par série de produit (la règle porte sur le dispositif entier) ; à
+  signaler à core si l'encadré « Avant AAAA » doit valoir par régime.
 - Q434 b / GUI-69 (2026-12-31, consigne de roadmap) : liste du noyau « redistribution sociofiscale » envoyée à
   roadmap (12 chapitres : IR, taxe foncière (limite), 3 cotisations + CMU, prestations familiales, filets sociaux,
   HIMO, soutien COVID, TVA, accises ; retraites et SMIG proposés hors noyau). Niveau 3 = points vérifiés par un tiers :
