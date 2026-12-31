@@ -151,6 +151,14 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 
 ## Fait
 
+- Réessai via web_fetch (2026-12-31, consigne de roadmap) : **15/21 au niveau 2 (14 avant)**. Monté :
+  `fiscalite/_annexe_comptes_nation`, étape PIB base 2015 prouvée par le communiqué du Conseil des ministres du
+  11/03/2020 sur diplomatie.gouv.ci (ambassade au Tchad ; copie conservée, sources-cote-divoire#10 ; #185) ; étape
+  réduite à ce que le communiqué dit (janvier 2017 et rétropolation attribués à la presse dans la prose).
+  Non monté : `_impots_indirects` (LF 2003) — finances.gouv.ci en 500 via web_fetch (403 au poste), aucune autre
+  copie officielle trouvée (DGI « Le système fiscal ivoirien » sans historique) ; anstat.ci 403 des deux côtés.
+  Piste : les communiqués du Conseil des ministres de 2003 sur un site diplomatie.gouv.ci, ou la catégorie 2003 de
+  finances.gouv.ci quand il répondra.
 - Chapitres au niveau 1 du bandeau (2026-12-30 soir, consigne de roadmap) : **14/21 au niveau 2 avant et après**, aucun
   monté. Cause par chapitre (`ppg-verification --provisions-csv`) et ce qui débloquerait :
   - `fiscalite/_impots_indirects` : TVA 18 % à partir de 2003 (`annonce`) — loi de finances 2003 introuvable en copie
