@@ -4,7 +4,7 @@ Les **droits d'accises** sont des taxes spécifiques qui frappent certains produ
 
 ## Le cadre communautaire {#sec-accises-uemoa}
 
-Les droits d'accises de la Côte d'Ivoire s'inscrivent dans un cadre harmonisé par l'UEMOA. La
+Les droits d'accises de la Côte d'Ivoire relèvent d'un cadre harmonisé par l'UEMOA. La
 directive de 1998 fixe l'assiette commune, le prix de vente sortie-usine hors taxe sur la valeur
 ajoutée [@uemoa1998dir03]. Modifiée en 2009, elle impose de taxer les boissons (hors eau) et les
 tabacs, permet de taxer au plus six autres produits d'une liste communautaire (café, cola, farines
