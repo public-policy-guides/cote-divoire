@@ -45,3 +45,24 @@ explorateur = "https://parameters.ci.tax-benefit.org{prefixe_langue}/parameters/
 [publication]
 optimiser = true
 manifestes = ["structure-fr.yml"]   # assembly order (command-line order since socle 813a166); root redirect follows langue_defaut
+
+# Noyau « redistribution sociofiscale » (GUI-69 ; Q434 b, Q436 a, Q437 a, Q439 provisoire ; 31/12/2026) : impôts
+# directs sur les ménages, cotisations (CMU comprise), transferts monétaires, TVA et accises, retraites (provisoire,
+# Q439). Hors noyau, marqués « en préparation » : taxe foncière, droits d'enregistrement, annexe des comptes, SMIG,
+# santé et éducation en nature. Subventions indirectes (Q437 a) : aucun chapitre à ce jour.
+[redistribution_core]
+chapters = [
+  "fiscalite/_impot_revenu.qmd",
+  "fiscalite/_impots_indirects.qmd",
+  "fiscalite/_droits_accises.qmd",
+  "cotisations-sociales/_cotisations_sociales_salaries_du_secteur_prive.qmd",
+  "cotisations-sociales/_cotisations_sociales_non_salaries_et_regimes_universels.qmd",
+  "cotisations-sociales/_cotisations_sociales_agents_publics.qmd",
+  "cotisations-sociales/_prestations_familiales.qmd",
+  "sante/_couverture_maladie.qmd",
+  "protection-sociale/_filets_sociaux.qmd",
+  "protection-sociale/_soutien_covid.qmd",
+  "protection-sociale/_travaux_himo.qmd",
+  "retraites/_retraites_salaries_du_secteur_prive.qmd",
+  "retraites/_retraites_agents_publics.qmd",
+]
