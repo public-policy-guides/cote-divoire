@@ -12,6 +12,7 @@ titre: Pensions de retraite (CNPS — salariés du privé ; CGRAE — agents de 
 etapes:
   # ------------------------------------------------------------------ CNPS, salariés du privé
   - periode: CNPS — avant 1999
+    before_series: true   # Q438 a : avant la première étape prouvée
     regime: salariés du secteur privé
     nature: >
       Branche retraite gérée par la CNPS sous le Code de prévoyance sociale antérieur à la loi

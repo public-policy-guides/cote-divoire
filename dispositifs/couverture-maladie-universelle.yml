@@ -13,6 +13,7 @@ id: couverture-maladie-universelle
 titre: Couverture maladie universelle (CMU) — régime général de base et régime d'assistance médicale
 etapes:
   - periode: 1960-2011
+    before_series: true   # Q438 a : avant la première étape prouvée
     nature: >
       Avant la CMU, la Côte d'Ivoire passe d'une gratuité générale des soins (1960-1980) à une prise en
       charge partielle, puis à l'adoption en 1994 de l'initiative de Bamako (recouvrement des coûts). Une

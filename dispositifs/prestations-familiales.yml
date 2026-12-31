@@ -11,6 +11,7 @@ id: prestations-familiales
 titre: Prestations familiales de la CNPS (allocations prénatales, de maternité, au foyer du travailleur, allocations familiales, indemnités journalières de maternité)
 etapes:
   - periode: 1955-1999
+    before_series: true   # Q438 a : avant la première étape prouvée
     nature: >
       L'arrêté n° 8868 du 13 novembre 1955 institue la branche des prestations familiales au profit
       des travailleurs salariés, gérée par la Caisse de compensation des prestations familiales de

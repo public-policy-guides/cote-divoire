@@ -40,7 +40,7 @@ stade et supporté in fine par le consommateur. En Côte d'Ivoire, elle est codi
 des impôts : seules les entreprises relevant d'un régime réel (chiffre d'affaires supérieur à
 200 M FCFA) la facturent [@civoirejuriste2025tva]. Elle comporte un **taux normal** et un
 [**taux réduit**](#g-taux-reduit). Le bloc ci-dessous présente, en onglets, le **graphique** des
-deux taux, les **données** (table interactive, triable et filtrable, avec le champ d'application
+deux taux, les **données** (table interactive à trier et filtrer, avec le champ d'application
 de chaque taux) et les **sources**.
 
 ```{python}
@@ -141,7 +141,7 @@ tête. En 1997, la source change ; pour 1995 et 1996, les deux sources diffèren
 2005, la TVA est nette des remboursements de crédits de TVA ; ces remboursements, nuls dans la série
 avant cette date, représentent 12 % du produit brut en 2015 [@ocde2022rsa, tabl. 5.8, p. 221 du PDF].
 Cette base de données ne publie pas de PIB : le ratio de ce segment rapporte la TVA au PIB des comptes
-nationaux en base 2015. La chute du ratio au PIB en 1997 tient pour l'essentiel à ce changement de
+nationaux en base 2015. La chute du ratio au PIB en 1997 tient surtout à ce changement de
 base : le PIB de 1996 vaut 5 474 milliards de francs CFA dans le rapport du FMI et 8 584 milliards en base 2015,
 soit 57 % de plus.
 

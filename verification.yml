@@ -1,4 +1,149 @@
 version: 1
 # Statut de vérification des chapitres (SOC-11), registre public : convention
-# public-policy-guides/core docs/conventions/verification.md. Vide : tous les chapitres en premier jet.
-chapters: {}
+# public-policy-guides/core docs/conventions/verification.md.
+# source_checks (Q435 b, 31/12/2026) : en attendant un relecteur, un chiffre du noyau (GUI-69) concordant avec une
+# source officielle indépendante du guide ; copie conservée (sha256), passage cité (anchor ou measure).
+chapters:
+  fiscalite/_impot_revenu.qmd:
+    source_checks:
+      - id: its-is-1992-2022
+        claim: "IS de 1,5 % appliqué à 80 % du revenu brut, soit 1,2 % du brut (barèmes de 1992 à 2022)"
+        value: "1,5 % applicable sur 80 % du revenu net (revenu net = RB X 80 %) ou 1,2 % sur le revenu brut"
+        source: "DGI, Impôts et taxes en Côte d'Ivoire, synoptique 2022, 2.1.1 IS, p. 18 du PDF"
+        issuer: "DGI"
+        copy: "${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/dgi/dgi-2022-impots-et-taxes-synoptique.pdf"
+        sha256: 6c2840fb6847b0c5a71b5017461783a499191471094e87a9a9665d5c4d85d71c
+        date: 2026-12-31
+        measure: impot-revenu
+  fiscalite/_impots_indirects.qmd:
+    source_checks:
+      - id: tva-2003-18
+        claim: "taux normal de 18 % à partir de 2003, après 20 % (hors taxe) de 1994 à 2002"
+        value: "the base rate was reduced by the Finance Act 2003 from 20% to 18%"
+        source: "République de Côte d'Ivoire, prospectus de réouverture des euro-obligations 2032 et 2048, février 2021 (tresor.gouv.ci), « Value Added Tax », p. 207 du PDF"
+        issuer: "Trésor public"
+        copy: "${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/dette/prospectus-tap-eurobond-2021-02.pdf"
+        sha256: 8daf59e82741dd1ad2b4b40de4aaeed5fa34a60fe1529417431c32f0438697cd
+        date: 2026-12-31
+        measure: tva
+  fiscalite/_droits_accises.qmd:
+    source_checks:
+      - id: accises-tabacs-2022
+        claim: "droits d'accises sur les tabacs portés de 39 % à 40 % en 2022"
+        value: "40 % du prix de vente (cigarettes, tabac à fumer, autres tabacs)"
+        source: "DGI, Impôts et taxes en Côte d'Ivoire, synoptique 2022, taxe spécifique sur les tabacs, p. 53 du PDF"
+        issuer: "DGI"
+        copy: "${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/dgi/dgi-2022-impots-et-taxes-synoptique.pdf"
+        sha256: 6c2840fb6847b0c5a71b5017461783a499191471094e87a9a9665d5c4d85d71c
+        date: 2026-12-31
+        measure: droits-accises
+  cotisations-sociales/_cotisations_sociales_salaries_du_secteur_prive.qmd:
+    source_checks:
+      - id: cnps-retraite-14
+        claim: "cotisation retraite de la CNPS à 12 % en 2012 puis à 14 % à partir de 2013"
+        value: "taux de cotisation de 8% à 12% en 2012, puis à 14% à partir de janvier 2013"
+        source: "Rapport économique et financier annexé au projet de loi de finances 2014, p. 27 du PDF"
+        issuer: "ministère de l'Économie et des Finances"
+        copy: "${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/dgbf/ref-lf-2014.pdf"
+        sha256: db1e05249898e5d352e30690ad5f972b5d7a83bb1df1372298fb086c4e8c10da
+        date: 2026-12-31
+        anchor: sec-cotisations_sociales-salaries_du_secteur_prive
+  cotisations-sociales/_cotisations_sociales_non_salaries_et_regimes_universels.qmd:
+    source_checks:
+      - id: rsti-12
+        claim: "cotisation au RSTI de 12 % du revenu forfaitaire mensuel déclaré ; revenu plafond de 180 000 FCFA, retraite complémentaire à 9 % au-delà"
+        value: "cotisation au taux de 12% ; au-delà de 21.600 F CFA (revenu de plus de 180.000 F CFA), retraite complémentaire à 9%"
+        source: "CNPS, dépliant « Régime social des travailleurs indépendants » (cnps.ci, 2022), p. 1-2"
+        issuer: "CNPS"
+        copy: "${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/cnps/cnps-flyer-rsti-v2.pdf"
+        sha256: 6e56523da3d7eb4b63b12108065ac5ab259d78ec8a5bbbee5a98bf8db46bd792
+        date: 2026-12-31
+        anchor: sec-cotisations_sociales-non_salaries_et_regimes_universels
+  cotisations-sociales/_cotisations_sociales_agents_publics.qmd:
+    source_checks:
+      - id: cgrae-18-25
+        claim: "cotisation de 18 % du traitement indiciaire jusqu'en 2011, puis 25 % au total (8,33 % agent, 16,67 % État)"
+        value: "taux de cotisation de 18% à 25% (réforme de la CGRAE)"
+        source: "Rapport économique et financier annexé au projet de loi de finances 2014, p. 27 du PDF"
+        issuer: "ministère de l'Économie et des Finances"
+        copy: "${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/dgbf/ref-lf-2014.pdf"
+        sha256: db1e05249898e5d352e30690ad5f972b5d7a83bb1df1372298fb086c4e8c10da
+        date: 2026-12-31
+        anchor: sec-cotisations_sociales-agents_publics
+  cotisations-sociales/_prestations_familiales.qmd:
+    source_checks:
+      - id: pf-5000
+        claim: "allocation familiale portée de 2 500 à 5 000 FCFA par enfant et par mois"
+        value: "revalorisation de 2016 qui a fait passer le montant des allocations familiales de 2.500 FCFA à 5.000 FCFA"
+        source: "CNPS, Bulletin d'informations statistiques sur les prestations familiales, juin 2022, n° 01, p. 1"
+        issuer: "CNPS"
+        copy: "${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2022/BULLETIN-DINFORMATIONS-STATISTIQUES-SUR-LES-PRESTATIONS-FAMILIALES-JUIN-2022.pdf"
+        sha256: 652a06c92f9cc8bc0428acd6a8e5ff096ac03a8fe2cf6fdc0b9b78c492b9388c
+        date: 2026-12-31
+        anchor: sec-pf
+  sante/_couverture_maladie.qmd:
+    source_checks:
+      - id: cmu-1000
+        claim: "cotisation de 1 000 FCFA par personne et par mois"
+        value: "CFAF 1,000 per person and per month"
+        source: "République de Côte d'Ivoire, prospectus de réouverture des euro-obligations 2032 et 2048, février 2021 (tresor.gouv.ci), « Universal Health Coverage », p. 78 du PDF"
+        issuer: "Trésor public"
+        copy: "${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/dette/prospectus-tap-eurobond-2021-02.pdf"
+        sha256: 8daf59e82741dd1ad2b4b40de4aaeed5fa34a60fe1529417431c32f0438697cd
+        date: 2026-12-31
+        measure: couverture-maladie-universelle
+  protection-sociale/_filets_sociaux.qmd:
+    source_checks:
+      - id: fsp-36000
+        claim: "transferts de 36 000 FCFA par trimestre et par ménage"
+        value: "cash transfers of CFAF 36,000 per household under the social safety net program in the first quarter of 2019"
+        source: "République de Côte d'Ivoire, prospectus de réouverture des euro-obligations 2032 et 2048, février 2021 (tresor.gouv.ci), p. 80 du PDF"
+        issuer: "Trésor public"
+        copy: "${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/dette/prospectus-tap-eurobond-2021-02.pdf"
+        sha256: 8daf59e82741dd1ad2b4b40de4aaeed5fa34a60fe1529417431c32f0438697cd
+        date: 2026-12-31
+        anchor: sec-ps-filets-sociaux
+  protection-sociale/_travaux_himo.qmd:
+    source_checks:
+      - id: thimo-2500
+        claim: "rémunération de 2 500 FCFA par jour de travail (THIMO du PEJEDEC)"
+        value: "un salaire d'environ 2500 FCFA par jour"
+        source: "PEJEDEC, note « Évaluation d'impact du programme de Travaux à haute intensité de main-d'œuvre (THIMO) », p. 1"
+        issuer: "PEJEDEC"
+        copy: "${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/pejedec/pejedec_policy_note_thimo.pdf"
+        sha256: 1a66b8ca55420f2f3d85b7471115317ce3f6ae6f2f102b4386ac34ce4eb6c7b5
+        date: 2026-12-31
+        anchor: sec-ps-thimo
+  protection-sociale/_soutien_covid.qmd:
+    source_checks:
+      - id: fss-75000
+        claim: "75 000 FCFA par ménage, en trois mensualités de 25 000 FCFA (2020)"
+        value: "75 000 FCFA par ménage (colonne montant par ménage des listes de bénéficiaires)"
+        source: "Fonds spécial de solidarité COVID-19, rapport d'activités au 30 juin 2021, p. 10 du PDF"
+        issuer: "Fonds spécial de solidarité COVID-19"
+        copy: "${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/solidarite/msolidarite_FSS-COVID19_rapport_2021-06-30.pdf"
+        sha256: 5b6974e1b3596201f6c1eea44f5f4a9240adbb6cafddbda98efdc922b9d7c5be
+        date: 2026-12-31
+        anchor: sec-ps-soutien-covid
+  retraites/_retraites_salaries_du_secteur_prive.qmd:
+    source_checks:
+      - id: cnps-age-60
+        claim: "âge de la pension porté de 55 à 60 ans par l'ordonnance n° 2012-03"
+        value: "augmentations de l'âge de départ à la retraite de 55 à 60 ans"
+        source: "Rapport économique et financier annexé au projet de loi de finances 2014, p. 27 du PDF"
+        issuer: "ministère de l'Économie et des Finances"
+        copy: "${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/dgbf/ref-lf-2014.pdf"
+        sha256: db1e05249898e5d352e30690ad5f972b5d7a83bb1df1372298fb086c4e8c10da
+        date: 2026-12-31
+        anchor: sec-retraites-salaries_du_secteur_prive
+  retraites/_retraites_agents_publics.qmd:
+    source_checks:
+      - id: cgrae-age-60-65
+        claim: "limite d'âge portée de 57 à 60 ans, et de 60 à 65 ans pour les grades A4 à A7 (2012)"
+        value: "départ à la retraite de 57 à 60 ans ou de 60 à 65 ans selon les catégories"
+        source: "Rapport économique et financier annexé au projet de loi de finances 2014, p. 27 du PDF"
+        issuer: "ministère de l'Économie et des Finances"
+        copy: "${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/national-sources/dgbf/ref-lf-2014.pdf"
+        sha256: db1e05249898e5d352e30690ad5f972b5d7a83bb1df1372298fb086c4e8c10da
+        date: 2026-12-31
+        anchor: sec-retraites-agents_publics

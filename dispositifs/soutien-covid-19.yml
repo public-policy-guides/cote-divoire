@@ -11,6 +11,7 @@ id: soutien-covid-19
 titre: Fonds spécial de solidarité COVID-19 — transferts monétaires aux ménages vulnérables
 etapes:
   - periode: à partir du 15 avril 2020 (création du fonds)
+    before_series: true   # Q438 a : avant la première étape prouvée
     nature: >
       L'ordonnance n° 2020-382 du 15 avril 2020 crée le Fonds spécial de solidarité et de soutien
       d'urgence humanitaire (« Fonds spécial de solidarité COVID-19 »). Son comité de gestion détermine

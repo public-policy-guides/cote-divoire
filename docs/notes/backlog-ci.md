@@ -151,6 +151,10 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 
 ## Fait
 
+- Q434 b / GUI-69 (2026-12-31, consigne de roadmap) : liste du noyau « redistribution sociofiscale » envoyée à
+  roadmap (12 chapitres : IR, taxe foncière (limite), 3 cotisations + CMU, prestations familiales, filets sociaux,
+  HIMO, soutien COVID, TVA, accises ; retraites et SMIG proposés hors noyau). Niveau 3 = points vérifiés par un tiers :
+  aucun chapitre n'en a. Aucun code ; attendre le mécanisme de core.
 - Réessai via web_fetch (2026-12-31, consigne de roadmap) : **15/21 au niveau 2 (14 avant)**. Monté :
   `fiscalite/_annexe_comptes_nation`, étape PIB base 2015 prouvée par le communiqué du Conseil des ministres du
   11/03/2020 sur diplomatie.gouv.ci (ambassade au Tchad ; copie conservée, sources-cote-divoire#10 ; #185) ; étape
