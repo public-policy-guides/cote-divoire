@@ -60,10 +60,11 @@ Markdown(dispositif.chronologie_md(disp))
 ```
 
 Les comptes récents sont passés de la **base 1996 (SCN 1993)**, qui couvrait la période 1996-2014, à
-la **base 2015 (SCN 2008)**. Le rebasage — projet adopté en conseil des ministres en janvier 2017 et
-dont les résultats ont été annoncés le 11 mars 2020 — a relevé le niveau du PIB d'environ **+38,2 %**,
-les séries antérieures étant **rétropolées** pour prolonger la nouvelle base vers le passé
-[@ecofin2020pib] ; la BCEAO diffuse ainsi un PIB en base 2015 **depuis 1990** (figure ci-dessus).
+la **base 2015 (SCN 2008)**. Le Conseil des ministres du 11 mars 2020 en a présenté les résultats :
+un PIB de 27 086 milliards de FCFA sous le SCN 2008 contre 19 595 milliards sous le SCN 1993, soit
+une réévaluation de **+38,2 %** (communiqué, voir la chronologie ci-dessus). Selon la presse, le
+projet avait été adopté en conseil des ministres en janvier 2017 et les séries antérieures sont
+**rétropolées** pour prolonger la nouvelle base vers le passé [@ecofin2020pib] ; la BCEAO diffuse ainsi un PIB en base 2015 **depuis 1990** (figure ci-dessus).
 Un niveau de PIB ne vaut toutefois que **dans sa base**.
 
 ::: {.callout-important title="Séries segmentées par base"}

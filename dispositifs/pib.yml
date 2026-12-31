@@ -24,13 +24,18 @@ etapes:
 
   - periode: base 2015 (SCN 2008)
     nature: >
-      Rebasage des comptes nationaux : passage au SCN 2008 et à l'année de base 2015. Projet adopté
-      en conseil des ministres en janvier 2017, résultats annoncés le 11 mars 2020 : le niveau du
-      PIB est relevé d'environ +38,2 %, avec rétropolation des séries 1996-2014.
+      Rebasage des comptes nationaux : passage au SCN 2008 et changement de l'année de base, de 1996
+      à 2015. Le Conseil des ministres du 11 mars 2020 en présente les résultats : PIB de
+      27 086 milliards de FCFA sous le SCN 2008 contre 19 595 milliards sous le SCN 1993, soit une
+      réévaluation de 38,2 %, et croissance moyenne de 7 % sur 2015-2018. Les séries antérieures
+      (base 1996) ne sont pas comparables.
     date_effet: "2020-03-11"
     rupture: true
-    statut: annonce
+    statut: verifie
     textes:
+      - titre: Communiqué du Conseil des ministres du mercredi 11 mars 2020 (mise en œuvre du SCN 2008 et changement de l'année de base), site de l'ambassade de Côte d'Ivoire au Tchad
+        article: communications du ministère du Plan et du Développement
+        url: https://tchad.diplomatie.gouv.ci/conseil-ministre.php?lang=&num=393
       - titre: ANStat — Changement de l'année de base des comptes nationaux avec le SCN 2008
         url: https://www.anstat.ci/publication-details/d00dfecf740f3493b1ace3647f5b08c4513be1062802bc92148114306a6d29db85188d23b5b57ba939d259d86a200fd07d23782414d4d8f6c5264a78c0caac98
       - titre: Agence Ecofin — Le PIB a bondi de 38 % suite à une révision de la méthodologie (11 mars 2020)

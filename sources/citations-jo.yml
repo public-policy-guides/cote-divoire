@@ -1375,3 +1375,19 @@ citations:
 #   plafond 50 → 100 %, orphelins) et ordonnances de 2026 — statut `annonce` (texte normatif non publié) ;
 # - ministère de la Fonction publique, page « Comment vite percevoir sa pension » : limite d'âge 57 → 60 et 60 → 65
 #   ans ; cgrae.ci (pages « Pension de retraite » et FAQ) BLOQUÉ (HTTP 503, pare-feu ; certificat TLS incomplet).
+- jo: Copie officielle (diplomatie.gouv.ci, site de l'ambassade de Côte d'Ivoire au Tchad) — hors JO
+  texte_cite: Communiqué du Conseil des ministres du mercredi 11 mars 2020 — mise en œuvre du SCN 2008 et
+    changement de l'année de base des comptes nationaux (1996 → 2015) ; PIB 27 086 Md FCFA (SCN 2008) contre
+    19 595 Md (SCN 1993), réévaluation de 38,2 %
+  url: https://tchad.diplomatie.gouv.ci/conseil-ministre.php?lang=&num=393
+  fichiers:
+  - dispositifs/pib.yml
+  fichier_local: ${POLICY_GUIDES_SOURCES}/cote-divoire/corpus/official-gazettes/2020/ccm-2020-03-11-diplomatie-tchad.html
+  sha256: 9901354b0f5619882368133d2f10414ee9ea8c8dcd1856f2e1424495f3f14c14
+  statut: verifie
+  page_constatee: page HTML (texte du communiqué)
+  verifie_le: '2026-12-31'
+  note: Page HTML en latin-1 du ministère des Affaires étrangères (domaine gouv.ci), recueillie par ppg-collect.
+    Date de la séance (« Le mercredi 11 mars 2020, un Conseil des Ministres s'est tenu… »), SCN 2008, base
+    1996 → 2015, 27 086 contre 19 595 Md FCFA et 38,2 % lus dans le texte. Ni l'adoption du projet en janvier
+    2017 ni la rétropolation 1996-2014, citées auparavant d'après la presse, n'y figurent ; retirées de l'étape.

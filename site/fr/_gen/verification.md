@@ -13,7 +13,7 @@
 | fiscalite | [Les droits d'enregistrement](fiscalite/_droits_enregistrement.html) | premier jet — 5/6 dispositions datées prouvées par un texte conservé |
 | fiscalite | [La taxe foncière](fiscalite/_taxe_fonciere.html) | premier jet, comparé automatiquement aux textes (4/4) |
 | fiscalite | [Les droits d'accises](fiscalite/_droits_accises.html) | premier jet, comparé automatiquement aux textes (20/20) |
-| fiscalite | [Annexe — Les comptes nationaux](fiscalite/_annexe_comptes_nation.html) | premier jet — 0/1 dispositions datées prouvées par un texte conservé |
+| fiscalite | [Annexe — Les comptes nationaux](fiscalite/_annexe_comptes_nation.html) | premier jet, comparé automatiquement aux textes (1/1) — concordance non mesurée |
 | marche-travail | [Le salaire minimum](marche-travail/_salaire_minimum.html) | premier jet, comparé automatiquement aux textes (2/2) |
 | protection-sociale | [Les filets sociaux productifs](protection-sociale/_filets_sociaux.html) | premier jet, comparé automatiquement aux textes (3/3) — concordance non mesurée |
 | protection-sociale | [Le soutien d'urgence COVID-19](protection-sociale/_soutien_covid.html) | premier jet — 3/5 dispositions datées prouvées par un texte conservé |
