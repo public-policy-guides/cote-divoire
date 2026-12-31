@@ -70,6 +70,9 @@ etapes:
     date_effet: "2013-05-19"
     rupture: true
     statut: annonce
+    gap:   # Q442 b : lacune en milieu de série, hors du compte
+      reason: "texte payant : ord. n° 2013-280 (JO n° 03 sp. du 15/05/2013, p. 29), 2014-163 (JO n° 04 sp. du 18/04/2014, p. 93) et 2015-206 (JO n° 05 sp. du 10/04/2015, p. 64), accessibles seulement sous abonnement (JORCI, CNDJ)"
+      search: "biblio.cndj.ci (notice lue, texte sous abonnement), web.sgg.gouv.ci, gouv.ci, finances.gouv.ci, dgi.gouv.ci, droit-afrique.com, Codinorm ; documentaliste, 27-28/12/2026"
     textes:
       - titre: Annexe fiscale à la loi n° 2018-984 du 28 décembre 2018 (budget 2019), art. 4 — exposé des motifs (« successivement réduit de 10 % à 7 %, puis à 6 % et enfin à 4 % »)
         article: p. 30 du PDF (page imprimée 6)

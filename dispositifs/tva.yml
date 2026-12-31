@@ -64,6 +64,9 @@ etapes:
     date_effet: "2003-01-01"
     rupture: true
     statut: annonce
+    gap:   # Q442 b : lacune en milieu de série, hors du compte
+      reason: "texte payant : loi n° 2003-206 du 7 juillet 2003, JO n° 01 du 14/07/2003, p. 1, accessible seulement sous abonnement (JORCI, CNDJ)"
+      search: "biblio.cndj.ci (notice lue, texte sous abonnement), web.sgg.gouv.ci, gouv.ci, finances.gouv.ci, dgi.gouv.ci, droit-afrique.com, Codinorm ; documentaliste, 27-28/12/2026"
     textes:
       - loi: Loi de finances pour la gestion 2003 (taux normal de TVA ramené de 20 % à 18 %)
         lecture: texte national non consulté (aucune publication en accès libre)

@@ -7,10 +7,10 @@
 | Les cotisations sociales | [Les cotisations — les agents publics](cotisations-sociales/_cotisations_sociales_agents_publics.html) | premier jet, comparé automatiquement aux textes (6/6) · 1 chiffre concordant avec une source officielle (ministère de l'Économie et des Finances) |
 | Les cotisations sociales | [Les prestations familiales](cotisations-sociales/_prestations_familiales.html) | premier jet, comparé automatiquement aux textes (3/3) · 1 chiffre concordant avec une source officielle (CNPS) |
 | L'éducation | [La gratuité de l'école et les transferts en nature](education/_gratuite_ecole.html) | *En préparation* — premier jet, comparé automatiquement aux textes (4/4) — concordance non mesurée |
-| L'éducation | [Les bourses scolaires](education/_bourses_scolaires.html) | *En préparation* — premier jet — 1/3 dispositions datées prouvées par un texte conservé |
+| L'éducation | [Les bourses scolaires](education/_bourses_scolaires.html) | *En préparation* — premier jet · 1 lacune signalée — 1/2 dispositions datées prouvées par un texte conservé |
 | Fiscalité | [L'impôt sur le revenu](fiscalite/_impot_revenu.html) | premier jet, comparé automatiquement aux textes (1/1) · 1 chiffre concordant avec une source officielle (DGI) |
-| Fiscalité | [Les impôts indirects](fiscalite/_impots_indirects.html) | premier jet, 1 chiffre concordant avec une source officielle (Trésor public) — 4/5 dispositions datées prouvées par un texte conservé |
-| Fiscalité | [Les droits d'enregistrement](fiscalite/_droits_enregistrement.html) | *En préparation* — premier jet — 5/6 dispositions datées prouvées par un texte conservé |
+| Fiscalité | [Les impôts indirects](fiscalite/_impots_indirects.html) | premier jet, comparé automatiquement aux textes (4/4) · 1 chiffre concordant avec une source officielle (Trésor public) · 1 lacune signalée |
+| Fiscalité | [Les droits d'enregistrement](fiscalite/_droits_enregistrement.html) | *En préparation* — premier jet · 1 lacune signalée — 5/5 dispositions datées prouvées par un texte conservé |
 | Fiscalité | [La taxe foncière](fiscalite/_taxe_fonciere.html) | *En préparation* — premier jet, comparé automatiquement aux textes (4/4) |
 | Fiscalité | [Les droits d'accises](fiscalite/_droits_accises.html) | premier jet, comparé automatiquement aux textes (20/20) · 1 chiffre concordant avec une source officielle (DGI) |
 | Fiscalité | [Annexe — Les comptes nationaux](fiscalite/_annexe_comptes_nation.html) | *En préparation* — premier jet, comparé automatiquement aux textes (1/1) — concordance non mesurée |

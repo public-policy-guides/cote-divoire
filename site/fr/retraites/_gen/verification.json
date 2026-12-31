@@ -1,10 +1,10 @@
 {
  "_retraites_agents_publics.qmd": {
-  "banner": "**Statut de vérification** : premier jet, 1 chiffre concordant avec une source officielle (ministère de l'Économie et des Finances). [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**Statut de vérification** : premier jet, 1 chiffre concordant avec une source officielle (ministère de l'Économie et des Finances). [Comment ce guide est vérifié](../verification.html)\n\n<details class=\"chronologie-repliable\">\n<summary>Avant 1999, non vérifié — Pensions de retraite (CNPS — salariés du privé ; CGRAE — agents de l'État)</summary>\n\n| Période | Régime | Texte(s) |\n|---|---|---|\n| CNPS — avant 1999 | Branche retraite gérée par la CNPS sous le Code de prévoyance sociale antérieur à la loi n° 99-477 (la convention IPRAO de 1963 citée par la CNPS mentionne la Caisse de retraite des travailleurs salariés de Côte d'Ivoire, CRTCI). Âge, durée et mode de calcul antérieurs non disponibles dans le corpus gratuit (Journal officiel aux abonnés). | Code de prévoyance sociale antérieur à 1999 et textes de la CRTCI (JO, non libre d'accès) |\n\n</details>",
   "level": 1
  },
  "_retraites_salaries_du_secteur_prive.qmd": {
-  "banner": "**Statut de vérification** : premier jet, 1 chiffre concordant avec une source officielle (ministère de l'Économie et des Finances). [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**Statut de vérification** : premier jet, 1 chiffre concordant avec une source officielle (ministère de l'Économie et des Finances). [Comment ce guide est vérifié](../verification.html)\n\n<details class=\"chronologie-repliable\">\n<summary>Avant 1999, non vérifié — Pensions de retraite (CNPS — salariés du privé ; CGRAE — agents de l'État)</summary>\n\n| Période | Régime | Texte(s) |\n|---|---|---|\n| CNPS — avant 1999 | Branche retraite gérée par la CNPS sous le Code de prévoyance sociale antérieur à la loi n° 99-477 (la convention IPRAO de 1963 citée par la CNPS mentionne la Caisse de retraite des travailleurs salariés de Côte d'Ivoire, CRTCI). Âge, durée et mode de calcul antérieurs non disponibles dans le corpus gratuit (Journal officiel aux abonnés). | Code de prévoyance sociale antérieur à 1999 et textes de la CRTCI (JO, non libre d'accès) |\n\n</details>",
   "level": 1
  }
 }

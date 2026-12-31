@@ -60,12 +60,12 @@
    ]
   },
   "fr/cotisations-sociales/_prestations_familiales.html": {
-   "empreinte": "60be30cc99b1d32c767cffa64ae1407886c8181e",
-   "empreinte_cellules": "b5311b6773fa81a6d0de68d5853d0ae61c6d4740",
+   "empreinte": "ce318f13e8dbe85ce852628dfe3eedf554228e23",
+   "empreinte_cellules": "1aab416e9fbad68cc7e73f564708174bc0d1d33c",
    "empreinte_titres": "3c92109a91c23c5ba865f8dbabf5dd0e994c3815",
    "figures": 0,
-   "mots_prose": 572,
-   "n_cellules": 33,
+   "mots_prose": 581,
+   "n_cellules": 39,
    "titres": [
     "Table des matières",
     "4 Les prestations familiales",
@@ -226,12 +226,12 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "bc276d12f15aedab72ccfa5b986fb722067e8869",
-   "empreinte_cellules": "7ebe7fb88716851d701964f36819c9f77e21ee47",
+   "empreinte": "97f4d881cecd425acd2699c90e5c1f51f5342143",
+   "empreinte_cellules": "b6fcb5950417b820248be9deeb0502e748b6c771",
    "empreinte_titres": "aa304e3c749c5212f97e95818d54a7e892397f3f",
    "figures": 4,
-   "mots_prose": 6288,
-   "n_cellules": 1306,
+   "mots_prose": 6297,
+   "n_cellules": 1315,
    "titres": [
     "Table des matières",
     "1 L'impôt sur le revenu",
@@ -249,11 +249,11 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "b59d42f39ff819ce3a8fcc61710deb0a174487bb",
-   "empreinte_cellules": "d01e6609b93318165d25726ab30ea5a0491ad801",
+   "empreinte": "14cddb09d5c0f9972fe156b89b027761359dc1ff",
+   "empreinte_cellules": "77ec04cc96f07f093d13a747861367fd973a35e0",
    "empreinte_titres": "0541afd1f711cd2010034735c56699ab8ff204a3",
    "figures": 4,
-   "mots_prose": 4472,
+   "mots_prose": 4477,
    "n_cellules": 418,
    "titres": [
     "Table des matières",
@@ -351,12 +351,12 @@
    ]
   },
   "fr/protection-sociale/_soutien_covid.html": {
-   "empreinte": "04b7e2904abbab610c26e1541723f7824a610444",
-   "empreinte_cellules": "866c538178d219d476c168d2cf3c2d75e2cd6cd3",
+   "empreinte": "f2873853df82407283934edfedbe35d64b83a9be",
+   "empreinte_cellules": "cafacec5dc414644daddda468af595f0d70fee3d",
    "empreinte_titres": "5a15d4bc1cecbf41071e178a44e1a69ac9481165",
    "figures": 0,
-   "mots_prose": 1066,
-   "n_cellules": 30,
+   "mots_prose": 1064,
+   "n_cellules": 36,
    "titres": [
     "Table des matières",
     "2 Le soutien d'urgence COVID-19",
@@ -394,12 +394,12 @@
    ]
   },
   "fr/retraites/_retraites_agents_publics.html": {
-   "empreinte": "465d6a263f5ecf9e7ddc1c225f709038ca8b1a91",
-   "empreinte_cellules": "66e291dec4b4d1c9f0d4259c1afb323dd6e515b6",
+   "empreinte": "5e7e168bf8dd793e50a7da9545b3ab4ba42ea22b",
+   "empreinte_cellules": "f778e256d3572c0c6d03504a0bc814a003a594c1",
    "empreinte_titres": "f42382a74a0d057c5bd15ecfa4f869cb4926a638",
    "figures": 0,
-   "mots_prose": 435,
-   "n_cellules": 25,
+   "mots_prose": 434,
+   "n_cellules": 31,
    "titres": [
     "Table des matières",
     "2 Les retraites — les agents publics",
@@ -408,12 +408,12 @@
    ]
   },
   "fr/retraites/_retraites_salaries_du_secteur_prive.html": {
-   "empreinte": "d73eb8ff7e047e6fd2fe3c8e25e6d161fe163d7e",
-   "empreinte_cellules": "6bbd440f7af1dd27d659ea8f6170744cb7676f05",
+   "empreinte": "34eae8686078f08b63a3423a2c444f7f1a10bffc",
+   "empreinte_cellules": "fb2ed8342c4f80c41498dad9027392fa84bb7be9",
    "empreinte_titres": "cfd1ff07a11dcb26de2a9a0efb6ae8d8c1745448",
    "figures": 0,
-   "mots_prose": 636,
-   "n_cellules": 26,
+   "mots_prose": 635,
+   "n_cellules": 32,
    "titres": [
     "Table des matières",
     "1 Les retraites — les salariés du secteur privé",
@@ -435,12 +435,12 @@
    ]
   },
   "fr/sante/_couverture_maladie.html": {
-   "empreinte": "c1473dc1b64b36769b0b7c00067dbde7e7ef1d1d",
-   "empreinte_cellules": "39fd3a2f8f64f8e1675a10237548e08a578940c3",
+   "empreinte": "719b7ee4e94f3c618b88d00a11e13de7bcd395bb",
+   "empreinte_cellules": "30cbca87225a70896a1d7593863dd1555c35bc25",
    "empreinte_titres": "77a5bc9a19fd9482b453e0266a5b395df6eab120",
    "figures": 0,
-   "mots_prose": 1152,
-   "n_cellules": 39,
+   "mots_prose": 1162,
+   "n_cellules": 45,
    "titres": [
     "Table des matières",
     "1 La couverture maladie universelle",
@@ -493,8 +493,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "80c4292d740e3d7a16d81a4ab6d623c1644f5d6d",
-   "empreinte_cellules": "586ccb1a0d503ca190512629aaa01d4329af0252",
+   "empreinte": "d37da41d2bec8bd0742593d73abd395e0b72d074",
+   "empreinte_cellules": "d9d546f12a5a7d53cec236526cad7bd51dc888f2",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,
