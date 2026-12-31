@@ -1,7 +1,7 @@
 {
  "_couverture_maladie.qmd": {
-  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (4/4). [Comment ce guide est vérifié](../verification.html)",
-  "level": 2
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (4/4) · 1 chiffre concordant avec une source officielle (Trésor public). [Comment ce guide est vérifié](../verification.html)",
+  "level": 3
  },
  "_gratuite_ciblee.qmd": {
   "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet, comparé automatiquement aux textes (3/3). [Comment ce guide est vérifié](../verification.html)",

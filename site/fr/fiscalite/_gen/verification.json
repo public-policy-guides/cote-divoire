@@ -4,20 +4,20 @@
   "level": 2
  },
  "_droits_accises.qmd": {
-  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (20/20). [Comment ce guide est vérifié](../verification.html)",
-  "level": 2
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (20/20) · 1 chiffre concordant avec une source officielle (DGI). [Comment ce guide est vérifié](../verification.html)",
+  "level": 3
  },
  "_droits_enregistrement.qmd": {
   "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  },
  "_impot_revenu.qmd": {
-  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (1/1). [Comment ce guide est vérifié](../verification.html)",
-  "level": 2
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (1/1) · 1 chiffre concordant avec une source officielle (DGI). [Comment ce guide est vérifié](../verification.html)",
+  "level": 3
  },
  "_impots_indirects.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
-  "level": 1
+  "banner": "**Statut de vérification** : premier jet, 1 chiffre concordant avec une source officielle (Trésor public). [Comment ce guide est vérifié](../verification.html)",
+  "level": 3
  },
  "_preparation": {
   "label": "En préparation",
