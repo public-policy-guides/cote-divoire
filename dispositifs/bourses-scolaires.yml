@@ -24,6 +24,9 @@ etapes:
       de Côte d'Ivoire, qui n'en reproduit pas le contenu en ligne).
     date_effet: "2012-05-21"
     statut: annonce
+    gap:   # Q442 b : lacune en milieu de série, hors du compte
+      reason: "introuvable : arrêté n° 0048/MEN/DOB du 21/05/2012, non publié en ligne (fiche Service public citée sans contenu) ; référence JO inconnue"
+      search: "biblio.cndj.ci (notice lue, texte sous abonnement), web.sgg.gouv.ci, gouv.ci, finances.gouv.ci, dgi.gouv.ci, droit-afrique.com, Codinorm ; documentaliste, 27-28/12/2026"
     textes:
       - titre: "Arrêté n° 0048/MEN/DOB du 21 mai 2012 portant fixation des conditions d'attribution et de renouvellement de la bourse scolaire (texte non ouvert ici)"
         article: ""

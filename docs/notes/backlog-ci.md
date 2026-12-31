@@ -151,6 +151,14 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 
 ## Fait
 
+- GUI-69, lacunes (2026-12-31, consigne courte de roadmap) : ppg-core → d160a0f ; `gap:` (Q442 b, core#496) sur trois
+  étapes en milieu de série, textes au JO sous abonnement ou introuvables : TVA 2003 (loi 2003-206, noyau), mutations
+  2013-2015 (ord. 2013-280, 2014-163, 2015-206), arrêté bourses 0048/MEN/DOB de 2012. Noyau : avant 9 niv. 3 + 4 niv. 1 ;
+  après 10 niv. 3 + 3 niv. 1 (impôts indirects monte). Restent au niveau 1 : soutien COVID (dissolution 2026, dernière
+  étape : pas une lacune), retraites ×2 (réforme CNPS d'oct. 2025 non publiée ; prime CGRAE mêlée à l'ordonnance de 2026
+  non publiée : pas de `gap`). Style du noyau après core#497 : 0,77 → 0,77 /1000 (5 TRIAD restants = énumérations
+  factuelles : produits exonérés, catégories de revenus, gardées). Encadré « Avant AAAA » (core#495) : rien à faire.
+
 - GUI-69 remontée (2026-12-31, consigne de roadmap, PR #187) : ppg-core → 13ce708 ; thème clair/sombre (Q441 a),
   `ppg-check-contrast` 0 échec ; `[redistribution_core]` : 13 chapitres (Q436 a, Q439 a : retraites dedans ; taxe
   foncière, enregistrement, comptes, SMIG, santé et éducation en nature hors noyau, « En préparation ») ; Q438 a
