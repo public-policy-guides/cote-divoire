@@ -5,7 +5,7 @@
  },
  "_soutien_covid.qmd": {
   "banner": "**Statut de vérification** : premier jet, 1 chiffre concordant avec une source officielle (Fonds spécial de solidarité COVID-19). [Comment ce guide est vérifié](../verification.html)",
-  "level": 3
+  "level": 1
  },
  "_travaux_himo.qmd": {
   "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (3/3) · 1 chiffre concordant avec une source officielle (PEJEDEC). [Comment ce guide est vérifié](../verification.html)",

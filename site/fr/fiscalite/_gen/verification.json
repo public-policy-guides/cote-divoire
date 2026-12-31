@@ -17,7 +17,7 @@
  },
  "_impots_indirects.qmd": {
   "banner": "**Statut de vérification** : premier jet, 1 chiffre concordant avec une source officielle (Trésor public). [Comment ce guide est vérifié](../verification.html)",
-  "level": 3
+  "level": 1
  },
  "_preparation": {
   "label": "En préparation",
