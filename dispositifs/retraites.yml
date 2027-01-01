@@ -87,6 +87,28 @@ etapes:
         url: https://www.cnps.ci/wp-content/uploads/2022/11/ASSURANCE-VIEILLESSE-V2.pdf
         cle: cnps-fiche-vieillesse-2022
 
+  - periode: CNPS — prime spéciale de retraite (ordonnance n° 2025-408)
+    regime: salariés du secteur privé
+    nature: >
+      L'ordonnance n° 2025-408 du 18 juin 2025, modifiant la loi n° 99-477, étend aux pensionnés de la
+      CNPS la prime spéciale de retraite instituée le même jour pour les pensionnés de l'IPS-CGRAE
+      (ord. n° 2025-407), financée par les cotisations de la branche retraite et versée chaque
+      1er septembre. Elle est ratifiée par la loi n° 2026-282 du 7 mai 2026. Texte non lu : articles
+      modifiés et montant inconnus ; la presse parlementaire de mars-avril 2026 donne tantôt un tiers,
+      tantôt deux tiers de la pension mensuelle (revalorisation annoncée en août), sans trancher.
+    date_effet: "2025-06-18"
+    statut: annonce
+    gap:   # Q442 b : lacune en milieu de série, hors du compte
+      reason: "texte payant : ord. n° 2025-408, JO n° 10 spécial du 16/07/2025, p. 134, et loi n° 2026-282, JO n° 47 du 11/06/2026, p. 1192, accessibles seulement sous abonnement (JORCI, CNDJ)"
+      search: "biblio.cndj.ci (notices lues), presidence.ci (communiqués de juin 2025 : ordonnances non citées), aip.ci, fratmat.info ; juriste, 01/01/2027"
+    textes:
+      - titre: Ordonnance n° 2025-408 du 18 juin 2025 modifiant la loi n° 99-477 (JO n° 10 spécial du 16/07/2025, p. 134, d'après la notice du CNDJ)
+        lecture: texte non consulté (JO sous abonnement)
+      - titre: Loi n° 2026-282 du 7 mai 2026 portant ratification de l'ordonnance n° 2025-408 (JO n° 47 du 11/06/2026, p. 1192, d'après la notice du CNDJ)
+        lecture: texte non consulté (JO sous abonnement)
+      - titre: « La commission des affaires sociales du Sénat adopte deux projets de loi sur la prime spéciale de retraite », Agence ivoirienne de presse, 28 avril 2026
+        url: https://www.aip.ci/354466/cote-divoire-aip-la-commission-des-affaires-sociales-du-senat-adopte-deux-projets-de-loi-sur-la-prime-speciale-de-retraite/
+
   - periode: CNPS — réforme d'octobre 2025
     regime: salariés du secteur privé
     nature: >
@@ -111,7 +133,7 @@ etapes:
         article: rubrique « Projets de lois et d'ordonnances » (page HTML)
         url: https://www.presidence.ci/communiques-ministres/communique-du-conseil-des-ministres-du-mercredi-23-septembre-2026/
         cle: presidence-ccm-2026-09-23
-      - titre: Ordonnance de 2026 modifiant la loi n° 99-477 (numéro et texte non publiés en libre accès)
+      - titre: Ordonnance de 2026 modifiant la loi n° 99-477 (numéro et texte à identifier ; distincte de l'ord. n° 2025-408, qui porte la prime spéciale)
 
   # ------------------------------------------------------------------ CGRAE, agents de l'État
   - periode: CGRAE — jusqu'en 2011
@@ -179,5 +201,7 @@ etapes:
       - titre: Communiqué du Conseil des ministres du mercredi 23 septembre 2026 (Présidence de la République)
         url: https://www.presidence.ci/communiques-ministres/communique-du-conseil-des-ministres-du-mercredi-23-septembre-2026/
         cle: presidence-ccm-2026-09-23
-      - titre: Ordonnance n° 2025-407 du 18 juin 2025
-        lecture: texte non consulté
+      - titre: Ordonnance n° 2025-407 du 18 juin 2025 (JO n° 10 spécial du 16/07/2025, p. 133, d'après la notice du CNDJ)
+        lecture: texte non consulté (JO sous abonnement)
+      - titre: Loi n° 2026-281 du 7 mai 2026 portant ratification de l'ordonnance n° 2025-407 (JO n° 47 du 11/06/2026, p. 1192, d'après la notice du CNDJ)
+        lecture: texte non consulté (JO sous abonnement)
