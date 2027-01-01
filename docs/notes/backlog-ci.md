@@ -151,6 +151,18 @@ Index des points encore ouverts. Les renvois se font par **titre de section** (�
 
 ## Fait
 
+- Retraites, textes de juin 2025 (2027-01-01, veille CNDJ, agent juriste ; notices lues, textes non lus) : l'ord. n° 2025-408
+  du 18/06/2025 (JO n° 10 sp. du 16/07/2025, p. 134) étend la prime spéciale de retraite aux pensionnés CNPS ; ratifiée par
+  la loi n° 2026-282 ; l'ord. 2025-407 (p. 133) par la loi n° 2026-281 (JO n° 47 du 11/06/2026, p. 1192). Nouvelle étape
+  « CNPS — prime spéciale » (`annonce`, `gap` : JO sous abonnement) ; références JO ajoutées à l'étape CGRAE. La 2025-408
+  n'est PAS la réforme d'octobre 2025 (pension minimum 60 000 F, annuités) : son texte reste l'ordonnance du 23/09/2026,
+  numéro à identifier. Niveaux inchangés (retraites ×2 : 3/5, niveau 1).
+- [ ] Retraites, reports du juriste (01/01) : montant de la prime (1/3 ou 2/3 de la pension mensuelle selon la presse,
+  ordonnance initiale puis revalorisation ?) ; numéro de l'ordonnance du 23/09/2026 (CNDJ, `search=99-477`, tri par mise en
+  ligne) ; exposé des motifs des projets de ratification (assemblee-nationale.ci, séance du 17/03/2026 ; senat.ci) ;
+  communiqué du Conseil des ministres de juin 2025 adoptant 2025-407/408 ; discours présidentiel du 6 août 2024 ou 2025 ;
+  pension proportionnelle minimum 37 000 F (communiqué) ou 37 500 F (africapaierh.com).
+
 - Q444 b (2026-12-31, consigne de roadmap, core#499) : ppg-core → 4df77fc ; aucun niveau ne change. Seul effet :
   bourses scolaires (hors noyau, déjà niveau 1) marqué « trop de lacunes » (1 lacune sur 3 étapes datées).
 
